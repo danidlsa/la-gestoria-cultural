@@ -1,6 +1,6 @@
 {
  "fuente": "fever",
- "corrida": "2026-11-28T23:23:18.727334-03:00",
+ "corrida": "2026-11-29T16:35:28.581981-03:00",
  "ok": true,
  "cantidad": 16,
  "errores": [],
@@ -45,54 +45,6 @@
    ],
    "beneficios": [],
    "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/fe5444ee-3f93-11f0-a5a4-6ee326aa2bcb.jpg",
-   "productor": "Fever",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "fever",
-   "id_externo": "669536",
-   "url": "https://feverup.com/m/669536",
-   "titulo": "Candlelight: Tributo a Maná",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Vive la música más icónica de Maná bajo una nueva luz en Hotel Radisson Victoria Plaza. Rodeado del cálido brillo de miles de velas, un cuarteto de cuerda da vida a música inolvidable de Oye Mi Amor, Labios Compartidos, En El Muelle De San Blas en un concierto de 60 minutos. Esta experiencia de…",
-   "lugar": {
-    "nombre": "Hotel Radisson Victoria Plaza",
-    "direccion": null,
-    "lat": -34.9058104,
-    "lon": -56.1995027,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-01-16T21:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 840.0,
-    "hasta": 840.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://feverup.com/m/669536",
-     "via": "fever"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/edf46d20-151f-11f0-a800-16ade76e2ff8.jpg",
    "productor": "Fever",
    "region": "montevideo",
    "enlaces": [],
@@ -151,12 +103,12 @@
   },
   {
    "fuente": "fever",
-   "id_externo": "836762",
-   "url": "https://feverup.com/m/836762",
-   "titulo": "Candlelight: Tributo a Queen y The Beatles",
+   "id_externo": "669536",
+   "url": "https://feverup.com/m/669536",
+   "titulo": "Candlelight: Tributo a Maná",
    "categoria": "musica",
    "categoria_segura": false,
-   "descripcion_corta": "Candlelight: Tributo a Queen y The Beatles es un concierto en vivo a la luz de las velas en el Hotel Radisson Victoria Plaza de Montevideo. Conseguí tus entradas y viví una noche con los clásicos de Queen y The Beatles, interpretados por un cuarteto de cuerdas. Esta experiencia de concierto es un…",
+   "descripcion_corta": "Vive la música más icónica de Maná bajo una nueva luz en Hotel Radisson Victoria Plaza. Rodeado del cálido brillo de miles de velas, un cuarteto de cuerda da vida a música inolvidable de Oye Mi Amor, Labios Compartidos, En El Muelle De San Blas en un concierto de 60 minutos. Esta experiencia de…",
    "lugar": {
     "nombre": "Hotel Radisson Victoria Plaza",
     "direccion": null,
@@ -168,7 +120,7 @@
    },
    "funciones": [
     {
-     "inicio": "2027-01-30T19:00:00-03:00",
+     "inicio": "2027-01-16T21:30:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
@@ -176,19 +128,19 @@
     }
    ],
    "precio": {
-    "desde": 960.0,
-    "hasta": 960.0,
+    "desde": 840.0,
+    "hasta": 840.0,
     "moneda": "UYU",
     "gratis": false
    },
    "entradas": [
     {
-     "url": "https://feverup.com/m/836762",
+     "url": "https://feverup.com/m/669536",
      "via": "fever"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/bddda248-1a9f-11f0-9a59-a666f29e90ee.jpg",
+   "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/edf46d20-151f-11f0-a800-16ade76e2ff8.jpg",
    "productor": "Fever",
    "region": "montevideo",
    "enlaces": [],
@@ -237,6 +189,102 @@
    ],
    "beneficios": [],
    "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/b2a5d1a8-1396-11f0-9f4b-e25e224a365e.jpg",
+   "productor": "Fever",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "fever",
+   "id_externo": "836762",
+   "url": "https://feverup.com/m/836762",
+   "titulo": "Candlelight: Tributo a Queen y The Beatles",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Candlelight: Tributo a Queen y The Beatles es un concierto en vivo a la luz de las velas en el Hotel Radisson Victoria Plaza de Montevideo. Conseguí tus entradas y viví una noche con los clásicos de Queen y The Beatles, interpretados por un cuarteto de cuerdas. Esta experiencia de concierto es un…",
+   "lugar": {
+    "nombre": "Hotel Radisson Victoria Plaza",
+    "direccion": null,
+    "lat": -34.9058104,
+    "lon": -56.1995027,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-30T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 960.0,
+    "hasta": 960.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://feverup.com/m/836762",
+     "via": "fever"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/bddda248-1a9f-11f0-9a59-a666f29e90ee.jpg",
+   "productor": "Fever",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "fever",
+   "id_externo": "614864",
+   "url": "https://feverup.com/m/614864",
+   "titulo": "Candlelight: El Señor de los Anillos",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "La Comunidad sigue viva a través de la música de la trilogía. En Candlelight: El Señor de los Anillos, un talentoso cuarteto de cuerda da vida a las melodías inolvidables de las películas en el Sofitel Montevideo Casino Carrasco and Spa, rodeado de velas. Una noche dedicada a la música del viaje…",
+   "lugar": {
+    "nombre": "Sofitel Montevideo Casino Carrasco and Spa",
+    "direccion": null,
+    "lat": -34.8905846,
+    "lon": -56.0553743,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-19T17:30:00-03:00",
+     "fin": "2027-01-17T20:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 840.0,
+    "hasta": 840.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://feverup.com/m/614864",
+     "via": "fever"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/6e89eade-c92d-11f0-ab44-1e339e1eaa9a.jpg",
    "productor": "Fever",
    "region": "montevideo",
    "enlaces": [],
@@ -343,54 +391,6 @@
   },
   {
    "fuente": "fever",
-   "id_externo": "614864",
-   "url": "https://feverup.com/m/614864",
-   "titulo": "Candlelight: El Señor de los Anillos",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "La Comunidad sigue viva a través de la música de la trilogía. En Candlelight: El Señor de los Anillos, un talentoso cuarteto de cuerda da vida a las melodías inolvidables de las películas en el Sofitel Montevideo Casino Carrasco and Spa, rodeado de velas. Una noche dedicada a la música del viaje…",
-   "lugar": {
-    "nombre": "Sofitel Montevideo Casino Carrasco and Spa",
-    "direccion": null,
-    "lat": -34.8905846,
-    "lon": -56.0553743,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-19T17:30:00-03:00",
-     "fin": "2027-01-17T20:30:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 840.0,
-    "hasta": 840.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://feverup.com/m/614864",
-     "via": "fever"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/6e89eade-c92d-11f0-ab44-1e339e1eaa9a.jpg",
-   "productor": "Fever",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "fever",
    "id_externo": "836763",
    "url": "https://feverup.com/m/836763",
    "titulo": "Candlelight: Himnos del Rock de los 80",
@@ -439,44 +439,44 @@
   },
   {
    "fuente": "fever",
-   "id_externo": "662345",
-   "url": "https://feverup.com/m/662345",
-   "titulo": "Candlelight: Especial de San Valentín",
+   "id_externo": "838622",
+   "url": "https://feverup.com/m/838622",
+   "titulo": "Candlelight: Tributo a Joan Manuel Serrat",
    "categoria": "musica",
    "categoria_segura": false,
-   "descripcion_corta": "¡Celebra el amor con una colección de melodías románticas y clásicos atemporales! Desde canciones de amor inolvidables hasta favoritas llenas de sentimiento, vive un precioso concierto Candlelight pensado para momentos especiales junto a alguien querido. Esta experiencia de concierto es un tributo…",
+   "descripcion_corta": "Un concierto tributo a Joan Manuel Serrat interpretado por un cuarteto de cuerda en la Sala Valle Inclán de Montevideo, iluminado solo por cientos de velas. Conseguí tus entradas y viví la magia de Candlelight. Esta experiencia de concierto es un tributo. No está vinculada, respaldada ni…",
    "lugar": {
-    "nombre": "Hotel Radisson Victoria Plaza",
+    "nombre": "Sala Valle Inclán",
     "direccion": null,
-    "lat": -34.9058104,
-    "lon": -56.1995027,
+    "lat": -34.9074103,
+    "lon": -56.1975527,
     "barrio": null,
     "alternativas": [],
     "instagram": null
    },
    "funciones": [
     {
-     "inicio": "2027-02-14T19:00:00-03:00",
-     "fin": "2027-02-14T21:30:00-03:00",
+     "inicio": "2027-03-12T21:00:00-03:00",
+     "fin": null,
      "sin_hora": false,
      "sala": null,
      "agotada": false
     }
    ],
    "precio": {
-    "desde": 740.0,
-    "hasta": 740.0,
+    "desde": 672.0,
+    "hasta": 672.0,
     "moneda": "UYU",
     "gratis": false
    },
    "entradas": [
     {
-     "url": "https://feverup.com/m/662345",
+     "url": "https://feverup.com/m/838622",
      "via": "fever"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/49de4a16-11de-11ef-813a-a2c797bffe77.jpg",
+   "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/57ccb306-1462-11f0-879a-6e847126acd3.jpg",
    "productor": "Fever",
    "region": "montevideo",
    "enlaces": [],
@@ -525,6 +525,54 @@
    ],
    "beneficios": [],
    "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/951da558-0f94-11f0-8078-762b521a76e7.jpg",
+   "productor": "Fever",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "fever",
+   "id_externo": "662345",
+   "url": "https://feverup.com/m/662345",
+   "titulo": "Candlelight: Especial de San Valentín",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "¡Celebra el amor con una colección de melodías románticas y clásicos atemporales! Desde canciones de amor inolvidables hasta favoritas llenas de sentimiento, vive un precioso concierto Candlelight pensado para momentos especiales junto a alguien querido. Esta experiencia de concierto es un tributo…",
+   "lugar": {
+    "nombre": "Hotel Radisson Victoria Plaza",
+    "direccion": null,
+    "lat": -34.9058104,
+    "lon": -56.1995027,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-14T19:00:00-03:00",
+     "fin": "2027-02-14T21:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 740.0,
+    "hasta": 740.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://feverup.com/m/662345",
+     "via": "fever"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/49de4a16-11de-11ef-813a-a2c797bffe77.jpg",
    "productor": "Fever",
    "region": "montevideo",
    "enlaces": [],
@@ -621,54 +669,6 @@
    ],
    "beneficios": [],
    "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/48b94802-1917-11f0-a8b2-de92939c34e1.jpg",
-   "productor": "Fever",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "fever",
-   "id_externo": "838622",
-   "url": "https://feverup.com/m/838622",
-   "titulo": "Candlelight: Tributo a Joan Manuel Serrat",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Un concierto tributo a Joan Manuel Serrat interpretado por un cuarteto de cuerda en la Sala Valle Inclán de Montevideo, iluminado solo por cientos de velas. Conseguí tus entradas y viví la magia de Candlelight. Esta experiencia de concierto es un tributo. No está vinculada, respaldada ni…",
-   "lugar": {
-    "nombre": "Sala Valle Inclán",
-    "direccion": null,
-    "lat": -34.9074103,
-    "lon": -56.1975527,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-03-12T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 672.0,
-    "hasta": 672.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://feverup.com/m/838622",
-     "via": "fever"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/57ccb306-1462-11f0-879a-6e847126acd3.jpg",
    "productor": "Fever",
    "region": "montevideo",
    "enlaces": [],

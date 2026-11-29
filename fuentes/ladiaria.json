@@ -1,8 +1,8 @@
 {
  "fuente": "ladiaria",
- "corrida": "2026-11-28T23:23:13.112331-03:00",
+ "corrida": "2026-11-29T16:35:22.761650-03:00",
  "ok": true,
- "cantidad": 44,
+ "cantidad": 39,
  "errores": [],
  "eventos": [
   {
@@ -79,13 +79,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-11-28T00:00:00-03:00",
-     "fin": null,
-     "sin_hora": true,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-11-29T00:00:00-03:00",
      "fin": null,
@@ -476,13 +469,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-11-28T00:00:00-03:00",
-     "fin": null,
-     "sin_hora": true,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-04T00:00:00-03:00",
      "fin": null,
      "sin_hora": true,
@@ -710,13 +696,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-11-28T00:00:00-03:00",
-     "fin": null,
-     "sin_hora": true,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-11-29T00:00:00-03:00",
      "fin": null,
@@ -1275,13 +1254,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-11-28T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-11-29T21:00:00-03:00",
      "fin": null,
      "sin_hora": false,
@@ -1377,54 +1349,6 @@
   },
   {
    "fuente": "ladiaria",
-   "id_externo": "18184",
-   "url": "https://beneficios.ladiaria.com.uy/festival-candombe-y-salsa-360/",
-   "titulo": "Festival Candombe y Salsa 360",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "El ritmo se vive en 360°! Llega el Festival Candombe y Salsa 360°, una noche para disfrutar de la fuerza del candombe y toda la energía de la salsa. Una propuesta para bailar, celebrar y dejarse llevar por la música en un encuentro lleno de ritmo y cultura.",
-   "lugar": {
-    "nombre": "Sala del Museo del Carnaval",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [],
-   "precio": {
-    "desde": 425.0,
-    "hasta": 425.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://redtickets.uy/evento/FESTIVAL-CANDOMBE-Y-SALSA-360/33688/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://beneficios.ladiaria.com.uy/festival-candombe-y-salsa-360/"
-    }
-   ],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [
-    "https://redtickets.uy/evento/FESTIVAL-CANDOMBE-Y-SALSA-360/33688/"
-   ],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "ladiaria",
    "id_externo": "18166",
    "url": "https://beneficios.ladiaria.com.uy/pasando-lista/",
    "titulo": "Pasando lista",
@@ -1440,15 +1364,7 @@
     "alternativas": [],
     "instagram": null
    },
-   "funciones": [
-    {
-     "inicio": "2026-11-28T21:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
+   "funciones": [],
    "precio": {
     "desde": 450.0,
     "hasta": 450.0,
@@ -1552,15 +1468,7 @@
     "alternativas": [],
     "instagram": null
    },
-   "funciones": [
-    {
-     "inicio": "2026-11-28T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
+   "funciones": [],
    "precio": {
     "desde": 325.0,
     "hasta": 325.0,
@@ -1585,54 +1493,6 @@
    "region": "montevideo",
    "enlaces": [
     "https://redtickets.uy/evento/LA-HABITACION-DE-VERONICA-de-Ira-Levin/33356/"
-   ],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "ladiaria",
-   "id_externo": "18127",
-   "url": "https://beneficios.ladiaria.com.uy/capital-humano/",
-   "titulo": "Capital Humano",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "Una entrevista laboral se transforma progresivamente en un espacio absurdo, incómodo y desbordado. Las luchas de poder, la competencia con las nuevas tecnologías, la necesidad de encajar y las exigencias de una sociedad atravesada por la productividad comienzan a deformar la realidad. Entre…",
-   "lugar": {
-    "nombre": "Teatro y escuela de artes Mandrágora",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [],
-   "precio": {
-    "desde": 300.0,
-    "hasta": 300.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://redtickets.uy/evento/CAPITAL-HUMANO/33355/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://beneficios.ladiaria.com.uy/capital-humano/"
-    }
-   ],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [
-    "https://redtickets.uy/evento/CAPITAL-HUMANO/33355/"
    ],
    "ciclo": null,
    "etiquetas": [],
@@ -1806,54 +1666,6 @@
   },
   {
    "fuente": "ladiaria",
-   "id_externo": "18092",
-   "url": "https://beneficios.ladiaria.com.uy/corazon-terraja/",
-   "titulo": "Corazón Terraja",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "Corazón Terraja, basada en el libro homónimo de Soledad Castro Lazaroff, construye un universo coral de escenas y personajes atravesados por el deseo, la violencia, la incomodidad y el desborde. Una mirada feminista atraviesa estas situaciones, donde el humor aparece ahí donde menos debería. Es el…",
-   "lugar": {
-    "nombre": "Espacio Palermo | Isla de Flores 1631",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [],
-   "precio": {
-    "desde": 300.0,
-    "hasta": 300.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://redtickets.uy/evento/Corazon-Terraja/33374/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://beneficios.ladiaria.com.uy/corazon-terraja/"
-    }
-   ],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [
-    "https://redtickets.uy/evento/Corazon-Terraja/33374/"
-   ],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "ladiaria",
    "id_externo": "18089",
    "url": "https://beneficios.ladiaria.com.uy/emmanuel-horvilleur/",
    "titulo": "Emmanuel Horvilleur",
@@ -1958,59 +1770,6 @@
   },
   {
    "fuente": "ladiaria",
-   "id_externo": "18030",
-   "url": "https://beneficios.ladiaria.com.uy/julieta-laso-2/",
-   "titulo": "Julieta Laso",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "Julieta Laso llega la sala Zitrarrosa con Fabriquera, su nuevo álbum producido por Melingo y atravesado por el legado del tango, la poesía y el mundo orillero. En este nuevo trabajo, Laso vuelve a las raíces de su decir tanguero para construir un repertorio intenso y personal, que reúne canciones…",
-   "lugar": {
-    "nombre": "Sala Zitarrosa",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [],
-   "precio": {
-    "desde": 1300.0,
-    "hasta": 1300.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.tickantel.com.uy/inicio/registrarse",
-     "via": "tickantel"
-    },
-    {
-     "url": "https://tickantel.com.uy/inicio/espectaculo/40021526/espectaculo/Julieta%20Laso?0",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://beneficios.ladiaria.com.uy/julieta-laso-2/"
-    }
-   ],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [
-    "https://www.tickantel.com.uy/inicio/registrarse",
-    "https://tickantel.com.uy/inicio/espectaculo/40021526/espectaculo/Julieta%20Laso?0"
-   ],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "ladiaria",
    "id_externo": "18027",
    "url": "https://beneficios.ladiaria.com.uy/bandoneonas/",
    "titulo": "Bandoneonas",
@@ -2026,15 +1785,7 @@
     "alternativas": [],
     "instagram": null
    },
-   "funciones": [
-    {
-     "inicio": "2026-11-28T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
+   "funciones": [],
    "precio": {
     "desde": 700.0,
     "hasta": 700.0,
@@ -2087,15 +1838,7 @@
     "alternativas": [],
     "instagram": null
    },
-   "funciones": [
-    {
-     "inicio": "2026-11-28T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
+   "funciones": [],
    "precio": {
     "desde": 500.0,
     "hasta": 500.0,
@@ -2120,54 +1863,6 @@
    "region": "montevideo",
    "enlaces": [
     "https://redtickets.uy/evento/BUITRES/33112/"
-   ],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "ladiaria",
-   "id_externo": "18001",
-   "url": "https://beneficios.ladiaria.com.uy/camara-hamlet/",
-   "titulo": "Cámara Hamlet",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "Una corporación virtual inicia un proyecto de experimentación que tiene como cometido en una primera instancia la puesta en escena de una versión de la obra Hamlet en formato unipersonal. En ella, un actor será guiado únicamente por una IA antropomórfica. Cámara Hamlet relata el vínculo y los…",
-   "lugar": {
-    "nombre": "ESNADE (Escuela Nacional de Declamación)",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [],
-   "precio": {
-    "desde": 600.0,
-    "hasta": 600.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://redtickets.uy/evento/Camara-Hamlet/32869/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://beneficios.ladiaria.com.uy/camara-hamlet/"
-    }
-   ],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [
-    "https://redtickets.uy/evento/Camara-Hamlet/32869/"
    ],
    "ciclo": null,
    "etiquetas": [],
