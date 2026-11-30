@@ -771,6 +771,16 @@ barrio = "Parque Rodó"
 bar = false
 notas = "en noviembre de 2026 dice «Volvemos en el 2027»"
 
+# Sumada el 30/11/2026. Sus entradas se venden solo por Passline, que no se lee (Cloudflare con chequeos anti-bot, ver
+# docs/fuentes.md), y la web es solo un botón a Passline: por eso no tenía eventos en el sitio.
+[[bar]]
+usuario = "latrastiendamvd"
+nombre = "La Trastienda"  # como ya está en el sitio
+direccion = "Daniel Fernández Crespo 1763"
+bar = false
+por_defecto = "musica"
+notas = "sala de shows; muchas fechas van solo en el afiche (el post dice «estas 4 fechas»): esas se completan a mano"
+
 # --- Correcciones a mano ---------------------------------------------------------------------------------------------
 [[correccion]]
 id = "mambapercusion-20261205"
