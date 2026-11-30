@@ -1,6 +1,6 @@
 {
- "generado": "2026-11-29T23:57:17.870021-03:00",
- "cantidad": 165,
+ "generado": "2026-11-30T10:44:01.069682-03:00",
+ "cantidad": 164,
  "lugares": [
   {
    "id": "25-de-mayo-263",
@@ -194,17 +194,6 @@
    "direccion": "Complejo Prado",
    "lat": -34.861076,
    "lon": -56.20152,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "brecha-bar-y-cafe",
-   "nombre": "Brecha Bar y Café 🏳️‍🌈",
-   "alias": [],
-   "direccion": null,
-   "lat": -34.9084142,
-   "lon": -56.18779,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -434,7 +423,7 @@
    "lon": -56.19423,
    "barrio": null,
    "ciudad": "Montevideo",
-   "instagram": null
+   "instagram": "subtemvd"
   },
   {
    "id": "cinemateca",
@@ -652,17 +641,6 @@
    "instagram": null
   },
   {
-   "id": "espacio-cultural-las-bovedas",
-   "nombre": "Espacio Cultural Las Bóvedas",
-   "alias": [],
-   "direccion": "Rambla 25 de Agosto 575",
-   "lat": -34.9052121,
-   "lon": -56.2114261,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
    "id": "espacio-finisterre",
    "nombre": "Espacio Finisterre",
    "alias": [],
@@ -753,6 +731,39 @@
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
+  },
+  {
+   "id": "feria-nocturna-parque-batlle",
+   "nombre": "Feria Nocturna Parque Batlle",
+   "alias": [],
+   "direccion": "Av. Italia y Av. Dr. Américo Ricaldoni",
+   "lat": -34.8913,
+   "lon": -56.1551,
+   "barrio": "Parque Batlle",
+   "ciudad": "Montevideo",
+   "instagram": "ferianocturnaparquebatlle"
+  },
+  {
+   "id": "feria-nocturna-parque-rodo",
+   "nombre": "Feria Nocturna Parque Rodó",
+   "alias": [],
+   "direccion": "Av. Sarmiento y Julio Herrera y Reissig",
+   "lat": -34.915,
+   "lon": -56.1659,
+   "barrio": "Parque Rodó",
+   "ciudad": "Montevideo",
+   "instagram": "ferianocturnaparquerodo"
+  },
+  {
+   "id": "feria-nocturna-del-buceo",
+   "nombre": "Feria Nocturna del Buceo",
+   "alias": [],
+   "direccion": "Av. Rivera y Bv. José Batlle y Ordóñez",
+   "lat": -34.8969,
+   "lon": -56.1249,
+   "barrio": "Buceo",
+   "ciudad": "Montevideo",
+   "instagram": "ferianocturnadelbuceo"
   },
   {
    "id": "flex-360-workspaces",
@@ -860,12 +871,12 @@
    "instagram": null
   },
   {
-   "id": "latu-laboratorio-tecnologico-del-uruguay",
-   "nombre": "LATU - Laboratorio Tecnológico del Uruguay",
+   "id": "latu",
+   "nombre": "LATU",
    "alias": [
-    "LATU"
+    "LATU - Laboratorio Tecnológico del Uruguay"
    ],
-   "direccion": "Laboratorio Tecnológico del Uruguay - Carrasco, Montevideo",
+   "direccion": "Carrasco, Montevideo",
    "lat": -34.87943,
    "lon": -56.07673,
    "barrio": null,
@@ -893,17 +904,6 @@
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": "lacretinacasa"
-  },
-  {
-   "id": "la-gringa-teatro-galeria-de-las-americas-18-de-julio-1236",
-   "nombre": "La Gringa Teatro – Galería De Las Américas, 18 de julio 1236",
-   "alias": [],
-   "direccion": "18 de julio 1236",
-   "lat": -34.9058724,
-   "lon": -56.1894369,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
   },
   {
    "id": "la-vida-en-rosa",
@@ -1001,7 +1001,7 @@
    "id": "magnolio-sala",
    "nombre": "Magnolio Sala",
    "alias": [],
-   "direccion": "Pablo de María 1015",
+   "direccion": "Doctor Pablo de María 1015",
    "lat": -34.91042,
    "lon": -56.170582,
    "barrio": null,
@@ -1287,6 +1287,17 @@
    "instagram": null
   },
   {
+   "id": "plaza-florencio-sanchez",
+   "nombre": "Plaza Florencio Sánchez",
+   "alias": [],
+   "direccion": "21 de Setiembre y Gonzalo Ramírez",
+   "lat": -34.9112717,
+   "lon": -56.165584,
+   "barrio": "Parque Rodó",
+   "ciudad": "Montevideo",
+   "instagram": "ideasmasferia"
+  },
+  {
    "id": "plaza-independencia",
    "nombre": "Plaza Independencia",
    "alias": [],
@@ -1509,6 +1520,19 @@
    "instagram": null
   },
   {
+   "id": "sala-mandragora",
+   "nombre": "Sala Mandrágora",
+   "alias": [
+    "Teatro MANDRÁGORA Escuela de Artes"
+   ],
+   "direccion": "Dr Javier Barrios Amorín 1312, 11200 Mon",
+   "lat": -34.906059,
+   "lon": -56.184418,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
    "id": "sala-rincon",
    "nombre": "Sala Rincón",
    "alias": [
@@ -1546,10 +1570,8 @@
   {
    "id": "sala-valle-inclan",
    "nombre": "Sala Valle Inclán",
-   "alias": [
-    "La Sala Valle Inclán"
-   ],
-   "direccion": "San José 870",
+   "alias": [],
+   "direccion": "S. José 870",
    "lat": -34.9074103,
    "lon": -56.1975527,
    "barrio": null,
@@ -1560,7 +1582,7 @@
    "id": "sala-verdi",
    "nombre": "Sala Verdi",
    "alias": [],
-   "direccion": "Soriano 914",
+   "direccion": null,
    "lat": -34.90821430964771,
    "lon": -56.196500823734254,
    "barrio": null,
@@ -1604,6 +1626,17 @@
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
+  },
+  {
+   "id": "sansuena",
+   "nombre": "Sansueña",
+   "alias": [],
+   "direccion": "Orinoco 4968",
+   "lat": -34.8958906,
+   "lon": -56.0979762,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": "sansuena_cafevivero"
   },
   {
    "id": "sitio-parque-roosevelt",
@@ -1691,17 +1724,6 @@
    "instagram": null
   },
   {
-   "id": "teatro-circular",
-   "nombre": "Teatro Circular",
-   "alias": [],
-   "direccion": "Av. Gral. Rondeau 1388",
-   "lat": -34.905036129982,
-   "lon": -56.191339919039,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
    "id": "teatro-el-galpon",
    "nombre": "Teatro El Galpón",
    "alias": [
@@ -1762,8 +1784,7 @@
     "Sala Zavala Muniz",
     "Sala Zabala Muniz",
     "Sala Principal Teatro Solís",
-    "Sala Principal del Teatro Solís",
-    "Sala Zabala Muniz – Teatro Solís"
+    "Sala Principal del Teatro Solís"
    ],
    "direccion": "Reconquista s/n esq. Bartolomé Mitre",
    "lat": -34.90786,
@@ -1783,17 +1804,6 @@
    "direccion": "Mercedes 1805, 11200 Montevideo, Departa",
    "lat": -34.900541,
    "lon": -56.178195,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "teatro-victoria",
-   "nombre": "Teatro Victoria",
-   "alias": [],
-   "direccion": "Río Negro 1477",
-   "lat": -34.9036257,
-   "lon": -56.1939719,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -1830,20 +1840,6 @@
    "direccion": "Guayabo 1729, 11200 Montevideo, Departam",
    "lat": -34.903847,
    "lon": -56.178616,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "teatro-y-escuela-de-artes-mandragora",
-   "nombre": "Teatro y escuela de artes Mandrágora",
-   "alias": [
-    "Sala Mandrágora",
-    "Teatro MANDRÁGORA Escuela de Artes"
-   ],
-   "direccion": "Dr Javier Barrios Amorín 1312, 11200 Mon",
-   "lat": -34.906059,
-   "lon": -56.184418,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -1952,17 +1948,6 @@
    "direccion": "Bv. España 2218",
    "lat": -34.9095744,
    "lon": -56.1679561,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "el-mingus",
-   "nombre": "𝐄𝐥 𝐌𝐢𝐧𝐠𝐮𝐬",
-   "alias": [],
-   "direccion": null,
-   "lat": -34.9058916,
-   "lon": -56.1913095,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
