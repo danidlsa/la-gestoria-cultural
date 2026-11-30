@@ -1,8 +1,8 @@
 {
  "fuente": "cinemateca",
- "corrida": "2026-11-29T16:32:01.089643-03:00",
+ "corrida": "2026-11-29T23:48:50.591722-03:00",
  "ok": true,
- "cantidad": 17,
+ "cantidad": 13,
  "errores": [],
  "eventos": [
   {
@@ -23,13 +23,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-11-29T15:40:00-03:00",
-     "fin": "2026-11-29T17:23:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-02T19:25:00-03:00",
      "fin": "2026-12-02T21:08:00-03:00",
@@ -110,13 +103,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-11-29T15:45:00-03:00",
-     "fin": "2026-11-29T17:05:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-11-30T22:25:00-03:00",
      "fin": "2026-11-30T23:45:00-03:00",
      "sin_hora": false,
@@ -186,85 +172,6 @@
   },
   {
    "fuente": "cinemateca",
-   "id_externo": "9702",
-   "url": "https://cinemateca.org.uy/peliculas/9702",
-   "titulo": "Las siete balas",
-   "categoria": "cine",
-   "categoria_segura": true,
-   "descripcion_corta": "De Sebastián Pérez Pérez. Esta película uruguaya comienza con un copamiento violento en un bar del centro de Montevideo, protagonizado por tres adolescentes que toman rehenes y amenazan con hacer explotar el lugar si no reciben 100.000 dólares. La situación genera un operativo policial, una enorme…",
-   "lugar": {
-    "nombre": "Cinemateca",
-    "direccion": "Bartolomé Mitre 1236",
-    "lat": -34.908515,
-    "lon": -56.2008552,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-11-29T17:25:00-03:00",
-     "fin": "2026-11-29T19:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 480.0,
-    "hasta": 480.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cinemateca.org.uy/peliculas/9702",
-     "via": "cinemateca"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socios Cinemateca",
-     "tipo": "Precio de socio",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "BROU",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Udelar",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Antel",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    }
-   ],
-   "imagen_url": "https://cinemateca.org.uy/web/image/kc_cinema.film/40903/image_still_binary",
-   "productor": "Cinemateca Uruguaya",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "cinemateca",
    "id_externo": "9703",
    "url": "https://cinemateca.org.uy/peliculas/9703",
    "titulo": "Puedes verlo todo",
@@ -281,13 +188,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-11-29T17:45:00-03:00",
-     "fin": "2026-11-29T20:39:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-11-30T19:15:00-03:00",
      "fin": "2026-11-30T22:09:00-03:00",
@@ -381,13 +281,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-11-29T19:20:00-03:00",
-     "fin": "2026-11-29T21:30:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-11-30T18:00:00-03:00",
      "fin": "2026-11-30T20:10:00-03:00",
@@ -717,243 +610,6 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "cinemateca",
-   "id_externo": "3027",
-   "url": "https://cinemateca.org.uy/peliculas/3027",
-   "titulo": "La batalla de Chile, primera parte: la insurrección de la burguesía",
-   "categoria": "cine",
-   "categoria_segura": true,
-   "descripcion_corta": "De Patricio Guzmán. El testimonio de los dramáticos meses que precedieron a la caída de Allende. Partidarios y adversarios desfilan, se movilizan y hablan a la cámara, redondeando un cuadro matizado y complejo. Aunque el compromiso de Guzmán es evidente, su cámara ve más allá de sus opiniones y el…",
-   "lugar": {
-    "nombre": "Cinemateca",
-    "direccion": "Bartolomé Mitre 1236",
-    "lat": -34.908515,
-    "lon": -56.2008552,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-11-29T15:35:00-03:00",
-     "fin": "2026-11-29T17:15:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 480.0,
-    "hasta": 480.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cinemateca.org.uy/peliculas/3027",
-     "via": "cinemateca"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socios Cinemateca",
-     "tipo": "Precio de socio",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "BROU",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Udelar",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Antel",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    }
-   ],
-   "imagen_url": "https://kc-media-prod.s3.us-east-1.amazonaws.com/cinemateca/media/films/parte_1.jpg",
-   "productor": "Cinemateca Uruguaya",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Día del cine chileno - la batalla de Chile",
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "cinemateca",
-   "id_externo": "3029",
-   "url": "https://cinemateca.org.uy/peliculas/3029",
-   "titulo": "La batalla de Chile, segunda parte: El golpe de Estado",
-   "categoria": "cine",
-   "categoria_segura": true,
-   "descripcion_corta": "De Patricio Guzmán. Quizás la más lograda de las entregas de la trilogía de Patricio Guzmán sobre el golpe de estado del 11 de setiembre. Aquí la oposición legal a Allende ha dejado paso a las directas maniobras de la inteligencia, las empresas norteamericanas y los militares golpistas. El cuadro…",
-   "lugar": {
-    "nombre": "Cinemateca",
-    "direccion": "Bartolomé Mitre 1236",
-    "lat": -34.908515,
-    "lon": -56.2008552,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-11-29T17:35:00-03:00",
-     "fin": "2026-11-29T19:03:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 480.0,
-    "hasta": 480.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cinemateca.org.uy/peliculas/3029",
-     "via": "cinemateca"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socios Cinemateca",
-     "tipo": "Precio de socio",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "BROU",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Udelar",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Antel",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    }
-   ],
-   "imagen_url": "https://kc-media-prod.s3.us-east-1.amazonaws.com/cinemateca/media/films/parte_2.jpg",
-   "productor": "Cinemateca Uruguaya",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Día del cine chileno - la batalla de Chile",
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "cinemateca",
-   "id_externo": "3031",
-   "url": "https://cinemateca.org.uy/peliculas/3031",
-   "titulo": "La batalla de Chile, tercera parte: El poder popular",
-   "categoria": "cine",
-   "categoria_segura": true,
-   "descripcion_corta": "De Patricio Guzmán. Al margen de los grandes acontecimientos que narran los filmes precedentes ocurren también otros fenómenos originales, a veces efímeros, incompletos, que recoge la tercera parte. Numerosos sectores de la población y en particular las capas populares organizan y ponen en marcha…",
-   "lugar": {
-    "nombre": "Cinemateca",
-    "direccion": "Bartolomé Mitre 1236",
-    "lat": -34.908515,
-    "lon": -56.2008552,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-11-29T19:45:00-03:00",
-     "fin": "2026-11-29T21:05:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 480.0,
-    "hasta": 480.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cinemateca.org.uy/peliculas/3031",
-     "via": "cinemateca"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socios Cinemateca",
-     "tipo": "Precio de socio",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "BROU",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Udelar",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Antel",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    }
-   ],
-   "imagen_url": "https://kc-media-prod.s3.us-east-1.amazonaws.com/cinemateca/media/films/parte_3.jpeg",
-   "productor": "Cinemateca Uruguaya",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Día del cine chileno - la batalla de Chile",
    "etiquetas": [],
    "muestra": false,
    "hasta": null
