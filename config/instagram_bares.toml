@@ -289,6 +289,15 @@ itinerante = true
 bar = false
 por_defecto = "musica"
 
+[[bar]]
+usuario = "a.v.v.z.o.e"
+nombre = "Feria Nocturna Paseo del Prado"
+corto = "Feria del Prado"
+barrio = "Prado"
+notas = "feria navideña del Prado, del 4/12 al 5/1: la feria ya está en config/ferias_navidenas.toml, acá entra lo que anuncie aparte"
+bar = false
+categoria = "feria"
+
 # Sumadas el 13/11/2026.
 [[bar]]
 usuario = "porlaramblasur"

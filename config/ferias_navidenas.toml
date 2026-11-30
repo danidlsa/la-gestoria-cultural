@@ -18,7 +18,7 @@
 [[feria]]
 id = "ideas"
 nombre = "Feria Ideas+"
-descripcion = "La feria cultural del Parque Rodó, 20 años: diseño, artesanías, libros, comida y música en vivo gratis todas las noches."
+descripcion = "La feria del Parque Rodó cumple 20 años. Diseño, artesanías, libros, comida y un show gratis cada noche."
 direccion = "21 de Setiembre y Gonzalo Ramírez"
 lugar = "Plaza Florencio Sánchez"
 barrio = "Parque Rodó"
@@ -146,7 +146,7 @@ titulo = "DJ Wanda Martin"
 [[feria]]
 id = "nocturna-parque-batlle"
 nombre = "Feria Nocturna Parque Batlle"
-descripcion = "Emprendimientos, gastronómicos y música en vivo todos los días, con espacio para la familia."
+descripcion = "Puestos de emprendedores, comida y música en vivo todas las noches."
 direccion = "Av. Italia y Av. Dr. Américo Ricaldoni"
 barrio = "Parque Batlle"
 lat = -34.8913
@@ -160,7 +160,7 @@ programa = true
 [[feria]]
 id = "nocturna-parque-rodo"
 nombre = "Feria Nocturna Parque Rodó"
-descripcion = "La Nocturna cumple 20 años: más de 200 emprendimientos, artesanías, ropa, regalos y foodtrucks."
+descripcion = "Más de 200 puestos de ropa, regalos y artesanías, y foodtrucks."
 direccion = "Av. Sarmiento y Julio Herrera y Reissig"
 barrio = "Parque Rodó"
 lat = -34.9150
@@ -173,7 +173,7 @@ instagram = "ferianocturnaparquerodo"
 [[feria]]
 id = "nocturna-del-buceo"
 nombre = "Feria Nocturna del Buceo"
-descripcion = "La más antigua de las nocturnas: más de 200 puestos, tres plazas de comidas, juegos y estacionamiento vigilado."
+descripcion = "Más de 200 puestos, tres plazas de comidas, juegos y estacionamiento vigilado."
 direccion = "Av. Rivera y Bv. José Batlle y Ordóñez"
 barrio = "Buceo"
 lat = -34.8969
@@ -183,12 +183,23 @@ hasta = 2027-01-05
 horario = ["18:00", "24:00"]
 instagram = "ferianocturnadelbuceo"
 
+[[feria]]
+id = "feria-del-prado"
+nombre = "Feria Nocturna Paseo del Prado"
+descripcion = "Puestos variados y plaza de comidas."
+direccion = "Av. María Eugenia Vaz Ferreira"
+barrio = "Prado"
+desde = 2026-12-04
+hasta = 2027-01-05
+horario = ["18:00", "24:00"]
+instagram = "a.v.v.z.o.e"
+
 # --- Todavía sin fechas de 2026 (las de abajo son de 2025) -------------------------------------------------------
 
 [[feria]]
 id = "pasearte"
 nombre = "Pasearte"
-descripcion = "Feria 100 % artesanal de la Asociación de Artesanos del Parque Rodó: cuero, madera, platería, tejidos, mates."
+descripcion = "La feria de los artesanos del Parque Rodó: cuero, madera, platería, tejidos y mates, todo hecho a mano."
 direccion = "Av. Gonzalo Ramírez y Julio Herrera y Reissig"
 barrio = "Parque Rodó"
 desde = 2026-12-01
@@ -199,7 +210,7 @@ confirmada = false
 [[feria]]
 id = "paseo-del-lago"
 nombre = "Paseo del Lago"
-descripcion = "Artesanías, discos, ropa, juguetes, libros y plaza de comidas, junto al lago del Parque Rodó."
+descripcion = "Al lado del lago del Parque Rodó: artesanías, discos, ropa, juguetes, libros y plaza de comidas."
 direccion = "Julio Herrera y Reissig y García Requena"
 barrio = "Parque Rodó"
 desde = 2026-12-01
@@ -210,7 +221,7 @@ confirmada = false
 [[feria]]
 id = "mypes"
 nombre = "Feria Mypes en Navidad"
-descripcion = "Más de 60 emprendimientos de los programas de la Intendencia, con degustaciones y juegos para las infancias."
+descripcion = "Más de 60 emprendimientos de los programas de la Intendencia, con degustaciones y juegos para niños."
 direccion = "Av. 18 de Julio 1360"
 lugar = "Explanada de la Intendencia"
 barrio = "Centro"
@@ -223,7 +234,7 @@ confirmada = false
 [[feria]]
 id = "plaza-33"
 nombre = "Feria de Economía Social y Solidaria"
-descripcion = "Emprendimientos de la economía social y solidaria, cogestionada con la Intendencia."
+descripcion = "Emprendimientos de economía social y solidaria, en la plaza de los Treinta y Tres."
 direccion = "18 de Julio y Magallanes"
 lugar = "Plaza de los Treinta y Tres"
 barrio = "Centro"
@@ -235,7 +246,7 @@ confirmada = false
 [[feria]]
 id = "femiferia"
 nombre = "Femiferia"
-descripcion = "Feria feminista de mujeres emprendedoras, con productos de materiales reciclados."
+descripcion = "Feria de mujeres emprendedoras, con muchas cosas hechas con materiales reciclados."
 direccion = "Plaza Cagancha"
 barrio = "Centro"
 desde = 2026-12-19
@@ -244,20 +255,9 @@ horario = ["10:00", "21:00"]
 confirmada = false
 
 [[feria]]
-id = "feria-del-prado"
-nombre = "Feria del Prado"
-descripcion = "Feria familiar con gastronomía, ropa, plantas y artesanías junto al arroyo Miguelete."
-direccion = "Av. María Eugenia Vaz Ferreira"
-barrio = "Prado"
-desde = 2026-12-12
-hasta = 2027-01-05
-horario = ["18:00", "24:00"]
-confirmada = false
-
-[[feria]]
 id = "paseo-sur-palermo"
 nombre = "Paseo Sur-Palermo"
-descripcion = "Una tarde de feria con candombe, comparsas, recorridos, exposiciones y charlas entre Barrio Sur y Palermo."
+descripcion = "Una tarde de candombe, comparsas, recorridos, muestras y charlas entre Barrio Sur y Palermo."
 direccion = "Zelmar Michelini y Carlos Gardel"
 barrio = "Barrio Sur"
 desde = 2026-12-21
