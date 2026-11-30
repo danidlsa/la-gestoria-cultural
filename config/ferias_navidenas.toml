@@ -1,0 +1,267 @@
+# Ferias navideñas: la pestaña especial de diciembre (en config/eventos_especiales.toml es el especial
+# "ferias-navidenas"). Las lee la fuente "ferias_navidenas" (cartelera/scrapers/ferias_navidenas.py).
+#
+# Cada [[feria]] es un evento que está abierto todas las noches entre `desde` y `hasta`, con su `horario` (inicio y,
+# si se sabe, cierre; "24:00" es medianoche). `dias` limita los días de la semana ("lunes"…"domingo"): la feria Mypes
+# va solo de lunes a viernes. Una feria con `confirmada = false` no se muestra: es la que todavía no publicó sus fechas
+# de este año (las de abajo tienen las del año pasado, para no buscarlas de nuevo). Cuando salen, se corrigen y se borra
+# esa línea.
+#
+# `programa = true` la pone arriba en la pestaña (las que tienen espectáculos). Sus espectáculos van como
+# [[feria.show]]: `fecha`, `titulo` y, si no es la de siempre (`hora_shows`), `hora`. `nota` es lo que acompaña al
+# título en la placa ("presenta LBR"). `quitar = true` saca uno que se cayó.
+#
+# `grilla_instagram`: la cuenta que sube la grilla en placas (imágenes). La fuente las lee con OCR y, si algo cambia
+# respecto de los [[feria.show]], lo avisa en GitHub para aprobar (ver cartelera/grillas.py). Lo aprobado se suma solo
+# en la corrida siguiente; para que quede para siempre, se pasa acá.
+
+[[feria]]
+id = "ideas"
+nombre = "Feria Ideas+"
+descripcion = "La feria cultural del Parque Rodó, 20 años: diseño, artesanías, libros, comida y música en vivo gratis todas las noches."
+direccion = "21 de Setiembre y Gonzalo Ramírez"
+lugar = "Plaza Florencio Sánchez"
+barrio = "Parque Rodó"
+lat = -34.9112717
+lon = -56.165584
+desde = 2026-12-01
+hasta = 2026-12-24
+horario = ["19:00", "24:00"]
+instagram = "ideasmasferia"
+pagina = "https://www.ideasmas.com/"
+programa = true
+hora_shows = "20:45"
+grilla_instagram = "ideasmasferia"
+grilla_post = "https://www.instagram.com/p/DgFp0Ogm-mN/"
+
+# Grilla musical 2026, de las placas de @ideasmasferia (28/11/2026). La semana 1 es la de la placa actualizada.
+[[feria.show]]
+fecha = 2026-12-01
+titulo = "Pedro Dalton y Nacho Echeverría"  # la primera grilla decía "y El Hombre Avispa"
+
+[[feria.show]]
+fecha = 2026-12-02
+titulo = "Rim Pum Pam"
+
+[[feria.show]]
+fecha = 2026-12-03
+titulo = "Angela Alves"
+
+[[feria.show]]
+fecha = 2026-12-04
+titulo = "Calequi y Las Panteras"
+
+[[feria.show]]
+fecha = 2026-12-05
+titulo = "Fede Graña"
+nota = "presenta Alter Ediciones"
+
+[[feria.show]]
+fecha = 2026-12-06
+titulo = "Analía canta a Zitarrosa"
+
+# Estaba en la primera grilla y no aparece en la placa actualizada de la semana 1 (que va del 1 al 6): a confirmar.
+[[feria.show]]
+fecha = 2026-12-07
+titulo = "Nina Suárez"
+quitar = true
+
+[[feria.show]]
+fecha = 2026-12-08
+titulo = "Fernando Cabrera"
+
+[[feria.show]]
+fecha = 2026-12-09
+titulo = "Majo Hernández"
+
+[[feria.show]]
+fecha = 2026-12-10
+titulo = "Mux"
+
+[[feria.show]]
+fecha = 2026-12-11
+titulo = "Augusto Gramón"
+
+[[feria.show]]
+fecha = 2026-12-12
+titulo = "Vicky Ripa"
+
+[[feria.show]]
+fecha = 2026-12-13
+titulo = "Juli Taramasso y Popo Romano"
+
+[[feria.show]]
+fecha = 2026-12-14
+titulo = "Sylvia Meyer y su exotic dancer"
+
+[[feria.show]]
+fecha = 2026-12-15
+titulo = "Romeo Taddei"
+
+[[feria.show]]
+fecha = 2026-12-16
+titulo = "No te preocupes (en realidad hacemos ciencia)"
+nota = "presenta Embajada de Francia"
+
+[[feria.show]]
+fecha = 2026-12-17
+hora = "20:00"
+titulo = "Premios Onetti"
+
+[[feria.show]]
+fecha = 2026-12-17
+titulo = "Kuropa"
+
+[[feria.show]]
+fecha = 2026-12-18
+titulo = "Lys Gainza"
+
+[[feria.show]]
+fecha = 2026-12-19
+titulo = "Mush"
+
+[[feria.show]]
+fecha = 2026-12-20
+titulo = "Ladyjones"
+nota = "presenta LBR"
+
+[[feria.show]]
+fecha = 2026-12-21
+titulo = "Mariano Gallardo Pahlen"
+nota = "presenta LBR"
+
+[[feria.show]]
+fecha = 2026-12-22
+titulo = "Ian Lampel"
+nota = "presenta LBR"
+
+[[feria.show]]
+fecha = 2026-12-23
+titulo = "Guadalupe Calzada"
+
+[[feria.show]]
+fecha = 2026-12-24
+titulo = "DJ Wanda Martin"
+
+[[feria]]
+id = "nocturna-parque-batlle"
+nombre = "Feria Nocturna Parque Batlle"
+descripcion = "Emprendimientos, gastronómicos y música en vivo todos los días, con espacio para la familia."
+direccion = "Av. Italia y Av. Dr. Américo Ricaldoni"
+barrio = "Parque Batlle"
+lat = -34.8913
+lon = -56.1551
+desde = 2026-12-04
+hasta = 2027-01-05
+horario = ["18:00", "24:00"]
+instagram = "ferianocturnaparquebatlle"
+programa = true
+
+[[feria]]
+id = "nocturna-parque-rodo"
+nombre = "Feria Nocturna Parque Rodó"
+descripcion = "La Nocturna cumple 20 años: más de 200 emprendimientos, artesanías, ropa, regalos y foodtrucks."
+direccion = "Av. Sarmiento y Julio Herrera y Reissig"
+barrio = "Parque Rodó"
+lat = -34.9150
+lon = -56.1659
+desde = 2026-11-25
+hasta = 2027-01-05
+horario = ["18:00", "24:00"]
+instagram = "ferianocturnaparquerodo"
+
+[[feria]]
+id = "nocturna-del-buceo"
+nombre = "Feria Nocturna del Buceo"
+descripcion = "La más antigua de las nocturnas: más de 200 puestos, tres plazas de comidas, juegos y estacionamiento vigilado."
+direccion = "Av. Rivera y Bv. José Batlle y Ordóñez"
+barrio = "Buceo"
+lat = -34.8969
+lon = -56.1249
+desde = 2026-11-27
+hasta = 2027-01-05
+horario = ["18:00", "24:00"]
+instagram = "ferianocturnadelbuceo"
+
+# --- Todavía sin fechas de 2026 (las de abajo son de 2025) -------------------------------------------------------
+
+[[feria]]
+id = "pasearte"
+nombre = "Pasearte"
+descripcion = "Feria 100 % artesanal de la Asociación de Artesanos del Parque Rodó: cuero, madera, platería, tejidos, mates."
+direccion = "Av. Gonzalo Ramírez y Julio Herrera y Reissig"
+barrio = "Parque Rodó"
+desde = 2026-12-01
+hasta = 2026-12-23
+horario = ["19:00", "24:00"]
+confirmada = false
+
+[[feria]]
+id = "paseo-del-lago"
+nombre = "Paseo del Lago"
+descripcion = "Artesanías, discos, ropa, juguetes, libros y plaza de comidas, junto al lago del Parque Rodó."
+direccion = "Julio Herrera y Reissig y García Requena"
+barrio = "Parque Rodó"
+desde = 2026-12-01
+hasta = 2027-01-05
+horario = ["18:00", "24:00"]
+confirmada = false
+
+[[feria]]
+id = "mypes"
+nombre = "Feria Mypes en Navidad"
+descripcion = "Más de 60 emprendimientos de los programas de la Intendencia, con degustaciones y juegos para las infancias."
+direccion = "Av. 18 de Julio 1360"
+lugar = "Explanada de la Intendencia"
+barrio = "Centro"
+desde = 2026-12-08
+hasta = 2026-12-23
+horario = ["10:00", "19:00"]
+dias = ["lunes", "martes", "miercoles", "jueves", "viernes"]
+confirmada = false
+
+[[feria]]
+id = "plaza-33"
+nombre = "Feria de Economía Social y Solidaria"
+descripcion = "Emprendimientos de la economía social y solidaria, cogestionada con la Intendencia."
+direccion = "18 de Julio y Magallanes"
+lugar = "Plaza de los Treinta y Tres"
+barrio = "Centro"
+desde = 2026-12-17
+hasta = 2026-12-23
+horario = ["10:00", "19:00"]
+confirmada = false
+
+[[feria]]
+id = "femiferia"
+nombre = "Femiferia"
+descripcion = "Feria feminista de mujeres emprendedoras, con productos de materiales reciclados."
+direccion = "Plaza Cagancha"
+barrio = "Centro"
+desde = 2026-12-19
+hasta = 2026-12-23
+horario = ["10:00", "21:00"]
+confirmada = false
+
+[[feria]]
+id = "feria-del-prado"
+nombre = "Feria del Prado"
+descripcion = "Feria familiar con gastronomía, ropa, plantas y artesanías junto al arroyo Miguelete."
+direccion = "Av. María Eugenia Vaz Ferreira"
+barrio = "Prado"
+desde = 2026-12-12
+hasta = 2027-01-05
+horario = ["18:00", "24:00"]
+confirmada = false
+
+[[feria]]
+id = "paseo-sur-palermo"
+nombre = "Paseo Sur-Palermo"
+descripcion = "Una tarde de feria con candombe, comparsas, recorridos, exposiciones y charlas entre Barrio Sur y Palermo."
+direccion = "Zelmar Michelini y Carlos Gardel"
+barrio = "Barrio Sur"
+desde = 2026-12-21
+hasta = 2026-12-21
+horario = ["17:00"]
+programa = true
+confirmada = false

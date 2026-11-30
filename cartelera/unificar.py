@@ -31,6 +31,8 @@ PRIORIDAD = {
     "cartelera_mvd": 2, "corchea": 2, "propuestos": 2, "gaucho": 2, "piano_piano": 2, "ladiaria": 1, "instagram_bares": 1,
     # La grilla de una nota trae títulos escuetos ("Garo en vivo"): si el bar lo anunció, vale el título del bar.
     "notas_especiales": 0,
+    # Las ferias navideñas (config/ferias_navidenas.toml): la grilla de la feria, como la nota de un especial.
+    "ferias_navidenas": 2,
 }
 MARGEN_PASADO = timedelta(hours=6)
 DISTANCIA_MISMO_LUGAR_M = 120

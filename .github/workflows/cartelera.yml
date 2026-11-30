@@ -70,6 +70,12 @@ jobs:
       - name: Instalar dependencias (versiones fijadas)
         run: uv sync --locked --no-dev
 
+      # Para leer las placas con la grilla de las ferias navideñas (cartelera/grillas.py). Si falla, la fuente usa la
+      # grilla cargada a mano y sigue.
+      - name: Instalar tesseract (OCR)
+        continue-on-error: true
+        run: sudo apt-get install -y -q --no-install-recommends tesseract-ocr tesseract-ocr-spa
+
       - name: Scrapear las fuentes de GitHub Actions
         # Si una fuente falla, se conserva su último resultado bueno y se sigue.
         continue-on-error: true
@@ -134,7 +140,8 @@ jobs:
       # - un evento especial (config/eventos_especiales.toml) que se acerca sin programa;
       # - la tarea local, si un día de semana no subió datos (se cierra solo cuando vuelven a llegar);
       # - posts nuevos de bares por Instagram, con una casilla para aprobar cada uno;
-      # - eventos que no salen por no saber dónde son (uno solo, que se actualiza y se cierra cuando no queda ninguno).
+      # - eventos que no salen por no saber dónde son (uno solo, que se actualiza y se cierra cuando no queda ninguno);
+      # - cambios en la grilla de una feria navideña leídos de sus placas, con una casilla para aprobar cada uno.
       - name: Avisos (eventos especiales, tarea local, borradores de Instagram y eventos sin ubicación)
         continue-on-error: true
         env:

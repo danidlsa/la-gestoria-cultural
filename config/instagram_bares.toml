@@ -310,6 +310,18 @@ bar = false
 categoria = "feria"
 
 [[bar]]
+usuario = "ferianocturnaparquebatlle"
+nombre = "Feria Nocturna Parque Batlle"
+corto = "Nocturna Parque Batlle"
+direccion = "Av. Italia y Av. Dr. Américo Ricaldoni"
+barrio = "Parque Batlle"
+lat = -34.8913
+lon = -56.1551
+notas = "feria navideña con música en vivo todas las noches, del 4/12 al 5/1: la feria ya está en config/ferias_navidenas.toml, acá entran los shows que anuncie"
+bar = false
+por_defecto = "musica"
+
+[[bar]]
 usuario = "horizontes.sonoro"
 nombre = "Horizontes Sonoros"
 notas = "festival de música contemporánea, entrada libre: el lugar sale del 📍"

@@ -73,6 +73,8 @@ def main() -> int:
         avisar(en_github=args.github)
         revisar(en_github=args.github)  # si la tarea local no subió datos, otro aviso
         instagram_bares.avisar(en_github=args.github)  # posts de bares para aprobar
+        from cartelera.scrapers import ferias_navidenas
+        ferias_navidenas.avisar(en_github=args.github)  # cambios en la grilla de una feria (leídos de sus placas)
         from cartelera.sin_ubicacion import avisar as avisar_sin_ubicacion
         avisar_sin_ubicacion(en_github=args.github)  # eventos que no salen por no saber dónde son
         from cartelera.donde_pasa import avisar as avisar_donde_pasa

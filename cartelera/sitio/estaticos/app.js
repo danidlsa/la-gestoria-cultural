@@ -700,9 +700,9 @@
   // Si el especial ya terminó (no le queda ninguna actividad por delante) y la página todavía no se regeneró, se
   // vuelve sola a la de siempre: sin su pestaña, con "Mapa" en la barra del celular y "Festivales" en "Más".
   if (!jornadas.length && document.getElementById("especiales")) {
-    document.getElementById("pestanas").classList.remove("con-especial");
-    for (const boton of document.querySelectorAll(".boton-especial, .pestana-especial")) boton.hidden = true;
-    for (const boton of document.querySelectorAll('[data-seccion="festivales"][hidden]')) boton.hidden = false;
+    if (document.querySelector('.pestana-especial[data-seccion="especiales"]')) document.getElementById("pestanas").classList.remove("con-especial");
+    for (const boton of document.querySelectorAll('.boton-especial[data-seccion="especiales"], .pestana-especial[data-seccion="especiales"]')) boton.hidden = true;
+    if (!datos.ferias) for (const boton of document.querySelectorAll('[data-seccion="festivales"][hidden]')) boton.hidden = false;
   }
 
   // La hora en número, con la madrugada después de la medianoche (la 1 de la mañana es 25).
@@ -1192,6 +1192,12 @@
   // El atajo para difundir (lagestoriacultural.uy/librerias lleva a /#librerias): abre la pestaña del especial.
   function abrirEspecialPorEnlace() {
     const atajo = location.hash.slice(1);
+    if (atajo && datos.ferias?.enlace === atajo) {
+      history.replaceState(null, "", location.pathname + location.search);
+      estado.seccion = "ferias";
+      contarUso("ferias-abierto-por-atajo");
+      return;
+    }
     const jornada = atajo && (datos.especiales || []).find((j) => j.enlace === atajo);
     if (!jornada) return;
     history.replaceState(null, "", location.pathname + location.search);
@@ -1393,6 +1399,118 @@
     }
   }
   ANCHA.addEventListener("change", () => { if (estado.seccion === "especiales") dibujarEspeciales(); });
+
+  // --- Ferias navideñas: cada feria con sus días y horarios, y la grilla de las que tienen programa -----------
+  // No es una jornada de una noche: son ferias abiertas todo diciembre. Se elige un día (o todo) y se ve qué ferias
+  // están abiertas y quién toca. Cada espectáculo se suma a Mi plan o se comparte como cualquier evento.
+  const vistaFerias = { dia: "todo" };
+  const SHOWS_A_LA_VISTA = 4; // sin día elegido: los próximos; el resto, detrás de "Ver toda la grilla"
+
+  function diasDeFerias() {
+    if (vistaFerias.dia === "hoy") return [hoy];
+    if (vistaFerias.dia === "manana") return [sumarDias(hoy, 1)];
+    if (vistaFerias.dia === "finde") {
+      const semana = diaSemana(hoy);
+      const desde = semana === 0 || semana >= 5 ? 0 : 5 - semana;
+      const hasta = semana === 0 ? 0 : 7 - semana;
+      return rango(sumarDias(hoy, desde), hasta - desde + 1);
+    }
+    return null;
+  }
+
+  function filaDeShow(evento, funcion) {
+    const [inicio] = funcion;
+    const plan = el("button", { type: "button", class: "agregar-plan" });
+    marcarBotonPlan(plan, evento.id, inicio);
+    const invitar = el("button", { type: "button", class: "compartir", title: "Invitá a alguien" }, iconoCompartir());
+    marcarCompartir(invitar, evento, inicio);
+    const desc = datos.ferias?.descripciones?.[evento.id];
+    const numero = Number(inicio.slice(8, 10));
+    return el("li", { class: `esp-act feria-show cat-${evento.categoria}` },
+      el("span", { class: "esp-hora" }, `${DIAS[diaSemana(inicio.slice(0, 10))]} ${numero}`, el("small", {}, hhmm(inicio))),
+      el("div", { class: "esp-cuerpo" },
+        el("p", { class: "esp-titulo" }, el("a", { href: evento.url, target: "_blank", rel: "noopener" }, evento.titulo)),
+        desc ? el("p", { class: "esp-meta" }, desc) : null),
+      el("div", { class: "esp-acciones" }, invitar, plan));
+  }
+
+  function tarjetaDeFeria(feria, dias) {
+    const enDias = (inicio) => inicio.slice(0, 10) >= hoy && (!dias || dias.includes(inicio.slice(0, 10)));
+    const base = porId.get(feria.base);
+    const abierta = base ? base.funciones.filter(([i]) => enDias(i)) : [];
+    const shows = feria.shows.map((id) => porId.get(id)).filter(Boolean)
+      .flatMap((e) => e.funciones.filter(([i]) => enDias(i)).map((f) => [e, f]))
+      .sort((a, b) => a[1][0].localeCompare(b[1][0]));
+    if (dias && !abierta.length && !shows.length) return null;
+    if (!base && !shows.length) return null;
+    const lugar = datos.lugares[feria.lugar] || {};
+    const enlaces = [el("a", { class: "esp-como-llegar", href: comoLlegar(lugar), target: "_blank", rel: "noopener" }, "Cómo llegar ↗"),
+      ...instagramDe({ instagram: feria.instagram || lugar.instagram })];
+    const horario = dias && abierta.length
+      ? el("p", { class: "feria-abierta" }, abierta.length === 1
+        ? `Abierta de ${hhmm(abierta[0][0])}${abierta[0][2] ? ` a ${hhmm(abierta[0][2]) === "00:00" ? "24" : hhmm(abierta[0][2])}` : ""} h`
+        : `Abierta ${plural(abierta.length, "día")} de estos`)
+      : null;
+    let lista = null;
+    if (shows.length) {
+      const vista = dias ? shows : shows.slice(0, SHOWS_A_LA_VISTA);
+      const resto = dias ? [] : shows.slice(SHOWS_A_LA_VISTA);
+      lista = el("div", { class: "feria-grilla" },
+        el("h5", {}, dias ? "Espectáculos" : "Próximos espectáculos"),
+        el("ul", { class: "esp-actividades" }, ...vista.map(([e, f]) => filaDeShow(e, f))),
+        resto.length ? el("details", { class: "feria-resto" },
+          el("summary", {}, `Ver toda la grilla (${resto.length} más)`),
+          el("ul", { class: "esp-actividades" }, ...resto.map(([e, f]) => filaDeShow(e, f)))) : null);
+    } else if (feria.programa && dias) {
+      lista = el("p", { class: "feria-sin-shows" }, "Esos días no hay espectáculos anunciados.");
+    }
+    return el("article", { class: `esp-lugar feria${feria.programa ? " con-shows" : ""}`, id: `feria-${feria.id}` },
+      el("header", {},
+        el("h5", {}, feria.nombre, feria.programa ? el("span", { class: "feria-insignia" }, "Con espectáculos") : null),
+        el("p", { class: "feria-cuando" }, feria.cuando),
+        el("p", { class: "esp-dir" }, [lugar.nombre !== feria.nombre ? lugar.nombre : null, lugar.direccion].filter(Boolean).join(" · "),
+          " · ", ...enlaces)),
+      el("div", { class: "feria-cuerpo" },
+        feria.descripcion ? el("p", { class: "feria-desc" }, feria.descripcion) : null, horario, lista));
+  }
+
+  function dibujarFerias() {
+    const contenedor = document.querySelector("[data-programa-ferias]");
+    if (!contenedor || !datos.ferias) return;
+    const dias = diasDeFerias();
+    const opciones = [["todo", "Todas las fechas"], ["hoy", "Hoy"], ["manana", "Mañana"], ["finde", "Este finde"]];
+    const chips = el("div", { class: "esp-chips feria-dias", role: "group", "aria-label": "Qué día" },
+      ...opciones.map(([clave, texto]) => chip(texto, vistaFerias.dia === clave, { "data-feria-dia": clave })));
+    const tarjetas = datos.ferias.ferias.map((f) => tarjetaDeFeria(f, dias)).filter(Boolean);
+    const enDias = (inicio) => inicio.slice(0, 10) >= hoy && (!dias || dias.includes(inicio.slice(0, 10)));
+    const otras = datos.ferias.otras.map((id) => porId.get(id)).filter(Boolean)
+      .flatMap((e) => { const f = e.funciones.find(([i]) => enDias(i)); return f ? [[e, f]] : []; })
+      .sort((a, b) => a[1][0].localeCompare(b[1][0]));
+    const resumen = dias
+      ? `${plural(tarjetas.length, "feria")} ${tarjetas.length === 1 ? "abierta" : "abiertas"}${vistaFerias.dia === "hoy" ? " hoy" : ""}.`
+      : `${plural(tarjetas.length, "feria")}: arriba, las que tienen espectáculos.`;
+    contenedor.replaceChildren(...[
+      el("div", { class: "esp-controles" }, chips),
+      el("p", { class: "esp-resumen", "aria-live": "polite" }, resumen),
+      el("div", { class: "feria-lista" }, ...tarjetas),
+      otras.length ? el("section", { class: "esp-lugar feria-otras" },
+        el("header", {}, el("h5", {}, "Más ferias y actividades navideñas")),
+        el("ul", { class: "esp-actividades" }, ...otras.map(([e, f]) => {
+          const fila = filaDeShow(e, f);
+          fila.querySelector(".esp-cuerpo").append(el("p", { class: "esp-meta" }, nombreLugar(e)));
+          return fila;
+        }))) : null,
+      tarjetas.length || otras.length ? null : el("p", { class: "especial-sin-programa" }, "Esos días no hay ninguna abierta."),
+    ].filter(Boolean));
+  }
+
+  document.getElementById("ferias")?.addEventListener("click", (e) => {
+    const boton = e.target.closest("[data-feria-dia]");
+    if (!boton) return;
+    vistaFerias.dia = boton.dataset.feriaDia;
+    contarUso(`ferias-dia-${vistaFerias.dia}`);
+    dibujarFerias();
+  });
 
   // Desde la hora o el mapa, "ver este lugar": va a su renglón o su tarjeta y lo marca un momento.
   function irALugar(jornada, programa, lugarId) {
@@ -1992,7 +2110,7 @@
 
   // "Más" (barra de abajo del celular): despliega Gratis, Promos, Festivales, Especiales y "¿Qué es?".
   const pestanas = document.getElementById("pestanas");
-  const SECCIONES_EN_MAS = ["gratis", "promos", "festivales", "especiales"];
+  const SECCIONES_EN_MAS = ["gratis", "promos", "festivales", "especiales", "ferias"];
   function alternarMas(abrir = !pestanas.classList.contains("mas-abierto")) {
     pestanas.classList.toggle("mas-abierto", abrir);
     document.querySelector(".boton-mas").setAttribute("aria-expanded", String(abrir));
@@ -2001,10 +2119,11 @@
     if (pestanas.classList.contains("mas-abierto") && !pestanas.contains(e.target)) alternarMas(false);
   });
 
-  // En el celular, con un especial, su pestaña está en la barra y "Mapa" pasa a "Más".
+  // En el celular, con un especial (o las ferias navideñas), su pestaña está en la barra y "Mapa" pasa a "Más".
   const especialEnBarra = () => pestanas.classList.contains("con-especial") && window.matchMedia("(max-width: 860px)").matches;
   function dibujarControles() {
-    const enMas = especialEnBarra() ? ["mapa", "gratis", "promos", "festivales"] : SECCIONES_EN_MAS;
+    const enBarra = document.querySelector(".pestana-especial")?.dataset.seccion;
+    const enMas = especialEnBarra() ? ["mapa", ...SECCIONES_EN_MAS.filter((s) => s !== enBarra)] : SECCIONES_EN_MAS;
     document.querySelector(".boton-mas").classList.toggle("activa", enMas.includes(estado.seccion));
     for (const boton of document.querySelectorAll(".secciones button[data-seccion]")) {
       const activa = boton.dataset.seccion === estado.seccion;
@@ -2053,6 +2172,8 @@
         dibujarMapa().catch(() => { document.getElementById("mapa").textContent = "No se pudo cargar el mapa."; });
       } else if (s === "especiales") {
         dibujarEspeciales();
+      } else if (s === "ferias") {
+        dibujarFerias();
       } else {
         dibujarCarriles();
       }
@@ -2062,7 +2183,7 @@
   function dibujar() {
     const enMapa = estado.seccion === "mapa";
     const enPlan = estado.seccion === "plan";
-    const enEspeciales = estado.seccion === "especiales";
+    const enEspeciales = estado.seccion === "especiales" || estado.seccion === "ferias";
     dibujarControles();
     dibujarIntro();
     dibujarActivos();
@@ -2077,7 +2198,9 @@
     document.getElementById("plan").hidden = !enPlan;
     // La pestaña "Especiales" puede estar apagada (sin su sección en la página).
     const seccionEspeciales = document.getElementById("especiales");
-    if (seccionEspeciales) seccionEspeciales.hidden = !enEspeciales;
+    if (seccionEspeciales) seccionEspeciales.hidden = estado.seccion !== "especiales";
+    const seccionFerias = document.getElementById("ferias");
+    if (seccionFerias) seccionFerias.hidden = estado.seccion !== "ferias";
     // Los especiales tienen sus propias fechas: los filtros no se aplican y el panel se esconde.
     document.querySelector(".principal").classList.toggle("sin-filtros", enEspeciales);
     // En el plan, el mes se elige en su calendario: los atajos de fecha (Hoy, Mañana…) no aplican.
