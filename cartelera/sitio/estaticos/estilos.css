@@ -912,7 +912,7 @@ button.pc-numero { border: 0; background: none; padding: 0; color: inherit; text
   .pestanas.con-especial > button[data-seccion="mapa"] { display: none; }
   .pestanas.con-especial > .pestana-especial { display: flex; }
   .pestanas.con-especial > .pestana-especial:not(.activa) .icono-seccion { color: var(--mostaza); }
-  .pestanas.con-especial .secciones-mas .boton-especial { display: none; }
+  .pestanas.con-especial .secciones-mas .en-barra { display: none; }
   .pestanas.con-especial .secciones-mas .mas-mapa { display: flex; }
   .secciones-mas {
     display: none; position: absolute; right: 8px; bottom: calc(100% + 8px); flex-direction: column; gap: 4px; padding: 8px;
@@ -1072,4 +1072,48 @@ body.imprimiendo .imprimible { display: block; }
   .cabezal h1 { font-size: 1.3rem; }
   .cifras { gap: 6px; }
   .boton-tema { width: 36px; height: 36px; font-size: 1rem; }
+}
+
+/* Ferias navideñas: una tarjeta por feria (las que tienen espectáculos, primero y más anchas). */
+.feria-lista { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); align-items: start; }
+.feria-lista .feria.con-shows { grid-column: 1 / -1; }
+.feria.con-shows header { background: color-mix(in srgb, var(--coral) 18%, var(--superficie)); }
+.feria-insignia {
+  display: inline-block; vertical-align: 0.15em; margin-left: 8px; padding: 1px 8px; border: 2px solid var(--borde); border-radius: 999px;
+  background: var(--mostaza); color: var(--tinta); font: 700 0.72rem var(--sans); letter-spacing: 0.02em; white-space: nowrap;
+}
+.feria-cuando { margin: 4px 0 0; font-weight: 700; font-size: 0.92rem; }
+.feria-cuerpo { padding: 10px 14px 12px; }
+.feria-desc { margin: 0 0 8px; line-height: 1.45; }
+.feria-abierta { margin: 0 0 8px; font-size: 0.9rem; font-weight: 700; color: var(--cobalto-texto); }
+.feria-grilla h5 { margin: 12px 0 2px; font: 700 0.78rem var(--sans); text-transform: uppercase; letter-spacing: 0.06em; color: var(--texto-suave); }
+.feria-grilla .esp-act { padding: 9px 0; }
+.feria-grilla .esp-act + .esp-act { border-top: 1px dashed color-mix(in srgb, var(--texto-suave) 45%, transparent); }
+.feria-resto { margin-top: 6px; }
+.feria-resto > summary { cursor: pointer; padding: 8px 0; font-weight: 700; color: var(--cobalto-texto); text-underline-offset: 3px; text-decoration: underline; }
+.feria-sin-shows { margin: 8px 0 0; font-size: 0.9rem; color: var(--texto-suave); }
+.feria-otras { margin-top: 16px; }
+.feria-otras .esp-actividades { padding: 0 14px; }
+
+/* La portada de las ferias: luces arriba, campanas al costado y un cielo con estrellitas. */
+.icono-campanita { vertical-align: -0.15em; }
+.con-programa .ferias-cabeza {
+  position: relative; padding-top: 38px; padding-right: 150px; overflow: hidden;
+  background:
+    radial-gradient(circle, rgb(255 248 236 / 0.55) 0 1.2px, transparent 1.8px) 0 0 / 46px 46px,
+    radial-gradient(circle, rgb(255 248 236 / 0.3) 0 1px, transparent 1.6px) 23px 19px / 46px 46px,
+    linear-gradient(160deg, #E0583C 0%, #CF4A30 50%, #B83C26 100%);
+}
+.con-programa .ferias-cabeza .especial-fecha { color: var(--crema); }
+.ferias-luces { position: absolute; top: 0; left: 0; right: 0; }
+.ferias-campanas { position: absolute; top: 34px; right: 18px; width: 130px; height: auto; transform-origin: 50% 10%; }
+@media (prefers-reduced-motion: no-preference) {
+  .ferias-campanas { animation: ferias-tilin 3.2s ease-in-out 0.4s 2; }
+}
+@keyframes ferias-tilin { 0%, 100% { transform: rotate(0); } 15% { transform: rotate(7deg); } 30% { transform: rotate(-6deg); } 45% { transform: rotate(3deg); } 60% { transform: rotate(0); } }
+.ferias-cabeza h3 { letter-spacing: -0.01em; }
+@media (max-width: 600px) {
+  .con-programa .ferias-cabeza { padding-right: 20px; }
+  .ferias-campanas { width: 84px; top: 32px; right: 10px; }
+  .ferias-cabeza h3 { padding-right: 78px; }
 }

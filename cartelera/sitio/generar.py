@@ -21,7 +21,9 @@ from cartelera.caminatas import caminatas
 from cartelera.donde_pasa import cargar as donde_pasa
 from cartelera.donde_pasa import donde as donde_del_evento
 from cartelera.donde_pasa import reglas_aire_libre
+from cartelera.extraer import recortar
 from cartelera.geo import VARIOS_BARRIOS
+from cartelera.scrapers import ferias_navidenas
 from cartelera.scrapers.base import MONTEVIDEO
 from cartelera.scrapers.propuestos import configuracion as configuracion_agrega
 
@@ -78,6 +80,7 @@ FUENTES = {
     "mapas_especiales": "el programa oficial de los eventos especiales", "tikzet": "Tikzet",
     "instagram_bares": "las cuentas de Instagram de bares y salas chicas", "peatonal_tours": "Peatonal Tours",
     "notas_especiales": "el programa oficial de los eventos especiales",
+    "ferias_navidenas": "las grillas de las ferias navideñas",
 }
 # Para los botones de compra: dónde se consigue la entrada.
 VIAS = {
@@ -89,13 +92,14 @@ VIAS = {
     "salacamacua": "la Sala Camacuá", "corchea": "Corchea", "passline": "Passline", "entradasfans": "Entradas Fans",
     "instagram": "Instagram", "propuestos": "su web", "mapas_especiales": "la Intendencia", "tikzet": "Tikzet",
     "peatonal_tours": "Peatonal Tours", "notas_especiales": "el Municipio B",
+    "ferias_navidenas": "la feria",
 }
 # Vías que son la ficha del evento, no una venta: el botón dice "Ver en …" y no "Entradas en …".
 SOLO_INFORMACION = {
     "cartelera_mvd", "solis", "teatro_de_verano", "sodre", "galpon", "cinemateca", "portal_im", "zitarrosa",
     "sala_del_museo", "gaucho", "piano_piano", "ladiaria", "museos_im", "mnav", "torres_garcia",
     "gurvich", "mapi", "mec_museos", "salacamacua", "corchea", "instagram", "propuestos", "mapas_especiales",
-    "notas_especiales",
+    "notas_especiales", "ferias_navidenas",
 }
 
 
@@ -196,6 +200,85 @@ def especiales_para_el_navegador(armados: list[dict], lugares: dict[str, dict], 
             "caminatas": calcular_caminatas(ubicados) if len(ubicados) > 1 else {},
         })
     return resultado
+
+
+# Otro especial (la Noche de los Museos) se adueña de la pestaña de la barra si arranca dentro de estos días; si no,
+# la tiene "Ferias navideñas" (un especial con `vista = "ferias"`), que en diciembre está siempre.
+DIAS_ESPECIAL_CERCA = 7
+
+
+def separar_ferias(lista: list[dict]) -> tuple[list[dict], dict | None]:
+    """Los especiales de siempre y, aparte, el de las ferias (va en su propia pestaña)."""
+    ferias = next((e for e in lista if e.get("vista") == "ferias"), None)
+    return [e for e in lista if e is not ferias], ferias
+
+
+def pestana_de_la_barra(otros: list[dict], ferias: dict | None) -> str | None:
+    """Qué especial va en la barra de abajo del celular (en lugar de "Mapa") y primero en el menú: "ferias" si no
+    hay otro especial en curso o por empezar; si lo hay, ese ("especiales") y las ferias pasan a "Más"."""
+    cerca = [e for e in otros if e.get("en_curso") or 0 <= e.get("dias_para", 99) <= DIAS_ESPECIAL_CERCA]
+    if ferias and not cerca:
+        return "ferias"
+    if otros:
+        return "especiales"
+    return None
+
+
+def _cuando_feria(feria: dict) -> str:
+    """'Del 1 al 24 de diciembre · de 19 a 24 h', 'Del 25 de noviembre al 5 de enero · de 18 a 24 h'."""
+    desde, hasta = feria["desde"], feria["hasta"]
+    mes = lambda d: especiales.NOMBRES_MES[d.month - 1]  # noqa: E731
+    fechas = f"del {desde.day}" + ("" if desde.month == hasta.month else f" de {mes(desde)}") + f" al {hasta.day} de {mes(hasta)}"
+    if desde == hasta:
+        fechas = f"el {especiales.NOMBRES_DIA[desde.weekday()]} {desde.day} de {mes(desde)}"
+    horario = feria.get("horario") or []
+    hora = lambda h: str(int(h[:2])) + (h[2:] if h[3:] != "00" else "")  # noqa: E731
+    texto = fechas
+    if len(horario) > 1:
+        texto += f" · de {hora(horario[0])} a {hora(horario[1])} h"
+    elif horario:
+        texto += f" · desde las {hora(horario[0])} h"
+    if feria.get("dias") and len(feria["dias"]) < 7:
+        texto += " · " + ("de lunes a viernes" if feria["dias"] == ferias_navidenas.DIAS_SEMANA[:5] else ", ".join(feria["dias"]))
+    return texto[0].upper() + texto[1:]
+
+
+def ferias_para_el_navegador(especial: dict | None, configuradas: list[dict]) -> dict | None:
+    """Lo que necesita la pestaña "Ferias navideñas": cada feria con su evento (abierta tal día) y sus espectáculos.
+
+    Las actividades del especial que no son de ninguna feria de la lista (la Feria Bohemia navideña, un post de una
+    nocturna) van aparte, en "otras".
+    """
+    if not especial or not especial["eventos"]:
+        return None
+    de_la_fuente = {}
+    for e in especial["eventos"]:
+        for f in e["fuentes"]:
+            if f["fuente"] == ferias_navidenas.NOMBRE and f["id_externo"].startswith("feria-"):
+                de_la_fuente[f["id_externo"]] = e
+    ferias, usados = [], set()
+    for feria in configuradas:
+        base = de_la_fuente.get(f"feria-{feria['id']}-{feria['desde'].year}")
+        if not base:
+            continue
+        shows = [e for e in especial["eventos"] if e["lugar_id"] == base["lugar_id"] and e is not base]
+        usados |= {base["id"], *(e["id"] for e in shows)}
+        ferias.append({
+            "id": feria["id"], "nombre": feria["nombre"], "descripcion": feria.get("descripcion") or "",
+            "lugar": base["lugar_id"], "base": base["id"], "programa": bool(feria.get("programa")),
+            "cuando": _cuando_feria(feria), "instagram": feria.get("instagram"), "pagina": feria.get("pagina"),
+            "shows": [e["id"] for e in sorted(shows, key=lambda e: e["funciones"][0]["inicio"])],
+        })
+    # Primero las que tienen programa; después, por cuándo arrancan.
+    orden = {f["id"]: i for i, f in enumerate(configuradas)}
+    ferias.sort(key=lambda f: (not f["programa"], orden[f["id"]]))
+    return {
+        "id": especial["id"], "nombre": especial["nombre"], "enlace": especial.get("enlace"), "ferias": ferias,
+        "otras": [e["id"] for e in especial["eventos"] if e["id"] not in usados],
+        # Lo que acompaña al nombre en la grilla ("Presenta LBR"), y el comienzo de la descripción de las otras.
+        "descripciones": {e["id"]: recortar(e["descripcion_corta"], 140) for e in especial["eventos"]
+                          if e.get("descripcion_corta") and e["id"] not in {f["base"] for f in ferias}},
+    }
 
 
 def presupuesto(precio: dict | None) -> str | None:
@@ -437,7 +520,13 @@ def generar() -> Path:
         if not (fin := especiales.termina({**e, "hasta": e["fecha_cargada"], "estimada": False, "a_confirmar": False}
                                           if e.get("fecha_cargada") else e)) or fin > ahora
     ]
+    # Las ferias navideñas van en su propia pestaña (ver pestana_de_la_barra).
+    lista_especiales, especial_ferias = separar_ferias(lista_especiales)
     datos["especiales"] = especiales_para_el_navegador(lista_especiales, lugares)
+    datos["ferias"] = ferias_para_el_navegador(especial_ferias, ferias_navidenas.confirmadas(ferias_navidenas.cargar()))
+    if not datos["ferias"]:
+        especial_ferias = None
+    barra = pestana_de_la_barra(lista_especiales, especial_ferias)
 
     # "Festivales" va como etiqueta aparte (incluye festivales de cualquier rubro).
     categorias = [(k, v, por_categoria[k]) for k, v in CATEGORIAS.items() if por_categoria[k] and k != "festival"]
@@ -478,6 +567,11 @@ def generar() -> Path:
         cantidad_gratis=sum(1 for e in eventos if presupuesto(e.get("precio")) == "gratis"),
         cantidad_promos=sum(1 for e in eventos if e.get("beneficios")),
         cantidad_festivales=sum(1 for e in eventos if "festival" in e.get("etiquetas", [])),
+        # En diciembre (mientras están las ferias) tampoco va "Festivales".
+        sin_festivales=bool(lista_especiales or especial_ferias),
+        ferias=especial_ferias,
+        # Qué pestaña va en la barra de abajo del celular, en lugar de "Mapa": "ferias", "especiales" o ninguna.
+        barra=barra,
         tipos_de_lugar=TIPOS_DE_LUGAR,
         # Se prenden y se eligen en config/eventos_especiales.toml (`activo` y `mostrar`).
         con_especiales=especiales.activo() and bool(lista_especiales),

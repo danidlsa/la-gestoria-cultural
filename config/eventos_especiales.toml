@@ -7,7 +7,7 @@ activo = true
 # viene y tiene programa. Los demás quedan guardados acá abajo, sin mostrarse (y sin avisos).
 # Cada uno que se muestra lleva la fecha de esa edición (`desde`, y `hasta` si dura más de un día): cuando termina,
 # la pestaña desaparece sola, aunque siga en esta lista. Sin fecha, uno que se repite pasaría solo a la edición siguiente.
-mostrar = ["noche-de-los-cafes-y-bares-notables", "sabados-en-ciudad-vieja"]
+mostrar = ["noche-de-los-cafes-y-bares-notables", "sabados-en-ciudad-vieja", "ferias-navidenas"]
 
 # `sitio` no se muestra en la web (varios no eran el sitio correcto): solo va en el aviso interno, para revisar.
 # `pagina` sí se muestra: es la página oficial del programa. `pestana` y `pestana_corta` son el nombre de la pestaña
@@ -254,3 +254,25 @@ vista = "tipo"  # todo queda a pocas cuadras: el programa por tipo de evento, no
 filtros = false  # y sin filtros (ni buscador)
 # El portal de la IM pone en "Artes escénicas" el teatro, la danza y hasta las milongas: el bloque se llama así.
 nombres_tipo = { teatro = "Artes escénicas" }
+
+# Ferias navideñas: no es una jornada sino un mes entero. Va en su propia pestaña (`vista = "ferias"`), que en el celular
+# ocupa el lugar de "Mapa" salvo que haya otro especial en curso o a una semana o menos (la Noche de los Museos): ahí
+# ese va en la barra y las ferias pasan a "Más". Mientras están, no se muestra "Festivales". Las ferias, sus horarios
+# y la grilla de las que tienen espectáculos están en config/ferias_navidenas.toml (fuente "ferias_navidenas").
+[[especial]]
+id = "ferias-navidenas"
+nombre = "Ferias navideñas"
+descripcion = "Las ferias de fin de año, con sus días y horarios, y la grilla de las que tienen espectáculos. Todas con entrada libre."
+cuando = "en diciembre"
+regla = "meses"
+meses = [12]
+desde = 2026-12-01
+hasta = 2027-01-05
+sitio = "https://lagestoriacultural.uy/ferias"
+# Las ferias y sus grillas (ciclos "Ferias navideñas 2026" y "Feria Ideas+ 2026") y otras ferias de Navidad de las fuentes.
+palabras = ["ferias navidenas", "feria ideas\\+", "feria.*navidena|navidena.*feria|mercado navideno"]
+lugares = "ferias"
+enlace = "ferias"  # lagestoriacultural.uy/ferias lleva directo a la pestaña
+pestana = "Ferias navideñas"
+pestana_corta = "Ferias"
+vista = "ferias"

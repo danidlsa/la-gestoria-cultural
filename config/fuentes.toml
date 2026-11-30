@@ -116,3 +116,9 @@ corre_en = "actions"
 # tilda en un aviso de GitHub; ver cartelera/scrapers/instagram_bares.py. 10/11/2026.
 [instagram_bares]
 corre_en = "actions"
+
+# Ferias navideñas de diciembre (config/ferias_navidenas.toml): cada feria y la grilla de las que tienen programa.
+# Las placas de la grilla de Ideas+ se leen con OCR (tesseract, que instala el workflow) y los cambios se avisan en un
+# issue para aprobar; ver cartelera/scrapers/ferias_navidenas.py. 28/11/2026.
+[ferias_navidenas]
+corre_en = "actions"
