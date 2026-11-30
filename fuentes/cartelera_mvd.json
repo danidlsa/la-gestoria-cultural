@@ -1,8 +1,8 @@
 {
  "fuente": "cartelera_mvd",
- "corrida": "2026-11-30T10:36:05.087682-03:00",
+ "corrida": "2026-11-30T12:19:21.285361-03:00",
  "ok": true,
- "cantidad": 25,
+ "cantidad": 28,
  "errores": [],
  "eventos": [
   {
@@ -653,6 +653,202 @@
   },
   {
    "fuente": "cartelera_mvd",
+   "id_externo": "31871",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?31871",
+   "titulo": "Festival de Dramaturgia Emergente – El abrazo de la mantis orquídea",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Después de años profundizando en un método innovador, Luz y su terapeuta han llegado a una conclusión clara: a algunas criaturas es mejor mantenerlas lejos. Hoy es el último día de terapia, y una verdad incómoda se revela: la única manera de alejarse de ellas es mirándolas de frente.",
+   "lugar": {
+    "nombre": "El Galpón - Sala Cero",
+    "direccion": "Av. 18 de Julio 1618",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-01T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-02T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 650.0,
+    "hasta": 1200.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?31871",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Socio Espectacular",
+     "tipo": "Socio Espectacular y El Galpón libre con cupo limitado",
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?31871"
+    },
+    {
+     "programa": "la diaria",
+     "tipo": "2x1",
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?31871"
+    }
+   ],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42432.jpg",
+   "productor": "Sebastián Calderón",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "cartelera_mvd",
+   "id_externo": "32267",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?32267",
+   "titulo": "Festival de Dramaturgia Emergente – Nornas: la última barahúnda",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "¿Qué sucede cuando las tejedoras del destino deciden bajarse del telar? Entre el caos y la carcajada, Nornas - La última barahúnda es un espectáculo de bufonas que se instala en los márgenes de lo divino y lo ridículo. Tres criaturas imperfectas, incorrectas y encantadoramente irreverentes tejen su…",
+   "lugar": {
+    "nombre": "El Galpón - Sala Cero",
+    "direccion": "Av. 18 de Julio 1618",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-08T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-09T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 650.0,
+    "hasta": 1200.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?32267",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Socio Espectacular",
+     "tipo": "Socio Espectacular y El Galpón libre con cupo limitado",
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?32267"
+    },
+    {
+     "programa": "la diaria",
+     "tipo": "2x1",
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?32267"
+    }
+   ],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42433.jpg",
+   "productor": "Rossana Tocoli",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "cartelera_mvd",
+   "id_externo": "35068",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35068",
+   "titulo": "Inestable de Sutottos",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Es sábado a la noche y hay que pasarla bien, pero Cesar y León no se animan a salir a la calle. Inestable toma como eje el miedo y sus derivados; paranoias, fobias, obsesiones y ansiedades. Una puerta mal cerrada o la humedad en una pared son puntos de partida que conducen a la neurosis y que…",
+   "lugar": {
+    "nombre": "El Galpón - Sala César Campodónico",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-29T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 700.0,
+    "hasta": 1800.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35068",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Socio Espectacular",
+     "tipo": "Socio Espectacular y El Galpón $ 700, Socio Espectacular y El Galpón $ 900",
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35068"
+    },
+    {
+     "programa": "la diaria",
+     "tipo": "La Diaria y BROU 2 x $ 1.400, La Diaria y BROU 2 x $ 1800",
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35068"
+    },
+    {
+     "programa": "BROU",
+     "tipo": "La Diaria y BROU 2 x $ 1.400, La Diaria y BROU 2 x $ 1800",
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35068"
+    }
+   ],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42431.jpg",
+   "productor": "Andrés Caminos - Gadiel Sztryk",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "cartelera_mvd",
    "id_externo": "35025",
    "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35025",
    "titulo": "Infieles en apuros",
@@ -813,20 +1009,6 @@
     },
     {
      "inicio": "2026-12-04T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-10T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-11T20:30:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
