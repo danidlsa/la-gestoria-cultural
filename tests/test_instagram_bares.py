@@ -880,3 +880,38 @@ def test_una_corrida_con_ocr_lee_cada_afiche_una_vez(tmp_path, monkeypatch):
     monkeypatch.setattr(ig.grillas, "hay_ocr", lambda: False)
     ig.scrapear(None, ahora)
     assert json.loads(ig.OCR_LEIDOS.read_text()) == {}
+
+
+# --- El límite de pedidos de Meta ----------------------------------------------------------------------------------
+
+
+def test_si_meta_corta_se_frena_y_las_que_faltan_van_primero_la_proxima_vez(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / "bares.toml").write_text("".join(f'[[bar]]\nusuario = "bar{i}"\n\n' for i in range(1, 6)))
+    monkeypatch.setattr(ig, "CONFIG", tmp_path / "bares.toml")
+    monkeypatch.setenv("INSTAGRAM_TOKEN", "clave-de-prueba")
+    monkeypatch.setattr(ig, "avisos_en_github", lambda: [])
+    pedidas, cupo = [], [3]
+
+    def responder(pedido: httpx.Request) -> httpx.Response:
+        if pedido.url.path.endswith("/me"):
+            return httpx.Response(200, json={"instagram_business_account": {"id": "999"}})
+        pedidas.append(pedido.url.params["fields"].split("(")[1].split(")")[0])
+        assert "media.limit(12)" in pedido.url.params["fields"]
+        if len(pedidas) > cupo[0]:
+            return httpx.Response(403, json={"error": {"message": "(#4) Application request limit reached", "code": 4}})
+        return httpx.Response(200, headers={"x-app-usage": '{"call_count":90}'},
+                              json={"business_discovery": {"name": "Bar", "media": {"data": []}}})
+
+    monkeypatch.setattr(ig, "TRANSPORTE", httpx.MockTransport(responder))
+    _, errores = ig.scrapear(None, AHORA)
+    # Cortó en la cuarta: la quinta ni se pide.
+    assert pedidas == ["bar1", "bar2", "bar3", "bar4"]
+    assert errores == ["Meta cortó por límite de pedidos: 2 cuentas sin leer (van primero la próxima vez)"]
+    estado = json.loads(ig.ESTADO.read_text())
+    assert [u for u, e in estado.items() if e.startswith("no se pudo")] == ["bar4", "bar5"]
+    # La corrida siguiente arranca por las dos que faltaron.
+    pedidas.clear()
+    cupo[0] = 10
+    _, errores = ig.scrapear(None, AHORA)
+    assert pedidas == ["bar4", "bar5", "bar1", "bar2", "bar3"] and errores == []

@@ -56,7 +56,11 @@ OCR_LEIDOS = Path("datos/instagram/ocr.json")
 DIR_AFICHES = Path("datos/afiches/instagram")  # aparte: propuestos borra los afiches de datos/afiches/ que no son suyos
 URL_SITIO = "https://lagestoriacultural.uy/"
 GRAPH = "https://graph.facebook.com/v27.0"
-POSTS_POR_CUENTA = 25  # alcanza para ver lo que ya está anunciado, aunque el bar publique mucho
+# Alcanza para ver lo que ya está anunciado. Con 25 y 111 cuentas, Meta cortó por límite de pedidos (1/12/2026): el
+# límite de la app cuenta también la carga de cada pedido, no solo cuántos son.
+POSTS_POR_CUENTA = 12
+# Los códigos de error de Meta cuando se pasa del límite de pedidos: ahí se deja de pedir hasta la corrida siguiente.
+CODIGOS_DE_LIMITE = {4, 17, 32, 613}
 ANTIGUEDAD_MAXIMA = timedelta(days=45)  # posts más viejos no se miran (hay quien anuncia con un mes de anticipación)
 HORIZONTE = timedelta(days=60)  # una fecha más allá de esto, contada desde el post, es sospechosa
 ETIQUETA = "borradores-instagram"
@@ -1072,6 +1076,12 @@ def avisos_en_github() -> list[dict] | None:
 # --- La corrida ---------------------------------------------------------------------------------------------------
 
 
+def en_orden_de_lectura(lista: list[dict], estado_anterior: dict[str, str]) -> list[dict]:
+    """Primero las cuentas que no se leyeron en la corrida anterior (o que son nuevas), después las demás, cada grupo
+    en el orden del archivo: si Meta corta antes del final, no quedan siempre afuera las mismas (las últimas)."""
+    return sorted(lista, key=lambda c: not estado_anterior.get(c["usuario"], "").startswith("no se pudo") and c["usuario"] in estado_anterior)
+
+
 def cuentas(ruta: Path | None = None) -> list[dict]:
     return tomllib.loads((ruta or CONFIG).read_text(encoding="utf-8")).get("bar", [])
 
@@ -1162,13 +1172,32 @@ def scrapear(cliente, ahora: datetime) -> tuple[list[EventoCrudo], list[str]]:
         estado: dict[str, str] = {}
         leidos: list[dict] = []
         ocr_antes, ocr_ahora = cargar_ocr(), {}
-        for cuenta in cuentas():
+        try:
+            estado_anterior = json.loads(ESTADO.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            estado_anterior = {}
+        uso = ""  # cuánto del límite de Meta va usado (encabezado x-app-usage), para el registro
+        cortado = False
+        por_el_limite = 0  # las cuentas que quedaron sin leer porque Meta cortó
+        for cuenta in en_orden_de_lectura(cuentas(), estado_anterior):
             usuario = cuenta["usuario"]
+            if cortado:
+                estado[usuario] = "no se pudo leer: Meta ya había cortado por límite de pedidos"
+                por_el_limite += 1
+                continue
             campos = f"business_discovery.username({usuario}){{name,media.limit({POSTS_POR_CUENTA}){{{campos_post}}}}}"
             try:
-                datos = http.get(f"{GRAPH}/{ig_id}", params={"fields": campos}).json()
+                respuesta = http.get(f"{GRAPH}/{ig_id}", params={"fields": campos})
+                uso = respuesta.headers.get("x-app-usage", uso)
+                datos = respuesta.json()
             except (httpx.HTTPError, ValueError) as error:
                 errores.append(f"@{usuario}: {type(error).__name__}")
+                continue
+            if datos.get("error", {}).get("code") in CODIGOS_DE_LIMITE:
+                # Seguir pidiendo no sirve (y alarga el corte): las que faltan van primero en la corrida siguiente.
+                cortado, por_el_limite = True, por_el_limite + 1
+                log.warning("%s: Meta cortó en @%s: %s", NOMBRE, usuario, datos["error"].get("message"))
+                estado[usuario] = f"no se pudo leer: {datos['error'].get('message')}"
                 continue
             if "error" in datos:
                 # Una cuenta personal (no profesional) o que cambió de nombre no se puede leer: se avisa en el
@@ -1221,6 +1250,10 @@ def scrapear(cliente, ahora: datetime) -> tuple[list[EventoCrudo], list[str]]:
         # Solo lo de los posts que se leyeron ahora: lo de posts que ya no están se olvida.
         OCR_LEIDOS.write_text(json.dumps(ocr_ahora, ensure_ascii=False, indent=1), encoding="utf-8")
         sin_leer = [f"@{u}" for u, e in estado.items() if e.startswith("no se pudo")]
+        if cortado:
+            errores.append(f"Meta cortó por límite de pedidos: {por_el_limite} cuentas sin leer (van primero la próxima vez)")
+        if uso:
+            log.info("%s: uso del límite de Meta al final: %s", NOMBRE, uso)
         log.info("%s: %s de %s cuentas leídas%s", NOMBRE, len(estado) - len(sin_leer), len(estado),
                  f"; sin poder leer: {', '.join(sin_leer)}" if sin_leer else "")
 
