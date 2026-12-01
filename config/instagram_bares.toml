@@ -781,6 +781,18 @@ bar = false
 por_defecto = "musica"
 notas = "sala de shows; muchas fechas van solo en el afiche (el post dice «estas 4 fechas»): esas se completan a mano"
 
+# Sumada el 1/12/2026. Desde diciembre, todos los lunes en la vereda del Santa Catalina (produce con santacatalinabar y
+# kintoclub; apoya el Municipio B). La fecha y la hora suelen estar solo en el afiche ("LUNES 30/11 - 18 h"): el texto
+# del post a veces dice solo "nos vemos mañana", y eso hay que revisarlo en el aviso.
+[[bar]]
+usuario = "ruedadecandombe"
+nombre = "Rueda de Candombe"
+direccion = "Ciudadela 1200"  # la vereda del Santa Catalina
+barrio = "Ciudad Vieja"
+bar = false
+por_defecto = "musica"
+notas = "muchos posts son crónicas, reels y reposteos sin fecha; los afiches de cada lunes son imagen"
+
 # --- Correcciones a mano ---------------------------------------------------------------------------------------------
 [[correccion]]
 id = "mambapercusion-20261205"
