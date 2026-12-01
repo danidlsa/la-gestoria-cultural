@@ -22,6 +22,9 @@
 #   por_defecto  el tipo cuando el post no dice qué es: "musica" en un bar de música en vivo ("Jazzterday", "Tony Rey"
 #              no dicen "show" ni "banda"). Si el post sí lo dice ("stand up", "fiesta"), manda el post
 #   notas      lo que quieras recordar (por ejemplo, "solo los jueves de jazz")
+#
+# La API solo lee cuentas profesionales (de empresa o de creador). Sacadas el 1/12/2026 porque daban "Invalid user
+# id" (cuentas personales o que cambiaron de nombre): _labatea_, casacultural_victorjara y lalupalibros.
 #   ocr        true si la cuenta pone la fecha solo en el afiche: cuando el texto del post no trae una fecha con número,
 #              se lee la imagen con OCR (tesseract) y, si ahí hay una, el borrador sale con esa (y el aviso lo marca)
 
@@ -132,9 +135,6 @@ corto = "Bluzz"
 direccion = "Canelones 760"
 notas = "muchas fechas las anuncia en historias, reposteando a jazzclub.uy: esas entran por esa cuenta"
 por_defecto = "musica"
-
-[[bar]]
-usuario = "_labatea_"
 
 [[bar]]
 usuario = "el.mingus"
@@ -482,13 +482,6 @@ bar = false
 notas = "festival gastronómico itinerante: cada fecha en un parque distinto (sale del 📍); el 29/11/2026, Parque Villa Biarritz"
 
 [[bar]]
-usuario = "casacultural_victorjara"
-nombre = "Casa Cultural Víctor Jara"
-barrio = "Palermo"
-bar = false
-notas = "espacio chico en Palermo, toques con cupo y reserva por WhatsApp: la dirección no está en el perfil (se completa en el aviso)"
-
-[[bar]]
 usuario = "dulce.cine"
 nombre = "Dulce Cine"
 itinerante = true
@@ -644,13 +637,6 @@ usuario = "isadoralibros"
 nombre = "Isadora Libros"
 direccion = "José Ellauri 661"
 barrio = "Punta Carretas"
-bar = false
-
-[[bar]]
-usuario = "lalupalibros"
-nombre = "La Lupa Libros"
-direccion = "Peatonal Bacacay 1318 bis"
-barrio = "Ciudad Vieja"
 bar = false
 
 [[bar]]
