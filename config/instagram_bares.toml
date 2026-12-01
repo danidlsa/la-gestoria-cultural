@@ -22,6 +22,8 @@
 #   por_defecto  el tipo cuando el post no dice qué es: "musica" en un bar de música en vivo ("Jazzterday", "Tony Rey"
 #              no dicen "show" ni "banda"). Si el post sí lo dice ("stand up", "fiesta"), manda el post
 #   notas      lo que quieras recordar (por ejemplo, "solo los jueves de jazz")
+#   ocr        true si la cuenta pone la fecha solo en el afiche: cuando el texto del post no trae una fecha con número,
+#              se lee la imagen con OCR (tesseract) y, si ahí hay una, el borrador sale con esa (y el aviso lo marca)
 
 # Correcciones a mano de un borrador: cuando el lugar de una fecha está solo en el afiche, por ejemplo. Va el id del
 # borrador (en el aviso de GitHub, al final de cada renglón: <!-- ig:usuario-AAAAMMDD -->) y lo que cambia: lugar, y si
@@ -781,9 +783,9 @@ bar = false
 por_defecto = "musica"
 notas = "sala de shows; muchas fechas van solo en el afiche (el post dice «estas 4 fechas»): esas se completan a mano"
 
-# Sumada el 1/12/2026. Desde diciembre, todos los lunes en la vereda del Santa Catalina (produce con santacatalinabar y
-# kintoclub; apoya el Municipio B). La fecha y la hora suelen estar solo en el afiche ("LUNES 30/11 - 18 h"): el texto
-# del post a veces dice solo "nos vemos mañana", y eso hay que revisarlo en el aviso.
+# Sumadas el 1/12/2026, las dos con OCR. La Rueda de Candombe: desde diciembre, todos los lunes en la vereda del Santa
+# Catalina (produce con santacatalinabar y kintoclub; apoya el Municipio B). La fecha y la hora suelen estar solo en el
+# afiche ("LUNES 30/11 - 18 h"); el texto del post, a veces, dice solo "nos vemos mañana".
 [[bar]]
 usuario = "ruedadecandombe"
 nombre = "Rueda de Candombe"
@@ -791,7 +793,16 @@ direccion = "Ciudadela 1200"  # la vereda del Santa Catalina
 barrio = "Ciudad Vieja"
 bar = false
 por_defecto = "musica"
+ocr = true
 notas = "muchos posts son crónicas, reels y reposteos sin fecha; los afiches de cada lunes son imagen"
+
+[[bar]]
+usuario = "unacelebracionamontevideo"
+nombre = "Una celebración a Montevideo"
+itinerante = true
+bar = false
+ocr = true
+notas = "ciclo por el tricentenario de Montevideo: actividades en distintos lugares (sale del 📍); varias grillas son placas (6/12/2026: tours que terminan en Charco)"
 
 # --- Correcciones a mano ---------------------------------------------------------------------------------------------
 [[correccion]]

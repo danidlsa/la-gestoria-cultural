@@ -232,18 +232,6 @@ dias = ["lunes", "martes", "miercoles", "jueves", "viernes"]
 confirmada = false
 
 [[feria]]
-id = "plaza-33"
-nombre = "Feria de Economía Social y Solidaria"
-descripcion = "Emprendimientos de economía social y solidaria, en la plaza de los Treinta y Tres."
-direccion = "18 de Julio y Magallanes"
-lugar = "Plaza de los Treinta y Tres"
-barrio = "Centro"
-desde = 2026-12-17
-hasta = 2026-12-23
-horario = ["10:00", "19:00"]
-confirmada = false
-
-[[feria]]
 id = "femiferia"
 nombre = "Femiferia"
 descripcion = "Feria de mujeres emprendedoras, con muchas cosas hechas con materiales reciclados."
@@ -265,3 +253,174 @@ hasta = 2026-12-21
 horario = ["17:00"]
 programa = true
 confirmada = false
+
+# --- Ferias de Economía Social y Solidaria ------------------------------------------------------------------------
+# De la publicación de la Intendencia (1/12/2026). Van en su propia sección de la pestaña, antes de "Más ferias".
+# Cada [[ess]] es una feria en un lugar con sus días (`fechas`) y su horario; si vuelve con otro horario, es otro
+# bloque. `colectivo` es el que la organiza. Las coordenadas son aproximadas (de OpenStreetMap).
+
+[[ess]]
+nombre = "Feria Plaza Huelga General"
+lugar = "Plaza Huelga General"
+direccion = "Intercambiador Belloni"
+barrio = "Flor de Maroñas"
+lat = -34.8556
+lon = -56.1326
+colectivo = "Tienda Inclusiva Belloni"
+fechas = [2026-12-04]
+horario = ["12:00", "18:00"]
+
+[[ess]]
+nombre = "Feria Prado Chico"
+lugar = "Prado Chico"
+direccion = "Av. Millán y Arroyo Miguelete"
+barrio = "Prado"
+lat = -34.8522
+lon = -56.1974
+colectivo = "Colectivo Sinergia"
+fechas = [2026-12-05, 2026-12-12, 2026-12-19]
+horario = ["16:00", "20:00"]
+
+[[ess]]
+nombre = "Feria García Otero"
+lugar = "Plaza García Otero"
+direccion = "Av. Arocena, Costa Rica y Lieja"
+barrio = "Carrasco"
+lat = -34.8900
+lon = -56.0556
+colectivo = "Colectivo Manos Artesanas"
+fechas = [2026-12-05]
+horario = ["12:00", "17:00"]
+
+[[ess]]
+nombre = "Feria Parque Débora Céspedes"
+lugar = "Parque Débora Céspedes"
+direccion = "Rambla Egipto"
+barrio = "Cerro"
+lat = -34.8817
+lon = -56.2471
+colectivo = "Colectivo Arte Cerrense"
+fechas = [2026-12-06, 2026-12-20]
+horario = ["16:00", "20:00"]
+
+[[ess]]
+nombre = "Feria Plaza de la Bandera"
+lugar = "Plaza de la Bandera"
+direccion = "Bv. Artigas entre Av. 8 de Octubre y Av. Italia"
+barrio = "Tres Cruces"
+lat = -34.8935
+lon = -56.1652
+colectivo = "Colectivo Minka"
+fechas = [2026-12-09, 2026-12-10, 2026-12-11]
+horario = ["10:00", "18:00"]
+
+[[ess]]
+nombre = "Feria Plaza de los 33"
+lugar = "Plaza de los Treinta y Tres"
+direccion = "Av. 18 de Julio esq. Magallanes"
+barrio = "Centro"
+lat = -34.9030
+lon = -56.1803
+colectivo = "Colectivo Bonita"
+fechas = [2026-12-09, 2026-12-10, 2026-12-11, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24]
+horario = ["10:00", "19:00"]
+
+[[ess]]
+nombre = "Feria Mercadito del Cerro"
+lugar = "Mercadito del Cerro"
+direccion = "Grecia y Prusia"
+barrio = "Cerro"
+lat = -34.8868
+lon = -56.2505
+colectivo = "Colectivo Arte Cerrense"
+fechas = [2026-12-12]
+horario = ["10:00", "15:00"]
+
+[[ess]]
+nombre = "Feria Mercadito del Cerro, edición nocturna"
+lugar = "Mercadito del Cerro"
+direccion = "Grecia y Prusia"
+barrio = "Cerro"
+lat = -34.8868
+lon = -56.2505
+colectivo = "Colectivo Arte Cerrense"
+fechas = [2026-12-23]
+horario = ["16:00", "22:00"]
+
+[[ess]]
+nombre = "Feria Plaza Antel Arena"
+lugar = "Plaza Antel Arena"
+direccion = "Entre Av. Larrañaga, Serrato y Varela"
+lat = -34.8630
+lon = -56.1536
+colectivo = "Colectivo Arena Emprende"
+fechas = [2026-12-12, 2026-12-19, 2026-12-20]
+horario = ["13:00", "19:00"]
+
+# Está repetida en dos placas, con los mismos datos: va una vez.
+[[ess]]
+nombre = "Feria Parque Batlle"
+lugar = "Parque Batlle"
+direccion = "Av. Dr. Lorenzo Merola 11600"
+barrio = "Parque Batlle"
+lat = -34.8940
+lon = -56.1576
+colectivo = "Colectivo Entre Manos"
+fechas = [2026-12-12]
+horario = ["10:00", "18:00"]
+
+# La placa de la Intendencia le pone la dirección de Plaza de los 33 (un error): es la de Bella Vista.
+[[ess]]
+nombre = "Feria Plaza Soldados de San Martín"
+lugar = "Plaza Soldados Orientales del General San Martín"
+direccion = "Cap. Manuel Antonio Artigas, Av. Agraciada y Uruguayana"
+barrio = "Bella Vista"
+lat = -34.8756
+lon = -56.1999
+colectivo = "Colectivo Feria Rota"
+fechas = [2026-12-12, 2026-12-19]
+horario = ["13:00", "20:00"]
+
+[[ess]]
+nombre = "Feria Parque Capurro"
+lugar = "Parque Capurro"
+direccion = "Juan M. Gutiérrez y Capurro"
+barrio = "Capurro"
+lat = -34.8692
+lon = -56.2160
+colectivo = "Colectivo de Aquí y de Allá"
+fechas = [2026-12-13, 2026-12-19, 2026-12-20]
+horario = ["13:00", "18:00"]
+
+[[ess]]
+nombre = "Feria Peatonal Sarandí"
+lugar = "Peatonal Sarandí"
+direccion = "Sarandí entre Zabala y Misiones"
+barrio = "Ciudad Vieja"
+lat = -34.9080
+lon = -56.2063
+colectivo = "Colectivo Minka"
+fechas = [2026-12-17, 2026-12-18, 2026-12-19]
+horario = ["10:00", "18:00"]
+
+[[ess]]
+nombre = "Feria Plaza Matriz"
+lugar = "Plaza Matriz"
+direccion = "Juan Carlos Gómez 1352-1400"
+barrio = "Ciudad Vieja"
+lat = -34.9066
+lon = -56.2035
+colectivo = "Colectivo CepueD"
+fechas = [2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19]
+horario = ["10:00", "18:00"]
+
+[[ess]]
+nombre = "Feria Plaza Trouville"
+lugar = "Plaza Trouville"
+direccion = "Rambla Rep. del Perú y Solano Antuña"
+barrio = "Pocitos"
+lat = -34.9192
+lon = -56.1488
+colectivo = "Colectivo Manos Artesanas"
+fechas = [2026-12-19, 2026-12-20]
+horario = ["13:00", "19:00"]

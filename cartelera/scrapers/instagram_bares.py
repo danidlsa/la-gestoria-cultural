@@ -6,6 +6,8 @@ de La Gestoría. No se publica nada solo:
 1. Un post cuyo texto tiene día y hora que todavía no pasaron queda como **borrador** en
    `datos/instagram/borradores.json`. El reconocimiento es con reglas, sin IA: "sábado 24", "13/11", "13 de
    noviembre", "hoy", "este viernes"… y "21 h", "21:30" o "a las 21".
+   En las cuentas con `ocr = true`, si el texto no trae una fecha con número, se lee también el afiche con tesseract
+   (ver con_el_afiche).
 2. `python -m cartelera avisos --github` abre un aviso en GitHub con los borradores nuevos, uno por renglón y con una
    casilla. GitHub manda un correo (el aviso queda asignado a la dueña del repo).
 3. Lo tildado se publica en la corrida siguiente. Si se cambia el título (lo que va entre `**`), se usa ese. Si se
@@ -15,19 +17,23 @@ Sin conexión con GitHub (una corrida en el equipo), valen las aprobaciones guar
 """
 
 import hashlib
+import io
 import json
 import logging
 import os
 import re
 import subprocess
+import tempfile
 import tomllib
 import unicodedata
 from datetime import date, datetime, time, timedelta
 from pathlib import Path
 
 import httpx
+from PIL import Image, ImageOps
 from rapidfuzz import fuzz
 
+from cartelera import grillas
 from cartelera.categorias import clasificar
 from cartelera.extraer import precio_de, recortar
 from cartelera.geo import sin_tildes
@@ -45,6 +51,8 @@ BORRADORES = Path("datos/instagram/borradores.json")
 ESTADO = Path("datos/instagram/cuentas.json")  # qué cuentas se pudieron leer en la última corrida
 # Para revisar las reglas en el equipo: con IG_GUARDAR_POSTS=1 se guardan los textos de todos los posts leídos.
 POSTS_LEIDOS = Path("datos/instagram/posts.json")
+# Lo leído con OCR en los afiches, por post: así no se vuelve a leer la misma imagen en cada corrida.
+OCR_LEIDOS = Path("datos/instagram/ocr.json")
 DIR_AFICHES = Path("datos/afiches/instagram")  # aparte: propuestos borra los afiches de datos/afiches/ que no son suyos
 URL_SITIO = "https://lagestoriacultural.uy/"
 GRAPH = "https://graph.facebook.com/v27.0"
@@ -683,11 +691,88 @@ def letras_comunes(texto: str) -> str:
     return re.sub(r"\w*[ᴀʙᴄᴅᴇꜰɢʜɪᴊᴋʟᴍɴᴏᴘǫʀꜱᴛᴜᴠᴡʏᴢ]\w*", lambda m: m.group(0).translate(_VERSALITAS).upper(), texto)
 
 
+# --- El texto de los afiches (OCR) -----------------------------------------------------------------------------------
+# Para las cuentas con `ocr = true`: las que ponen la fecha solo en la imagen ("LUNES 30/11 - 18 HS") y en el texto,
+# como mucho, "nos vemos mañana". Se lee con tesseract (sin IA, como las grillas de las ferias: cartelera/grillas.py),
+# solo cuando el texto del post no trae una fecha con número, y lo leído pasa por el aviso como cualquier borrador.
+
+_RELATIVA = re.compile(r"\b(?:hoy|esta\s+noche|(?<!la\s)ma[ñn]ana)\b", re.I)
+
+
+def fecha_con_numero(texto: str, publicado: datetime) -> bool:
+    """Si el texto trae una fecha con número ("30/11", "lunes 30", "6 de diciembre"), no "hoy" o "el viernes"."""
+    return any(numerada for b in bloques(texto, publicado) for _, numerada in b["fechas"])
+
+
+def con_el_afiche(texto: str, afiche: str, publicado: datetime) -> str:
+    """El texto del post con lo leído en el afiche abajo, si el afiche trae una fecha con número.
+
+    La fecha del afiche le gana a la del texto cuando esa es "hoy" o "mañana": esas palabras se sacan (el post de la
+    Rueda de Candombe del lunes 30/11 dice "nos vemos mañana" y el afiche, "LUNES 30/11 - 18 HS").
+    """
+    afiche = "\n".join(r.strip() for r in (afiche or "").splitlines() if len(re.sub(r"\W", "", r)) >= 3)
+    if not afiche or fecha_con_numero(texto, publicado) or not fecha_con_numero(afiche, publicado):
+        return texto
+    return f"{_RELATIVA.sub('', texto).strip()}\n\n{afiche}"
+
+
+def necesita_ocr(post: dict, cuenta: dict, ahora: datetime) -> bool:
+    if not cuenta.get("ocr") or post.get("media_type") not in ("IMAGE", "CAROUSEL_ALBUM") or not post.get("media_url"):
+        return False
+    publicado = datetime.fromisoformat(post["timestamp"].replace("+0000", "+00:00")).astimezone(ahora.tzinfo)
+    return ahora - publicado <= ANTIGUEDAD_MAXIMA and not fecha_con_numero(letras_comunes(post.get("caption") or ""), publicado)
+
+
+def texto_de_imagen(contenido: bytes) -> str:
+    """El texto de un afiche, con tesseract en español. La imagen se pasa a grises y se agranda si es chica."""
+    imagen = ImageOps.grayscale(Image.open(io.BytesIO(contenido)))
+    if imagen.width < 1600:
+        factor = 1600 / imagen.width
+        imagen = imagen.resize((1600, round(imagen.height * factor)), Image.LANCZOS)
+    with tempfile.NamedTemporaryFile(suffix=".png") as archivo:
+        imagen.save(archivo.name)
+        # --psm 11: texto suelto, sin suponer columnas ni párrafos (un afiche, no una página).
+        salida = subprocess.run(["tesseract", archivo.name, "-", "-l", "spa", "--psm", "11"],
+                                capture_output=True, text=True, timeout=60)
+    return salida.stdout.strip()
+
+
+def cargar_ocr() -> dict[str, str]:
+    try:
+        return json.loads(OCR_LEIDOS.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def leer_afiche(cliente: httpx.Client, post: dict, leidos: dict[str, str]) -> str | None:
+    """Lo que dice el afiche de un post: de lo ya leído, o con OCR. None si no se pudo (sin tesseract, o la imagen no
+    baja): así no se guarda como leído y se vuelve a probar en la corrida siguiente."""
+    clave = post.get("id") or post.get("permalink") or ""
+    if clave in leidos:
+        return leidos[clave]
+    if not grillas.hay_ocr():
+        return None
+    try:
+        return texto_de_imagen(cliente.get(post["media_url"]).raise_for_status().content)
+    except Exception as error:  # una imagen que no baja o no se lee no frena la cuenta
+        log.warning("%s: no se pudo leer el afiche de %s (%s)", NOMBRE, post.get("permalink"), error)
+        return None
+
+
 def borradores_del_post(post: dict, cuenta: dict, perfil: dict, ahora: datetime) -> list[dict]:
     """Lo que anuncia un post, todavía por venir: un borrador, o uno por día si es una agenda."""
     post = {**post, "caption": letras_comunes(post.get("caption") or "")}
-    texto = post["caption"]
     publicado = datetime.fromisoformat(post["timestamp"].replace("+0000", "+00:00")).astimezone(ahora.tzinfo)
+    del_texto = post["caption"]
+    post["caption"] = con_el_afiche(del_texto, post.get("texto_del_afiche") or "", publicado)
+    texto = post["caption"]
+    if texto != del_texto:
+        return [{**b, "fecha_del_afiche": True} for b in _borradores_del_texto(post, cuenta, perfil, ahora, texto, publicado)]
+    return _borradores_del_texto(post, cuenta, perfil, ahora, texto, publicado)
+
+
+def _borradores_del_texto(post: dict, cuenta: dict, perfil: dict, ahora: datetime, texto: str,
+                          publicado: datetime) -> list[dict]:
     if ahora - publicado > ANTIGUEDAD_MAXIMA or _CONVOCATORIA.search(sin_tildes(texto[:300])):
         return []
     lista = bloques(texto, publicado)
@@ -936,7 +1021,8 @@ def renglon_del_borrador(b: dict, ahora: datetime | None = None, catalogo=None) 
     return (f"- [ ] **{titulo}** <!-- ig:{b['id']} -->\n"
             f"  🗓️ {_cuando_muestra(funciones, hasta) if muestra else ' · '.join(_cuando(f) for f in funciones)}\n"
             f"  {_donde(lugar, catalogo)}\n"
-            f"  🔗 {post}\n"
+            + ("  🖼️ la fecha sale del afiche, leído con OCR: revisala\n" if b.get("fecha_del_afiche") else "")
+            + f"  🔗 {post}\n"
             f"  > {extracto}\n")
 
 
@@ -1075,6 +1161,7 @@ def scrapear(cliente, ahora: datetime) -> tuple[list[EventoCrudo], list[str]]:
         descartados: set[str] = set()
         estado: dict[str, str] = {}
         leidos: list[dict] = []
+        ocr_antes, ocr_ahora = cargar_ocr(), {}
         for cuenta in cuentas():
             usuario = cuenta["usuario"]
             campos = f"business_discovery.username({usuario}){{name,media.limit({POSTS_POR_CUENTA}){{{campos_post}}}}}"
@@ -1095,6 +1182,9 @@ def scrapear(cliente, ahora: datetime) -> tuple[list[EventoCrudo], list[str]]:
                         "caption": p.get("caption")} for p in posts]
             antes = len(esta_corrida)
             for post in posts:
+                if necesita_ocr(post, cuenta, ahora) and (afiche := leer_afiche(imagenes, post, ocr_antes)) is not None:
+                    ocr_ahora[post.get("id") or post.get("permalink") or ""] = afiche
+                    post = {**post, "texto_del_afiche": afiche}
                 try:
                     nuevos = borradores_del_post(post, cuenta, perfil, ahora)
                 except (KeyError, ValueError) as error:
@@ -1128,6 +1218,8 @@ def scrapear(cliente, ahora: datetime) -> tuple[list[EventoCrudo], list[str]]:
         if os.environ.get("IG_GUARDAR_POSTS"):
             POSTS_LEIDOS.write_text(json.dumps(leidos, ensure_ascii=False, indent=1), encoding="utf-8")
         ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=1), encoding="utf-8")
+        # Solo lo de los posts que se leyeron ahora: lo de posts que ya no están se olvida.
+        OCR_LEIDOS.write_text(json.dumps(ocr_ahora, ensure_ascii=False, indent=1), encoding="utf-8")
         sin_leer = [f"@{u}" for u, e in estado.items() if e.startswith("no se pudo")]
         log.info("%s: %s de %s cuentas leídas%s", NOMBRE, len(estado) - len(sin_leer), len(estado),
                  f"; sin poder leer: {', '.join(sin_leer)}" if sin_leer else "")

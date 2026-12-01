@@ -49,6 +49,14 @@ def cargar(ruta: Path | None = None) -> list[dict]:
     return tomllib.loads(ruta.read_text(encoding="utf-8")).get("feria", [])
 
 
+def cargar_ess(ruta: Path | None = None) -> list[dict]:
+    """Las Ferias de Economía Social y Solidaria de la Intendencia ([[ess]]): un lugar, unos días y un horario."""
+    ruta = ruta or CONFIG
+    if not ruta.exists():
+        return []
+    return tomllib.loads(ruta.read_text(encoding="utf-8")).get("ess", [])
+
+
 def confirmadas(ferias: list[dict]) -> list[dict]:
     return [f for f in ferias if f.get("confirmada", True)]
 
@@ -107,6 +115,34 @@ def evento_de_la_feria(feria: dict, hoy: date) -> EventoCrudo | None:
         precio=Precio(gratis=True), entradas=[Entrada(url=url_de(feria), via="instagram" if not feria.get("pagina") else NOMBRE)],
         ciclo=f"Ferias navideñas {feria['desde'].year}", etiquetas=["feria-navidena"],
     )
+
+
+CICLO_ESS = "Ferias de Economía Social y Solidaria"
+
+
+def eventos_ess(ferias: list[dict], hoy: date) -> list[EventoCrudo]:
+    """Una por feria y horario, con una función por cada día que queda. El id va con el primer día de la lista, para
+    que dos tandas de la misma feria (la de Plaza de los 33 del 9 y la del 21) sean eventos distintos."""
+    eventos = []
+    for feria in ferias:
+        horario = feria.get("horario") or ["10:00"]
+        abre, cierra = _hora(horario[0]), (_hora(horario[1]) if len(horario) > 1 else None)
+        funciones = [Funcion(inicio=datetime.combine(dia, abre, tzinfo=MONTEVIDEO),
+                             fin=datetime.combine(dia, cierra, tzinfo=MONTEVIDEO) if cierra else None)
+                     for dia in sorted(feria["fechas"]) if dia >= hoy]
+        if not funciones:
+            continue
+        primero = min(feria["fechas"])
+        url = feria.get("pagina") or "https://lagestoriacultural.uy/ferias"
+        eventos.append(EventoCrudo(
+            fuente=NOMBRE, id_externo=f"ess-{_clave(feria['nombre'])[:40]}-{primero:%Y%m%d}", url=url,
+            titulo=feria["nombre"], categoria="feria", categoria_segura=True,
+            descripcion_corta=f"Organiza {feria['colectivo']}." if feria.get("colectivo") else None,
+            lugar=lugar_de(feria), funciones=funciones, precio=Precio(gratis=True),
+            entradas=[Entrada(url=url, via=NOMBRE)],
+            ciclo=f"{CICLO_ESS} {primero.year}", etiquetas=["feria-navidena"],
+        ))
+    return eventos
 
 
 # --- La grilla -----------------------------------------------------------------------------------------------------
@@ -299,6 +335,7 @@ def scrapear(cliente, ahora: datetime) -> tuple[list[EventoCrudo], list[str]]:
             eventos.append(base)
         de_esta = [c for c in aprobados if c.get("feria") == feria["id"]]
         eventos += eventos_de_la_grilla(feria, con_cambios(feria.get("show", []), de_esta), ahora.date())
+    eventos += eventos_ess(cargar_ess(), ahora.date())
     return eventos, errores
 
 

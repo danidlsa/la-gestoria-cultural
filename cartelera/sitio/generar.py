@@ -269,12 +269,16 @@ def ferias_para_el_navegador(especial: dict | None, configuradas: list[dict]) ->
             "cuando": _cuando_feria(feria), "instagram": feria.get("instagram"), "pagina": feria.get("pagina"),
             "shows": [e["id"] for e in sorted(shows, key=lambda e: e["funciones"][0]["inicio"])],
         })
+    ess = {e["id"] for e in especial["eventos"]
+           if any(f["fuente"] == ferias_navidenas.NOMBRE and f["id_externo"].startswith("ess-") for f in e["fuentes"])}
     # Primero las que tienen programa; después, por cuándo arrancan.
     orden = {f["id"]: i for i, f in enumerate(configuradas)}
     ferias.sort(key=lambda f: (not f["programa"], orden[f["id"]]))
     return {
         "id": especial["id"], "nombre": especial["nombre"], "enlace": especial.get("enlace"), "ferias": ferias,
-        "otras": [e["id"] for e in especial["eventos"] if e["id"] not in usados],
+        # Las Ferias de Economía Social y Solidaria de la Intendencia: su propia sección, antes de "otras".
+        "ess": [e["id"] for e in especial["eventos"] if e["id"] in ess],
+        "otras": [e["id"] for e in especial["eventos"] if e["id"] not in usados and e["id"] not in ess],
         # Lo que acompaña al nombre en la grilla ("Presenta LBR"), y el comienzo de la descripción de las otras.
         "descripciones": {e["id"]: recortar(e["descripcion_corta"], 140) for e in especial["eventos"]
                           if e.get("descripcion_corta") and e["id"] not in {f["base"] for f in ferias}},

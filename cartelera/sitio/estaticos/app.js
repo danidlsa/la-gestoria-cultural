@@ -1404,6 +1404,7 @@
   // No es una jornada de una noche: son ferias abiertas todo diciembre. Se elige un día (o todo) y se ve qué ferias
   // están abiertas y quién toca. Cada espectáculo se suma a Mi plan o se comparte como cualquier evento.
   const vistaFerias = { dia: "todo" };
+  const ESS_A_LA_VISTA = 6; // las de Economía Social y Solidaria, sin día elegido: las próximas
   const SHOWS_A_LA_VISTA = 4; // sin día elegido: los próximos; el resto, detrás de "Ver toda la grilla"
 
   function diasDeFerias() {
@@ -1486,6 +1487,21 @@
     const otras = datos.ferias.otras.map((id) => porId.get(id)).filter(Boolean)
       .flatMap((e) => { const f = e.funciones.find(([i]) => enDias(i)); return f ? [[e, f]] : []; })
       .sort((a, b) => a[1][0].localeCompare(b[1][0]));
+    // Las de Economía Social y Solidaria: una fila por día, con el horario, el lugar y el colectivo que la organiza.
+    const ess = (datos.ferias.ess || []).map((id) => porId.get(id)).filter(Boolean)
+      .flatMap((e) => e.funciones.filter(([i]) => enDias(i)).map((f) => [e, f]))
+      .sort((a, b) => a[1][0].localeCompare(b[1][0]) || a[0].titulo.localeCompare(b[0].titulo));
+    const filaEss = ([e, f]) => {
+      const fila = filaDeShow(e, f);
+      const hasta = f[2] ? ` a ${hhmm(f[2])}` : "";
+      fila.querySelector(".esp-hora small").textContent = `${hhmm(f[0])}${hasta} h`.replace(/:00/g, "");
+      const lugar = datos.lugares[e.lugar] || {};
+      fila.querySelector(".esp-titulo").after(el("p", { class: "esp-meta" },
+        [lugar.direccion, lugar.barrio].filter(Boolean).join(" · ") || nombreLugar(e)));
+      return fila;
+    };
+    const essVista = dias ? ess : ess.slice(0, ESS_A_LA_VISTA);
+    const essResto = dias ? [] : ess.slice(ESS_A_LA_VISTA);
     const resumen = dias
       ? `${plural(tarjetas.length, "feria")} ${tarjetas.length === 1 ? "abierta" : "abiertas"}${vistaFerias.dia === "hoy" ? " hoy" : ""}.`
       : `${plural(tarjetas.length, "feria")}: arriba, las que tienen espectáculos.`;
@@ -1493,6 +1509,13 @@
       el("div", { class: "esp-controles" }, chips),
       el("p", { class: "esp-resumen", "aria-live": "polite" }, resumen),
       el("div", { class: "feria-lista" }, ...tarjetas),
+      ess.length ? el("section", { class: "esp-lugar feria-otras feria-ess" },
+        el("header", {}, el("h5", {}, "Ferias de Economía Social y Solidaria"),
+          el("p", { class: "esp-dir" }, "Las organiza la Intendencia con colectivos de emprendedores, en plazas y parques de todo Montevideo.")),
+        el("ul", { class: "esp-actividades" }, ...essVista.map(filaEss)),
+        essResto.length ? el("details", { class: "feria-resto" },
+          el("summary", {}, `Ver todas las fechas (${essResto.length} más)`),
+          el("ul", { class: "esp-actividades" }, ...essResto.map(filaEss))) : null) : null,
       otras.length ? el("section", { class: "esp-lugar feria-otras" },
         el("header", {}, el("h5", {}, "Más ferias y actividades navideñas")),
         el("ul", { class: "esp-actividades" }, ...otras.map(([e, f]) => {
@@ -1500,7 +1523,7 @@
           fila.querySelector(".esp-cuerpo").append(el("p", { class: "esp-meta" }, nombreLugar(e)));
           return fila;
         }))) : null,
-      tarjetas.length || otras.length ? null : el("p", { class: "especial-sin-programa" }, "Esos días no hay ninguna abierta."),
+      tarjetas.length || otras.length || ess.length ? null : el("p", { class: "especial-sin-programa" }, "Esos días no hay ninguna abierta."),
     ].filter(Boolean));
   }
 
