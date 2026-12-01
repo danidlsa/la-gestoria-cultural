@@ -1,6 +1,6 @@
 {
  "fuente": "fever",
- "corrida": "2026-11-30T12:21:39.899524-03:00",
+ "corrida": "2026-11-30T21:20:38.529480-03:00",
  "ok": true,
  "cantidad": 17,
  "errores": [],
@@ -103,54 +103,6 @@
   },
   {
    "fuente": "fever",
-   "id_externo": "836762",
-   "url": "https://feverup.com/m/836762",
-   "titulo": "Candlelight: Tributo a Queen y The Beatles",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Candlelight: Tributo a Queen y The Beatles es un concierto en vivo a la luz de las velas en el Hotel Radisson Victoria Plaza de Montevideo. Conseguí tus entradas y viví una noche con los clásicos de Queen y The Beatles, interpretados por un cuarteto de cuerdas. Esta experiencia de concierto es un…",
-   "lugar": {
-    "nombre": "Hotel Radisson Victoria Plaza",
-    "direccion": null,
-    "lat": -34.9058104,
-    "lon": -56.1995027,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-01-30T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 960.0,
-    "hasta": 960.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://feverup.com/m/836762",
-     "via": "fever"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/bddda248-1a9f-11f0-9a59-a666f29e90ee.jpg",
-   "productor": "Fever",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "fever",
    "id_externo": "525129",
    "url": "https://feverup.com/m/525129",
    "titulo": "Candlelight: Las Cuatro Estaciones de Vivaldi",
@@ -199,12 +151,12 @@
   },
   {
    "fuente": "fever",
-   "id_externo": "838624",
-   "url": "https://feverup.com/m/838624",
-   "titulo": "Candlelight: Lo Mejor de Hans Zimmer",
+   "id_externo": "836762",
+   "url": "https://feverup.com/m/836762",
+   "titulo": "Candlelight: Tributo a Queen y The Beatles",
    "categoria": "musica",
    "categoria_segura": false,
-   "descripcion_corta": "Candlelight: Lo Mejor de Hans Zimmer llega al Hotel Radisson Victoria Plaza de Montevideo: un cuarteto de cuerdas interpreta las bandas sonoras más emblemáticas del compositor, a la luz de las velas. Conseguí tus entradas y disfrutá de la música. Esta experiencia de concierto es un tributo. No está…",
+   "descripcion_corta": "Candlelight: Tributo a Queen y The Beatles es un concierto en vivo a la luz de las velas en el Hotel Radisson Victoria Plaza de Montevideo. Conseguí tus entradas y viví una noche con los clásicos de Queen y The Beatles, interpretados por un cuarteto de cuerdas. Esta experiencia de concierto es un…",
    "lugar": {
     "nombre": "Hotel Radisson Victoria Plaza",
     "direccion": null,
@@ -216,7 +168,7 @@
    },
    "funciones": [
     {
-     "inicio": "2027-02-28T20:30:00-03:00",
+     "inicio": "2027-01-30T19:00:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
@@ -224,19 +176,19 @@
     }
    ],
    "precio": {
-    "desde": 740.0,
-    "hasta": 740.0,
+    "desde": 960.0,
+    "hasta": 960.0,
     "moneda": "UYU",
     "gratis": false
    },
    "entradas": [
     {
-     "url": "https://feverup.com/m/838624",
+     "url": "https://feverup.com/m/836762",
      "via": "fever"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/b2a5d1a8-1396-11f0-9f4b-e25e224a365e.jpg",
+   "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/bddda248-1a9f-11f0-9a59-a666f29e90ee.jpg",
    "productor": "Fever",
    "region": "montevideo",
    "enlaces": [],
@@ -285,6 +237,54 @@
    ],
    "beneficios": [],
    "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/53777c04-1157-11f0-bc63-0ee885ccc32f.jpg",
+   "productor": "Fever",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "fever",
+   "id_externo": "838624",
+   "url": "https://feverup.com/m/838624",
+   "titulo": "Candlelight: Lo Mejor de Hans Zimmer",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Candlelight: Lo Mejor de Hans Zimmer llega al Hotel Radisson Victoria Plaza de Montevideo: un cuarteto de cuerdas interpreta las bandas sonoras más emblemáticas del compositor, a la luz de las velas. Conseguí tus entradas y disfrutá de la música. Esta experiencia de concierto es un tributo. No está…",
+   "lugar": {
+    "nombre": "Hotel Radisson Victoria Plaza",
+    "direccion": null,
+    "lat": -34.9058104,
+    "lon": -56.1995027,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-28T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 740.0,
+    "hasta": 740.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://feverup.com/m/838624",
+     "via": "fever"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/b2a5d1a8-1396-11f0-9f4b-e25e224a365e.jpg",
    "productor": "Fever",
    "region": "montevideo",
    "enlaces": [],

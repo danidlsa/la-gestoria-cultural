@@ -1,15 +1,7 @@
 {
- "generado": "2026-11-30T12:27:28.768061-03:00",
+ "generado": "2026-11-30T21:26:18.304825-03:00",
  "cantidad": 21,
  "ciclos": [
-  {
-   "id": "ciclo-envejecimiento-activo",
-   "titulo": "Envejecimiento activo",
-   "lugar_id": null,
-   "desde": "2026-11-30T11:00:00-03:00",
-   "hasta": "2026-12-11T16:00:00-03:00",
-   "cantidad": 7
-  },
   {
    "id": "ciclo-ferias-navidenas-2026",
    "titulo": "Ferias navideñas 2026",
@@ -25,6 +17,14 @@
    "desde": "2026-11-30T20:30:00-03:00",
    "hasta": "2026-12-02T21:30:00-03:00",
    "cantidad": 6
+  },
+  {
+   "id": "ciclo-envejecimiento-activo",
+   "titulo": "Envejecimiento activo",
+   "lugar_id": null,
+   "desde": "2026-12-01T10:00:00-03:00",
+   "hasta": "2026-12-11T16:00:00-03:00",
+   "cantidad": 7
   },
   {
    "id": "ciclo-actividades-en-el-parque-maua",
@@ -48,7 +48,7 @@
    "lugar_id": "plaza-florencio-sanchez",
    "desde": "2026-12-01T20:45:00-03:00",
    "hasta": "2026-12-24T20:45:00-03:00",
-   "cantidad": 24
+   "cantidad": 25
   },
   {
    "id": "ciclo-19-fest-jazz-mvd",

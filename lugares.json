@@ -1,6 +1,6 @@
 {
- "generado": "2026-11-30T12:27:28.768061-03:00",
- "cantidad": 167,
+ "generado": "2026-11-30T21:26:18.304825-03:00",
+ "cantidad": 169,
  "lugares": [
   {
    "id": "25-de-mayo-263",
@@ -830,7 +830,7 @@
    "id": "hotel-del-prado",
    "nombre": "Hotel del Prado",
    "alias": [],
-   "direccion": "Av. Gabriela Mistral 4223",
+   "direccion": "Av. Gabriela Mistral 4223, 11900 Montevi",
    "lat": -34.85503,
    "lon": -56.207084,
    "barrio": null,
@@ -844,6 +844,17 @@
    "direccion": null,
    "lat": -34.909643,
    "lon": -56.1385076,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "indoor-karting",
+   "nombre": "Indoor Karting",
+   "alias": [],
+   "direccion": "Veracierto 2663",
+   "lat": -34.868522,
+   "lon": -56.119178,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -882,12 +893,12 @@
    "instagram": null
   },
   {
-   "id": "latu-laboratorio-tecnologico-del-uruguay",
-   "nombre": "LATU - Laboratorio Tecnológico del Uruguay",
+   "id": "latu",
+   "nombre": "LATU",
    "alias": [
-    "LATU"
+    "LATU - Laboratorio Tecnológico del Uruguay"
    ],
-   "direccion": "Laboratorio Tecnológico del Uruguay - Carrasco, Montevideo",
+   "direccion": "Carrasco, Montevideo",
    "lat": -34.87943,
    "lon": -56.07673,
    "barrio": null,
@@ -1031,17 +1042,26 @@
    "instagram": null
   },
   {
-   "id": "molino-de-perez",
-   "nombre": "Molino de Pérez",
-   "alias": [
-    "Molino de Perez"
-   ],
-   "direccion": "Pasaje Arq. Juan Veltroni",
-   "lat": -34.8941793,
-   "lon": -56.0905563,
-   "barrio": "Malvín",
+   "id": "minas-durazno",
+   "nombre": "Minas & Durazno",
+   "alias": [],
+   "direccion": "Minas & Durazno, 11200 Montevideo, Depar",
+   "lat": -34.909757,
+   "lon": -56.179353,
+   "barrio": null,
    "ciudad": "Montevideo",
-   "instagram": "molinodeperez"
+   "instagram": null
+  },
+  {
+   "id": "molino-de-perez",
+   "nombre": "Molino de Perez",
+   "alias": [],
+   "direccion": "Molino de Perez, Pasaje Arq. Juan Veltro",
+   "lat": -34.894181,
+   "lon": -56.090516,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
   },
   {
    "id": "montevideo-departamento-de-montevideo",
@@ -1155,17 +1175,6 @@
    "direccion": "25 de Mayo 279",
    "lat": -34.90715,
    "lon": -56.21011,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "museo-de-la-gran-logia-femenina",
-   "nombre": "Museo de la Gran Logia Femenina",
-   "alias": [],
-   "direccion": "Maldonado 1066",
-   "lat": -34.9098671,
-   "lon": -56.1928307,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -1400,7 +1409,7 @@
    "alias": [
     "Q'atrevido"
    ],
-   "direccion": "San José 907, Montevideo",
+   "direccion": "San José 907",
    "lat": -34.907129,
    "lon": -56.196424,
    "barrio": null,
@@ -1741,6 +1750,17 @@
    "direccion": "Paraguay 1217, 11100 Montevideo, Departa",
    "lat": -34.908454,
    "lon": -56.192501,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "teatro-circular",
+   "nombre": "Teatro Circular",
+   "alias": [],
+   "direccion": "Av Gral Rondeau 1388",
+   "lat": -34.905243,
+   "lon": -56.191147,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null

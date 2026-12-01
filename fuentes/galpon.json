@@ -1,8 +1,8 @@
 {
  "fuente": "galpon",
- "corrida": "2026-11-30T12:20:03.316843-03:00",
+ "corrida": "2026-11-30T21:18:58.629414-03:00",
  "ok": true,
- "cantidad": 14,
+ "cantidad": 15,
  "errores": [],
  "eventos": [
   {
@@ -448,12 +448,78 @@
   },
   {
    "fuente": "galpon",
+   "id_externo": "zombi-manifiesto",
+   "url": "https://www.teatroelgalpon.org.uy/espectaculos/zombi-manifiesto/",
+   "titulo": "Zombi Manifiesto",
+   "categoria": "teatro",
+   "categoria_segura": false,
+   "descripcion_corta": "Dos jóvenes descubren que los soldados enterrados en el Panteón Militar del cementerio local cobran vida convertidos en zombis cuando alguien recita fragmentos del Manifiesto Comunista. Una comedia sobre una traición y una venganza, marcada por los alcances de la conciencia de clase.",
+   "lugar": {
+    "nombre": "Teatro El Galpón",
+    "direccion": "Av. 18 de Julio 1618",
+    "lat": -34.90403,
+    "lon": -56.181082,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-23T21:30:00-03:00",
+     "fin": "2027-01-23T23:00:00-03:00",
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-24T19:30:00-03:00",
+     "fin": "2027-01-24T21:00:00-03:00",
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-30T21:30:00-03:00",
+     "fin": "2027-01-30T23:00:00-03:00",
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-31T19:30:00-03:00",
+     "fin": "2027-01-31T21:00:00-03:00",
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://redtickets.uy/evento/Zombi-Manifiesto-Sala-Campodonico/35305/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://www.teatroelgalpon.org.uy/wp-content/uploads/2026/11/zombi-web-galpon.jpg",
+   "productor": "Teatro El Galpón",
+   "region": "montevideo",
+   "enlaces": [
+    "https://redtickets.uy/evento/Zombi-Manifiesto-Sala-Campodonico/35305/"
+   ],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "galpon",
    "id_externo": "adicto",
    "url": "https://www.teatroelgalpon.org.uy/espectaculos/adicto/",
    "titulo": "Adicto",
    "categoria": "teatro",
    "categoria_segura": false,
-   "descripcion_corta": "ADICTO pone a un hombre frente a su propia historia, atravesada por una enfermedad. Lo que hicieron con él, lo que él hizo con eso y lo que todavía puede hacer consigo mismo. Tal vez la pregunta no sea cómo llegó hasta ahí, sino cuánto estamos dispuestos a escuchar.",
+   "descripcion_corta": "**Hasta el 6 de diciembre**. Tal vez la pregunta no sea cómo llegó hasta ahí, sino cuánto estamos dispuestos a escuchar.",
    "lugar": {
     "nombre": "Teatro El Galpón",
     "direccion": "Av. 18 de Julio 1618",
@@ -521,7 +587,7 @@
    "titulo": "Amar o no",
    "categoria": "teatro",
    "categoria_segura": false,
-   "descripcion_corta": "María, siente que tiene su reloj vital en contra, así que hará hasta lo imposible para encontrar su otra mitad.¿Será capaz de conseguir ese tan deseado amor? ¿Será capaz de amar? ¿O no?",
+   "descripcion_corta": "**Hasta el 3 de diciembre** María, siente que tiene su reloj vital en contra, así que hará hasta lo imposible para encontrar su otra mitad.¿Será capaz de conseguir ese tan deseado amor? ¿Será capaz de amar? ¿O no?",
    "lugar": {
     "nombre": "Teatro El Galpón",
     "direccion": "Av. 18 de Julio 1618",
@@ -577,7 +643,7 @@
    "titulo": "La rebelión de la carne",
    "categoria": "teatro",
    "categoria_segura": false,
-   "descripcion_corta": "¿Qué historia cuenta el cuerpo cuando ya no puede más? ¿Qué verdades esconde el sudor que a diferencia de la sangre o las lágrimas no puede fingirse?",
+   "descripcion_corta": "**Hasta el 13 de diciembre** ¿Qué historia cuenta el cuerpo cuando ya no puede más? ¿Qué verdades esconde el sudor que a diferencia de la sangre o las lágrimas no puede fingirse?",
    "lugar": {
     "nombre": "Teatro El Galpón",
     "direccion": "Av. 18 de Julio 1618",

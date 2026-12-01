@@ -1,6 +1,6 @@
 {
  "fuente": "tikzet",
- "corrida": "2026-11-30T12:24:53.394369-03:00",
+ "corrida": "2026-11-30T21:23:49.910121-03:00",
  "ok": true,
  "cantidad": 17,
  "errores": [],
@@ -199,15 +199,15 @@
   },
   {
    "fuente": "tikzet",
-   "id_externo": "7260eff8-a701-41cf-9e5e-e8dabc49b9b4",
-   "url": "https://www.tikzet.com/events/el-jardin-y-seba-codoni",
-   "titulo": "El Jardín y Seba Codoni",
-   "categoria": "musica",
+   "id_externo": "62b4452f-beeb-4658-ab31-c96ce7864808",
+   "url": "https://www.tikzet.com/events/fiesta-de-fin-de-ano-ysc",
+   "titulo": "Fiesta de fin de año YSC",
+   "categoria": "fiesta",
    "categoria_segura": false,
-   "descripcion_corta": "El martes 1.º de diciembre nos encontramos en El Hormiguero para compartir una noche de música en vivo entre El Jardín y Seba Codoni. El Jardín se presentara esta vez en formato trío, presentando los nuevos simples \"427\" y \"Plaza sola\" y otras grajeas de su repertorio. Seba Codoni, por su parte…",
+   "descripcion_corta": null,
    "lugar": {
-    "nombre": "El Hormiguero",
-    "direccion": "San Salvador 1644",
+    "nombre": "Young Sporting Club",
+    "direccion": "Tropas al oeste S/N",
     "lat": null,
     "lon": null,
     "barrio": null,
@@ -216,28 +216,28 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-01T20:30:00-03:00",
-     "fin": "2026-12-01T23:59:00-03:00",
+     "inicio": "2026-12-05T21:00:00-03:00",
+     "fin": "2026-12-06T03:30:00-03:00",
      "sin_hora": false,
      "sala": null,
      "agotada": false
     }
    ],
    "precio": {
-    "desde": 350.0,
-    "hasta": 350.0,
+    "desde": 300.0,
+    "hasta": 300.0,
     "moneda": "UYU",
     "gratis": false
    },
    "entradas": [
     {
-     "url": "https://www.tikzet.com/events/el-jardin-y-seba-codoni",
+     "url": "https://www.tikzet.com/events/fiesta-de-fin-de-ano-ysc",
      "via": "tikzet"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://cdn.tikzet.com/images%2F25622e80-e502-4aa5-860c-ee33c453f1de.original",
-   "productor": "El Hormiguero",
+   "imagen_url": "https://cdn.tikzet.com/images%2F21482297-8280-463e-81b9-5662bd6add66.original",
+   "productor": "Young Sporting Club",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -295,60 +295,12 @@
   },
   {
    "fuente": "tikzet",
-   "id_externo": "62b4452f-beeb-4658-ab31-c96ce7864808",
-   "url": "https://www.tikzet.com/events/fiesta-de-fin-de-ano-ysc",
-   "titulo": "Fiesta de fin de año YSC",
-   "categoria": "fiesta",
-   "categoria_segura": false,
-   "descripcion_corta": null,
-   "lugar": {
-    "nombre": "Young Sporting Club",
-    "direccion": "Tropas al oeste S/N",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-05T21:00:00-03:00",
-     "fin": "2026-12-06T03:30:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 300.0,
-    "hasta": 300.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.tikzet.com/events/fiesta-de-fin-de-ano-ysc",
-     "via": "tikzet"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://cdn.tikzet.com/images%2F21482297-8280-463e-81b9-5662bd6add66.original",
-   "productor": "Young Sporting Club",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tikzet",
-   "id_externo": "61733cff-1049-49da-982a-07d021e32ecd",
-   "url": "https://www.tikzet.com/events/ssat-a8b4",
-   "titulo": "SSAT",
+   "id_externo": "b65bd993-b41d-47b6-b915-f0f764136c60",
+   "url": "https://www.tikzet.com/events/aripuca-trio",
+   "titulo": "Aripuca Trio",
    "categoria": "musica",
    "categoria_segura": false,
-   "descripcion_corta": "Vuelve _ssat en formato acústico a El Hormiguero, siempre acompañado por el beatboxing y la percusión de Alex Beatbox y nuevos invitados especiales para compartir una noche de sábado. *El show es con sillas y las mesas son compartidas.",
+   "descripcion_corta": null,
    "lugar": {
     "nombre": "El Hormiguero",
     "direccion": "San Salvador 1644",
@@ -360,8 +312,8 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-05T21:30:00-03:00",
-     "fin": "2026-12-05T23:59:00-03:00",
+     "inicio": "2026-12-15T20:30:00-03:00",
+     "fin": "2026-12-15T23:59:00-03:00",
      "sin_hora": false,
      "sala": null,
      "agotada": false
@@ -375,12 +327,12 @@
    },
    "entradas": [
     {
-     "url": "https://www.tikzet.com/events/ssat-a8b4",
+     "url": "https://www.tikzet.com/events/aripuca-trio",
      "via": "tikzet"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://cdn.tikzet.com/images%2F8fbcd66b-a5fe-4b91-ac66-93271191c09b.original",
+   "imagen_url": "https://cdn.tikzet.com/images%2F3f82d635-9394-4488-b37f-8bddd092446d.original",
    "productor": "El Hormiguero",
    "region": "montevideo",
    "enlaces": [],
@@ -429,6 +381,54 @@
    ],
    "beneficios": [],
    "imagen_url": "https://cdn.tikzet.com/images%2Fa63c425a-116c-4b51-8860-8df68c76c6d4.original",
+   "productor": "El Hormiguero",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "tikzet",
+   "id_externo": "61733cff-1049-49da-982a-07d021e32ecd",
+   "url": "https://www.tikzet.com/events/ssat-a8b4",
+   "titulo": "SSAT",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Vuelve _ssat en formato acústico a El Hormiguero, siempre acompañado por el beatboxing y la percusión de Alex Beatbox y nuevos invitados especiales para compartir una noche de sábado. *El show es con sillas y las mesas son compartidas.",
+   "lugar": {
+    "nombre": "El Hormiguero",
+    "direccion": "San Salvador 1644",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-05T21:30:00-03:00",
+     "fin": "2026-12-05T23:59:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 300.0,
+    "hasta": 300.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.tikzet.com/events/ssat-a8b4",
+     "via": "tikzet"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cdn.tikzet.com/images%2F8fbcd66b-a5fe-4b91-ac66-93271191c09b.original",
    "productor": "El Hormiguero",
    "region": "montevideo",
    "enlaces": [],
@@ -535,15 +535,15 @@
   },
   {
    "fuente": "tikzet",
-   "id_externo": "b65bd993-b41d-47b6-b915-f0f764136c60",
-   "url": "https://www.tikzet.com/events/aripuca-trio",
-   "titulo": "Aripuca Trio",
+   "id_externo": "abbaa1d8-6663-453e-9c16-68b64d89cd13",
+   "url": "https://www.tikzet.com/events/narciso-en-montevideo",
+   "titulo": "Narciso en Montevideo",
    "categoria": "musica",
    "categoria_segura": false,
-   "descripcion_corta": null,
+   "descripcion_corta": "La banda revelación de Rosario, Narciso , llega por primera vez a Montevideo para presentar su nuevo álbum, “Un Precioso Misterio” . Formada en 2023 por Charly, Tiago, Manuz y Facu, Narciso hace rock psicodélico con un sonido propio que toma el groove y la psicodelia de los años 60 (The Doors, The…",
    "lugar": {
-    "nombre": "El Hormiguero",
-    "direccion": "San Salvador 1644",
+    "nombre": "Sala Ducón",
+    "direccion": "Convención 1101",
     "lat": null,
     "lon": null,
     "barrio": null,
@@ -552,28 +552,28 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-15T20:30:00-03:00",
-     "fin": "2026-12-15T23:59:00-03:00",
+     "inicio": "2026-12-26T21:00:00-03:00",
+     "fin": "2026-12-26T23:59:00-03:00",
      "sin_hora": false,
      "sala": null,
      "agotada": false
     }
    ],
    "precio": {
-    "desde": 300.0,
-    "hasta": 300.0,
+    "desde": 450.0,
+    "hasta": 450.0,
     "moneda": "UYU",
     "gratis": false
    },
    "entradas": [
     {
-     "url": "https://www.tikzet.com/events/aripuca-trio",
+     "url": "https://www.tikzet.com/events/narciso-en-montevideo",
      "via": "tikzet"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://cdn.tikzet.com/images%2F3f82d635-9394-4488-b37f-8bddd092446d.original",
-   "productor": "El Hormiguero",
+   "imagen_url": "https://cdn.tikzet.com/images%2F9aee143c-30ff-4ad1-a8ab-31593d1fac13.original",
+   "productor": "Sala Ducón",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -727,15 +727,15 @@
   },
   {
    "fuente": "tikzet",
-   "id_externo": "abbaa1d8-6663-453e-9c16-68b64d89cd13",
-   "url": "https://www.tikzet.com/events/narciso-en-montevideo",
-   "titulo": "Narciso en Montevideo",
+   "id_externo": "7260eff8-a701-41cf-9e5e-e8dabc49b9b4",
+   "url": "https://www.tikzet.com/events/el-jardin-y-seba-codoni",
+   "titulo": "El Jardín y Seba Codoni",
    "categoria": "musica",
    "categoria_segura": false,
-   "descripcion_corta": "La banda revelación de Rosario, Narciso , llega por primera vez a Montevideo para presentar su nuevo álbum, “Un Precioso Misterio” . Formada en 2023 por Charly, Tiago, Manuz y Facu, Narciso hace rock psicodélico con un sonido propio que toma el groove y la psicodelia de los años 60 (The Doors, The…",
+   "descripcion_corta": "El martes 1.º de diciembre nos encontramos en El Hormiguero para compartir una noche de música en vivo entre El Jardín y Seba Codoni. El Jardín se presentara esta vez en formato trío, presentando los nuevos simples \"427\" y \"Plaza sola\" y otras grajeas de su repertorio. Seba Codoni, por su parte…",
    "lugar": {
-    "nombre": "Sala Ducón",
-    "direccion": "Convención 1101",
+    "nombre": "El Hormiguero",
+    "direccion": "San Salvador 1644",
     "lat": null,
     "lon": null,
     "barrio": null,
@@ -744,28 +744,28 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-26T21:00:00-03:00",
-     "fin": "2026-12-26T23:59:00-03:00",
+     "inicio": "2026-12-01T20:30:00-03:00",
+     "fin": "2026-12-01T23:59:00-03:00",
      "sin_hora": false,
      "sala": null,
-     "agotada": false
+     "agotada": true
     }
    ],
    "precio": {
-    "desde": 450.0,
-    "hasta": 450.0,
+    "desde": 350.0,
+    "hasta": 350.0,
     "moneda": "UYU",
     "gratis": false
    },
    "entradas": [
     {
-     "url": "https://www.tikzet.com/events/narciso-en-montevideo",
+     "url": "https://www.tikzet.com/events/el-jardin-y-seba-codoni",
      "via": "tikzet"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://cdn.tikzet.com/images%2F9aee143c-30ff-4ad1-a8ab-31593d1fac13.original",
-   "productor": "Sala Ducón",
+   "imagen_url": "https://cdn.tikzet.com/images%2F25622e80-e502-4aa5-860c-ee33c453f1de.original",
+   "productor": "El Hormiguero",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
