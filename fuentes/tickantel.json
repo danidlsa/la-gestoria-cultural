@@ -1,8 +1,8 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-01T11:17:05.509504-03:00",
+ "corrida": "2026-12-01T17:36:27.853660-03:00",
  "ok": true,
- "cantidad": 76,
+ "cantidad": 78,
  "errores": [
   "https://tickantel.com.uy/ng/espectaculo/40021895/nadie-dice-nada: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-NDN?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
   "https://tickantel.com.uy/ng/espectaculo/40021784/la-trampa: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-LaTrampa?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
@@ -1148,54 +1148,6 @@
   },
   {
    "fuente": "tickantel",
-   "id_externo": "40022027",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40022027/premio-a-las-artes",
-   "titulo": "Premio a las Artes",
-   "categoria": "teatro",
-   "categoria_segura": false,
-   "descripcion_corta": "La Dirección Nacional de Cultura del Ministerio de Educación y Cultura celebrará la segunda edición del Premio a las Artes, el próximo 6 de diciembre, a las 19 h, en la Sala Principal del Teatro Solís. Este espacio de reconocimiento busca destacar la excelencia, la diversidad y el impacto del…",
-   "lugar": {
-    "nombre": "Teatro Solís",
-    "direccion": null,
-    "lat": -34.90786,
-    "lon": -56.20101,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40022027/premio-a-las-artes",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022027/700x390_banner_web_generico_TS.png",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tickantel",
    "id_externo": "40022021",
    "url": "https://tickantel.com.uy/ng/espectaculo/40022021/the-channeling",
    "titulo": "The channeling",
@@ -1234,6 +1186,54 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022021/700_x_390_lc.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022027",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022027/premio-a-las-artes",
+   "titulo": "Premio a las Artes",
+   "categoria": "teatro",
+   "categoria_segura": false,
+   "descripcion_corta": "La Dirección Nacional de Cultura del Ministerio de Educación y Cultura celebrará la segunda edición del Premio a las Artes, el próximo 6 de diciembre, a las 19 h, en la Sala Principal del Teatro Solís. Este espacio de reconocimiento busca destacar la excelencia, la diversidad y el impacto del…",
+   "lugar": {
+    "nombre": "Teatro Solís",
+    "direccion": null,
+    "lat": -34.90786,
+    "lon": -56.20101,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-06T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022027/premio-a-las-artes",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022027/700x390_banner_web_generico_TS.png",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -3131,6 +3131,103 @@
   },
   {
    "fuente": "tickantel",
+   "id_externo": "40021971",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40021971/la-casa-de-bernarda-alba",
+   "titulo": "La Casa de Bernarda Alba",
+   "categoria": "teatro",
+   "categoria_segura": false,
+   "descripcion_corta": "La Casa de Bernarda Alba de Federico García Lorca Dirección: Amelia Ochandiano Tras la muerte de su segundo esposo, Bernarda Alba impone a sus cinco hijas ocho años de luto y encierro. Entre las paredes de esa casa, el deseo, los celos y los secretos desafían una autoridad que pretende controlarlo…",
+   "lugar": {
+    "nombre": "Teatro Solís",
+    "direccion": null,
+    "lat": -34.90786,
+    "lon": -56.20101,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-05T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-06T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-12T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-13T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-20T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-21T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-27T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-28T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 600.0,
+    "hasta": 600.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40021971/la-casa-de-bernarda-alba",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021971/banner.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "tickantel",
    "id_externo": "40021789",
    "url": "https://tickantel.com.uy/ng/espectaculo/40021789/la-filarmonica-beethoven-2027-vanguardia",
    "titulo": "La Filarmónica Beethoven 2027: Vanguardia",
@@ -3465,6 +3562,49 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020981/BANNER_LOVG_2.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022056",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022056/rata-blanca-festeja-40-anos",
+   "titulo": "Rata Blanca Festeja 40 años",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Rata Blanca la legendaria banda de Heavy Metal Argentina, festeja sus 40 años de carrera. El show sera en viernes 19 de marzo a las 21 hs en el Sodre. Menores de 15 años acompañados por un mayor de edad. Todos los menores pagan sin restricción.",
+   "lugar": {
+    "nombre": "Auditorio Adela Reta",
+    "direccion": null,
+    "lat": -34.90428,
+    "lon": -56.19871,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-03-19T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022056/rata-blanca-festeja-40-anos",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022056/Banner.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],

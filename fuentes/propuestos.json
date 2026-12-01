@@ -1,8 +1,57 @@
 {
  "fuente": "propuestos",
- "corrida": "2026-12-01T11:26:27.321766-03:00",
+ "corrida": "2026-12-01T17:51:57.527129-03:00",
  "ok": true,
- "cantidad": 0,
+ "cantidad": 1,
  "errores": [],
- "eventos": []
+ "eventos": [
+  {
+   "fuente": "propuestos",
+   "id_externo": "4efefb48d5fe",
+   "url": "https://www.instagram.com/reel/Df0WkFluZTR/?avpt=eTk1dHJ2YmRwYWQx",
+   "titulo": "Noche Flúo",
+   "categoria": "taller",
+   "categoria_segura": true,
+   "descripcion_corta": "Encuentro para salir de la rutina , conectar, pintar , disfrutar , compartir con otras personas. Además de disfrutar de una rica picada , con copa de vino .",
+   "lugar": {
+    "nombre": "Espacio Implosivo",
+    "direccion": "Aquiles Lanza 1160",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-12T18:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 2100.0,
+    "hasta": 2100.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/reel/Df0WkFluZTR/?avpt=eTk1dHJ2YmRwYWQx",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/4efefb48d5fe.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  }
+ ]
 }

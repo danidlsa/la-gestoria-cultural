@@ -1,9 +1,11 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-01T11:26:59.498698-03:00",
+ "corrida": "2026-12-01T17:52:31.707619-03:00",
  "ok": true,
- "cantidad": 40,
- "errores": [],
+ "cantidad": 39,
+ "errores": [
+  "Meta cortó por límite de pedidos: 18 cuentas sin leer (van primero la próxima vez)"
+ ],
  "eventos": [
   {
    "fuente": "instagram_bares",
@@ -219,49 +221,6 @@
    "etiquetas": [
     "bar"
    ],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "subtemvd-20261201",
-   "url": "https://www.instagram.com/p/DgSs7kplK-F/",
-   "titulo": "Centro de Exposiciones Subte: PROGRAMA PÚBLICO: EPISODIO 3: LA SUBTERADORA , de Ana Laura López de la Torre y…",
-   "categoria": "exposicion",
-   "categoria_segura": false,
-   "descripcion_corta": "PROGRAMA PÚBLICO: EPISODIO 3: LA SUBTERADORA , de Ana Laura López de la Torre y Niklaus Strobel HISTORIAS DE BAÑOS Martes 1 de diciembre 14:00 - 16:00 h Centro de Exposiciones Subte / Plaza Juan Pedro Fabini (Entrevero) Subterantes invitadxs: Jorge Fierro y Taller Literario de Urbano Espacio…",
-   "lugar": {
-    "nombre": "Centro de Exposiciones Subte",
-    "direccion": "Plaza Fabini",
-    "lat": -34.90563,
-    "lon": -56.19423,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": "subtemvd"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-01T14:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DgSs7kplK-F/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/0ffeb2384ae8.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
    "muestra": false,
    "hasta": null
   },
@@ -682,54 +641,6 @@
   },
   {
    "fuente": "instagram_bares",
-   "id_externo": "ccemontevideo-20261203",
-   "url": "https://www.instagram.com/p/DgIQAZiIJYJ/",
-   "titulo": "Centro Cultural de España: ¿Qué pasa cuando la música se convierte en historieta?",
-   "categoria": "teatro",
-   "categoria_segura": false,
-   "descripcion_corta": "¿Qué pasa cuando la música se convierte en historieta? En una nueva edición de Anatomía del Cómic, nos acercamos a Zitarrosa, la novela gráfica de Rodolfo Santullo y Max Aguirre, para descubrir cómo se construyó esta obra: desde el proceso de investigación y las referencias hasta el vínculo entre…",
-   "lugar": {
-    "nombre": "Centro Cultural de España",
-    "direccion": "Rincón 629",
-    "lat": null,
-    "lon": null,
-    "barrio": "Ciudad Vieja",
-    "alternativas": [],
-    "instagram": "ccemontevideo"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-03T18:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DgIQAZiIJYJ/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/52d42b9590c1.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "instagram_bares",
    "id_externo": "vitibardevinos-20261203",
    "url": "https://www.instagram.com/p/DgK6Rr3oNmz/",
    "titulo": "Viti: LA PLAYLIST DEL PODER | Martín Sarthou en VITI",
@@ -821,11 +732,11 @@
   {
    "fuente": "instagram_bares",
    "id_externo": "ccemontevideo-20261204",
-   "url": "https://www.instagram.com/p/DgKuEjJFcLT/",
+   "url": "https://www.instagram.com/p/DgaUWtSINq0/",
    "titulo": "Centro Cultural de España: 8 que cuentan: una conversación de inclusión y un encuentro de lectura colectiva",
-   "categoria": "otros",
+   "categoria": "carnaval",
    "categoria_segura": false,
-   "descripcion_corta": "8 que cuentan: una conversación sobre inclusión y un encuentro de lectura colectiva. ¿Cómo se diseña un libro inclusivo? ¿Qué desafíos implica imprimir en braille? ¿Cómo garantizar que la literatura sea accesible para todas las personas? Te invitamos a compartir un encuentro para conversar sobre…",
+   "descripcion_corta": "¡A mover las cachas! Este viernes 4, la azotea del CCE Montevideo se llena de ritmo, tambor y energía con ladiasporacandombe una banda de candombe fusión afrocentrada en mujeres y disidencias. Una invitación a bailar y celebrar el tambor, la voz y el cuerpo como territorios de memoria, resistencia…",
    "lugar": {
     "nombre": "Centro Cultural de España",
     "direccion": "Rincón 629",
@@ -837,7 +748,7 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-04T17:30:00-03:00",
+     "inicio": "2026-12-04T18:30:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
@@ -852,7 +763,7 @@
    },
    "entradas": [
     {
-     "url": "https://www.instagram.com/p/DgKuEjJFcLT/",
+     "url": "https://www.instagram.com/p/DgaUWtSINq0/",
      "via": "instagram"
     }
    ],
@@ -951,6 +862,49 @@
    ],
    "beneficios": [],
    "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/24e2f66f3993.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "instagram_bares",
+   "id_externo": "latrastiendamvd-20261204",
+   "url": "https://www.instagram.com/p/DfsI4i_G_I7/",
+   "titulo": "La Trastienda: ZEBALLOS",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Intérprete y compositor uruguayo, una de las nuevas promesas de la escena sudamericana. En junio de 2026 fue el primer rapero uruguayo en presentarse en el Antel Arena, tras el Microestadio Ferro (CABA). Cinco álbumes editados desde 2019; en marzo de 2026 estrenó AMOR FIADO, gestado en Madrid y…",
+   "lugar": {
+    "nombre": "La Trastienda",
+    "direccion": "Daniel Fernández Crespo 1763",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": "latrastiendamvd"
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-04T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/DfsI4i_G_I7/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/df1671c0a60b.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -1327,7 +1281,7 @@
   {
    "fuente": "instagram_bares",
    "id_externo": "ccemontevideo-20261209",
-   "url": "https://www.instagram.com/p/DgN8tfOGNCS/",
+   "url": "https://www.instagram.com/p/DgagTPYGLNy/",
    "titulo": "Centro Cultural de España: Microescena 2026",
    "categoria": "danza",
    "categoria_segura": false,
@@ -1360,7 +1314,7 @@
    "precio": null,
    "entradas": [
     {
-     "url": "https://www.instagram.com/p/DgN8tfOGNCS/",
+     "url": "https://www.instagram.com/p/DgagTPYGLNy/",
      "via": "instagram"
     }
    ],

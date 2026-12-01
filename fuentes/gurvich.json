@@ -1,8 +1,8 @@
 {
  "fuente": "gurvich",
- "corrida": "2026-12-01T11:23:48.414906-03:00",
+ "corrida": "2026-12-01T17:49:18.516339-03:00",
  "ok": true,
- "cantidad": 1,
+ "cantidad": 2,
  "errores": [],
  "eventos": [
   {
@@ -467,6 +467,49 @@
    "etiquetas": [],
    "muestra": true,
    "hasta": "2027-06-15"
+  },
+  {
+   "fuente": "gurvich",
+   "id_externo": "museos-en-la-noche",
+   "url": "https://museogurvich.org/actividad/museos-en-la-noche/",
+   "titulo": "Museos en la Noche",
+   "categoria": "exposicion",
+   "categoria_segura": false,
+   "descripcion_corta": "Vuelve Museos en la Noche al Museo Gurvich",
+   "lugar": {
+    "nombre": "Museo Gurvich",
+    "direccion": "Sarandí 524",
+    "lat": -34.90748,
+    "lon": -56.2043,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-11T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://museogurvich.org/actividad/museos-en-la-noche/",
+     "via": "gurvich"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://museogurvich.org/wp-content/uploads/2026/12/Diseno-sin-titulo-1-1.png",
+   "productor": "Museo Gurvich",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
   }
  ]
 }

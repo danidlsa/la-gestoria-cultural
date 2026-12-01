@@ -1,6 +1,6 @@
 {
  "fuente": "fever",
- "corrida": "2026-12-01T11:23:09.204994-03:00",
+ "corrida": "2026-12-01T17:48:38.767569-03:00",
  "ok": true,
  "cantidad": 17,
  "errores": [],
@@ -343,6 +343,54 @@
   },
   {
    "fuente": "fever",
+   "id_externo": "662345",
+   "url": "https://feverup.com/m/662345",
+   "titulo": "Candlelight: Especial de San Valentín",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "¡Celebra el amor con una colección de melodías románticas y clásicos atemporales! Desde canciones de amor inolvidables hasta favoritas llenas de sentimiento, vive un precioso concierto Candlelight pensado para momentos especiales junto a alguien querido. Esta experiencia de concierto es un tributo…",
+   "lugar": {
+    "nombre": "Hotel Radisson Victoria Plaza",
+    "direccion": null,
+    "lat": -34.9058104,
+    "lon": -56.1995027,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-14T19:00:00-03:00",
+     "fin": "2027-02-14T21:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 740.0,
+    "hasta": 740.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://feverup.com/m/662345",
+     "via": "fever"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/49de4a16-11de-11ef-813a-a2c797bffe77.jpg",
+   "productor": "Fever",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "fever",
    "id_externo": "836763",
    "url": "https://feverup.com/m/836763",
    "titulo": "Candlelight: Himnos del Rock de los 80",
@@ -429,54 +477,6 @@
    ],
    "beneficios": [],
    "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/6e89eade-c92d-11f0-ab44-1e339e1eaa9a.jpg",
-   "productor": "Fever",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "fever",
-   "id_externo": "662345",
-   "url": "https://feverup.com/m/662345",
-   "titulo": "Candlelight: Especial de San Valentín",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "¡Celebra el amor con una colección de melodías románticas y clásicos atemporales! Desde canciones de amor inolvidables hasta favoritas llenas de sentimiento, vive un precioso concierto Candlelight pensado para momentos especiales junto a alguien querido. Esta experiencia de concierto es un tributo…",
-   "lugar": {
-    "nombre": "Hotel Radisson Victoria Plaza",
-    "direccion": null,
-    "lat": -34.9058104,
-    "lon": -56.1995027,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-02-14T19:00:00-03:00",
-     "fin": "2027-02-14T21:30:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 740.0,
-    "hasta": 740.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://feverup.com/m/662345",
-     "via": "fever"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/49de4a16-11de-11ef-813a-a2c797bffe77.jpg",
    "productor": "Fever",
    "region": "montevideo",
    "enlaces": [],
