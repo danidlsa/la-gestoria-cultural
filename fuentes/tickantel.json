@@ -1,9 +1,12 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-11-30T21:08:49.270501-03:00",
+ "corrida": "2026-12-01T11:17:05.509504-03:00",
  "ok": true,
- "cantidad": 77,
- "errores": [],
+ "cantidad": 76,
+ "errores": [
+  "https://tickantel.com.uy/ng/espectaculo/40021895/nadie-dice-nada: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-NDN?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "https://tickantel.com.uy/ng/espectaculo/40021784/la-trampa: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-LaTrampa?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+ ],
  "eventos": [
   {
    "fuente": "tickantel",
@@ -1725,6 +1728,61 @@
   },
   {
    "fuente": "tickantel",
+   "id_externo": "40022033",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022033/muestra-final-area-contemporanea-2026",
+   "titulo": "Muestra final Área Contemporánea 2026",
+   "categoria": "exposicion",
+   "categoria_segura": false,
+   "descripcion_corta": "Muestra final del Área Contemporánea. Este espectáculo forma parte del cierre de cursos 2026 del Área Contemporánea de la ENFAS. El Área presenta cuatro montajes, siendo este el proyecto final que sintetiza el proceso vivido y pone en escena el trabajo técnico y artístico desarrollado a lo largo…",
+   "lugar": {
+    "nombre": "Auditorio Nelly Goitiño",
+    "direccion": null,
+    "lat": -34.90642,
+    "lon": -56.19628,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-10T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-11T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022033/muestra-final-area-contemporanea-2026",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022033/Banner.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "tickantel",
    "id_externo": "40021626",
    "url": "https://tickantel.com.uy/ng/espectaculo/40021626/balbis",
    "titulo": "Balbis",
@@ -1912,49 +1970,6 @@
   },
   {
    "fuente": "tickantel",
-   "id_externo": "40021895",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021895/nadie-dice-nada",
-   "titulo": "Nadie dice nada",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Nadie dice nada en vivo",
-   "lugar": {
-    "nombre": "Antel Arena",
-    "direccion": null,
-    "lat": -34.8629904,
-    "lon": -56.1535167,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-12T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021895/nadie-dice-nada",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021895/NDN-AntelArena-WebTickantel-12dic-700x390.png",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tickantel",
    "id_externo": "40022029",
    "url": "https://tickantel.com.uy/ng/espectaculo/40022029/jeremy-medina",
    "titulo": "Jeremy Medina",
@@ -2072,7 +2087,7 @@
      "fin": null,
      "sin_hora": false,
      "sala": null,
-     "agotada": false
+     "agotada": true
     }
    ],
    "precio": {
@@ -3670,70 +3685,6 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021528/BANNER_BABASONICOS_pvt.png",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021784",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021784/la-trampa",
-   "titulo": "La Trampa",
-   "categoria": "otros",
-   "categoria_segura": false,
-   "descripcion_corta": "¡El reencuentro más esperado de la música uruguaya ya tiene fecha! A 9 años de su último show, La Trampa vuelve a reunirse con su público en una noche histórica. La cita es para el próximo 12, 13, 15 y 16 de mayo de 2027 en el Antel Arena, con el show “Canciones al viento”. ¡Asegurá tu lugar para…",
-   "lugar": {
-    "nombre": "Antel Arena",
-    "direccion": null,
-    "lat": -34.8629904,
-    "lon": -56.1535167,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-05-12T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    },
-    {
-     "inicio": "2027-05-13T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    },
-    {
-     "inicio": "2027-05-15T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    },
-    {
-     "inicio": "2027-05-16T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021784/la-trampa",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021784/GRILLA-WEB-700x390_4.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
