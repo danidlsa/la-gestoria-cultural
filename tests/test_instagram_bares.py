@@ -802,3 +802,81 @@ def test_la_correccion_de_una_muestra(tmp_path, monkeypatch):
     evento = ig.evento_de(b, datetime(2026, 11, 25, 15, 0, tzinfo=MVD))
     assert evento.muestra and evento.categoria == "exposicion" and evento.hasta == date(2026, 12, 20)
     assert evento.funciones[-1].inicio.date() == date(2026, 12, 20)
+
+
+# --- La fecha en el afiche (OCR) -----------------------------------------------------------------------------------
+
+RUEDA = {"usuario": "ruedadecandombe", "nombre": "Rueda de Candombe", "direccion": "Ciudadela 1200", "bar": False,
+         "por_defecto": "musica", "ocr": True}
+# El post real del 30/11/2026: el texto no tiene fecha; el afiche, sí.
+RUEDA_TEXTO = ("TRADICIÓN\n\nDel latín. traditio, -ōnis.\n\nNos vemos mañana, familia. Volvemos 🩵🇺🇾\n\n"
+               "Produce @kintoclub y @santacatalinabar\nApoya Municipio B")
+RUEDA_AFICHE = "RUEDA DE CANDOMBE\nTEMPORADA TRES\nLUNES 30/11 - 18 HS\nmusicaliza cablequemado_\n¡\nDIEGO PAREDES"
+
+
+def _post_rueda(**extra):
+    return {"id": "r1", "caption": RUEDA_TEXTO, "media_type": "IMAGE", "media_url": "https://cdn.example/r.jpg",
+            "permalink": "https://www.instagram.com/p/r1/", "timestamp": "2026-11-30T19:25:08+0000", **extra}
+
+
+def test_la_fecha_del_afiche_le_gana_a_manana():
+    ahora = datetime(2026, 11, 30, 16, 30, tzinfo=MVD)
+    # Sin el afiche, el texto no da nada (no tiene hora).
+    assert ig.borradores_del_post(_post_rueda(), RUEDA, {}, ahora) == []
+    (b,) = ig.borradores_del_post(_post_rueda(texto_del_afiche=RUEDA_AFICHE), RUEDA, {}, ahora)
+    # El lunes 30/11 a las 18, y no también el martes 1/12 por el "mañana" del texto.
+    assert [f["inicio"] for f in b["funciones"]] == ["2026-11-30T18:00:00-03:00"]
+    assert b["titulo"] == "Rueda de Candombe: TRADICIÓN" and b["fecha_del_afiche"]
+    assert "revisala" in ig.renglon_del_borrador(b, ahora)
+
+
+def test_el_afiche_no_cambia_nada_si_el_texto_ya_tiene_fecha_o_el_afiche_no():
+    publicado = datetime(2026, 11, 30, 16, 25, tzinfo=MVD)
+    con_fecha = "Rueda de candombe, lunes 7/12 a las 19"
+    assert ig.con_el_afiche(con_fecha, RUEDA_AFICHE, publicado) == con_fecha
+    assert ig.con_el_afiche(RUEDA_TEXTO, "RUEDA DE CANDOMBE\nTEMPORADA TRES", publicado) == RUEDA_TEXTO
+    assert ig.con_el_afiche(RUEDA_TEXTO, "", publicado) == RUEDA_TEXTO
+    # "A la mañana" no es una fecha y queda.
+    assert "a la mañana" in ig.con_el_afiche("Taller a la mañana", RUEDA_AFICHE, publicado)
+
+
+def test_solo_se_lee_el_afiche_de_las_cuentas_con_ocr_y_sin_fecha_en_el_texto():
+    ahora = datetime(2026, 11, 30, 16, 30, tzinfo=MVD)
+    assert ig.necesita_ocr(_post_rueda(), RUEDA, ahora)
+    assert not ig.necesita_ocr(_post_rueda(), {**RUEDA, "ocr": False}, ahora)
+    assert not ig.necesita_ocr(_post_rueda(caption="Lunes 7/12, 18 h"), RUEDA, ahora)
+    assert not ig.necesita_ocr(_post_rueda(media_type="VIDEO"), RUEDA, ahora)
+    assert not ig.necesita_ocr(_post_rueda(), RUEDA, datetime(2027, 2, 1, tzinfo=MVD))  # post viejo
+
+
+def test_una_corrida_con_ocr_lee_cada_afiche_una_vez(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / "bares.toml").write_text('[[bar]]\nusuario = "ruedadecandombe"\nocr = true\nbar = false\n')
+    monkeypatch.setattr(ig, "CONFIG", tmp_path / "bares.toml")
+    monkeypatch.setenv("INSTAGRAM_TOKEN", "clave-de-prueba")
+    posts = [_post_rueda()]
+
+    def responder(pedido: httpx.Request) -> httpx.Response:
+        if pedido.url.host == "cdn.example":
+            return httpx.Response(200, content=_jpeg())
+        if pedido.url.path.endswith("/me"):
+            return httpx.Response(200, json={"instagram_business_account": {"id": "999"}})
+        return httpx.Response(200, json={"business_discovery": {"name": "RUEDA", "media": {"data": posts}}})
+
+    lecturas = []
+    monkeypatch.setattr(ig, "TRANSPORTE", httpx.MockTransport(responder))
+    monkeypatch.setattr(ig, "avisos_en_github", lambda: [])
+    monkeypatch.setattr(ig.grillas, "hay_ocr", lambda: True)
+    monkeypatch.setattr(ig, "texto_de_imagen", lambda contenido: lecturas.append(1) or RUEDA_AFICHE)
+    ahora = datetime(2026, 11, 30, 16, 30, tzinfo=MVD)
+    ig.scrapear(None, ahora)
+    ig.scrapear(None, ahora)
+    assert len(lecturas) == 1  # la segunda corrida usa lo guardado
+    assert json.loads(ig.OCR_LEIDOS.read_text()) == {"r1": RUEDA_AFICHE}
+    (b,) = json.loads(ig.BORRADORES.read_text())
+    assert b["fecha_del_afiche"] and b["funciones"][0]["inicio"] == "2026-11-30T18:00:00-03:00"
+    # Sin tesseract no se lee ni se guarda como leído: se prueba de nuevo la próxima vez.
+    ig.OCR_LEIDOS.unlink()
+    monkeypatch.setattr(ig.grillas, "hay_ocr", lambda: False)
+    ig.scrapear(None, ahora)
+    assert json.loads(ig.OCR_LEIDOS.read_text()) == {}

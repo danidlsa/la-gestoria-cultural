@@ -148,3 +148,18 @@ def test_cuando_de_cada_feria():
     mypes = {"desde": date(2026, 12, 8), "hasta": date(2026, 12, 23), "horario": ["10:00", "19:00"],
              "dias": ["lunes", "martes", "miercoles", "jueves", "viernes"]}
     assert _cuando_feria(mypes).endswith("de lunes a viernes")
+
+
+def test_las_de_economia_social_y_solidaria_son_un_evento_por_feria_y_horario():
+    ess = ferias_navidenas.cargar_ess()
+    assert {f["nombre"] for f in ess} >= {"Feria Plaza de la Bandera", "Feria Peatonal Sarandí"}
+    assert sum(f["nombre"] == "Feria Parque Batlle" for f in ess) == 1
+    eventos = ferias_navidenas.eventos_ess(ess, hoy=date(2026, 12, 10))
+    plaza33 = [e for e in eventos if e.titulo == "Feria Plaza de los 33"]
+    assert len(plaza33) == 1  # las dos tandas (9 al 11 y 21 al 24) van juntas; el 9 ya pasó
+    assert [f.inicio.day for f in plaza33[0].funciones] == [10, 11, 21, 22, 23, 24]
+    assert (plaza33[0].funciones[0].inicio.hour, plaza33[0].funciones[0].fin.hour) == (10, 19)
+    assert plaza33[0].descripcion_corta == "Organiza Colectivo Bonita."
+    assert plaza33[0].ciclo == "Ferias de Economía Social y Solidaria 2026"
+    assert all(e.id_externo.startswith("ess-") for e in eventos)
+    assert not any(e.titulo == "Feria Plaza Huelga General" for e in eventos)  # fue el 4

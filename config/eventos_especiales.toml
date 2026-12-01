@@ -270,7 +270,7 @@ desde = 2026-12-01
 hasta = 2027-01-05
 sitio = "https://lagestoriacultural.uy/ferias"
 # Las ferias y sus grillas (ciclos "Ferias navideñas 2026" y "Feria Ideas+ 2026") y otras ferias de Navidad de las fuentes.
-palabras = ["ferias navidenas", "feria ideas\\+", "feria.*navidena|navidena.*feria|mercado navideno"]
+palabras = ["ferias navidenas", "feria ideas\\+", "feria.*navidena|navidena.*feria|mercado navideno", "economia social y solidaria"]
 lugares = "ferias"
 enlace = "ferias"  # lagestoriacultural.uy/ferias lleva directo a la pestaña
 pestana = "Ferias navideñas"
