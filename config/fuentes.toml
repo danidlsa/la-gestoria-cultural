@@ -1,6 +1,7 @@
 # Dónde corre cada fuente.
 #   actions: GitHub Actions (runners en EE. UU.)
 #   local:   un equipo en Uruguay, para sitios que bloquean IPs de afuera
+#   apagada: no corre (se conserva su último resultado)
 
 [tickantel]
 corre_en = "actions"
@@ -101,8 +102,10 @@ corre_en = "actions"
 # Programas de los eventos especiales publicados en una noticia, con la grilla en el texto (config/eventos_especiales.toml).
 # Por ahora, la Noche de los Cafés y Bares Notables (Municipio B). 23/11/2026.
 # El Municipio B le contesta 403 a GitHub Actions (23/11/2026): responde solo desde Uruguay.
+# Apagada el 1/12/2026: la Noche de Bares Notables fue una vez sola. No corre en ningún lado, pero su último
+# resultado (datos/fuentes/notas_especiales.json) sigue en la rama datos como histórico. Para reactivarla: "local".
 [notas_especiales]
-corre_en = "local"
+corre_en = "apagada"
 
 # Ticketera de salas y productoras independientes (El Hormiguero, Tatu…). 9/11/2026.
 [tikzet]
