@@ -18,7 +18,7 @@ uv run python -m cartelera avisos         # tarea local atrasada y eventos espec
 uv run pytest                             # tests (usan páginas de ejemplo de tests/fixtures/)
 ```
 
-Para correr una sola fuente: `uv run python -m cartelera scrapear redtickets`. Algunas fuentes solo responden desde Uruguay, así que no corren en GitHub Actions (`corre_en = "local"` en `config/fuentes.toml`). Corren solas en la Mac (launchd, ver `scripts/local/`); para correrlas ya: `python3 correr_local.py`.
+Para correr una sola fuente: `uv run python -m cartelera scrapear redtickets`. Algunas fuentes solo responden desde Uruguay, así que no corren en GitHub Actions (`corre_en = "local"` en `config/fuentes.toml`).
 
 ## Cómo está armado
 
