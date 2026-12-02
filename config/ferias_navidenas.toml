@@ -189,6 +189,9 @@ nombre = "Feria Nocturna Paseo del Prado"
 descripcion = "Puestos variados y plaza de comidas."
 direccion = "Av. María Eugenia Vaz Ferreira"
 barrio = "Prado"
+# El buscador no encuentra la avenida sin número: el tramo del Prado en OpenStreetMap (aproximado, 2/12/2026).
+lat = -34.8570
+lon = -56.2038
 desde = 2026-12-04
 hasta = 2027-01-05
 horario = ["18:00", "24:00"]

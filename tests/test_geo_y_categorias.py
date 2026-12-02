@@ -11,6 +11,8 @@ from cartelera.geo import en_montevideo
     ("Colón", -34.80, -56.22, True),
     ("Las Piedras", -34.727, -56.219, False),
     ("La Paz", -34.761, -56.224, False),
+    ("Casona Abayubá", -34.7685, -56.2274, True),
+    ("Parque Roosevelt (casi Montevideo)", -34.8591, -56.0218, True),
     ("Aeropuerto de Carrasco", -34.838, -56.03, False),
     ("Colonia del Sacramento", -34.47, -57.85, False),
     ("Sin coordenadas", None, None, True),

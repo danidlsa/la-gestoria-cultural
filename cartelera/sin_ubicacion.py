@@ -29,7 +29,9 @@ _INTERIOR = re.compile(r"\b(las piedras|la paz|ciudad de la costa|el pinar|solym
                        r"colonia del sacramento|minas|rocha|salto|paysandu|tacuarembo|rivera|treinta y tres|"
                        # El Politeama es de la ciudad de Canelones; el Young Sporting Club, de Young (Río Negro): "Young"
                        # solo no, que es también un nombre ("Young Fathers").
-                       r"complejo cultural politeama|young sporting club|fray bentos)\b")
+                       r"complejo cultural politeama|young sporting club|fray bentos|"
+                       # Lo que es en todo el país (Museos en la Noche, del MEC) no tiene un lugar que ubicar.
+                       r"todo el pais)\b")
 
 
 def del_interior(evento: EventoCrudo) -> bool:

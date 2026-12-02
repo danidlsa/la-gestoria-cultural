@@ -7,6 +7,8 @@
 #
 #   usuario    el usuario de Instagram, sin @
 #   nombre     cómo se llama el lugar
+#   alias      otros nombres con que el lugar se nombra a sí mismo en el 📍 (["Adagio Libros y Café"]): así no sale
+#              como si fuera otro lugar sin dirección
 #   corto      cómo se lo nombra en el título ("The Shannon: SPAGUETTI WESTERN"); si no está, sale del nombre del
 #              perfil de Instagram, limpio
 #   direccion  calle y número
@@ -29,7 +31,8 @@
 #              se lee la imagen con OCR (tesseract) y, si ahí hay una, el borrador sale con esa (y el aviso lo marca)
 
 # Correcciones a mano de un borrador: cuando el lugar de una fecha está solo en el afiche, por ejemplo. Va el id del
-# borrador (en el aviso de GitHub, al final de cada renglón: <!-- ig:usuario-AAAAMMDD -->) y lo que cambia: lugar, y si
+# borrador (en el aviso de GitHub, al final de cada renglón: <!-- ig:usuario-AAAAMMDD -->) y lo que cambia (o
+# descartar = true, para que no salga: lo que no es en Montevideo, por ejemplo): lugar, y si
 # el buscador no lo encuentra, lat y lon (también se puede poner direccion, barrio o bar = false), titulo (manda sobre
 # el aprobado en el aviso) e inicio ("2026-11-28T19:00:00-03:00", si el post confunde el día). Vale solo para esa
 # fecha; las demás de la cuenta siguen igual. Están al final de este archivo.
@@ -492,6 +495,7 @@ notas = "productora de cine de autor (Facundo Umpiérrez): entran los estrenos y
 [[bar]]
 usuario = "lalibelulalibrosuy"
 nombre = "La Libélula Libros & Café"  # como en la Noche de las Librerías
+alias = ["Libélula Libros y Café", "La Libélula Libros y Café"]  # así se nombra en el 📍
 direccion = "Av. Gral. Rivera 2298"
 barrio = "Cordón"
 bar = false
@@ -562,6 +566,7 @@ bar = false
 [[bar]]
 usuario = "adagio_libreriacafe"
 nombre = "Adagio Librería Café"
+alias = ["Adagio Libros y Café"]  # así se nombra en el 📍
 direccion = "Gral. Gregorio Suárez 2741"
 barrio = "Punta Carretas"
 bar = false
@@ -867,3 +872,58 @@ titulo = "Casa Cultus: «Conjunciones 3», muestra de arte naturaleza"
 categoria = "exposicion"
 muestra = true
 hasta = 2026-12-31
+
+# Revisión de eventos sin ubicación y lugares sin «Dónde pasa» (2/12/2026).
+# Adagio y La Libélula: el 📍 los nombra con otras palabras y salían sin dirección. Con el alias de la cuenta, los
+# posts nuevos ya salen bien; estas dos son los borradores que ya estaban hechos.
+[[correccion]]
+id = "adagio_libreriacafe-20261203"
+lugar = "Adagio Librería Café"
+direccion = "Gral. Gregorio Suárez 2741"
+barrio = "Punta Carretas"
+
+[[correccion]]
+id = "lalibelulalibrosuy-20261205"
+lugar = "La Libélula Libros & Café"
+direccion = "Av. Gral. Rivera 2298"
+barrio = "Cordón"
+
+[[correccion]]
+id = "montevideobeercompany-20261204"
+lugar = "MBC Nuevocentro"
+direccion = "Av. Luis Alberto de Herrera 3420"
+lat = -34.868292
+lon = -56.169249
+notas = "el post dice \"en MBC Nuevo Centro\", sin 📍"
+
+[[correccion]]
+id = "montevideobeercompany-20261212"
+lugar = "MBC Ombú"
+direccion = "Bv. España 2614"
+lat = -34.913063
+lon = -56.157456
+notas = "el post dice \"en MBC Ombú\", sin 📍"
+
+[[correccion]]
+id = "municipiofmvd-20261219"
+lugar = "Plaza de Deportes N.º 5"
+direccion = "Av. 8 de Octubre y 20 de Febrero"
+barrio = "Unión"
+lat = -34.868498
+lon = -56.1333087
+notas = "Plaza de Deportes Nº 5 «Atilio Narancio» en OpenStreetMap; el buscador no encuentra la dirección con paréntesis"
+
+[[correccion]]
+id = "ccemontevideo-20261203-sala-b"
+lugar = "Centro Cultural de España"
+notas = "el 📍 dice \"Sala B\": es la sala del CCE"
+
+[[correccion]]
+id = "municipioe-20261129"
+inicio = "2026-11-29T17:00:00-03:00"
+notas = "el encuentro de tambores fue el domingo 29/11; \"desde 18 de Diciembre hasta Estrázulas\" es el recorrido por Orinoco (la calle 18 de Diciembre), no una fecha"
+
+[[correccion]]
+id = "fama.tours-20261213"
+descartar = true
+notas = "Fiesta Criolla en la Estancia Taranco: no es en Montevideo (traslado desde el centro)"

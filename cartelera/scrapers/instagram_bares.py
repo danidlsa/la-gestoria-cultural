@@ -580,12 +580,16 @@ def _cuenta_con_lugar(usuario: str) -> bool:
 
 
 def cuenta_del_lugar(nombre: str) -> dict | None:
-    """La cuenta de la lista que es ese lugar, si se sabe dónde queda: el 📍 "MuMi" es "MuMI - Muralla Abierta"."""
+    """La cuenta de la lista que es ese lugar, si se sabe dónde queda: el 📍 "MuMi" es "MuMI - Muralla Abierta".
+
+    También por sus alias: el 📍 "Adagio Libros y Café" en la cuenta de "Adagio Librería Café" es el mismo lugar.
+    """
     buscado = _claves(nombre)
     if len(_clave(nombre)) < 4:
         return None
     for c in cuentas():
-        nombres = {c["usuario"], c.get("corto") or "", c.get("nombre") or "", re.split(r"\s[-–]\s", c.get("nombre") or "")[0]}
+        nombres = {c["usuario"], c.get("corto") or "", c.get("nombre") or "", re.split(r"\s[-–]\s", c.get("nombre") or "")[0],
+                   *c.get("alias", [])}
         if _con_lugar_fijo(c) and buscado & {k for n in nombres if n for k in _claves(n)}:
             return c
     return None
@@ -907,6 +911,8 @@ def evento_de(b: dict, ahora: datetime) -> EventoCrudo | None:
         b = {**b, "direccion": direccion, "barrio": None, "lat": None, "lon": None, "paradas": []}
     # Una corrección a mano manda sobre lo que salió del post (el lugar de una fecha que está solo en el afiche).
     if correccion := correcciones().get(b["id"]):
+        if correccion.get("descartar"):
+            return None
         # Si cambia el lugar, lo de antes (dirección, coordenadas) no sirve; si solo cambia el título o el día, sí.
         if correccion.keys() & {"lugar", "direccion", "lat", "lon"}:
             b = {**b, "direccion": None, "barrio": None, "lat": None, "lon": None, "paradas": []}
@@ -1094,7 +1100,9 @@ def por_defecto(ruta: Path | None = None) -> dict[str, str]:
 # Lo que se puede corregir a mano de un borrador (sección [[correccion]] de la lista, por el id del borrador).
 # También el título (manda sobre el aprobado en el aviso) y el inicio, cuando el post confunde el día ("el domingo 29
 # cumple 80 y lo festejamos el día antes"): una sola función, a esa hora. Y la categoría, si las palabras confunden.
-_CORREGIBLE = ("lugar", "direccion", "barrio", "lat", "lon", "bar", "titulo", "inicio", "categoria", "muestra", "hasta")
+# Con descartar = true, el borrador no sale (por ejemplo, un evento fuera de Montevideo que se aprobó igual).
+_CORREGIBLE = ("lugar", "direccion", "barrio", "lat", "lon", "bar", "titulo", "inicio", "categoria", "muestra", "hasta",
+               "descartar")
 
 
 def correcciones(ruta: Path | None = None) -> dict[str, dict]:
