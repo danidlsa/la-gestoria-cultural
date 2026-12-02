@@ -1,8 +1,8 @@
 {
  "fuente": "tikzet",
- "corrida": "2026-12-01T17:52:04.649177-03:00",
+ "corrida": "2026-12-02T06:17:53.376260-03:00",
  "ok": true,
- "cantidad": 18,
+ "cantidad": 17,
  "errores": [],
  "eventos": [
   {
@@ -46,6 +46,54 @@
    "beneficios": [],
    "imagen_url": "https://cdn.tikzet.com/images%2F87e9a684-34ea-4ab0-8ca5-ba265a931758.original",
    "productor": "El Hormiguero",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "tikzet",
+   "id_externo": "488fee8e-a536-4839-9877-84a3ba255236",
+   "url": "https://www.tikzet.com/events/el-deseo-no-duerme-0880",
+   "titulo": "EL DESEO NO DUERME",
+   "categoria": "danza",
+   "categoria_segura": false,
+   "descripcion_corta": "EL DESEO NO DUERME es un tributo coreográfico inspirado en el universo de Moulin Rouge. Una experiencia escénica que combina danza, actuación y una puesta visual atravesada por el deseo, el romance y el exceso. A través de una puesta creada especialmente para esta función, los alumnos de Crew…",
+   "lugar": {
+    "nombre": "Canelones 2150",
+    "direccion": "Canelones 2150",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-15T19:30:00-03:00",
+     "fin": "2026-12-15T21:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 500.0,
+    "hasta": 500.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.tikzet.com/events/el-deseo-no-duerme-0880",
+     "via": "tikzet"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cdn.tikzet.com/images%2Ff108eab3-d8af-4ce0-b264-85377373f2e9.original",
+   "productor": "CREW REVOLUTION",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -103,54 +151,6 @@
   },
   {
    "fuente": "tikzet",
-   "id_externo": "488fee8e-a536-4839-9877-84a3ba255236",
-   "url": "https://www.tikzet.com/events/el-deseo-no-duerme-0880",
-   "titulo": "EL DESEO NO DUERME",
-   "categoria": "danza",
-   "categoria_segura": false,
-   "descripcion_corta": "EL DESEO NO DUERME es un tributo coreográfico inspirado en el universo de Moulin Rouge. Una experiencia escénica que combina danza, actuación y una puesta visual atravesada por el deseo, el romance y el exceso. A través de una puesta creada especialmente para esta función, los alumnos de Crew…",
-   "lugar": {
-    "nombre": "Canelones 2150",
-    "direccion": "Canelones 2150",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-15T19:30:00-03:00",
-     "fin": "2026-12-15T21:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 375.0,
-    "hasta": 375.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.tikzet.com/events/el-deseo-no-duerme-0880",
-     "via": "tikzet"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://cdn.tikzet.com/images%2Ff108eab3-d8af-4ce0-b264-85377373f2e9.original",
-   "productor": "CREW REVOLUTION",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tikzet",
    "id_externo": "61733cff-1049-49da-982a-07d021e32ecd",
    "url": "https://www.tikzet.com/events/ssat-a8b4",
    "titulo": "SSAT",
@@ -189,54 +189,6 @@
    ],
    "beneficios": [],
    "imagen_url": "https://cdn.tikzet.com/images%2F8fbcd66b-a5fe-4b91-ac66-93271191c09b.original",
-   "productor": "El Hormiguero",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tikzet",
-   "id_externo": "7ebaa549-795f-4525-9c8f-3a963e1372c9",
-   "url": "https://www.tikzet.com/events/javier-ventoso",
-   "titulo": "Javier Ventoso",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": null,
-   "lugar": {
-    "nombre": "El Hormiguero",
-    "direccion": "San Salvador 1644",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-22T21:00:00-03:00",
-     "fin": "2026-12-22T23:59:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 350.0,
-    "hasta": 350.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.tikzet.com/events/javier-ventoso",
-     "via": "tikzet"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://cdn.tikzet.com/images%2Ffe957b7d-f2ed-4c67-a998-1da80da079f2.original",
    "productor": "El Hormiguero",
    "region": "montevideo",
    "enlaces": [],
@@ -295,6 +247,54 @@
   },
   {
    "fuente": "tikzet",
+   "id_externo": "7ebaa549-795f-4525-9c8f-3a963e1372c9",
+   "url": "https://www.tikzet.com/events/javier-ventoso",
+   "titulo": "Javier Ventoso",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "El Hormiguero",
+    "direccion": "San Salvador 1644",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-22T21:00:00-03:00",
+     "fin": "2026-12-22T23:59:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 350.0,
+    "hasta": 350.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.tikzet.com/events/javier-ventoso",
+     "via": "tikzet"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cdn.tikzet.com/images%2Ffe957b7d-f2ed-4c67-a998-1da80da079f2.original",
+   "productor": "El Hormiguero",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "tikzet",
    "id_externo": "b23cec88-7737-4c84-aeeb-3d9edb1958ad",
    "url": "https://www.tikzet.com/events/lia-almada-trio-florencia-cabezudo-sexteto",
    "titulo": "Lía Almada Trío + Florencia Cabezudo Sexteto",
@@ -343,54 +343,6 @@
   },
   {
    "fuente": "tikzet",
-   "id_externo": "b65bd993-b41d-47b6-b915-f0f764136c60",
-   "url": "https://www.tikzet.com/events/aripuca-trio",
-   "titulo": "Aripuca Trio",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": null,
-   "lugar": {
-    "nombre": "El Hormiguero",
-    "direccion": "San Salvador 1644",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-15T20:30:00-03:00",
-     "fin": "2026-12-15T23:59:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 300.0,
-    "hasta": 300.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.tikzet.com/events/aripuca-trio",
-     "via": "tikzet"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://cdn.tikzet.com/images%2F3f82d635-9394-4488-b37f-8bddd092446d.original",
-   "productor": "El Hormiguero",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tikzet",
    "id_externo": "d9dd7c05-722e-48c0-b5a5-cb0a53957c55",
    "url": "https://www.tikzet.com/events/marcelo-fernandez-damian-gadea",
    "titulo": "Marcelo Fernández & Damián Gadea",
@@ -429,6 +381,54 @@
    ],
    "beneficios": [],
    "imagen_url": "https://cdn.tikzet.com/images%2Fa63c425a-116c-4b51-8860-8df68c76c6d4.original",
+   "productor": "El Hormiguero",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "tikzet",
+   "id_externo": "b65bd993-b41d-47b6-b915-f0f764136c60",
+   "url": "https://www.tikzet.com/events/aripuca-trio",
+   "titulo": "Aripuca Trio",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "El Hormiguero",
+    "direccion": "San Salvador 1644",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-15T20:30:00-03:00",
+     "fin": "2026-12-15T23:59:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 300.0,
+    "hasta": 300.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.tikzet.com/events/aripuca-trio",
+     "via": "tikzet"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cdn.tikzet.com/images%2F3f82d635-9394-4488-b37f-8bddd092446d.original",
    "productor": "El Hormiguero",
    "region": "montevideo",
    "enlaces": [],
@@ -766,54 +766,6 @@
    "beneficios": [],
    "imagen_url": "https://cdn.tikzet.com/images%2Fba8d2484-1f73-4c8b-b70d-5e4e84d6c2a2.original",
    "productor": "Clorofila Estudio",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tikzet",
-   "id_externo": "7260eff8-a701-41cf-9e5e-e8dabc49b9b4",
-   "url": "https://www.tikzet.com/events/el-jardin-y-seba-codoni",
-   "titulo": "El Jardín y Seba Codoni",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "El martes 1.º de diciembre nos encontramos en El Hormiguero para compartir una noche de música en vivo entre El Jardín y Seba Codoni. El Jardín se presentara esta vez en formato trío, presentando los nuevos simples \"427\" y \"Plaza sola\" y otras grajeas de su repertorio. Seba Codoni, por su parte…",
-   "lugar": {
-    "nombre": "El Hormiguero",
-    "direccion": "San Salvador 1644",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-01T20:30:00-03:00",
-     "fin": "2026-12-01T23:59:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    }
-   ],
-   "precio": {
-    "desde": 350.0,
-    "hasta": 350.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.tikzet.com/events/el-jardin-y-seba-codoni",
-     "via": "tikzet"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://cdn.tikzet.com/images%2F25622e80-e502-4aa5-860c-ee33c453f1de.original",
-   "productor": "El Hormiguero",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,

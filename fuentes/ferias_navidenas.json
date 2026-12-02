@@ -1,8 +1,8 @@
 {
  "fuente": "ferias_navidenas",
- "corrida": "2026-12-01T17:54:46.763846-03:00",
+ "corrida": "2026-12-02T06:20:27.539170-03:00",
  "ok": true,
- "cantidad": 44,
+ "cantidad": 43,
  "errores": [
   "ideas: no se pudo leer la grilla (RuntimeError: @ideasmasferia: (#4) Application request limit reached)"
  ],
@@ -25,13 +25,6 @@
     "instagram": "ideasmasferia"
    },
    "funciones": [
-    {
-     "inicio": "2026-12-01T19:00:00-03:00",
-     "fin": "2026-12-02T00:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-02T19:00:00-03:00",
      "fin": "2026-12-03T00:00:00-03:00",
@@ -212,56 +205,6 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": "Ferias navideñas 2026",
-   "etiquetas": [
-    "feria-navidena"
-   ],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "ferias_navidenas",
-   "id_externo": "ideas-20261201-pedro-dalton-y-nacho-echeverria",
-   "url": "https://www.instagram.com/p/DgFp0Ogm-mN/",
-   "titulo": "Pedro Dalton y Nacho Echeverría",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": null,
-   "lugar": {
-    "nombre": "Plaza Florencio Sánchez",
-    "direccion": "21 de Setiembre y Gonzalo Ramírez",
-    "lat": -34.9112717,
-    "lon": -56.165584,
-    "barrio": "Parque Rodó",
-    "alternativas": [],
-    "instagram": "ideasmasferia"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-01T20:45:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": null,
-    "hasta": null,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DgFp0Ogm-mN/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Feria Ideas+ 2026",
    "etiquetas": [
     "feria-navidena"
    ],
@@ -1711,13 +1654,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-01T18:00:00-03:00",
-     "fin": "2026-12-02T00:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-02T18:00:00-03:00",
      "fin": "2026-12-03T00:00:00-03:00",
      "sin_hora": false,
@@ -2005,13 +1941,6 @@
     "instagram": "ferianocturnadelbuceo"
    },
    "funciones": [
-    {
-     "inicio": "2026-12-01T18:00:00-03:00",
-     "fin": "2026-12-02T00:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-02T18:00:00-03:00",
      "fin": "2026-12-03T00:00:00-03:00",

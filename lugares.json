@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T17:54:48.583261-03:00",
+ "generado": "2026-12-02T06:20:29.361936-03:00",
  "cantidad": 186,
  "lugares": [
   {
@@ -40,25 +40,13 @@
    "nombre": "Alianza Francesa",
    "alias": [
     "Sala Cultural de la Alianza Francesa",
-    "Alianza Francesa de Montevideo"
+    "Alianza Francesa de Montevideo",
+    "Alliance Française"
    ],
    "direccion": "Bvar. Artigas 1271",
    "lat": -34.90511,
    "lon": -56.16407,
    "barrio": "Parque Rodó",
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "alliance-francaise-de-montevideo",
-   "nombre": "Alliance Française de Montevideo",
-   "alias": [
-    "Alliance Française"
-   ],
-   "direccion": "Bv. Gral. Artigas 1271, 11200 Montevideo",
-   "lat": -34.905102,
-   "lon": -56.164132,
-   "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
   },
@@ -188,12 +176,12 @@
    "id": "bluzz-bar",
    "nombre": "Bluzz Bar",
    "alias": [],
-   "direccion": null,
+   "direccion": "Canelones 760",
    "lat": -34.9094876,
    "lon": -56.1998589,
    "barrio": null,
    "ciudad": "Montevideo",
-   "instagram": null
+   "instagram": "bluzzbar"
   },
   {
    "id": "botanica-sala",
@@ -300,6 +288,17 @@
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
+  },
+  {
+   "id": "casa-cultus",
+   "nombre": "Casa Cultus",
+   "alias": [],
+   "direccion": "Piedras 604",
+   "lat": -34.9035588,
+   "lon": -56.2043428,
+   "barrio": "Ciudad Vieja",
+   "ciudad": "Montevideo",
+   "instagram": "cultus_uy"
   },
   {
    "id": "castillo-pittamiglio",
@@ -574,6 +573,17 @@
    "instagram": null
   },
   {
+   "id": "el-barzon",
+   "nombre": "El Barzón",
+   "alias": [],
+   "direccion": "Av.Gral Rivera 2019",
+   "lat": -34.902133,
+   "lon": -56.172788,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
    "id": "el-callejon-tango-bar",
    "nombre": "El Callejon Tango Bar",
    "alias": [],
@@ -620,6 +630,17 @@
    "instagram": null
   },
   {
+   "id": "el-tropy",
+   "nombre": "El Tropy",
+   "alias": [],
+   "direccion": "Av Gral Rondeau 2477, 11800 Montevideo,",
+   "lat": -34.884626,
+   "lon": -56.193819,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
    "id": "emile-club",
    "nombre": "Emile Club",
    "alias": [
@@ -633,20 +654,6 @@
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
-  },
-  {
-   "id": "escaramuza",
-   "nombre": "Escaramuza",
-   "alias": [
-    "Escaramuza Libros y Café",
-    "Escaramuza Libros & Café"
-   ],
-   "direccion": "Dr. Pablo de María 1185",
-   "lat": -34.9065054,
-   "lon": -56.17098,
-   "barrio": "Cordón",
-   "ciudad": "Montevideo",
-   "instagram": "_escaramuza"
   },
   {
    "id": "escuela-nacional-de-declamacion-esnade",
@@ -745,7 +752,8 @@
    "id": "estadio-centenario",
    "nombre": "Estadio Centenario",
    "alias": [
-    "Centenario"
+    "Centenario",
+    "ESTACIONAMIENTO(frente a la tribuna América estadio centenario)"
    ],
    "direccion": "Av. Dr. Américo Ricaldoni",
    "lat": -34.8946,
@@ -1155,19 +1163,6 @@
    "lat": -34.90306,
    "lon": -56.13636,
    "barrio": "Buceo",
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "municipio-b",
-   "nombre": "Municipio B",
-   "alias": [
-    "Municipio F"
-   ],
-   "direccion": "Plaza de Deportes N.º 5 (Av. 8 de Octubre y 20 de Febrero)",
-   "lat": -34.8973076,
-   "lon": -56.171312,
-   "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
   },
@@ -1778,7 +1773,7 @@
    "id": "sala-rondeau",
    "nombre": "Sala Rondeau",
    "alias": [],
-   "direccion": "Av. Gral. Rondeau 1904",
+   "direccion": "Av Gral Rondeau 1904",
    "lat": -34.894936,
    "lon": -56.192403,
    "barrio": null,
