@@ -1,8 +1,8 @@
 {
  "fuente": "zitarrosa",
- "corrida": "2026-12-01T11:00:45.097935-03:00",
+ "corrida": "2026-12-02T11:01:13.047756-03:00",
  "ok": true,
- "cantidad": 11,
+ "cantidad": 12,
  "errores": [],
  "eventos": [
   {
@@ -549,6 +549,54 @@
     "https://tickantel.com.uy/inicio/alta_demanda/40021526/espectaculo/Julieta%20Laso"
    ],
    "ciclo": "Ciclo MAREA",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "zitarrosa",
+   "id_externo": "matias-valdez",
+   "url": "https://salazitarrosa.montevideo.gub.uy/espectaculo/matias-valdez/",
+   "titulo": "Matías Valdez",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Después de un exitoso show en el Antel Arena, con entradas agotadas Matías Valdez se prepara para deslumbrar nuevamente a su público. Esta vez, presentará su show de baladas el próximo 9 de abril en la prestigiosa Sala Zitarrosa de Montevideo. El evento promete ser una velada inolvidable, donde…",
+   "lugar": {
+    "nombre": "Sala Zitarrosa",
+    "direccion": "Av. 18 de Julio 1012",
+    "lat": -34.90626,
+    "lon": -56.19441,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-04-09T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala Principal",
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 1100.0,
+    "hasta": 2500.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://salazitarrosa.montevideo.gub.uy/espectaculo/matias-valdez/",
+     "via": "zitarrosa"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
    "etiquetas": [],
    "muestra": false,
    "hasta": null
