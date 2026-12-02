@@ -29,11 +29,14 @@ def en_montevideo(lat: float | None, lon: float | None) -> bool:
         return True
     if not (LAT_MIN <= lat <= LAT_MAX and LON_MIN <= lon <= LON_MAX):
         return False
-    # Las Piedras y La Paz (Canelones) quedan dentro de la caja, al norte.
-    if -56.27 <= lon <= -56.15 and lat > -34.775:
+    # Las Piedras y La Paz (Canelones) quedan dentro de la caja, al norte. Abayubá (Montevideo), justo al sur de La
+    # Paz, no: el arroyo Las Piedras pasa entre los dos.
+    if -56.27 <= lon <= -56.15 and lat > -34.765:
         return False
-    # Paso Carrasco y el aeropuerto (Canelones), al noreste del arroyo Carrasco.
-    if lon > -56.06 and lat > -34.875:
+    # Paso Carrasco y el aeropuerto (Canelones), al noreste del arroyo Carrasco. El Parque Roosevelt, al sur del
+    # aeropuerto, es de Canelones pero se toma como Montevideo: está pegado y se llega como a Carrasco (2/12/2026).
+    parque_roosevelt = lon > -56.045 and -34.875 < lat < -34.848
+    if lon > -56.06 and lat > -34.875 and not parque_roosevelt:
         return False
     # Toledo y alrededores (Canelones), al norte de Punta de Rieles.
     if -56.15 < lon <= -56.06 and lat > -34.78:

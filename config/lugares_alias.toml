@@ -252,6 +252,40 @@ direccion = "Francisco Solano García 2576, Punta Carretas"
 lat = -34.92403
 lon = -56.15725
 
+# RedTickets le dice "MBC Nuevocentro"; los posts de MBC, "MBC Nuevo Centro" (2/12/2026).
+[[lugar]]
+id = "mbc-nuevocentro"
+nombre = "MBC Nuevocentro"
+alias = ["MBC Nuevo Centro", "Montevideo Beer Company Nuevocentro"]
+direccion = "Av. Luis Alberto de Herrera 3420"
+lat = -34.868292
+lon = -56.169249
+
+[[lugar]]
+id = "mbc-ombu"
+nombre = "MBC Ombú"
+alias = ["MBC Ombu", "Montevideo Beer Company Ombú"]
+direccion = "Bv. España 2614"
+lat = -34.913063
+lon = -56.157456
+
+# RedTickets le dice "Taberna de Brecha" (Durazno 1952) y salía como otro lugar que la de Instagram (2/12/2026).
+[[lugar]]
+id = "la-taberna-de-brecha"
+nombre = "La Taberna de Brecha"
+alias = ["Taberna de Brecha"]
+
+# Tikzet da "Cubo del Nte. 3847" y el buscador no lo encuentra abreviado: la ubicación es la de OpenStreetMap
+# para Cubo del Norte 3847 (2/12/2026).
+[[lugar]]
+id = "el-jardin-de-la-chingada"
+nombre = "El Jardín de la Chingada"
+alias = ["El Jardin de la Chingada", "Jardín de la Chingada"]
+direccion = "Cubo del Norte 3847"
+barrio = "Aires Puros"
+lat = -34.8565813
+lon = -56.1897292
+
 [[lugar]]
 id = "l-club"
 nombre = "L´Club"

@@ -114,6 +114,20 @@ def test_sin_coordenadas_entra_solo_si_la_sala_es_conocida(ahora):
     assert sorted(e.titulo for e in eventos) == ["Obra", "Otra obra"]
 
 
+def test_lo_de_fuera_de_montevideo_no_sale(ahora):
+    # Una excursión a Colonia o un recital en Las Piedras, aunque la fuente no lo filtre.
+    funcion = ahora + timedelta(days=1)
+    aca = crudo("portal_im", "1", "Obra", "Teatro El Galpón", funcion)
+    colonia = crudo("portal_im", "2", "Paseo a Colonia", "Colonia del Sacramento", funcion)
+    colonia.lugar = LugarCrudo(nombre="Colonia del Sacramento", lat=-34.4675, lon=-57.8437)
+    roosevelt = crudo("piano_piano", "3", "Recital", "Las Piedras", funcion)
+    roosevelt.lugar = LugarCrudo(nombre="Las Piedras", lat=-34.727, lon=-56.219)
+    eventos, _, _ = armar_cartelera([
+        resultado("portal_im", [aca, colonia], ahora), resultado("piano_piano", [roosevelt], ahora),
+    ], ALIAS, ahora)
+    assert [e.titulo for e in eventos] == ["Obra"]
+
+
 def test_titulos_parecidos():
     assert titulos_parecidos("LA REBELIÓN DE LA CARNE (Sala Cero)", "La rebelión de la carne")
     assert titulos_parecidos("Jaime Roos en concierto", "Jaime Roos")

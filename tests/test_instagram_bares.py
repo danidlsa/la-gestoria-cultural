@@ -418,6 +418,27 @@ def test_la_cuenta_del_lugar(tmp_path, monkeypatch):
     assert [ig.evento_de(b, AHORA).lugar.instagram for b in (en_el_bar, afuera, feria)] == ["theshannonuy", None, None]
 
 
+def test_el_pin_con_otro_nombre_del_mismo_lugar(tmp_path, monkeypatch):
+    # "📍 Adagio Libros y Café" en la cuenta de "Adagio Librería Café": con el alias es el mismo lugar, con su dirección.
+    monkeypatch.setattr(ig, "CONFIG", tmp_path / "bares.toml")
+    (tmp_path / "bares.toml").write_text('[[bar]]\nusuario = "adagio_libreriacafe"\nnombre = "Adagio Librería Café"\n'
+                                         'alias = ["Adagio Libros y Café"]\ndireccion = "Gral. Gregorio Suárez 2741"\n',
+                                         encoding="utf-8")
+    cuenta = ig.cuentas()[0]
+    (b,) = ig.borradores_del_post(_post(1, "Jueves 3 de diciembre 17:45 h\n📍 Adagio Libros y Café", "2026-11-26"), cuenta, {}, AHORA)
+    assert (b["lugar"], b["direccion"]) == ("Adagio Librería Café", "Gral. Gregorio Suárez 2741")
+
+
+def test_una_correccion_que_descarta(tmp_path, monkeypatch):
+    # Lo que no es en Montevideo (una estancia en el interior) no sale, aunque se haya aprobado.
+    monkeypatch.setattr(ig, "CONFIG", tmp_path / "bares.toml")
+    (tmp_path / "bares.toml").write_text('[[bar]]\nusuario = "fama.tours"\nitinerante = true\n'
+                                         '[[correccion]]\nid = "fama.tours-20261213"\ndescartar = true\n', encoding="utf-8")
+    (b,) = ig.borradores_del_post(_post(1, "Domingo 13 de diciembre 12:00\n📍Fiesta Criolla en Estancia Taranco", "2026-11-26"),
+                                  ig.cuentas()[0], {}, AHORA)
+    assert b["id"] == "fama.tours-20261213" and ig.evento_de(b, AHORA) is None
+
+
 def test_las_horas_en_rango_y_las_convocatorias():
     assert funciones("Sábado 14 de noviembre, 13 (17-22h)") == ["14/11 17:00"]  # la feria abre a las 17
     assert funciones("Viernes 20/11 | 18.30 a 20.30 h") == ["20/11 18:30"]

@@ -16,7 +16,7 @@ from cartelera.categorias import es_comida
 from cartelera.etiquetas import etiquetar
 from cartelera.generos import BuscadorDeGeneros
 from cartelera.geocodificar import Geocodificador
-from cartelera.geo import sin_tildes
+from cartelera.geo import en_montevideo, sin_tildes
 from cartelera.modelo import Ciclo, Evento, EventoCrudo, Funcion, Lugar, Precio, Procedencia, ResultadoFuente
 from cartelera.scrapers.base import DIR_FUENTES, MONTEVIDEO
 
@@ -510,6 +510,17 @@ def armar_cartelera(
                  "; ".join(sin_ubicar[:30]))
         if descartados is not None:
             descartados += [crudos[i] for i in sorted(set(range(len(crudos))) - set(ubicables))]
+    # Lo que queda fuera de Montevideo no sale, venga de la fuente que venga (una excursión a Colonia, un parque de
+    # Canelones). Algunas fuentes ya lo filtran al leer; esto es para las demás.
+    def punto(i: int) -> tuple[float | None, float | None]:
+        lugar = catalogo.lugares[lugar_de[i]]
+        return (lugar.lat, lugar.lon) if lugar.lat is not None else (crudos[i].lugar.lat, crudos[i].lugar.lon)
+
+    afuera = [i for i in ubicables if not en_montevideo(*punto(i))]
+    if afuera:
+        log.info("unificar: %s eventos fuera de Montevideo: %s", len(afuera),
+                 "; ".join(sorted({f"{crudos[i].titulo} ({crudos[i].lugar.nombre})" for i in afuera})[:30]))
+        ubicables = [i for i in ubicables if i not in set(afuera)]
     aproximados = {n for n, i in enumerate(ubicables) if i in aproximados}
     crudos = [crudos[i] for i in ubicables]
     lugar_de = [lugar_de[i] for i in ubicables]
