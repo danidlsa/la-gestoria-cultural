@@ -186,3 +186,23 @@ def test_procesar_solo_lo_de_la_duena(repo, monkeypatch):
     assert "No pude" in texto and not [a for a, _ in repo if a[:2] == ("issue", "close")]
     evento["issue"] = {**issue, "user": {"login": "duena"}, "body": issue["body"] + "\n" + f.PROCESADO}
     assert f.procesar(evento, AHORA) is None
+
+
+def test_la_cuenta_sale_de_la_pagina_del_post(repo, monkeypatch):
+    pagina = '<meta property="og:url" content="https://www.instagram.com/colectivo.fiesta/p/XyZ_1/" />'
+
+    def responder(pedido: httpx.Request) -> httpx.Response:
+        if pedido.url.host == "www.instagram.com":
+            return httpx.Response(200, text=pagina)
+        if pedido.url.path.endswith("/me"):
+            return httpx.Response(200, json={"instagram_business_account": {"id": "999"}})
+        assert "username(colectivo.fiesta)" in pedido.url.params["fields"]
+        return httpx.Response(200, json={"business_discovery": {"name": "Colectivo", "media": {"data": [POST]}}})
+    monkeypatch.setenv("INSTAGRAM_TOKEN", "clave")
+    monkeypatch.setattr(ig, "TRANSPORTE", httpx.MockTransport(responder))
+    f.sumar(11, cuerpo_de_formulario(f.CAMPOS_SUMAR, {"link": "https://www.instagram.com/reel/XyZ_1/?igsh=abc"}), AHORA)
+    assert list(ig.cargar_sueltos()) == ["colectivo.fiesta-20261212"]
+
+    pagina = "<html>Iniciá sesión</html>"
+    with pytest.raises(ValueError, match="cuenta"):
+        f.sumar(12, cuerpo_de_formulario(f.CAMPOS_SUMAR, {"link": "https://www.instagram.com/p/XyZ_1/"}), AHORA)

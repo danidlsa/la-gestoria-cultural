@@ -315,7 +315,27 @@ def usuario_de(cuenta: str, link: str) -> str | None:
         return cuenta.lower() or None
     if (m := _CODIGO.search(link)) and m.group(1):
         return m.group(1).lower()
-    return None
+    return cuenta_desde_la_pagina(link)
+
+
+# La página pública del post dice de quién es: <meta property="og:url" content="https://www.instagram.com/bar/p/…/">.
+_DE_LA_PAGINA = re.compile(r'og:url"\s+content="https://www\.instagram\.com/([\w.]+)/(?:p|reel|tv)/')
+# Desde un celu o una compu Instagram la muestra sin pedir sesión; desde servidores, a veces no (ahí se avisa).
+NAVEGADOR = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) "
+             "Version/18.0 Safari/605.1.15")
+
+
+def cuenta_desde_la_pagina(link: str) -> str | None:
+    if not (m := _CODIGO.search(link)):
+        return None
+    try:
+        with httpx.Client(timeout=20, headers={"User-Agent": NAVEGADOR, "Accept-Language": "es"}, follow_redirects=True,
+                          transport=ig.TRANSPORTE) as http:
+            html = http.get(f"https://www.instagram.com/p/{m.group(2)}/").text
+    except httpx.HTTPError as error:
+        log.warning("formularios: no se pudo abrir la página del post (%s)", error)
+        return None
+    return encontrada.group(1).lower() if (encontrada := _DE_LA_PAGINA.search(html)) else None
 
 
 def leer_post(usuario: str, codigo: str) -> tuple[dict, dict] | None:
@@ -355,7 +375,8 @@ def sumar(numero: int, cuerpo: str, ahora: datetime) -> tuple[str, str]:
         raise ValueError(f"no reconozco el link «{link}» (tiene que ser de un post: instagram.com/p/…)")
     codigo, link = m.group(2), f"https://www.instagram.com/p/{m.group(2)}/"
     if not (usuario := usuario_de(campos["cuenta"], campos["link"])):
-        raise ValueError("me falta la cuenta (la @ de quien publicó el post): Meta no la da a partir del link.")
+        raise ValueError("no pude averiguar de qué cuenta es el post (Instagram no me mostró la página). Escribí la "
+                         "cuenta en el formulario.")
     cuenta = _cuenta(usuario)
     a_mano = {k: campos[k] for k in ("titulo", "dia", "hora", "lugar", "direccion", "categoria")}
     try:

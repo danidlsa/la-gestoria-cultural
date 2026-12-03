@@ -18,7 +18,7 @@ body:
     id: cuenta
     attributes:
       label: Cuenta de Instagram
-      description: La @ de quien lo publicó (Meta no la da a partir del link).
+      description: Opcional. Si la dejás vacía, la saco de la página del post (si Instagram no me la muestra, te aviso).
       placeholder: "@cuenta"
   - type: markdown
     attributes:
