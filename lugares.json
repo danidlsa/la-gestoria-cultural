@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-02T06:20:29.361936-03:00",
- "cantidad": 186,
+ "generado": "2026-12-03T09:11:18.299811-03:00",
+ "cantidad": 190,
  "lugares": [
   {
    "id": "25-de-mayo-263",
@@ -23,6 +23,17 @@
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
+  },
+  {
+   "id": "adagio-libreria-cafe",
+   "nombre": "Adagio Librería Café",
+   "alias": [],
+   "direccion": "Gral. Gregorio Suárez 2741",
+   "lat": -34.9185227,
+   "lon": -56.1594728,
+   "barrio": "Punta Carretas",
+   "ciudad": "Montevideo",
+   "instagram": "adagio_libreriacafe"
   },
   {
    "id": "alejandria-cafe-de-las-artes",
@@ -64,7 +75,9 @@
   {
    "id": "anfiteatro-canario-luna",
    "nombre": "Anfiteatro Canario Luna",
-   "alias": [],
+   "alias": [
+    "Anfiteatro Washington \"Canario\" Luna"
+   ],
    "direccion": "Av. Dámaso A. Larrañaga &, 12000 Montevi",
    "lat": -34.86184,
    "lon": -56.151879,
@@ -323,6 +336,17 @@
    "instagram": null
   },
   {
+   "id": "cementerio-central",
+   "nombre": "Cementerio Central",
+   "alias": [],
+   "direccion": null,
+   "lat": -34.91322,
+   "lon": -56.18744,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
    "id": "centro-cultural-artesano",
    "nombre": "Centro Cultural Artesano",
    "alias": [],
@@ -483,6 +507,17 @@
    "instagram": null
   },
   {
+   "id": "club-cultural-charco",
+   "nombre": "Club Cultural Charco",
+   "alias": [],
+   "direccion": "Maldonado 1477",
+   "lat": -34.9090027,
+   "lon": -56.1835608,
+   "barrio": "Palermo",
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
    "id": "club-de-el-viejo-oeste",
    "nombre": "Club de El Viejo Oeste",
    "alias": [],
@@ -511,17 +546,6 @@
    "direccion": null,
    "lat": -34.9063064,
    "lon": -56.1950345,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "colonia-del-sacramento",
-   "nombre": "Colonia del Sacramento",
-   "alias": [],
-   "direccion": "Colonia del Sacramento",
-   "lat": -34.46746260954,
-   "lon": -57.843696992634,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -763,17 +787,6 @@
    "instagram": null
   },
   {
-   "id": "estrazulas",
-   "nombre": "Estrázulas",
-   "alias": [],
-   "direccion": null,
-   "lat": -34.8940443,
-   "lon": -56.1298694,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
    "id": "feria-nocturna-parque-batlle",
    "nombre": "Feria Nocturna Parque Batlle",
    "alias": [],
@@ -794,6 +807,17 @@
    "barrio": "Parque Rodó",
    "ciudad": "Montevideo",
    "instagram": "ferianocturnaparquerodo"
+  },
+  {
+   "id": "feria-nocturna-paseo-del-prado",
+   "nombre": "Feria Nocturna Paseo del Prado",
+   "alias": [],
+   "direccion": "Av. María Eugenia Vaz Ferreira",
+   "lat": -34.857,
+   "lon": -56.2038,
+   "barrio": "Prado",
+   "ciudad": "Montevideo",
+   "instagram": "a.v.v.z.o.e"
   },
   {
    "id": "feria-nocturna-del-buceo",
@@ -947,6 +971,17 @@
    "instagram": null
   },
   {
+   "id": "la-bodeguita-del-sur",
+   "nombre": "La Bodeguita del Sur",
+   "alias": [],
+   "direccion": "Soriano 840",
+   "lat": -34.908433,
+   "lon": -56.198165,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
    "id": "la-colmena-espacio-de-arte",
    "nombre": "La Colmena | Espacio de Arte",
    "alias": [],
@@ -967,6 +1002,30 @@
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": "lacretinacasa"
+  },
+  {
+   "id": "la-libelula-libros-cafe",
+   "nombre": "La Libélula Libros & Café",
+   "alias": [],
+   "direccion": "Av. Gral. Rivera 2298",
+   "lat": -34.9020726,
+   "lon": -56.1655971,
+   "barrio": "Cordón",
+   "ciudad": "Montevideo",
+   "instagram": "lalibelulalibrosuy"
+  },
+  {
+   "id": "la-taberna-de-brecha",
+   "nombre": "La Taberna de Brecha",
+   "alias": [
+    "Taberna de Brecha"
+   ],
+   "direccion": "Durazno 1952, 11200 Montevideo",
+   "lat": -34.909783,
+   "lon": -56.172755,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
   },
   {
    "id": "la-trastienda",
@@ -1063,8 +1122,11 @@
   {
    "id": "mbc-nuevocentro",
    "nombre": "MBC Nuevocentro",
-   "alias": [],
-   "direccion": "Av. Luis Alberto de Herrera 3420, 11600",
+   "alias": [
+    "MBC Nuevo Centro",
+    "Montevideo Beer Company Nuevocentro"
+   ],
+   "direccion": "Av. Luis Alberto de Herrera 3420",
    "lat": -34.868292,
    "lon": -56.169249,
    "barrio": null,
@@ -1074,8 +1136,11 @@
   {
    "id": "mbc-ombu",
    "nombre": "MBC Ombú",
-   "alias": [],
-   "direccion": "Bv. España 2614, 11300 Montevideo, Depar",
+   "alias": [
+    "MBC Ombu",
+    "Montevideo Beer Company Ombú"
+   ],
+   "direccion": "Bv. España 2614",
    "lat": -34.913063,
    "lon": -56.157456,
    "barrio": null,
@@ -1269,17 +1334,6 @@
    "direccion": "Pl. Independencia 848, 11100 Montevideo,",
    "lat": -34.906479,
    "lon": -56.198509,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "parque-baroffio",
-   "nombre": "Parque Baroffio",
-   "alias": [],
-   "direccion": "Av. Arq. Eugenio P. Baroffio 2088",
-   "lat": -34.8851352,
-   "lon": -56.088584,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -1537,6 +1591,17 @@
    "instagram": null
   },
   {
+   "id": "plaza-de-deportes-n-o-5",
+   "nombre": "Plaza de Deportes N.º 5",
+   "alias": [],
+   "direccion": "Av. 8 de Octubre y 20 de Febrero",
+   "lat": -34.868498,
+   "lon": -56.1333087,
+   "barrio": "Unión",
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
    "id": "plaza-de-la-bandera",
    "nombre": "Plaza de la Bandera",
    "alias": [],
@@ -1689,17 +1754,6 @@
    "instagram": null
   },
   {
-   "id": "sala-b",
-   "nombre": "Sala B",
-   "alias": [],
-   "direccion": null,
-   "lat": -34.8181321,
-   "lon": -56.0995811,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
    "id": "sala-camacua",
    "nombre": "Sala Camacuá",
    "alias": [],
@@ -1833,7 +1887,7 @@
     "Patio del Museo del Carnaval",
     "Plaza del Museo del Carnaval"
    ],
-   "direccion": "Sala Del Museo",
+   "direccion": "of Maciel, Maciel 218, 11000 Montevideo,",
    "lat": -34.905789,
    "lon": -56.212222,
    "barrio": null,
@@ -1896,17 +1950,6 @@
    "direccion": null,
    "lat": -34.8905846,
    "lon": -56.0553743,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "taberna-de-brecha",
-   "nombre": "Taberna de Brecha",
-   "alias": [],
-   "direccion": "Durazno 1952, 11200 Montevideo",
-   "lat": -34.909783,
-   "lon": -56.172755,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -2087,8 +2130,8 @@
    "nombre": "Templo Inglés",
    "alias": [],
    "direccion": "Templo Inglés, Reconquista 522, 11000 Mo",
-   "lat": -34.909385,
-   "lon": -56.20359,
+   "lat": -34.909389,
+   "lon": -56.203674,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -2103,6 +2146,17 @@
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
+  },
+  {
+   "id": "the-shannon-irish-pub",
+   "nombre": "The Shannon irish pub",
+   "alias": [],
+   "direccion": "Bartolomé Mitre 1318",
+   "lat": -34.9070495,
+   "lon": -56.2017409,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": "theshannonuy"
   },
   {
    "id": "vou-club",

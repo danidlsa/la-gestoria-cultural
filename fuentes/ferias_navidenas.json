@@ -1,11 +1,9 @@
 {
  "fuente": "ferias_navidenas",
- "corrida": "2026-12-02T06:20:27.539170-03:00",
+ "corrida": "2026-12-03T09:11:08.185326-03:00",
  "ok": true,
  "cantidad": 43,
- "errores": [
-  "ideas: no se pudo leer la grilla (RuntimeError: @ideasmasferia: (#4) Application request limit reached)"
- ],
+ "errores": [],
  "eventos": [
   {
    "fuente": "ferias_navidenas",
@@ -25,13 +23,6 @@
     "instagram": "ideasmasferia"
    },
    "funciones": [
-    {
-     "inicio": "2026-12-02T19:00:00-03:00",
-     "fin": "2026-12-03T00:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-03T19:00:00-03:00",
      "fin": "2026-12-04T00:00:00-03:00",
@@ -205,56 +196,6 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": "Ferias navideñas 2026",
-   "etiquetas": [
-    "feria-navidena"
-   ],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "ferias_navidenas",
-   "id_externo": "ideas-20261202-rim-pum-pam",
-   "url": "https://www.instagram.com/p/DgFp0Ogm-mN/",
-   "titulo": "Rim Pum Pam",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": null,
-   "lugar": {
-    "nombre": "Plaza Florencio Sánchez",
-    "direccion": "21 de Setiembre y Gonzalo Ramírez",
-    "lat": -34.9112717,
-    "lon": -56.165584,
-    "barrio": "Parque Rodó",
-    "alternativas": [],
-    "instagram": "ideasmasferia"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-02T20:45:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": null,
-    "hasta": null,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DgFp0Ogm-mN/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Feria Ideas+ 2026",
    "etiquetas": [
     "feria-navidena"
    ],
@@ -1363,6 +1304,56 @@
   },
   {
    "fuente": "ferias_navidenas",
+   "id_externo": "ideas-20261207-nina-suarez-a",
+   "url": "https://www.instagram.com/p/DgFp0Ogm-mN/",
+   "titulo": "Nina Suárez (a",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "Plaza Florencio Sánchez",
+    "direccion": "21 de Setiembre y Gonzalo Ramírez",
+    "lat": -34.9112717,
+    "lon": -56.165584,
+    "barrio": "Parque Rodó",
+    "alternativas": [],
+    "instagram": "ideasmasferia"
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-07T20:45:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": null,
+    "hasta": null,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/DgFp0Ogm-mN/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Feria Ideas+ 2026",
+   "etiquetas": [
+    "feria-navidena"
+   ],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "ferias_navidenas",
    "id_externo": "feria-nocturna-parque-batlle-2026",
    "url": "https://www.instagram.com/ferianocturnaparquebatlle/",
    "titulo": "Feria Nocturna Parque Batlle",
@@ -1654,13 +1645,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-02T18:00:00-03:00",
-     "fin": "2026-12-03T00:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-03T18:00:00-03:00",
      "fin": "2026-12-04T00:00:00-03:00",
      "sin_hora": false,
@@ -1942,13 +1926,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-02T18:00:00-03:00",
-     "fin": "2026-12-03T00:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-03T18:00:00-03:00",
      "fin": "2026-12-04T00:00:00-03:00",
      "sin_hora": false,
@@ -2222,8 +2199,8 @@
    "lugar": {
     "nombre": "Feria Nocturna Paseo del Prado",
     "direccion": "Av. María Eugenia Vaz Ferreira",
-    "lat": null,
-    "lon": null,
+    "lat": -34.857,
+    "lon": -56.2038,
     "barrio": "Prado",
     "alternativas": [],
     "instagram": "a.v.v.z.o.e"

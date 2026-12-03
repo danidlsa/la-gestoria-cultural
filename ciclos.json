@@ -1,60 +1,60 @@
 {
- "generado": "2026-12-02T06:20:29.361936-03:00",
- "cantidad": 22,
+ "generado": "2026-12-03T09:11:18.299811-03:00",
+ "cantidad": 25,
  "ciclos": [
   {
    "id": "ciclo-envejecimiento-activo",
    "titulo": "Envejecimiento activo",
    "lugar_id": null,
-   "desde": "2026-12-02T16:00:00-03:00",
+   "desde": "2026-12-03T10:00:00-03:00",
    "hasta": "2026-12-11T16:00:00-03:00",
-   "cantidad": 7
+   "cantidad": 6
   },
   {
    "id": "ciclo-ferias-navidenas-2026",
    "titulo": "Ferias navideñas 2026",
    "lugar_id": null,
-   "desde": "2026-12-02T18:00:00-03:00",
+   "desde": "2026-12-03T18:00:00-03:00",
    "hasta": "2027-01-05T18:00:00-03:00",
-   "cantidad": 4
+   "cantidad": 5
   },
   {
-   "id": "ciclo-mass-2026-muestra-de-cine-espanol-de-los-festivales-de-malaga-y-san-sebastian",
-   "titulo": "MASS 2026 - Muestra de cine español de los festivales de Málaga y San Sebastián",
+   "id": "ciclo-balkan-film-festival-2026-10-anos",
+   "titulo": "Balkan film festival 2026 - 10 años",
    "lugar_id": "cinemateca",
-   "desde": "2026-12-02T18:20:00-03:00",
-   "hasta": "2026-12-02T21:30:00-03:00",
-   "cantidad": 2
+   "desde": "2026-12-03T19:25:00-03:00",
+   "hasta": "2026-12-08T21:30:00-03:00",
+   "cantidad": 7
   },
   {
    "id": "ciclo-actividades-en-el-parque-maua",
    "titulo": "Actividades en el Parque Mauá",
    "lugar_id": "parque-maua",
-   "desde": "2026-12-02T20:00:00-03:00",
+   "desde": "2026-12-03T20:00:00-03:00",
    "hasta": "2026-12-04T20:00:00-03:00",
-   "cantidad": 3
+   "cantidad": 2
   },
   {
    "id": "ciclo-19-fest-jazz-mvd",
    "titulo": "19° Fest Jazz Mvd",
    "lugar_id": "sala-zitarrosa",
-   "desde": "2026-12-02T20:00:00-03:00",
+   "desde": "2026-12-03T20:00:00-03:00",
    "hasta": "2026-12-03T20:00:00-03:00",
-   "cantidad": 2
+   "cantidad": 1
   },
   {
    "id": "ciclo-encuentro-de-murga-joven-2026",
    "titulo": "Encuentro de Murga Joven 2026",
    "lugar_id": "teatro-de-verano",
-   "desde": "2026-12-02T20:00:00-03:00",
-   "hasta": "2026-12-05T20:00:00-03:00",
-   "cantidad": 1
+   "desde": "2026-12-03T20:00:00-03:00",
+   "hasta": "2026-12-06T20:00:00-03:00",
+   "cantidad": 2
   },
   {
    "id": "ciclo-feria-ideas-2026",
    "titulo": "Feria Ideas+ 2026",
    "lugar_id": "plaza-florencio-sanchez",
-   "desde": "2026-12-02T20:45:00-03:00",
+   "desde": "2026-12-03T20:45:00-03:00",
    "hasta": "2026-12-24T20:45:00-03:00",
    "cantidad": 23
   },
@@ -83,6 +83,14 @@
    "cantidad": 6
   },
   {
+   "id": "ciclo-candlelight",
+   "titulo": "Candlelight",
+   "lugar_id": "hyatt-centric",
+   "desde": "2026-12-05T17:30:00-03:00",
+   "hasta": "2026-12-05T19:30:00-03:00",
+   "cantidad": 2
+  },
+  {
    "id": "ciclo-ciclo-de-teatro",
    "titulo": "Ciclo de teatro",
    "lugar_id": null,
@@ -104,6 +112,22 @@
    "lugar_id": "teatro-solis",
    "desde": "2026-12-06T18:00:00-03:00",
    "hasta": "2026-12-13T18:00:00-03:00",
+   "cantidad": 2
+  },
+  {
+   "id": "ciclo-spotlight-chile-foco-sebastian-lelio",
+   "titulo": "Spotlight Chile. Foco: Sebastián Lelio",
+   "lugar_id": "cinemateca",
+   "desde": "2026-12-09T19:15:00-03:00",
+   "hasta": "2026-12-09T19:15:00-03:00",
+   "cantidad": 1
+  },
+  {
+   "id": "ciclo-mary-porto-casas",
+   "titulo": "Mary Porto Casas",
+   "lugar_id": "museo-nacional-de-artes-visuales",
+   "desde": "2026-12-10T00:00:00-03:00",
+   "hasta": "2027-02-01T00:00:00-03:00",
    "cantidad": 2
   },
   {

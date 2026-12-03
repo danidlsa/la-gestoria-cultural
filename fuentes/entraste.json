@@ -1,8 +1,8 @@
 {
  "fuente": "entraste",
- "corrida": "2026-12-02T06:17:47.795872-03:00",
+ "corrida": "2026-12-03T09:08:52.803830-03:00",
  "ok": true,
- "cantidad": 5,
+ "cantidad": 6,
  "errores": [],
  "eventos": [
   {
@@ -80,7 +80,7 @@
     }
    ],
    "precio": {
-    "desde": 400.0,
+    "desde": 0.0,
     "hasta": 400.0,
     "moneda": "UYU",
     "gratis": false
@@ -128,8 +128,8 @@
     }
    ],
    "precio": {
-    "desde": 320.0,
-    "hasta": 350.0,
+    "desde": 400.0,
+    "hasta": 400.0,
     "moneda": "UYU",
     "gratis": false
    },
@@ -199,6 +199,54 @@
   },
   {
    "fuente": "entraste",
+   "id_externo": "420",
+   "url": "https://app.entraste.com/events/pariseo-latin-club-closing-2026-open-air-vie-18-dic",
+   "titulo": "PARISEO LATIN CLUB CLOSING 2026 OPEN AIR - VIE 18 DIC",
+   "categoria": "fiesta",
+   "categoria_segura": false,
+   "descripcion_corta": "Pariseo presenta: CLOSING 2026 OPEN AIR. El viernes 18 de diciembre cerramos el año en Vou Club con Mau M, Franno y Lucialucia para una noche de reggaetón al aire libre",
+   "lugar": {
+    "nombre": "VOU CLUB",
+    "direccion": "Plaza Mateo, Rbla. Pdte. Wilson esq, 11200 Montevideo, Departamento de Montevideo",
+    "lat": -34.9155965,
+    "lon": -56.1687301,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-18T23:59:00-03:00",
+     "fin": "2026-12-19T05:59:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 300.0,
+    "hasta": 650.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://app.entraste.com/events/pariseo-latin-club-closing-2026-open-air-vie-18-dic",
+     "via": "entraste"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://storage.googleapis.com/entraste-media/1796234060_9c997b893ca35b1a.webp",
+   "productor": "Pariseo.dc",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "entraste",
    "id_externo": "321",
    "url": "https://app.entraste.com/events/navidad-en-el-yacht-2026",
    "titulo": "Navidad en el Yacht 2026",
@@ -224,7 +272,7 @@
     }
    ],
    "precio": {
-    "desde": 1190.0,
+    "desde": 895.0,
     "hasta": 1190.0,
     "moneda": "UYU",
     "gratis": false

@@ -1,8 +1,8 @@
 {
  "fuente": "ladiaria",
- "corrida": "2026-12-02T06:14:12.547321-03:00",
+ "corrida": "2026-12-03T09:05:23.421223-03:00",
  "ok": true,
- "cantidad": 27,
+ "cantidad": 26,
  "errores": [],
  "eventos": [
   {
@@ -195,15 +195,7 @@
     "alternativas": [],
     "instagram": null
    },
-   "funciones": [
-    {
-     "inicio": "2026-12-02T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
+   "funciones": [],
    "precio": {
     "desde": 275.0,
     "hasta": 275.0,
@@ -544,13 +536,6 @@
     },
     {
      "inicio": "2026-12-06T00:00:00-03:00",
-     "fin": null,
-     "sin_hora": true,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-02T00:00:00-03:00",
      "fin": null,
      "sin_hora": true,
      "sala": null,
@@ -1058,59 +1043,6 @@
    "region": "montevideo",
    "enlaces": [
     "https://redtickets.uy/evento/Amar-o-no-Sala-Cero/32998/"
-   ],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "ladiaria",
-   "id_externo": "18095",
-   "url": "https://beneficios.ladiaria.com.uy/pago-y-arrabal/",
-   "titulo": "Pago y Arrabal",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "Pago y Arrabal es un espectáculo que propone revelar las raíces comunes que unen al tango y al folclore, dos expresiones fundamentales de la identidad rioplatense. A través de una sucesión alternada de obras de ambos géneros, y mediante textos que funcionan como hilo conductor, la puesta va…",
-   "lugar": {
-    "nombre": "Sala Zitarrosa",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [],
-   "precio": {
-    "desde": 700.0,
-    "hasta": 700.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.tickantel.com.uy/inicio/registrarse",
-     "via": "tickantel"
-    },
-    {
-     "url": "https://tickantel.com.uy/inicio/espectaculo/40021642/espectaculo/Pago%20y%20Arrabal?1",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://beneficios.ladiaria.com.uy/pago-y-arrabal/"
-    }
-   ],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [
-    "https://www.tickantel.com.uy/inicio/registrarse",
-    "https://tickantel.com.uy/inicio/espectaculo/40021642/espectaculo/Pago%20y%20Arrabal?1"
    ],
    "ciclo": null,
    "etiquetas": [],
