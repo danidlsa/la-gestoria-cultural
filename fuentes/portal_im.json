@@ -1,8 +1,8 @@
 {
  "fuente": "portal_im",
- "corrida": "2026-12-02T11:00:13.938875-03:00",
+ "corrida": "2026-12-03T11:00:16.052267-03:00",
  "ok": true,
- "cantidad": 27,
+ "cantidad": 30,
  "errores": [],
  "eventos": [
   {
@@ -66,13 +66,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-02T16:00:00-03:00",
-     "fin": "2026-12-02T18:00:00-03:00",
-     "sin_hora": false,
-     "sala": "Centro Comunal Zonal 10",
-     "agotada": false
-    },
     {
      "inicio": "2026-12-03T16:00:00-03:00",
      "fin": "2026-12-03T18:00:00-03:00",
@@ -573,13 +566,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-02T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-03T20:00:00-03:00",
      "fin": null,
      "sin_hora": false,
@@ -849,49 +835,6 @@
   },
   {
    "fuente": "portal_im",
-   "id_externo": "1067",
-   "url": "https://eventos.montevideo.gub.uy/evento/actividades-en-el-parque-maua/ciclo-de-cine-25-watts",
-   "titulo": "Ciclo de cine: 25 Watts",
-   "categoria": "cine",
-   "categoria_segura": true,
-   "descripcion_corta": "Sinopsis Es sábado por la mañana y Javi, Leche y Seba todavía no se han acostado. Siguen bebiendo cerveza y recorriendo las calles tratando de evadir sus responsabilidades. Leche quiere conquistar a su profesora de italiano, en vez de preocuparse por estudiar para el examen que debe. Javi tiene que…",
-   "lugar": {
-    "nombre": "Parque Mauá",
-    "direccion": "Rambla Sur",
-    "lat": -34.912177,
-    "lon": -56.196065,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-02T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [],
-   "beneficios": [],
-   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-11/25watts-a.jpg",
-   "productor": "Intendencia de Montevideo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Actividades en el Parque Mauá",
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "portal_im",
    "id_externo": "1068",
    "url": "https://eventos.montevideo.gub.uy/evento/actividades-en-el-parque-maua/ciclo-de-cine-la-perrera",
    "titulo": "Ciclo de cine: La perrera",
@@ -1112,7 +1055,7 @@
    "titulo": "Coro Las Voces del Florencio",
    "categoria": "musica",
    "categoria_segura": true,
-   "descripcion_corta": "Viernes 4 de diciembre desde las 20:00.",
+   "descripcion_corta": "-",
    "lugar": {
     "nombre": "Centro Cultural Florencio Sánchez",
     "direccion": "Grecia 3281",
@@ -1275,6 +1218,178 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": "Paseo Sur Palermo",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "1082",
+   "url": "https://eventos.montevideo.gub.uy/evento/villa-dolores-en-diciembre/ludoteca-en-el-parque-villa-dolores",
+   "titulo": "Ludoteca en el Parque Villa Dolores",
+   "categoria": "otros",
+   "categoria_segura": false,
+   "descripcion_corta": "Una propuesta recreativa para disfrutar de juegos y actividades en la ludoteca del Parque Villa Dolores. Horario: 15:00 a 17:00 Lugar: SUM Actividad gratuita y abierta a todo público.",
+   "lugar": {
+    "nombre": "Parque Villa Dolores",
+    "direccion": "Avenida Gral. Rivera 3245",
+    "lat": -34.902578,
+    "lon": -56.144804,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-05T15:00:00-03:00",
+     "fin": "2026-12-05T17:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/pexels-kampus-6838587.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Villa Dolores en Diciembre",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "1083",
+   "url": "https://eventos.montevideo.gub.uy/evento/villa-dolores-en-diciembre/encuentro-de-coros-en-villa-dolores",
+   "titulo": "Encuentro de Coros en Villa Dolores",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Encuentro de coros organizado por la Asociación Coral del Uruguay, en la escalinata del Planetario del Parque Villa Dolores. Horario: 18:00 Lugar: Escalinata del Planetario. Actividad gratuita y abierta a todo público.",
+   "lugar": {
+    "nombre": "Parque Villa Dolores",
+    "direccion": "Avenida Gral. Rivera 3245",
+    "lat": -34.902578,
+    "lon": -56.144804,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-06T18:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-03/coro.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Villa Dolores en Diciembre",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "1084",
+   "url": "https://eventos.montevideo.gub.uy/evento/villa-dolores-en-diciembre/certi-abierto-en-villa-dolores",
+   "titulo": "CeRTI abierto en Villa Dolores",
+   "categoria": "otros",
+   "categoria_segura": false,
+   "descripcion_corta": "CeRTI abierto propone experiencias tecnológicas para jugar y explorar con distintos sentidos y partes del cuerpo. Horario: 15:00 a 16:30 Lugar: Plaza de Juegos. Actividad gratuita y abierta a todo público.",
+   "lugar": {
+    "nombre": "Parque Villa Dolores",
+    "direccion": "Avenida Gral. Rivera 3245",
+    "lat": -34.902578,
+    "lon": -56.144804,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-10T15:00:00-03:00",
+     "fin": "2026-12-10T16:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/20251025dicimouyjmr0544.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Villa Dolores en Diciembre",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "1085",
+   "url": "https://eventos.montevideo.gub.uy/evento/villa-dolores-en-diciembre/museos-en-la-noche-en-villa-dolores",
+   "titulo": "Museos en la Noche en Villa Dolores",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "El Parque Villa Dolores se suma a Museos en la Noche con una programación que incluye muestras artísticas, exhibiciones, música en vivo y actividades especiales en el Planetario de Montevideo y el Museo de Ciencia Viva. Programación Parque Villa Dolores 17:00 – Muestra artística \"Mujer Artista\", de…",
+   "lugar": {
+    "nombre": "Parque Villa Dolores",
+    "direccion": "Avenida Gral. Rivera 3245",
+    "lat": -34.902578,
+    "lon": -56.144804,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-11T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/20240812dicimouyvc0031.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Villa Dolores en Diciembre",
    "etiquetas": [],
    "muestra": false,
    "hasta": null
