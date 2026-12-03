@@ -5,6 +5,8 @@
     python -m cartelera sitio                   genera la web en sitio_generado/
     python -m cartelera avisos [--github]       eventos especiales sin programa, tarea local sin datos, borradores de
                                                 Instagram para aprobar y eventos sin ubicación (con --github, issues)
+    python -m cartelera formulario EVENTO.json  procesa un formulario del celular (corregir un borrador de Instagram o
+                                                sumar un post suelto): lo usa el workflow formularios.yml
     python -m cartelera historico --dir DIR     suma la cartelera al histórico privado (--reconstruir: desde la rama datos)
 """
 
@@ -31,6 +33,8 @@ def main() -> int:
     historico.add_argument("--reconstruir", action="store_true", help="repasa todas las fotos de la rama datos (una sola vez)")
     avisos = comandos.add_parser("avisos")
     avisos.add_argument("--github", action="store_true", help="abre un issue por aviso (necesita gh y GH_TOKEN)")
+    formulario = comandos.add_parser("formulario")
+    formulario.add_argument("evento", type=Path, help="el evento de GitHub (GITHUB_EVENT_PATH)")
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     logging.getLogger("httpx").setLevel(logging.WARNING)
@@ -65,6 +69,11 @@ def main() -> int:
             logging.info("historico: %s fotos repasadas; en curso %s", len(pasos), pasos[-1]["en_curso"] if pasos else 0)
         else:
             logging.info("historico: %s", h.desde_datos(args.dir))
+        return 0
+    if args.comando == "formulario":
+        import json
+        from cartelera.formularios import procesar
+        logging.info("formulario: %s", procesar(json.loads(args.evento.read_text(encoding="utf-8"))) or "no es para procesar")
         return 0
     if args.comando == "avisos":
         from cartelera.especiales import avisar

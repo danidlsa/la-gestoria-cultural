@@ -1,0 +1,71 @@
+name: Formularios
+
+# Los formularios del celular (.github/ISSUE_TEMPLATE/): corregir un borrador de Instagram y sumar un post suelto.
+# Se procesan apenas se mandan (o se editan, si hubo un error); lo que cambian queda en la rama datos y sale en el sitio
+# con la actualización siguiente (cartelera.yml). Solo los de la dueña del repo.
+on:
+  issues:
+    types: [opened, edited]
+
+permissions: {}
+
+# Uno a la vez, para que dos formularios seguidos no se pisen en la rama datos. Aparte de la corrida grande: esa tarda
+# y no toca los archivos de los formularios (datos/instagram/correcciones.json y sueltos.json).
+concurrency:
+  group: formularios
+  cancel-in-progress: false
+
+jobs:
+  procesar:
+    if: >-
+      github.event.issue.user.login == github.repository_owner &&
+      !contains(github.event.issue.body, '<!-- procesado -->') &&
+      (startsWith(github.event.issue.title, 'Corregir: ') || startsWith(github.event.issue.title, 'Sumar post') ||
+       contains(github.event.issue.labels.*.name, 'corregir-borrador') || contains(github.event.issue.labels.*.name, 'sumar-post'))
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write  # para guardar en la rama datos
+      issues: write    # para contestar, actualizar el aviso y cerrar el formulario
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5.1.0
+        with:
+          persist-credentials: false
+
+      - name: Traer la rama de datos
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5.1.0
+        with:
+          ref: datos
+          path: datos
+
+      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2  # v10.3.3
+
+      - name: Instalar dependencias (versiones fijadas)
+        run: uv sync --locked --no-dev
+
+      # Para leer la fecha del afiche de un post suelto.
+      - name: Instalar tesseract (OCR)
+        if: "!startsWith(github.event.issue.title, 'Corregir: ')"
+        continue-on-error: true
+        run: sudo apt-get install -y -q --no-install-recommends tesseract-ocr tesseract-ocr-spa
+
+      - name: Procesar el formulario
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: uv run python -m cartelera formulario "$GITHUB_EVENT_PATH"
+
+      - name: Guardar en la rama datos
+        working-directory: datos
+        run: |
+          git config user.name "cartelera-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Sin cambios en los datos."
+          else
+            git commit -q -m "Formulario #${{ github.event.issue.number }}"
+            git pull -q --rebase origin datos
+            git push -q origin HEAD:datos
+          fi
