@@ -1,0 +1,56 @@
+# Se abre desde el link "✏️ corregir" de cada renglón del aviso de borradores de Instagram, ya completado con lo que va
+# a salir en el sitio. Lo procesa el workflow formularios.yml (cartelera/formularios.py). Los `label` tienen que
+# coincidir con CAMPOS_CORREGIR y los `id` son los parámetros del link.
+name: Corregir un borrador de Instagram
+description: Cambiá lo que está mal de un evento de Instagram (se abre desde ✏️ corregir, en el aviso)
+title: "Corregir: "
+labels: ["corregir-borrador"]
+body:
+  - type: markdown
+    attributes:
+      value: Cambiá solo lo que esté mal y mandalo. Si el evento tiene varias fechas, acá aparece la primera; si cambiás el día o la hora, queda una sola función.
+  - type: input
+    id: id
+    attributes:
+      label: Borrador (no lo cambies)
+    validations:
+      required: true
+  - type: input
+    id: titulo
+    attributes:
+      label: Título
+  - type: input
+    id: dia
+    attributes:
+      label: Día
+      description: "Así: 5/12"
+  - type: input
+    id: hora
+    attributes:
+      label: Hora
+      description: "Así: 21:30. Vacía si no tiene hora."
+  - type: input
+    id: lugar
+    attributes:
+      label: Lugar
+  - type: input
+    id: direccion
+    attributes:
+      label: Dirección
+      description: Calle y número, o esquina ("Durazno y Jackson").
+  - type: input
+    id: categoria
+    attributes:
+      label: Categoría
+      description: "musica, teatro, danza, humor, cine, exposicion, infantil, fiesta, festival, carnaval, tour, charla, taller, feria u otros"
+  - type: input
+    id: hasta
+    attributes:
+      label: "Si es una muestra: sigue hasta"
+      description: "Así: 20/12. Con esto sale como exposición abierta hasta ese día."
+  - type: checkboxes
+    id: descartar
+    attributes:
+      label: No publicarlo
+      options:
+        - label: No va en la cartelera (no es un evento, es fuera de Montevideo…)

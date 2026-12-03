@@ -12,6 +12,8 @@ de La Gestoría. No se publica nada solo:
    casilla. GitHub manda un correo (el aviso queda asignado a la dueña del repo).
 3. Lo tildado se publica en la corrida siguiente. Si se cambia el título (lo que va entre `**`), se usa ese. Si se
    saca el tilde, se va.
+4. Cada renglón trae un link "✏️ corregir" a un formulario ya completado (ver cartelera/formularios.py): lo que se
+   cambia ahí queda en `datos/instagram/correcciones.json` y manda sobre lo que salió del post.
 
 Sin conexión con GitHub (una corrida en el equipo), valen las aprobaciones guardadas en la última corrida buena.
 """
@@ -53,6 +55,10 @@ ESTADO = Path("datos/instagram/cuentas.json")  # qué cuentas se pudieron leer e
 POSTS_LEIDOS = Path("datos/instagram/posts.json")
 # Lo leído con OCR en los afiches, por post: así no se vuelve a leer la misma imagen en cada corrida.
 OCR_LEIDOS = Path("datos/instagram/ocr.json")
+# Lo que llega por los formularios del celular (cartelera/formularios.py): las correcciones de un borrador (mandan sobre
+# las del toml) y los posts sueltos de cuentas que no están en la lista.
+CORRECCIONES_FORMULARIO = Path("datos/instagram/correcciones.json")
+SUELTOS = Path("datos/instagram/sueltos.json")
 DIR_AFICHES = Path("datos/afiches/instagram")  # aparte: propuestos borra los afiches de datos/afiches/ que no son suyos
 URL_SITIO = "https://lagestoriacultural.uy/"
 GRAPH = "https://graph.facebook.com/v27.0"
@@ -920,7 +926,7 @@ def evento_de(b: dict, ahora: datetime) -> EventoCrudo | None:
         if "titulo" in correccion:
             b["titulo_aprobado"] = None
         if "inicio" in correccion:
-            b["funciones"] = [{"inicio": correccion["inicio"], "sin_hora": False}]
+            b["funciones"] = [{"inicio": correccion["inicio"], "sin_hora": bool(correccion.get("sin_hora"))}]
     funciones = _funciones(b)
     if b.get("muestra"):
         funciones = _con_la_muestra(funciones, b, ahora)
@@ -1033,7 +1039,13 @@ def renglon_del_borrador(b: dict, ahora: datetime | None = None, catalogo=None) 
             f"  {_donde(lugar, catalogo)}\n"
             + ("  🖼️ la fecha sale del afiche, leído con OCR: revisala\n" if b.get("fecha_del_afiche") else "")
             + f"  🔗 {post}\n"
+            + f"  ✏️ [corregir]({link_para_corregir(b, ahora)})\n"
             f"  > {extracto}\n")
+
+
+def link_para_corregir(b: dict, ahora: datetime) -> str:
+    from cartelera.formularios import link_para_corregir as link
+    return link(b, ahora)
 
 
 def _cuando(funcion: Funcion) -> str:
@@ -1101,16 +1113,42 @@ def por_defecto(ruta: Path | None = None) -> dict[str, str]:
 # También el título (manda sobre el aprobado en el aviso) y el inicio, cuando el post confunde el día ("el domingo 29
 # cumple 80 y lo festejamos el día antes"): una sola función, a esa hora. Y la categoría, si las palabras confunden.
 # Con descartar = true, el borrador no sale (por ejemplo, un evento fuera de Montevideo que se aprobó igual).
-_CORREGIBLE = ("lugar", "direccion", "barrio", "lat", "lon", "bar", "titulo", "inicio", "categoria", "muestra", "hasta",
-               "descartar")
+# Desde el formulario del celular, el día puede quedar sin hora (sin_hora = true, con el inicio a las 00:00).
+_CORREGIBLE = ("lugar", "direccion", "barrio", "lat", "lon", "bar", "titulo", "inicio", "sin_hora", "categoria", "muestra",
+               "hasta", "descartar")
 
 
 def correcciones(ruta: Path | None = None) -> dict[str, dict]:
     """Las correcciones a mano, por id de borrador: {"mambapercusion-20261205": {"lugar": "…", "lat": …}}."""
     lista = tomllib.loads((ruta or CONFIG).read_text(encoding="utf-8")).get("correccion", [])
     # El cierre de una muestra puede ir como fecha de TOML (hasta = 2026-12-20) o entre comillas.
-    return {c["id"]: {k: c[k].isoformat() if isinstance(c[k], date) else c[k] for k in _CORREGIBLE if k in c}
-            for c in lista if c.get("id")}
+    resultado = {c["id"]: {k: c[k].isoformat() if isinstance(c[k], date) else c[k] for k in _CORREGIBLE if k in c}
+                 for c in lista if c.get("id")}
+    # Las del formulario del celular son más nuevas: mandan sobre las del toml, campo por campo.
+    for id_, cambios in correcciones_del_formulario().items():
+        resultado[id_] = {**resultado.get(id_, {}), **{k: v for k, v in cambios.items() if k in _CORREGIBLE}}
+    return resultado
+
+
+def correcciones_del_formulario() -> dict[str, dict]:
+    try:
+        return json.loads(CORRECCIONES_FORMULARIO.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def cargar_sueltos() -> dict[str, dict]:
+    """Los borradores de posts sueltos (mandados con el formulario "Sumar un post"), por id."""
+    try:
+        return {b["id"]: b for b in json.loads(SUELTOS.read_text(encoding="utf-8"))}
+    except (OSError, ValueError):
+        return {}
+
+
+def guardar_sueltos(sueltos: dict[str, dict]) -> None:
+    SUELTOS.parent.mkdir(parents=True, exist_ok=True)
+    lista = sorted(sueltos.values(), key=lambda b: (b["funciones"][0]["inicio"], b["id"]))
+    SUELTOS.write_text(json.dumps(lista, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def cargar_borradores() -> dict[str, dict]:
@@ -1246,6 +1284,9 @@ def scrapear(cliente, ahora: datetime) -> tuple[list[EventoCrudo], list[str]]:
         # Lo que se conserva también se junta con lo nuevo que es el mismo evento: el post del ciclo ("próximo recital:
         # 25 de noviembre", ya fuera de los últimos posts) y el post de ese día, si no quedan dos.
         esta_corrida = juntar_parecidos({**borradores, **esta_corrida})
+        # Los posts sueltos (de cuentas que no están en la lista) no se vuelven a leer: quedan como se mandaron.
+        for id_, suelto in cargar_sueltos().items():
+            esta_corrida.setdefault(id_, suelto)
         borradores = {}
         for id_, nuevo in esta_corrida.items():
             anterior = anteriores.get(id_, {})
@@ -1326,9 +1367,16 @@ def avisar(en_github: bool = False, ahora: datetime | None = None) -> list[dict]
             comando += ["--assignee", repo.split("/")[0]]  # asignado a la dueña del repo: le llega el correo
         subprocess.run(comando, check=True)
     # Un aviso abierto cuyos borradores ya pasaron (o se fueron) se cierra.
+    from cartelera.formularios import agregar_links, crear_etiquetas
+    crear_etiquetas()
     for aviso in avisos:
         if aviso.get("state") != "OPEN":
             continue
+        # Los avisos de antes del formulario para corregir: se les agrega el link "✏️ corregir" en cada renglón.
+        cuerpo = aviso.get("body") or ""
+        if (con_links := agregar_links(cuerpo, vigentes, ahora)) != cuerpo:
+            subprocess.run(["gh", "issue", "edit", str(aviso["number"]), "--body-file", "-"], input=con_links, text=True,
+                           check=False, capture_output=True)
         _, ids = leer_casillas([aviso.get("body", "")])
         if ids and not ids & set(vigentes):
             subprocess.run(["gh", "issue", "close", str(aviso["number"]), "--comment", "Ya pasaron todas las fechas."],

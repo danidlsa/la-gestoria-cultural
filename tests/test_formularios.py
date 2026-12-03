@@ -1,0 +1,188 @@
+import json
+from datetime import datetime
+from urllib.parse import parse_qs, urlparse
+from zoneinfo import ZoneInfo
+
+import httpx
+import pytest
+
+from cartelera import formularios as f
+from cartelera.scrapers import instagram_bares as ig
+
+MVD = ZoneInfo("America/Montevideo")
+AHORA = datetime(2026, 12, 3, 17, 0, tzinfo=MVD)
+
+
+def cuerpo_de_formulario(campos: dict[str, str], valores: dict[str, str]) -> str:
+    """Como arma GitHub el cuerpo del issue: un "### label" por campo, y "_No response_" si quedó vacío."""
+    partes = []
+    for clave, titulo in campos.items():
+        valor = valores.get(clave, "")
+        if clave == "descartar":
+            valor = f"- [{'X' if valor else ' '}] No va en la cartelera"
+        partes.append(f"### {titulo}\n\n{valor or '_No response_'}")
+    return "\n\n".join(partes)
+
+
+def desde_el_link(link: str) -> dict[str, str]:
+    return {k: v[0] for k, v in parse_qs(urlparse(link).query).items()}
+
+
+@pytest.fixture
+def repo(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / "bares.toml").write_text('[[bar]]\nusuario = "elbar"\nnombre = "El Bar"\ndireccion = "Ejido 1234"\n')
+    monkeypatch.setattr(ig, "CONFIG", tmp_path / "bares.toml")
+    monkeypatch.setattr(ig, "lugares_conocidos", lambda: None)
+    llamados = []
+
+    def gh(*argumentos, entrada=None):
+        llamados.append((argumentos, entrada))
+        return ""
+    monkeypatch.setattr(f, "gh", gh)
+    monkeypatch.setattr(f.subprocess, "run", lambda *a, **k: None)
+    monkeypatch.setenv("GH_REPO", "duena/repo")
+    return llamados
+
+
+def borrador(**cambios):
+    b = {"id": "elbar-20261205", "usuario": "elbar", "titulo": "El Bar: Jazz", "lugar": "El Bar", "direccion": "Ejido 1234",
+         "texto": "Sábado 5, 21 h: jazz", "url": "https://www.instagram.com/p/abc/", "categoria": None,
+         "funciones": [{"inicio": "2026-12-05T21:00:00-03:00", "sin_hora": False},
+                       {"inicio": "2026-12-12T21:00:00-03:00", "sin_hora": False}]}
+    return {**b, **cambios}
+
+
+def test_el_renglon_trae_un_link_completado(repo):
+    link = desde_el_link(next(l for l in ig.renglon_del_borrador(borrador(), AHORA).splitlines() if "✏️" in l)
+                         .split("(", 1)[1].rstrip(")"))
+    assert link["template"] == "corregir-borrador.yml" and link["title"] == "Corregir: El Bar: Jazz"
+    assert link["id"] == "elbar-20261205" and link["dia"] == "5/12" and link["hora"] == "21:00"
+    assert link["lugar"] == "El Bar" and link["direccion"] == "Ejido 1234" and link["categoria"] == "musica"
+
+
+def test_corregir_solo_lo_que_cambio(repo, monkeypatch):
+    ig.guardar_borradores({"elbar-20261205": borrador()})
+    aviso = ig.renglon_del_borrador(borrador(), AHORA) + "\n" + ig.renglon_del_borrador(borrador(id="elbar-20261219"), AHORA)
+    monkeypatch.setattr(ig, "avisos_en_github", lambda: [{"number": 7, "state": "OPEN", "body": aviso}])
+    valores = desde_el_link(f.link_para_corregir(borrador(), AHORA))
+
+    # Sin cambios: no se guarda nada (y las dos fechas siguen).
+    assert "No cambiaste nada" in f.corregir(9, cuerpo_de_formulario(f.CAMPOS_CORREGIR, valores), AHORA)
+    assert ig.correcciones_del_formulario() == {}
+
+    # Otro título y otra hora.
+    nuevos = {**valores, "titulo": "El Bar: Trío de jazz", "hora": "22.30"}
+    respuesta = f.corregir(9, cuerpo_de_formulario(f.CAMPOS_CORREGIR, nuevos), AHORA)
+    assert "Listo" in respuesta
+    assert ig.correcciones_del_formulario() == {"elbar-20261205": {
+        "titulo": "El Bar: Trío de jazz", "inicio": "2026-12-05T22:30:00-03:00", "sin_hora": False}}
+    evento = ig.evento_de(borrador(), AHORA)
+    assert evento.titulo == "El Bar: Trío de jazz" and [x.inicio.hour for x in evento.funciones] == [22]
+    # El renglón del aviso se actualiza y queda tildado; el otro borrador no se toca.
+    ((args, cuerpo),) = [(a, e) for a, e in repo if a[:2] == ("issue", "edit")]
+    assert args[2] == "7"
+    aprobados, avisados = ig.leer_casillas([cuerpo])
+    assert aprobados == {"elbar-20261205": "El Bar: Trío de jazz"} and avisados == {"elbar-20261205", "elbar-20261219"}
+    assert cuerpo.count("✏️") == 2
+
+    # Las correcciones del formulario mandan sobre las del toml.
+    with open(ig.CONFIG, "a") as archivo:
+        archivo.write('\n[[correccion]]\nid = "elbar-20261205"\ntitulo = "Del toml"\ncategoria = "fiesta"\n')
+    assert ig.correcciones()["elbar-20261205"]["titulo"] == "El Bar: Trío de jazz"
+    assert ig.correcciones()["elbar-20261205"]["categoria"] == "fiesta"
+
+
+def test_corregir_el_lugar_el_dia_sin_hora_y_descartar(repo, monkeypatch):
+    ig.guardar_borradores({"elbar-20261205": borrador()})
+    monkeypatch.setattr(ig, "avisos_en_github", lambda: [])
+    valores = desde_el_link(f.link_para_corregir(borrador(), AHORA))
+    f.corregir(9, cuerpo_de_formulario(f.CAMPOS_CORREGIR, {
+        **valores, "dia": "6/12", "hora": "", "lugar": "Plaza Fabini", "direccion": "", "categoria": "Fiesta"}), AHORA)
+    evento = ig.evento_de(borrador(), AHORA)
+    assert evento.lugar.nombre == "Plaza Fabini" and evento.lugar.direccion is None and evento.categoria == "fiesta"
+    ((funcion,),) = [evento.funciones]
+    assert funcion.sin_hora and funcion.inicio.day == 6
+
+    with pytest.raises(ValueError, match="categoría"):
+        f.corregir(9, cuerpo_de_formulario(f.CAMPOS_CORREGIR, {**valores, "categoria": "rock"}), AHORA)
+    with pytest.raises(ValueError, match="hora"):
+        f.corregir(9, cuerpo_de_formulario(f.CAMPOS_CORREGIR, {**valores, "hora": "a la noche"}), AHORA)
+
+    assert "no se publica" in f.corregir(9, cuerpo_de_formulario(f.CAMPOS_CORREGIR, {**valores, "descartar": "x"}), AHORA)
+    assert ig.evento_de(borrador(), AHORA) is None
+
+
+def test_los_avisos_viejos_reciben_el_link(repo):
+    viejo = "\n".join(l for l in ig.renglon_del_borrador(borrador(), AHORA).splitlines() if "✏️" not in l) + "\n"
+    nuevo = f.agregar_links(viejo, {"elbar-20261205": borrador()}, AHORA)
+    assert nuevo.count("✏️ [corregir](https://github.com/duena/repo/issues/new?") == 1
+    assert f.agregar_links(nuevo, {"elbar-20261205": borrador()}, AHORA) == nuevo
+
+
+POST = {"id": "55", "caption": "FIESTA DE FIN DE AÑO 🎉\nSábado 12 de diciembre, 23 h\n📍 Club Atlético Goes",
+        "media_type": "VIDEO", "permalink": "https://www.instagram.com/reel/XyZ_1/", "timestamp": "2026-12-01T15:00:00+0000"}
+
+
+def con_meta(monkeypatch, respuesta):
+    monkeypatch.setenv("INSTAGRAM_TOKEN", "clave")
+
+    def responder(pedido: httpx.Request) -> httpx.Response:
+        if pedido.url.path.endswith("/me"):
+            return httpx.Response(200, json={"instagram_business_account": {"id": "999"}})
+        return httpx.Response(200, json=respuesta)
+    monkeypatch.setattr(ig, "TRANSPORTE", httpx.MockTransport(responder))
+
+
+def test_sumar_un_post_suelto(repo, monkeypatch):
+    con_meta(monkeypatch, {"business_discovery": {"name": "Colectivo Fiesta", "media": {"data": [POST]}}})
+    cuerpo = cuerpo_de_formulario(f.CAMPOS_SUMAR, {"link": "https://www.instagram.com/reel/XyZ_1/?igsh=abc",
+                                                   "cuenta": "@ColectivoFiesta"})
+    renglones, comentario = f.sumar(11, cuerpo, AHORA)
+    assert "Listo" in comentario
+    ((id_, suelto),) = ig.cargar_sueltos().items()
+    assert id_ == "colectivofiesta-20261212" and suelto["lugar"] == "Club Atlético Goes" and suelto["suelto"]
+    # El renglón va tildado: con el formulario como aviso, la corrida siguiente lo publica.
+    assert ig.leer_casillas([renglones])[0] == {id_: "Colectivo Fiesta: FIESTA DE FIN DE AÑO"}
+
+    monkeypatch.setattr(ig, "avisos_en_github", lambda: [{"number": 11, "state": "CLOSED", "body": f"{cuerpo}\n\n---\n\n{renglones}"}])
+    con_meta(monkeypatch, {"business_discovery": {"name": "El Bar", "media": {"data": []}}})
+    eventos, _ = ig.scrapear(None, AHORA)
+    assert [e.id_externo for e in eventos] == [id_]
+
+
+def test_sumar_sin_fecha_en_el_post_o_de_una_cuenta_personal(repo, monkeypatch):
+    sin_fecha = {**POST, "caption": "Se viene la fiesta 🎉"}
+    con_meta(monkeypatch, {"business_discovery": {"name": "Colectivo", "media": {"data": [sin_fecha]}}})
+    base = {"link": "https://www.instagram.com/p/XyZ_1/", "cuenta": "colectivo"}
+    with pytest.raises(ValueError, match="fecha"):
+        f.sumar(11, cuerpo_de_formulario(f.CAMPOS_SUMAR, base), AHORA)
+    f.sumar(11, cuerpo_de_formulario(f.CAMPOS_SUMAR, {**base, "dia": "12/12", "hora": "23", "lugar": "Club Goes"}), AHORA)
+    evento = ig.evento_de(ig.cargar_sueltos()["colectivo-20261212"], AHORA)
+    assert evento.lugar.nombre == "Club Goes" and evento.funciones[0].inicio.hour == 23
+
+    con_meta(monkeypatch, {"error": {"message": "Invalid user id", "code": 110}})
+    with pytest.raises(ValueError, match="personal"):
+        f.sumar(12, cuerpo_de_formulario(f.CAMPOS_SUMAR, {**base, "cuenta": "persona"}), AHORA)
+    f.sumar(12, cuerpo_de_formulario(f.CAMPOS_SUMAR, {**base, "cuenta": "persona", "titulo": "Fiesta en lo de Ana",
+                                                      "dia": "13/12", "lugar": "Casa Ana", "direccion": "Gaboto 1500"}), AHORA)
+    evento = ig.evento_de(ig.cargar_sueltos()["persona-20261213"], AHORA)
+    assert evento.titulo == "Fiesta en lo de Ana" and evento.funciones[0].sin_hora
+    assert evento.lugar.direccion == "Gaboto 1500"
+
+    with pytest.raises(ValueError, match="cuenta"):
+        f.sumar(13, cuerpo_de_formulario(f.CAMPOS_SUMAR, {"link": "https://www.instagram.com/p/XyZ_1/"}), AHORA)
+
+
+def test_procesar_solo_lo_de_la_duena(repo, monkeypatch):
+    monkeypatch.setattr(ig, "avisos_en_github", lambda: [])
+    issue = {"number": 3, "title": "Corregir: algo", "body": "### Borrador (no lo cambies)\n\nnada", "labels": [],
+             "user": {"login": "otra"}}
+    evento = {"issue": issue, "repository": {"owner": {"login": "duena"}}}
+    assert f.procesar(evento, AHORA) is None
+    evento["issue"] = {**issue, "user": {"login": "duena"}}
+    assert "no encuentro" in f.procesar(evento, AHORA)  # contesta con el error y deja el formulario abierto
+    ((args, texto),) = [(a, e) for a, e in repo if a[:2] == ("issue", "comment")]
+    assert "No pude" in texto and not [a for a, _ in repo if a[:2] == ("issue", "close")]
+    evento["issue"] = {**issue, "user": {"login": "duena"}, "body": issue["body"] + "\n" + f.PROCESADO}
+    assert f.procesar(evento, AHORA) is None

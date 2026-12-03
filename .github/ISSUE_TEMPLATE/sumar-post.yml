@@ -1,0 +1,52 @@
+# Un post suelto de una cuenta que no está en config/instagram_bares.toml. Lo procesa el workflow formularios.yml
+# (cartelera/formularios.py): lee el post con la API de Meta, arma el borrador ya aprobado y lo agrega a este issue.
+# Los `label` tienen que coincidir con CAMPOS_SUMAR y los `id` son los parámetros del link (el atajo del iPhone usa
+# link y cuenta).
+name: Sumar un post de Instagram
+description: Un evento de una cuenta que no leemos todos los días
+title: "Sumar post de Instagram"
+labels: ["sumar-post"]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link del post
+      placeholder: https://www.instagram.com/p/…
+    validations:
+      required: true
+  - type: input
+    id: cuenta
+    attributes:
+      label: Cuenta de Instagram
+      description: La @ de quien lo publicó (Meta no la da a partir del link).
+      placeholder: "@cuenta"
+  - type: markdown
+    attributes:
+      value: Lo de abajo es opcional. Completalo solo si el post no lo dice claro, o si la cuenta es personal (la API no las lee).
+  - type: input
+    id: titulo
+    attributes:
+      label: Título (opcional)
+  - type: input
+    id: dia
+    attributes:
+      label: Día (opcional)
+      description: "Así: 5/12"
+  - type: input
+    id: hora
+    attributes:
+      label: Hora (opcional)
+      description: "Así: 21:30"
+  - type: input
+    id: lugar
+    attributes:
+      label: Lugar (opcional)
+  - type: input
+    id: direccion
+    attributes:
+      label: Dirección (opcional)
+  - type: input
+    id: categoria
+    attributes:
+      label: Categoría (opcional)
+      description: "musica, teatro, danza, humor, cine, exposicion, infantil, fiesta, festival, carnaval, tour, charla, taller, feria u otros"
