@@ -1,8 +1,8 @@
 {
  "fuente": "cartelera_mvd",
- "corrida": "2026-12-04T05:55:13.237433-03:00",
+ "corrida": "2026-12-04T14:40:01.991225-03:00",
  "ok": true,
- "cantidad": 26,
+ "cantidad": 30,
  "errores": [],
  "eventos": [
   {
@@ -127,6 +127,54 @@
   },
   {
    "fuente": "cartelera_mvd",
+   "id_externo": "33509",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33509",
+   "titulo": "Atrevidas",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Atrevidas es mucho más que una obra de teatro; es una celebración del poder femenino y del feminismo que ha transformado nuestro mundo. A través de cuatro figuras icónicas, interpretadas por Claudia Fernández, la obra nos sumerge en un viaje emocional y reflexivo, donde la fuerza, la creatividad y…",
+   "lugar": {
+    "nombre": "UnderMovie",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-04T21:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 890.0,
+    "hasta": 890.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33509",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/41372.jpg",
+   "productor": "Alfredo Leirós",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "cartelera_mvd",
    "id_externo": "34624",
    "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?34624",
    "titulo": "Ballet",
@@ -201,6 +249,65 @@
    "beneficios": [],
    "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/41889.jpg",
    "productor": "Roberto Suárez",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "cartelera_mvd",
+   "id_externo": "33526",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33526",
+   "titulo": "Código rojo",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Unos divertidos personajes nos adentran en distintas Microobras de comedias que exploran la vida en pareja. No hay una sola historia, hay varias. Y en todas pasa lo mismo: gente común enfrentándose a ese momento exacto en el que la paciencia se termina y empieza el disparate. Función: miércoles 9…",
+   "lugar": {
+    "nombre": "Anima Espacio Cultural",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-09T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 330.0,
+    "hasta": 330.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33526",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Socio Espectacular",
+     "tipo": "2x1",
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33526"
+    },
+    {
+     "programa": "Club El País",
+     "tipo": "2x1",
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33526"
+    }
+   ],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42456.jpg",
+   "productor": null,
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -1372,6 +1479,116 @@
    "beneficios": [],
    "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42449.jpg",
    "productor": "Gerardo Martínez",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "cartelera_mvd",
+   "id_externo": "34752",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?34752",
+   "titulo": "Patotera",
+   "categoria": "humor",
+   "categoria_segura": true,
+   "descripcion_corta": "Después de casi 7 meses en aislamiento, y sobrevivir a una convivencia tan loca cómo divertida, Yipio vuelve al escenario con su nuevo show de Stand Up: Patotera , en el que va a contar todos los detalles de su pasaje por el reality. Fiel a su estilo, con sus ocurrencias y esa forma divertida de…",
+   "lugar": {
+    "nombre": "Sala Teatro Movie",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-05T22:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 750.0,
+    "hasta": 950.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?34752",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42049.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "cartelera_mvd",
+   "id_externo": "35090",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35090",
+   "titulo": "Peter Pan y el enigma de la masculinidad",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Un nuevo empleado llega a una empresa donde todo parece funcionar según sus propias reglas. Pero entre jerarquías, rivalidades y relaciones no siempre tan profesionales, las cosas empiezan a tomar un rumbo inesperado. Y cuando llega el momento de celebrar, lo que debería ser una simple fiesta de…",
+   "lugar": {
+    "nombre": "Joventango",
+    "direccion": "Aquiles Lanza 1235",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-06T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-13T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-20T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 600.0,
+    "hasta": 600.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35090",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42461.jpg",
+   "productor": "Tom Brynner",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,

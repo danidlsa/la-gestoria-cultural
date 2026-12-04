@@ -1,8 +1,8 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-04T05:44:52.436298-03:00",
+ "corrida": "2026-12-04T14:35:21.766170-03:00",
  "ok": true,
- "cantidad": 75,
+ "cantidad": 76,
  "errores": [
   "https://tickantel.com.uy/ng/espectaculo/40021784/la-trampa: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-LaTrampa?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
   "https://tickantel.com.uy/ng/espectaculo/40021961/la-bajada-2026: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-LaBajada?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
@@ -408,6 +408,20 @@
      "sin_hora": false,
      "sala": null,
      "agotada": false
+    },
+    {
+     "inicio": "2026-12-10T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-12T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
     }
    ],
    "precio": {
@@ -648,6 +662,13 @@
      "sin_hora": false,
      "sala": null,
      "agotada": false
+    },
+    {
+     "inicio": "2026-12-11T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
     }
    ],
    "precio": {
@@ -787,6 +808,20 @@
      "sin_hora": false,
      "sala": null,
      "agotada": false
+    },
+    {
+     "inicio": "2026-12-11T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-13T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
     }
    ],
    "precio": {
@@ -861,54 +896,6 @@
   },
   {
    "fuente": "tickantel",
-   "id_externo": "40022021",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40022021/the-channeling",
-   "titulo": "The channeling",
-   "categoria": "otros",
-   "categoria_segura": false,
-   "descripcion_corta": "THE CHANNELING Cuando una joven youtuber desaparece mientras investiga a un controvertido líder espiritual que asegura canalizar a un colectivo extraterrestre, el material recuperado empieza a sugerir que el contacto pudo haber sido real... y que la señal sigue activa. Dirección:Maximiliano…",
-   "lugar": {
-    "nombre": "Auditorio Nelly Goitiño",
-    "direccion": null,
-    "lat": -34.90642,
-    "lon": -56.19628,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 400.0,
-    "hasta": 400.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40022021/the-channeling",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022021/700_x_390_lc.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tickantel",
    "id_externo": "40022027",
    "url": "https://tickantel.com.uy/ng/espectaculo/40022027/premio-a-las-artes",
    "titulo": "Premio a las Artes",
@@ -947,6 +934,61 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022027/700x390_banner_web_generico_TS.png",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022021",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022021/the-channeling",
+   "titulo": "The channeling",
+   "categoria": "otros",
+   "categoria_segura": false,
+   "descripcion_corta": "THE CHANNELING Cuando una joven youtuber desaparece mientras investiga a un controvertido líder espiritual que asegura canalizar a un colectivo extraterrestre, el material recuperado empieza a sugerir que el contacto pudo haber sido real... y que la señal sigue activa. Dirección:Maximiliano…",
+   "lugar": {
+    "nombre": "Auditorio Nelly Goitiño",
+    "direccion": null,
+    "lat": -34.90642,
+    "lon": -56.19628,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-06T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-13T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 400.0,
+    "hasta": 400.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022021/the-channeling",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022021/700_x_390_lc.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -1018,6 +1060,20 @@
    "funciones": [
     {
      "inicio": "2026-12-06T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-10T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-12T17:00:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
@@ -1992,22 +2048,29 @@
   },
   {
    "fuente": "tickantel",
-   "id_externo": "40021687",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021687/tmc-el-contrabajo-desde-bach-a-la-actualidad",
-   "titulo": "TMC: El contrabajo desde Bach a la actualidad",
-   "categoria": "musica",
+   "id_externo": "40022037",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022037/egreso-area-contemporanea-2026",
+   "titulo": "Egreso Área Contemporánea 2026",
+   "categoria": "otros",
    "categoria_segura": false,
-   "descripcion_corta": "Diego Zecharies, contrabajo Obras de Bach, David Anderson y Simón Garcia. Duración aproximada . 60’ Cada obra será contextualizada y explicada brevemente al público para evidenciar que desde el SXVIII hasta la actualidad el mismo exacto instrumento ha evolucionado mucho más que el resto de los…",
+   "descripcion_corta": "Egresos Contemporánea 2026 Este espectáculo consta de las diferentes tesis de egreso de los estudiantes de 4to año. Estos proyectos finales sintetiza el proceso vivido y pone en escena el trabajo técnico y artístico desarrollado a lo largo de la carrera.",
    "lugar": {
-    "nombre": "Auditorio Vaz Ferreira",
+    "nombre": "Auditorio Adela Reta",
     "direccion": null,
-    "lat": -34.9026912,
-    "lon": -56.1776624,
+    "lat": -34.90428,
+    "lon": -56.19871,
     "barrio": null,
     "alternativas": [],
     "instagram": null
    },
    "funciones": [
+    {
+     "inicio": "2026-12-16T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
     {
      "inicio": "2026-12-17T20:00:00-03:00",
      "fin": null,
@@ -2017,19 +2080,19 @@
     }
    ],
    "precio": {
-    "desde": 250.0,
-    "hasta": 250.0,
+    "desde": 0.0,
+    "hasta": 0.0,
     "moneda": "UYU",
-    "gratis": false
+    "gratis": true
    },
    "entradas": [
     {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021687/tmc-el-contrabajo-desde-bach-a-la-actualidad",
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022037/egreso-area-contemporanea-2026",
      "via": "tickantel"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021687/Dic,_17_-_ADAPTACIONES_DIEGO_ZECHARIES_Tickantel.png",
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022037/Banner.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -2073,6 +2136,54 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021867/Banner.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40021687",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40021687/tmc-el-contrabajo-desde-bach-a-la-actualidad",
+   "titulo": "TMC: El contrabajo desde Bach a la actualidad",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Diego Zecharies, contrabajo Obras de Bach, David Anderson y Simón Garcia. Duración aproximada . 60’ Cada obra será contextualizada y explicada brevemente al público para evidenciar que desde el SXVIII hasta la actualidad el mismo exacto instrumento ha evolucionado mucho más que el resto de los…",
+   "lugar": {
+    "nombre": "Auditorio Vaz Ferreira",
+    "direccion": null,
+    "lat": -34.9026912,
+    "lon": -56.1776624,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-17T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 250.0,
+    "hasta": 250.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40021687/tmc-el-contrabajo-desde-bach-a-la-actualidad",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021687/Dic,_17_-_ADAPTACIONES_DIEGO_ZECHARIES_Tickantel.png",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -2273,8 +2384,8 @@
   {
    "fuente": "tickantel",
    "id_externo": "40021215",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021215/karina-en-concierto-reprogramado",
-   "titulo": "Karina en Concierto - REPROGRAMADO",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40021215/karina-en-concierto",
+   "titulo": "Karina en Concierto",
    "categoria": "musica",
    "categoria_segura": false,
    "descripcion_corta": "EVENTO REPROGRAMADO Las entradas adquiridas mantienen total validez y no es necesario realizar ninguna gestión. Para aquellas personas que no puedan concurrir a la nueva fecha, y deseen solicitar la devolución, deben proceder de la siguiente manera: - Compras realizadas con tarjetas de…",
@@ -2299,12 +2410,12 @@
    "precio": null,
    "entradas": [
     {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021215/karina-en-concierto-reprogramado",
+     "url": "https://tickantel.com.uy/ng/espectaculo/40021215/karina-en-concierto",
      "via": "tickantel"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021215/700x390.jpg",
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021215/700X390_karina.gif",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
