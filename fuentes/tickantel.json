@@ -1,8 +1,8 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-03T10:33:51.498450-03:00",
+ "corrida": "2026-12-04T05:44:52.436298-03:00",
  "ok": true,
- "cantidad": 77,
+ "cantidad": 75,
  "errores": [
   "https://tickantel.com.uy/ng/espectaculo/40021784/la-trampa: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-LaTrampa?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
   "https://tickantel.com.uy/ng/espectaculo/40021961/la-bajada-2026: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-LaBajada?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
@@ -26,13 +26,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-03T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    },
     {
      "inicio": "2026-12-04T20:00:00-03:00",
      "fin": null,
@@ -62,195 +55,6 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021999/Banner.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021476",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021476/desiderio-lazaro-trio-19-fest-jazz-mvd",
-   "titulo": "Desidério Lázaro Trio - 19° Fest Jazz MVD",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "19° Festival de Jazz de Montevideo JUEVES 3 DE DICIEMBRE 2026 – 20.00 horas Sala Zitarrosa – Av. 18 de Julio 1012 DESIDÉRIO LÁZARO TRIO La Embajada de Portugal en Montevideo y Camões – Instituto da Cooperação e da Língua, presentan al reconocido saxofonista de jazz de Portugal, Desidério Lázaro…",
-   "lugar": {
-    "nombre": "Sala Zitarrosa",
-    "direccion": null,
-    "lat": -34.90626,
-    "lon": -56.19441,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-03T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 1000.0,
-    "hasta": 1000.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021476/desiderio-lazaro-trio-19-fest-jazz-mvd",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021476/Banner.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021684",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021684/tmc-melodias-olvidadas",
-   "titulo": "TMC: Melodías olvidadas",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Matías Ferreyra, piano Programa Robert Schumann — Bunte Blätter, op. 99 Drei Stücklein I. Nicht schnell, mit Innigkeit (No rápido, con sensibilidad) II. Sehr rasch (Muy rápido) III. Frisch (Fresco / Vivaz) Fünf Albumblätter I. Ziemlich langsam (Bastante lento) II. Schnell (Rápido) III. Ziemlich…",
-   "lugar": {
-    "nombre": "Auditorio Vaz Ferreira",
-    "direccion": null,
-    "lat": -34.9026912,
-    "lon": -56.1776624,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-03T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 250.0,
-    "hasta": 250.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021684/tmc-melodias-olvidadas",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021684/Dic,_3_-_Adaptaciones_MELODIAS_OLVIDADAS_tickantel.png",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021447",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021447/una-nueva-travesia",
-   "titulo": "Una nueva Travesía",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Publicado en 1983 por el sello Ayuí, \"Ni un minuto más de dolor\" fue el único álbum de Travesía, el trío integrado por Estela Magnone, Mariana Ingold y Mayra Hugo, considerado el primer grupo femenino de la música popular uruguaya en arreglar e interpretar vocal e instrumentalmente su repertorio…",
-   "lugar": {
-    "nombre": "Planetario de Montevideo",
-    "direccion": null,
-    "lat": -34.9023524,
-    "lon": -56.1445355,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-03T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    },
-    {
-     "inicio": "2026-12-04T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021447/una-nueva-travesia",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021447/1_Tickantel_Banner_Web.png",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40020829",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40020829/diego-torres",
-   "titulo": "Diego Torres",
-   "categoria": "infantil",
-   "categoria_segura": false,
-   "descripcion_corta": "¡El artista argentino más querido vuelve a Uruguay! Diego Torres llega al Antel Arena el próximo 3 de diciembre con su nueva gira \"Mi Norte & Mi Sur Tour\". Vení a disfrutar de una noche inolvidable repasando sus más grandes éxitos como \"Color Esperanza\" y \"Tratar de estar mejor\", junto a sus nuevos…",
-   "lugar": {
-    "nombre": "Antel Arena",
-    "direccion": null,
-    "lat": -34.8629904,
-    "lon": -56.1535167,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-03T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40020829/diego-torres",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020829/DT_ANTEL_ARENA_GRILLA_WEB_(1).jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -352,6 +156,49 @@
   },
   {
    "fuente": "tickantel",
+   "id_externo": "40021447",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40021447/una-nueva-travesia",
+   "titulo": "Una nueva Travesía",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Publicado en 1983 por el sello Ayuí, \"Ni un minuto más de dolor\" fue el único álbum de Travesía, el trío integrado por Estela Magnone, Mariana Ingold y Mayra Hugo, considerado el primer grupo femenino de la música popular uruguaya en arreglar e interpretar vocal e instrumentalmente su repertorio…",
+   "lugar": {
+    "nombre": "Planetario de Montevideo",
+    "direccion": null,
+    "lat": -34.9023524,
+    "lon": -56.1445355,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-04T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": true
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40021447/una-nueva-travesia",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021447/1_Tickantel_Banner_Web.png",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "tickantel",
    "id_externo": "40021511",
    "url": "https://tickantel.com.uy/ng/espectaculo/40021511/kind-of-blue-davis-100-anos",
    "titulo": "Kind of Blue - Davis 100 años",
@@ -390,49 +237,6 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021511/Banner_Tickantel_Festival_2026_V1.png",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021215",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021215/karina-en-concierto",
-   "titulo": "Karina en Concierto",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Karina La Princesita, vuelve al Antel Arena. Este 4 de diciembre, Karina en vivo, presentando todos sus grandes temas y sus nuevos éxitos. Única función: Antel Arena, 4 de diciembre - 21 horas. No te pierdas una noche muy especial, Karina en Uruguay, no te quedes afuera.",
-   "lugar": {
-    "nombre": "Antel Arena",
-    "direccion": null,
-    "lat": -34.8629904,
-    "lon": -56.1535167,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-04T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021215/karina-en-concierto",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021215/700X390_.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -1126,7 +930,7 @@
      "fin": null,
      "sin_hora": false,
      "sala": null,
-     "agotada": false
+     "agotada": true
     }
    ],
    "precio": {
@@ -2468,6 +2272,49 @@
   },
   {
    "fuente": "tickantel",
+   "id_externo": "40021215",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40021215/karina-en-concierto-reprogramado",
+   "titulo": "Karina en Concierto - REPROGRAMADO",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "EVENTO REPROGRAMADO Las entradas adquiridas mantienen total validez y no es necesario realizar ninguna gestión. Para aquellas personas que no puedan concurrir a la nueva fecha, y deseen solicitar la devolución, deben proceder de la siguiente manera: - Compras realizadas con tarjetas de…",
+   "lugar": {
+    "nombre": "Antel Arena",
+    "direccion": null,
+    "lat": -34.8629904,
+    "lon": -56.1535167,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-19T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40021215/karina-en-concierto-reprogramado",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021215/700x390.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "tickantel",
    "id_externo": "40021996",
    "url": "https://tickantel.com.uy/ng/espectaculo/40021996/lubola-banda-gira-25-aniversario",
    "titulo": "Lubola Banda  “Gira 25 aniversario”",
@@ -2959,6 +2806,49 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021906/Tickantel_Funciones_(1).png",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022060",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022060/sodre-celebra",
+   "titulo": "Sodre Celebra",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Sodre celebra. La música nos reúne para celebrar el cierre de la Temporada 2026. El próximo 12 de diciembre, el Teatro de Verano será escenario de una gran celebración musical que reunirá a la Orquesta Sinfónica Nacional y al Coro Nacional del Sodre, junto a la reconocida soprano uruguaya de…",
+   "lugar": {
+    "nombre": "Auditorio Adela Reta",
+    "direccion": null,
+    "lat": -34.90428,
+    "lon": -56.19871,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-27T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022060/sodre-celebra",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022060/Banner.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],

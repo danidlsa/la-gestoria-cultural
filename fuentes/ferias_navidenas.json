@@ -1,11 +1,9 @@
 {
  "fuente": "ferias_navidenas",
- "corrida": "2026-12-03T10:46:50.147102-03:00",
+ "corrida": "2026-12-04T06:02:47.657898-03:00",
  "ok": true,
  "cantidad": 42,
- "errores": [
-  "ideas: no se pudo leer la grilla (RuntimeError: @ideasmasferia: (#4) Application request limit reached)"
- ],
+ "errores": [],
  "eventos": [
   {
    "fuente": "ferias_navidenas",
@@ -25,13 +23,6 @@
     "instagram": "ideasmasferia"
    },
    "funciones": [
-    {
-     "inicio": "2026-12-03T19:00:00-03:00",
-     "fin": "2026-12-04T00:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-04T19:00:00-03:00",
      "fin": "2026-12-05T00:00:00-03:00",
@@ -198,56 +189,6 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": "Ferias navideñas 2026",
-   "etiquetas": [
-    "feria-navidena"
-   ],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "ferias_navidenas",
-   "id_externo": "ideas-20261203-angela-alves",
-   "url": "https://www.instagram.com/p/DgFp0Ogm-mN/",
-   "titulo": "Angela Alves",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": null,
-   "lugar": {
-    "nombre": "Plaza Florencio Sánchez",
-    "direccion": "21 de Setiembre y Gonzalo Ramírez",
-    "lat": -34.9112717,
-    "lon": -56.165584,
-    "barrio": "Parque Rodó",
-    "alternativas": [],
-    "instagram": "ideasmasferia"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-03T20:45:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": null,
-    "hasta": null,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DgFp0Ogm-mN/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Feria Ideas+ 2026",
    "etiquetas": [
     "feria-navidena"
    ],
@@ -1306,6 +1247,56 @@
   },
   {
    "fuente": "ferias_navidenas",
+   "id_externo": "ideas-20261207-nina-suarez-a",
+   "url": "https://www.instagram.com/p/DgFp0Ogm-mN/",
+   "titulo": "Nina Suárez (a",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "Plaza Florencio Sánchez",
+    "direccion": "21 de Setiembre y Gonzalo Ramírez",
+    "lat": -34.9112717,
+    "lon": -56.165584,
+    "barrio": "Parque Rodó",
+    "alternativas": [],
+    "instagram": "ideasmasferia"
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-07T20:45:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": null,
+    "hasta": null,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/DgFp0Ogm-mN/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Feria Ideas+ 2026",
+   "etiquetas": [
+    "feria-navidena"
+   ],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "ferias_navidenas",
    "id_externo": "feria-nocturna-parque-batlle-2026",
    "url": "https://www.instagram.com/ferianocturnaparquebatlle/",
    "titulo": "Feria Nocturna Parque Batlle",
@@ -1597,13 +1588,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-03T18:00:00-03:00",
-     "fin": "2026-12-04T00:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-04T18:00:00-03:00",
      "fin": "2026-12-05T00:00:00-03:00",
      "sin_hora": false,
@@ -1877,13 +1861,6 @@
     "instagram": "ferianocturnadelbuceo"
    },
    "funciones": [
-    {
-     "inicio": "2026-12-03T18:00:00-03:00",
-     "fin": "2026-12-04T00:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-04T18:00:00-03:00",
      "fin": "2026-12-05T00:00:00-03:00",

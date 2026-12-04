@@ -1,6 +1,6 @@
 {
  "fuente": "cartelera_mvd",
- "corrida": "2026-12-03T10:38:28.318199-03:00",
+ "corrida": "2026-12-04T05:55:13.237433-03:00",
  "ok": true,
  "cantidad": 26,
  "errores": [],
@@ -127,60 +127,6 @@
   },
   {
    "fuente": "cartelera_mvd",
-   "id_externo": "27588",
-   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?27588",
-   "titulo": "Amar o no",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "María tiene 40 años, o 38... depende. Siente que se le acaba el tiempo para conocer a su media naranja y tener hijos. Está cansada de que le digan... ¿y el novio para cuando?, te estás poniendo vieja, no te va a querer nadie así... Debe apurarse ya que siente que tiene su reloj vital en contra…",
-   "lugar": {
-    "nombre": "El Galpón - Sala Cero",
-    "direccion": "Av. 18 de Julio 1618",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-03T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 600.0,
-    "hasta": 600.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?27588",
-     "via": "cartelera_mvd"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular y El Galpón libre con cupo limitado, cubierto éste 50% descuento con cupo limitado",
-     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?27588"
-    }
-   ],
-   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/41749.jpg",
-   "productor": "Juan Ferreira",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "cartelera_mvd",
    "id_externo": "34624",
    "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?34624",
    "titulo": "Ballet",
@@ -197,13 +143,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-03T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-04T21:00:00-03:00",
      "fin": null,
@@ -801,13 +740,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-03T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-10T20:30:00-03:00",
      "fin": null,
      "sin_hora": false,
@@ -873,13 +805,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-03T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-04T20:30:00-03:00",
      "fin": null,
@@ -1371,13 +1296,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-03T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-04T21:00:00-03:00",
      "fin": null,
      "sin_hora": false,
@@ -1406,6 +1324,54 @@
    ],
    "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/41965.jpg",
    "productor": "Martín García",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "cartelera_mvd",
+   "id_externo": "15409",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?15409",
+   "titulo": "Pasos largos",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Una titiritera y tres vestidos que se transforman en escena consignan tres pasos -tres momentos- en la vida de un personaje. De lo poético al humor ácido, la sensibilidad atraviesa temas profundos y comunes, como la vida en pareja, la vejez y los vínculos, a través de un lenguaje original que rompe…",
+   "lugar": {
+    "nombre": "Auditorio Nacional del SODRE - Sala Hugo Balzo",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-08T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 700.0,
+    "hasta": 700.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?15409",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42449.jpg",
+   "productor": "Gerardo Martínez",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,

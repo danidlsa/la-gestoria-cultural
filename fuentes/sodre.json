@@ -1,6 +1,6 @@
 {
  "fuente": "sodre",
- "corrida": "2026-12-03T10:37:00.347902-03:00",
+ "corrida": "2026-12-04T05:53:45.635412-03:00",
  "ok": true,
  "cantidad": 30,
  "errores": [],
@@ -565,6 +565,51 @@
   },
   {
    "fuente": "sodre",
+   "id_externo": "13665",
+   "url": "https://sodre.gub.uy/espectaculos/sodre-celebra/",
+   "titulo": "Sodre celebra",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "El Sodre y Lírica del Sur presentan un encuentro musical para celebrar el cierre de la temporada 2026",
+   "lugar": {
+    "nombre": "Auditorio Nacional Adela Reta",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-27T20:00:00-03:00",
+     "fin": "2026-12-27T22:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022060/sodre-celebra",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://sodre.gub.uy/espectaculos/wp-content/uploads/sites/2/2026/11/SODRE-CELEBRA_Adaptaciones_Web_Destacada1-1-768x420.png",
+   "productor": "Sodre",
+   "region": "montevideo",
+   "enlaces": [
+    "https://tickantel.com.uy/ng/espectaculo/40022060/sodre-celebra"
+   ],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "sodre",
    "id_externo": "13752",
    "url": "https://sodre.gub.uy/espectaculos/premios-alas-2026/",
    "titulo": "Premios ALAS 2026",
@@ -783,51 +828,6 @@
   },
   {
    "fuente": "sodre",
-   "id_externo": "13842",
-   "url": "https://sodre.gub.uy/espectaculos/melodias-olvidadas/",
-   "titulo": "Melodías olvidadas",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "Temporada de Música de Cámara",
-   "lugar": {
-    "nombre": "Auditorio Vaz Ferreira",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-03T20:00:00-03:00",
-     "fin": "2026-12-03T22:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021684/tmc-melodias-olvidadas",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://sodre.gub.uy/espectaculos/wp-content/uploads/sites/2/2026/11/Adaptaciones_MELODIAS_OLVIDADAS_destacada-1-768x420.png",
-   "productor": "Temporada de Música de Cámara del Sodre",
-   "region": "montevideo",
-   "enlaces": [
-    "https://tickantel.com.uy/ng/espectaculo/40021684/tmc-melodias-olvidadas"
-   ],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "sodre",
    "id_externo": "13881",
    "url": "https://sodre.gub.uy/espectaculos/voces-del-cuarteto-de-beethoven-a-villa-lobos-cuarteto-risi/",
    "titulo": "Voces del Cuarteto: de Beethoven a Villa–Lobos. Cuarteto Risi",
@@ -889,13 +889,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-03T20:00:00-03:00",
-     "fin": "2026-12-03T22:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-04T20:00:00-03:00",
      "fin": "2026-12-04T22:00:00-03:00",

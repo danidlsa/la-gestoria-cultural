@@ -1,70 +1,14 @@
 {
- "generado": "2026-12-03T10:46:53.292001-03:00",
- "cantidad": 24,
+ "generado": "2026-12-04T06:02:59.189263-03:00",
+ "cantidad": 26,
  "ciclos": [
   {
    "id": "ciclo-envejecimiento-activo",
    "titulo": "Envejecimiento activo",
    "lugar_id": null,
-   "desde": "2026-12-03T10:00:00-03:00",
+   "desde": "2026-12-04T10:00:00-03:00",
    "hasta": "2026-12-11T16:00:00-03:00",
    "cantidad": 6
-  },
-  {
-   "id": "ciclo-ferias-navidenas-2026",
-   "titulo": "Ferias navideñas 2026",
-   "lugar_id": null,
-   "desde": "2026-12-03T18:00:00-03:00",
-   "hasta": "2027-01-05T18:00:00-03:00",
-   "cantidad": 5
-  },
-  {
-   "id": "ciclo-balkan-film-festival-2026-10-anos",
-   "titulo": "Balkan film festival 2026 - 10 años",
-   "lugar_id": "cinemateca",
-   "desde": "2026-12-03T19:25:00-03:00",
-   "hasta": "2026-12-08T21:30:00-03:00",
-   "cantidad": 7
-  },
-  {
-   "id": "ciclo-actividades-en-el-parque-maua",
-   "titulo": "Actividades en el Parque Mauá",
-   "lugar_id": "parque-maua",
-   "desde": "2026-12-03T20:00:00-03:00",
-   "hasta": "2026-12-04T20:00:00-03:00",
-   "cantidad": 2
-  },
-  {
-   "id": "ciclo-19-fest-jazz-mvd",
-   "titulo": "19° Fest Jazz Mvd",
-   "lugar_id": "sala-zitarrosa",
-   "desde": "2026-12-03T20:00:00-03:00",
-   "hasta": "2026-12-03T20:00:00-03:00",
-   "cantidad": 1
-  },
-  {
-   "id": "ciclo-encuentro-de-murga-joven-2026",
-   "titulo": "Encuentro de Murga Joven 2026",
-   "lugar_id": "teatro-de-verano",
-   "desde": "2026-12-03T20:00:00-03:00",
-   "hasta": "2026-12-06T20:00:00-03:00",
-   "cantidad": 2
-  },
-  {
-   "id": "ciclo-feria-ideas-2026",
-   "titulo": "Feria Ideas+ 2026",
-   "lugar_id": "plaza-florencio-sanchez",
-   "desde": "2026-12-03T20:45:00-03:00",
-   "hasta": "2026-12-24T20:45:00-03:00",
-   "cantidad": 22
-  },
-  {
-   "id": "ciclo-estreno-de-obras-fortalecimiento-de-las-artes",
-   "titulo": "Estreno de obras Fortalecimiento de las Artes",
-   "lugar_id": "espacio-teatro",
-   "desde": "2026-12-03T21:00:00-03:00",
-   "hasta": "2026-12-04T21:00:00-03:00",
-   "cantidad": 1
   },
   {
    "id": "ciclo-ferias-de-economia-social-y-solidaria-2026",
@@ -83,12 +27,76 @@
    "cantidad": 6
   },
   {
+   "id": "ciclo-el-inicio-de-la-animacion-mexicana-cortometrajes-recuperados",
+   "titulo": "El inicio de la animación mexicana (cortometrajes recuperados)",
+   "lugar_id": "cinemateca",
+   "desde": "2026-12-04T17:45:00-03:00",
+   "hasta": "2026-12-04T17:45:00-03:00",
+   "cantidad": 1
+  },
+  {
+   "id": "ciclo-ferias-navidenas-2026",
+   "titulo": "Ferias navideñas 2026",
+   "lugar_id": null,
+   "desde": "2026-12-04T18:00:00-03:00",
+   "hasta": "2027-01-05T18:00:00-03:00",
+   "cantidad": 5
+  },
+  {
+   "id": "ciclo-balkan-film-festival-2026-10-anos",
+   "titulo": "Balkan film festival 2026 - 10 años",
+   "lugar_id": "cinemateca",
+   "desde": "2026-12-04T19:35:00-03:00",
+   "hasta": "2026-12-08T21:30:00-03:00",
+   "cantidad": 7
+  },
+  {
+   "id": "ciclo-actividades-en-el-parque-maua",
+   "titulo": "Actividades en el Parque Mauá",
+   "lugar_id": "parque-maua",
+   "desde": "2026-12-04T20:00:00-03:00",
+   "hasta": "2026-12-04T20:00:00-03:00",
+   "cantidad": 1
+  },
+  {
+   "id": "ciclo-feria-ideas-2026",
+   "titulo": "Feria Ideas+ 2026",
+   "lugar_id": "plaza-florencio-sanchez",
+   "desde": "2026-12-04T20:45:00-03:00",
+   "hasta": "2026-12-24T20:45:00-03:00",
+   "cantidad": 22
+  },
+  {
+   "id": "ciclo-estreno-de-obras-fortalecimiento-de-las-artes",
+   "titulo": "Estreno de obras Fortalecimiento de las Artes",
+   "lugar_id": "espacio-teatro",
+   "desde": "2026-12-04T21:00:00-03:00",
+   "hasta": "2026-12-04T21:00:00-03:00",
+   "cantidad": 1
+  },
+  {
+   "id": "ciclo-villa-dolores-en-diciembre",
+   "titulo": "Villa Dolores en Diciembre",
+   "lugar_id": "parque-de-la-amistad",
+   "desde": "2026-12-05T15:00:00-03:00",
+   "hasta": "2026-12-11T17:00:00-03:00",
+   "cantidad": 4
+  },
+  {
    "id": "ciclo-ciclo-de-teatro",
    "titulo": "Ciclo de teatro",
    "lugar_id": null,
    "desde": "2026-12-05T18:30:00-03:00",
    "hasta": "2026-12-12T18:00:00-03:00",
    "cantidad": 3
+  },
+  {
+   "id": "ciclo-encuentro-de-murga-joven-2026",
+   "titulo": "Encuentro de Murga Joven 2026",
+   "lugar_id": "teatro-de-verano",
+   "desde": "2026-12-05T20:00:00-03:00",
+   "hasta": "2026-12-06T20:00:00-03:00",
+   "cantidad": 2
   },
   {
    "id": "ciclo-ciclo-marea",
@@ -107,19 +115,27 @@
    "cantidad": 2
   },
   {
+   "id": "ciclo-los-socios-programan-x",
+   "titulo": "Los socios programan X",
+   "lugar_id": "cinemateca",
+   "desde": "2026-12-09T17:05:00-03:00",
+   "hasta": "2026-12-10T17:00:00-03:00",
+   "cantidad": 2
+  },
+  {
    "id": "ciclo-spotlight-chile-foco-sebastian-lelio",
    "titulo": "Spotlight Chile. Foco: Sebastián Lelio",
    "lugar_id": "cinemateca",
    "desde": "2026-12-09T19:15:00-03:00",
-   "hasta": "2026-12-09T19:15:00-03:00",
-   "cantidad": 1
+   "hasta": "2026-12-10T19:15:00-03:00",
+   "cantidad": 2
   },
   {
    "id": "ciclo-mary-porto-casas",
    "titulo": "Mary Porto Casas",
    "lugar_id": "museo-nacional-de-artes-visuales",
    "desde": "2026-12-10T00:00:00-03:00",
-   "hasta": "2027-02-01T00:00:00-03:00",
+   "hasta": "2027-02-02T00:00:00-03:00",
    "cantidad": 2
   },
   {

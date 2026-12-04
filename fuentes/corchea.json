@@ -1,58 +1,10 @@
 {
  "fuente": "corchea",
- "corrida": "2026-12-02T06:17:44.692396-03:00",
+ "corrida": "2026-12-04T06:00:46.842844-03:00",
  "ok": true,
  "cantidad": 13,
  "errores": [],
  "eventos": [
-  {
-   "fuente": "corchea",
-   "id_externo": "24449",
-   "url": "https://corchea.uy/03-12-una-nueva-travesia/",
-   "titulo": "Una nueva Travesía",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Publicado en 1983 por el sello Ayuí, «Ni un minuto más de dolor» fue el único álbum de Travesía, el trío integrado por Estela Magnone, Mariana Ingold y Mayra Hugo, considerado el primer grupo femenino de la música popular uruguaya en arreglar e interpretar vocal e instrumentalmente su repertorio…",
-   "lugar": {
-    "nombre": "Planetario de Montevideo",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-03T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 750.0,
-    "hasta": 900.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://corchea.uy/03-12-una-nueva-travesia/",
-     "via": "corchea"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
   {
    "fuente": "corchea",
    "id_externo": "25316",
@@ -196,6 +148,58 @@
     },
     {
      "url": "https://corchea.uy/05-12-el-catering-y-rostro/",
+     "via": "corchea"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "corchea",
+   "id_externo": "25434",
+   "url": "https://corchea.uy/11-12-carlos-sanchez-gil/",
+   "titulo": "Carlos Sánchez Gil",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Es la presentación del disco solo música en flauta y guitarra instrumental editado por el sello tacuabe donde interpreto mis propias composiciones, mitad solo guitarra y mitad en dúo.",
+   "lugar": {
+    "nombre": "Centro Cultural Terminal Goes",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-11T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 300.0,
+    "hasta": 300.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022040/carlos-sanchez-gil-presenta-solo-musica",
+     "via": "tickantel"
+    },
+    {
+     "url": "https://corchea.uy/11-12-carlos-sanchez-gil/",
      "via": "corchea"
     }
    ],
