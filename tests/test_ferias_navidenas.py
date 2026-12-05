@@ -70,6 +70,14 @@ def test_los_cambios_aprobados_se_aplican_a_la_grilla():
         (1, "Pedro Dalton y Nacho Echeverría"), (9, "Majo Hernández")]
 
 
+
+def test_un_nuevo_aprobado_que_ya_esta_cargado_no_se_repite():
+    cargados = [{"fecha": date(2026, 12, 7), "titulo": "Nina Suárez"}]
+    aprobados = [{"tipo": "nuevo", "fecha": "2026-12-07", "titulo": "Nina Suárez (a", "titulo_aprobado": "Nina Suárez (a"}]
+    shows = ferias_navidenas.con_cambios(cargados, aprobados)
+    assert [(s["fecha"].day, s["titulo"]) for s in shows] == [(7, "Nina Suárez")]
+
+
 def test_las_casillas_tildadas_del_aviso_son_las_aprobadas():
     cuerpo = ("Cambios en la grilla\n"
               "- [x] 1/12: **Pedro Dalton y Nacho Echeverría** (antes: …) <!-- grilla:ideas-1201-cambia-pedro -->\n"
