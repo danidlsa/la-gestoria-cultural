@@ -148,6 +148,12 @@ def eventos_ess(ferias: list[dict], hoy: date) -> list[EventoCrudo]:
 # --- La grilla -----------------------------------------------------------------------------------------------------
 
 
+def _mismo_show(uno: str, otro: str) -> bool:
+    """Si dos nombres son el mismo show: iguales, o uno es el otro cortado (lo que pasa con el OCR)."""
+    a, b = grillas._clave(uno), grillas._clave(otro)
+    return bool(a and b) and (a.startswith(b) or b.startswith(a))
+
+
 def con_cambios(cargados: list[dict], aprobados: list[dict]) -> list[dict]:
     """La grilla cargada con los cambios del OCR que se aprobaron."""
     shows = [dict(s) for s in cargados if not s.get("quitar")]
@@ -155,6 +161,9 @@ def con_cambios(cargados: list[dict], aprobados: list[dict]) -> list[dict]:
         fecha = cambio["fecha"] if isinstance(cambio["fecha"], date) else date.fromisoformat(cambio["fecha"])
         titulo = cambio.get("titulo_aprobado") or cambio["titulo"]
         if cambio["tipo"] == "nuevo":
+            # Si ese show ya está en el toml (el OCR suele cortar el nombre: "Nina Suárez (a"), no se repite.
+            if any(s["fecha"] == fecha and _mismo_show(s["titulo"], titulo) for s in shows):
+                continue
             shows.append({"fecha": fecha, "titulo": titulo, "hora": cambio.get("hora")})
         elif cambio["tipo"] == "cambia":
             for s in shows:
