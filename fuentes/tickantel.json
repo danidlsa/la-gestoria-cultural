@@ -1,6 +1,6 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-05T14:59:11.924320-03:00",
+ "corrida": "2026-12-05T16:21:34.690526-03:00",
  "ok": true,
  "cantidad": 73,
  "errores": [
@@ -8,54 +8,6 @@
   "https://tickantel.com.uy/ng/espectaculo/40021961/la-bajada-2026: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-LaBajada?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
  ],
  "eventos": [
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021957",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021957/la-fontaine-en-scene-fables-en-mouvement",
-   "titulo": "La Fontaine en scène : fables en mouvement",
-   "categoria": "otros",
-   "categoria_segura": false,
-   "descripcion_corta": "A través de algunas de las célebres fábulas de Jean de La Fontaine, los alumnos de CM1 (4to año) del Liceo Francés nos invitan a descubrir un mundo de animales, personajes y situaciones que, aunque fueron imaginados hace más de tres siglos, siguen hablándonos del presente. La cigarra y la hormiga…",
-   "lugar": {
-    "nombre": "Auditorio Vaz Ferreira",
-    "direccion": null,
-    "lat": -34.9026912,
-    "lon": -56.1776624,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-05T15:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 350.0,
-    "hasta": 350.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021957/la-fontaine-en-scene-fables-en-mouvement",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021957/Vaz-700x390.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
   {
    "fuente": "tickantel",
    "id_externo": "40021956",
@@ -1422,6 +1374,75 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022033/Banner.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022078",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022078/la-sociedad-de-la-nieve-el-genesis",
+   "titulo": "La Sociedad de la Nieve. El Génesis",
+   "categoria": "cine",
+   "categoria_segura": false,
+   "descripcion_corta": "“LA SOCIEDAD DE LA NIEVE. EL GÉNESIS” Estrenada en 2008, la masterpiece del cineasta uruguayo Gonzalo Arijón es la piedra angular que inspiró el exitoso libro de Pablo Vierci y la posterior película de J. A. Bayona para Netflix. Desde una mirada íntima y profundamente uruguaya, el documental…",
+   "lugar": {
+    "nombre": "Auditorio Nelly Goitiño",
+    "direccion": null,
+    "lat": -34.90642,
+    "lon": -56.19628,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-10T20:45:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-11T20:45:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-12T20:45:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-13T20:45:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 400.0,
+    "hasta": 400.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022078/la-sociedad-de-la-nieve-el-genesis",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022078/700x390_-_La_sociedad.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],

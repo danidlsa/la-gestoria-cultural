@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-05T15:11:42.590093-03:00",
- "cantidad": 188,
+ "generado": "2026-12-05T16:34:13.556328-03:00",
+ "cantidad": 193,
  "lugares": [
   {
    "id": "25-de-mayo-263",
@@ -174,6 +174,20 @@
    "lat": -34.9105987,
    "lon": -56.1317516,
    "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "barrios-sur-y-palermo",
+   "nombre": "Barrios Sur y Palermo",
+   "alias": [
+    "Barrio Sur y Palermo",
+    "Paseo Sur Palermo"
+   ],
+   "direccion": "Carlos Gardel y Zelmar Michelini",
+   "lat": -34.9118,
+   "lon": -56.1897,
+   "barrio": "Barrio Sur",
    "ciudad": "Montevideo",
    "instagram": null
   },
@@ -694,12 +708,39 @@
    "instagram": null
   },
   {
+   "id": "espacio-laberinto-cafe",
+   "nombre": "Espacio Laberinto Café",
+   "alias": [
+    "Laberinto café",
+    "Laberinto Cafe",
+    "Espacio Laberinto - Café",
+    "Espacio Laberinto"
+   ],
+   "direccion": "Gabriel Pereira 2990",
+   "lat": -34.9066079,
+   "lon": -56.1507661,
+   "barrio": "Pocitos",
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
    "id": "espacio-modelo",
    "nombre": "Espacio Modelo",
    "alias": [],
    "direccion": "Cádiz 3280",
    "lat": -34.871917,
    "lon": -56.154874,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "espacio-quitapenas",
+   "nombre": "Espacio Quitapenas",
+   "alias": [],
+   "direccion": "Paysandú 847",
+   "lat": -34.9025432,
+   "lon": -56.1986835,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -873,6 +914,20 @@
    "barrio": "Punta Carretas",
    "ciudad": "Montevideo",
    "instagram": "guarida_uy"
+  },
+  {
+   "id": "hotel-esplendor-cervantes",
+   "nombre": "Hotel Esplendor Cervantes",
+   "alias": [
+    "Esplendor Cervantes",
+    "Hotel Cervantes"
+   ],
+   "direccion": "Soriano 868",
+   "lat": -34.9083289,
+   "lon": -56.1974828,
+   "barrio": "Centro",
+   "ciudad": "Montevideo",
+   "instagram": null
   },
   {
    "id": "hotel-radisson-victoria-plaza",
@@ -1703,6 +1758,17 @@
    "direccion": "Rincón 687, 11000 Montevideo, Departamen",
    "lat": -34.905411,
    "lon": -56.201545,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "rodala",
+   "nombre": "Rodala",
+   "alias": [],
+   "direccion": "Sarandi y Pérez Castellano",
+   "lat": -34.9091492,
+   "lon": -56.2098208,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
