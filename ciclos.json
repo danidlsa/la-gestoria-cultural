@@ -1,54 +1,14 @@
 {
- "generado": "2026-12-04T16:59:38.119495-03:00",
- "cantidad": 26,
+ "generado": "2026-12-05T00:09:39.657189-03:00",
+ "cantidad": 24,
  "ciclos": [
-  {
-   "id": "ciclo-envejecimiento-activo",
-   "titulo": "Envejecimiento activo",
-   "lugar_id": null,
-   "desde": "2026-12-04T11:00:00-03:00",
-   "hasta": "2026-12-11T16:00:00-03:00",
-   "cantidad": 6
-  },
-  {
-   "id": "ciclo-ferias-de-economia-social-y-solidaria-2026",
-   "titulo": "Ferias de Economía Social y Solidaria 2026",
-   "lugar_id": null,
-   "desde": "2026-12-04T12:00:00-03:00",
-   "hasta": "2026-12-24T10:00:00-03:00",
-   "cantidad": 15
-  },
   {
    "id": "ciclo-festival-callejero-grecia-tomada",
    "titulo": "Festival callejero Grecia Tomada",
    "lugar_id": null,
-   "desde": "2026-12-04T17:00:00-03:00",
+   "desde": "2026-12-04T18:30:00-03:00",
    "hasta": "2026-12-04T21:30:00-03:00",
-   "cantidad": 6
-  },
-  {
-   "id": "ciclo-el-inicio-de-la-animacion-mexicana-cortometrajes-recuperados",
-   "titulo": "El inicio de la animación mexicana (cortometrajes recuperados)",
-   "lugar_id": "cinemateca",
-   "desde": "2026-12-04T17:45:00-03:00",
-   "hasta": "2026-12-04T17:45:00-03:00",
-   "cantidad": 1
-  },
-  {
-   "id": "ciclo-ferias-navidenas-2026",
-   "titulo": "Ferias navideñas 2026",
-   "lugar_id": null,
-   "desde": "2026-12-04T18:00:00-03:00",
-   "hasta": "2027-01-05T18:00:00-03:00",
    "cantidad": 5
-  },
-  {
-   "id": "ciclo-balkan-film-festival-2026-10-anos",
-   "titulo": "Balkan film festival 2026 - 10 años",
-   "lugar_id": "cinemateca",
-   "desde": "2026-12-04T19:35:00-03:00",
-   "hasta": "2026-12-08T21:30:00-03:00",
-   "cantidad": 7
   },
   {
    "id": "ciclo-actividades-en-el-parque-maua",
@@ -59,14 +19,6 @@
    "cantidad": 1
   },
   {
-   "id": "ciclo-feria-ideas-2026",
-   "titulo": "Feria Ideas+ 2026",
-   "lugar_id": "plaza-florencio-sanchez",
-   "desde": "2026-12-04T20:45:00-03:00",
-   "hasta": "2026-12-24T20:45:00-03:00",
-   "cantidad": 22
-  },
-  {
    "id": "ciclo-estreno-de-obras-fortalecimiento-de-las-artes",
    "titulo": "Estreno de obras Fortalecimiento de las Artes",
    "lugar_id": "espacio-teatro",
@@ -75,12 +27,12 @@
    "cantidad": 1
   },
   {
-   "id": "ciclo-emile-presenta",
-   "titulo": "EMILE PRESENTA",
-   "lugar_id": "emile-club",
-   "desde": "2026-12-04T23:59:00-03:00",
-   "hasta": "2026-12-11T23:59:00-03:00",
-   "cantidad": 2
+   "id": "ciclo-ferias-de-economia-social-y-solidaria-2026",
+   "titulo": "Ferias de Economía Social y Solidaria 2026",
+   "lugar_id": null,
+   "desde": "2026-12-05T12:00:00-03:00",
+   "hasta": "2026-12-24T10:00:00-03:00",
+   "cantidad": 14
   },
   {
    "id": "ciclo-villa-dolores-en-diciembre",
@@ -89,6 +41,22 @@
    "desde": "2026-12-05T15:00:00-03:00",
    "hasta": "2026-12-11T17:00:00-03:00",
    "cantidad": 4
+  },
+  {
+   "id": "ciclo-ferias-navidenas-2026",
+   "titulo": "Ferias navideñas 2026",
+   "lugar_id": null,
+   "desde": "2026-12-05T18:00:00-03:00",
+   "hasta": "2027-01-05T18:00:00-03:00",
+   "cantidad": 5
+  },
+  {
+   "id": "ciclo-balkan-film-festival-2026-10-anos",
+   "titulo": "Balkan film festival 2026 - 10 años",
+   "lugar_id": "cinemateca",
+   "desde": "2026-12-05T18:00:00-03:00",
+   "hasta": "2026-12-08T21:30:00-03:00",
+   "cantidad": 6
   },
   {
    "id": "ciclo-ciclo-de-teatro",
@@ -107,6 +75,14 @@
    "cantidad": 2
   },
   {
+   "id": "ciclo-feria-ideas-2026",
+   "titulo": "Feria Ideas+ 2026",
+   "lugar_id": "plaza-florencio-sanchez",
+   "desde": "2026-12-05T20:45:00-03:00",
+   "hasta": "2026-12-24T20:45:00-03:00",
+   "cantidad": 21
+  },
+  {
    "id": "ciclo-ciclo-marea",
    "titulo": "Ciclo MAREA",
    "lugar_id": "sala-zitarrosa",
@@ -123,20 +99,28 @@
    "cantidad": 2
   },
   {
+   "id": "ciclo-envejecimiento-activo",
+   "titulo": "Envejecimiento activo",
+   "lugar_id": null,
+   "desde": "2026-12-07T11:00:00-03:00",
+   "hasta": "2026-12-11T16:00:00-03:00",
+   "cantidad": 6
+  },
+  {
    "id": "ciclo-los-socios-programan-x",
    "titulo": "Los socios programan X",
    "lugar_id": "cinemateca",
    "desde": "2026-12-09T17:05:00-03:00",
-   "hasta": "2026-12-10T17:00:00-03:00",
-   "cantidad": 2
+   "hasta": "2026-12-11T17:00:00-03:00",
+   "cantidad": 3
   },
   {
    "id": "ciclo-spotlight-chile-foco-sebastian-lelio",
    "titulo": "Spotlight Chile. Foco: Sebastián Lelio",
    "lugar_id": "cinemateca",
    "desde": "2026-12-09T19:15:00-03:00",
-   "hasta": "2026-12-10T19:15:00-03:00",
-   "cantidad": 2
+   "hasta": "2026-12-11T19:00:00-03:00",
+   "cantidad": 3
   },
   {
    "id": "ciclo-montevideo-de-los-derechos",

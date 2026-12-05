@@ -1,8 +1,8 @@
 {
  "fuente": "sala_del_museo",
- "corrida": "2026-12-04T16:53:00.855957-03:00",
+ "corrida": "2026-12-05T00:03:11.222761-03:00",
  "ok": true,
- "cantidad": 11,
+ "cantidad": 12,
  "errores": [],
  "eventos": [
   {
@@ -142,51 +142,6 @@
   },
   {
    "fuente": "sala_del_museo",
-   "id_externo": "jadeo-4",
-   "url": "https://www.saladelmuseo.com.uy/shows/item/jadeo-4.html",
-   "titulo": "JADEO XL",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": null,
-   "lugar": {
-    "nombre": "Sala del Museo",
-    "direccion": "Rambla 25 de Agosto esq. Maciel",
-    "lat": -34.905789,
-    "lon": -56.212222,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-12T23:59:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://redtickets.uy/evento/JADEO-XL--12-DE-DICIEMBRE/33849/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://www.saladelmuseo.com.uy/media/zoo/images/Screenshot_2026-11-18_151150_bdaa2222efedf14203c350d898a95caf.png",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [
-    "https://redtickets.uy/evento/JADEO-XL--12-DE-DICIEMBRE/33849/"
-   ],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "sala_del_museo",
    "id_externo": "tussiwarriors",
    "url": "https://www.saladelmuseo.com.uy/shows/item/tussiwarriors.html",
    "titulo": "TUSSIWARRIORS",
@@ -224,6 +179,51 @@
    "region": "montevideo",
    "enlaces": [
     "https://redtickets.uy/evento/TUSSIWARRIORS/34706/"
+   ],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "sala_del_museo",
+   "id_externo": "jadeo-4",
+   "url": "https://www.saladelmuseo.com.uy/shows/item/jadeo-4.html",
+   "titulo": "JADEO XL",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "Sala del Museo",
+    "direccion": "Rambla 25 de Agosto esq. Maciel",
+    "lat": -34.905789,
+    "lon": -56.212222,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-12T23:59:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://redtickets.uy/evento/JADEO-XL--12-DE-DICIEMBRE/33849/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://www.saladelmuseo.com.uy/media/zoo/images/Screenshot_2026-11-18_151150_bdaa2222efedf14203c350d898a95caf.png",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [
+    "https://redtickets.uy/evento/JADEO-XL--12-DE-DICIEMBRE/33849/"
    ],
    "ciclo": null,
    "etiquetas": [],
@@ -359,6 +359,51 @@
    "region": "montevideo",
    "enlaces": [
     "https://redtickets.uy/evento/TROTSKY-VENGARAN/34786/"
+   ],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "sala_del_museo",
+   "id_externo": "el-club-de-la-cumbia-27",
+   "url": "https://www.saladelmuseo.com.uy/shows/item/el-club-de-la-cumbia-27.html",
+   "titulo": "EL CLUB DE LA CUMBIA",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "El Club vuelve a Sala del Museo! El after más largo presenta la última edición del año, IMPERDIBLE! 19 Diciembre 2026 20hs. Apto para mayores de 18 años.",
+   "lugar": {
+    "nombre": "Sala del Museo",
+    "direccion": "Rambla 25 de Agosto esq. Maciel",
+    "lat": -34.905789,
+    "lon": -56.212222,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-19T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://redtickets.uy/evento/EL-CLUB-DE-LA-CUMBIA--DICIEMBRE/35313/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://www.saladelmuseo.com.uy/media/zoo/images/1200X1200_ad0c1237435afc6db30700eea8a8fd20.png",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [
+    "https://redtickets.uy/evento/EL-CLUB-DE-LA-CUMBIA--DICIEMBRE/35313/"
    ],
    "ciclo": null,
    "etiquetas": [],

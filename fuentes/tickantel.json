@@ -1,250 +1,13 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-04T16:46:39.400688-03:00",
+ "corrida": "2026-12-04T23:56:43.484049-03:00",
  "ok": true,
- "cantidad": 77,
+ "cantidad": 73,
  "errores": [
   "https://tickantel.com.uy/ng/espectaculo/40021784/la-trampa: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-LaTrampa?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
   "https://tickantel.com.uy/ng/espectaculo/40021961/la-bajada-2026: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-LaBajada?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
  ],
  "eventos": [
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021999",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021999/muestra-de-fin-de-ano-area-ballet-2026",
-   "titulo": "Muestra de fin de año Área Ballet 2026",
-   "categoria": "danza",
-   "categoria_segura": false,
-   "descripcion_corta": "Muestra final del Área Ballet. Este espectáculo forma parte del cierre de cursos 2026 del Área Ballet de la ENFAS. El Área presenta una versión de “Baile de Graduados”, siendo este el proyecto final que sintetiza el proceso vivido y pone en escena el trabajo técnico y artístico desarrollado a lo…",
-   "lugar": {
-    "nombre": "Auditorio Nelly Goitiño",
-    "direccion": null,
-    "lat": -34.90642,
-    "lon": -56.19628,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-04T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    },
-    {
-     "inicio": "2026-12-05T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021999/muestra-de-fin-de-ano-area-ballet-2026",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021999/Banner.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021811",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021811/betty-navajas-y-los-pesados-de-cantina",
-   "titulo": "Betty Navajas y los pesados de cantina",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Presentación disco oficial de Betty Navajas y los pesados de la cantina",
-   "lugar": {
-    "nombre": "Centro Cultural Terminal Goes",
-    "direccion": null,
-    "lat": -34.8822811,
-    "lon": -56.1829079,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-04T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 450.0,
-    "hasta": 450.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021811/betty-navajas-y-los-pesados-de-cantina",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021811/700x390_Betty_Navajas.png",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021491",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021491/nuestro-canto-sin-fronteras-3era-edicion",
-   "titulo": "Nuestro Canto Sin Fronteras, 3era Edición",
-   "categoria": "teatro",
-   "categoria_segura": false,
-   "descripcion_corta": "Nuestro Canto Sin Fronteras 3º Edición llega a la Sala Zitarrosa para brindar como en años anteriores un show de aproximadamente 2 horas donde se podrá disfrutar de diferentes artistas. Esta idea que surge de la unión entre el programa Nuestro Canto de Teco Arias y La Canción Nuestra Sin Fronteras…",
-   "lugar": {
-    "nombre": "Sala Zitarrosa",
-    "direccion": null,
-    "lat": -34.90626,
-    "lon": -56.19441,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-04T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021491/nuestro-canto-sin-fronteras-3era-edicion",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021491/Tickantel_700x390px.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021447",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021447/una-nueva-travesia",
-   "titulo": "Una nueva Travesía",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Publicado en 1983 por el sello Ayuí, \"Ni un minuto más de dolor\" fue el único álbum de Travesía, el trío integrado por Estela Magnone, Mariana Ingold y Mayra Hugo, considerado el primer grupo femenino de la música popular uruguaya en arreglar e interpretar vocal e instrumentalmente su repertorio…",
-   "lugar": {
-    "nombre": "Planetario de Montevideo",
-    "direccion": null,
-    "lat": -34.9023524,
-    "lon": -56.1445355,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-04T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021447/una-nueva-travesia",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021447/1_Tickantel_Banner_Web.png",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021511",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021511/kind-of-blue-davis-100-anos",
-   "titulo": "Kind of Blue - Davis 100 años",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "19° Festival de Jazz de Montevideo VIERNES 4 DE DICIEMBRE 2026 – 21.00 horas Teatro Solís – Sala Principal KIND OF BLUE – DAVIS 100 AÑOS Concierto en conmemoración del centenario del nacimiento del célebre trompetista estadounidense Miles Davis. Nacido el 26 de mayo de 1926, fue una de las figuras…",
-   "lugar": {
-    "nombre": "Teatro Solís",
-    "direccion": null,
-    "lat": -34.90786,
-    "lon": -56.20101,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-04T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 1200.0,
-    "hasta": 1200.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021511/kind-of-blue-davis-100-anos",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021511/Banner_Tickantel_Festival_2026_V1.png",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
   {
    "fuente": "tickantel",
    "id_externo": "40021957",
@@ -486,6 +249,54 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021515/Banner_Tickantel_Festival_2026_V2_(1)_(1).png",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40021999",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40021999/muestra-de-fin-de-ano-area-ballet-2026",
+   "titulo": "Muestra de fin de año Área Ballet 2026",
+   "categoria": "danza",
+   "categoria_segura": false,
+   "descripcion_corta": "Muestra final del Área Ballet. Este espectáculo forma parte del cierre de cursos 2026 del Área Ballet de la ENFAS. El Área presenta una versión de “Baile de Graduados”, siendo este el proyecto final que sintetiza el proceso vivido y pone en escena el trabajo técnico y artístico desarrollado a lo…",
+   "lugar": {
+    "nombre": "Auditorio Nelly Goitiño",
+    "direccion": null,
+    "lat": -34.90642,
+    "lon": -56.19628,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-05T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": true
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40021999/muestra-de-fin-de-ano-area-ballet-2026",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021999/Banner.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
