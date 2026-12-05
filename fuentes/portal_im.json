@@ -1,8 +1,8 @@
 {
  "fuente": "portal_im",
- "corrida": "2026-12-03T11:00:16.052267-03:00",
+ "corrida": "2026-12-05T12:15:18.572884-03:00",
  "ok": true,
- "cantidad": 30,
+ "cantidad": 20,
  "errores": [],
  "eventos": [
   {
@@ -66,41 +66,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-03T16:00:00-03:00",
-     "fin": "2026-12-03T18:00:00-03:00",
-     "sin_hora": false,
-     "sala": "Club La Virgen",
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-04T10:00:00-03:00",
-     "fin": "2026-12-04T12:00:00-03:00",
-     "sin_hora": false,
-     "sala": "Centro Juvenil Salesiano",
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-04T13:30:00-03:00",
-     "fin": "2026-12-04T15:30:00-03:00",
-     "sin_hora": false,
-     "sala": "Biblioteca Villa Colón",
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-04T15:30:00-03:00",
-     "fin": "2026-12-04T17:30:00-03:00",
-     "sin_hora": false,
-     "sala": "Club Huracán de Paso de la Arena",
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-04T16:00:00-03:00",
-     "fin": "2026-12-04T18:00:00-03:00",
-     "sin_hora": false,
-     "sala": "Centro Cultural del Parque Villa García",
-     "agotada": false
-    },
     {
      "inicio": "2026-12-08T10:00:00-03:00",
      "fin": "2026-12-08T12:00:00-03:00",
@@ -287,13 +252,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-04T16:00:00-03:00",
-     "fin": "2026-12-04T18:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-11T16:00:00-03:00",
      "fin": "2026-12-11T18:00:00-03:00",
      "sin_hora": false,
@@ -423,13 +381,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-04T11:00:00-03:00",
-     "fin": "2026-12-04T13:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-11T11:00:00-03:00",
      "fin": "2026-12-11T13:00:00-03:00",
      "sin_hora": false,
@@ -499,62 +450,12 @@
   },
   {
    "fuente": "portal_im",
-   "id_externo": "981",
-   "url": "https://eventos.montevideo.gub.uy/evento/estreno-de-obras-fortalecimiento-de-las-artes/no-te-apures-luisa",
-   "titulo": "No te apures Luisa",
-   "categoria": "teatro",
-   "categoria_segura": false,
-   "descripcion_corta": "Un monólogo sobre el cuerpo, el deseo y la necesidad de ser aceptada. Una mirada íntima y visceral sobre lo que sucede cuando la propia imagen queda atrapada bajo la mirada de los demás. Equipo artístico y técnico: En escena: Maite Bigi. Dirección: Martín García. Dramaturgia: Analía Torres…",
-   "lugar": {
-    "nombre": "Espacio Teatro",
-    "direccion": "Mercedes 865",
-    "lat": -34.904423,
-    "lon": -56.197943,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-03T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-04T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 660.0,
-    "hasta": 660.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [],
-   "beneficios": [],
-   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-10/No%20te%20apures%20Luisa%202.png",
-   "productor": "Intendencia de Montevideo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Estreno de obras Fortalecimiento de las Artes",
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "portal_im",
-   "id_externo": "1005",
-   "url": "https://eventos.montevideo.gub.uy/evento/encuentro-de-murga-joven-2026/murga-joven-jueves-3-de-diciembre",
+   "id_externo": "1006",
+   "url": "https://eventos.montevideo.gub.uy/evento/encuentro-de-murga-joven-2026/murga-joven-sabado-5-de-diciembre",
    "titulo": "Murga Joven",
    "categoria": "carnaval",
    "categoria_segura": false,
-   "descripcion_corta": "Conocé la programación de la tercera jornada de la segunda instancia de muestra de Murga Joven. Jueves 3 de diciembre 20:00 – La Resaka que te mantiene 20:50 – Embajadores del Buen Humor 21:40 – Sing a Roos (cantate un Jaime) 22:30 – Savora Moneda 23:20 – Lali Mada Entrada libre.",
+   "descripcion_corta": "Conocé la programación de la cuarta jornada de la segunda instancia de muestra de Murga Joven. Sábado 5 de diciembre 20:00 – La Planchada de Salomone 20:50 – La Gata Mara 21:40 – Conlaprole 22:30 – No Nos Gusta 23:20 – Secretos Públicos Entrada libre.",
    "lugar": {
     "nombre": "Teatro de Verano",
     "direccion": "Rambla Wilson s/n esq. Andrés Cachón",
@@ -565,13 +466,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-03T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-05T20:00:00-03:00",
      "fin": null,
@@ -588,7 +482,7 @@
    },
    "entradas": [],
    "beneficios": [],
-   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-11/20241205dicimouyit9675.jpg",
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-11/20241205dicimouyit9659.jpg",
    "productor": "Intendencia de Montevideo",
    "region": "montevideo",
    "enlaces": [],
@@ -636,99 +530,6 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": "Encuentro de Murga Joven 2026",
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "portal_im",
-   "id_externo": "1012",
-   "url": "https://eventos.montevideo.gub.uy/evento/envejecimiento-activo/inclusion-digital-para-personas-mayores",
-   "titulo": "Inclusión digital para personas mayores",
-   "categoria": "otros",
-   "categoria_segura": false,
-   "descripcion_corta": "Curso de inclusión digital dirigido a personas mayores de 60 años que residan en Montevideo. La propuesta consiste en diez clases presenciales en las que se brindarán herramientas para aprender a utilizar celulares y tabletas, facilitando el acceso a las tecnologías de la información y la…",
-   "lugar": {
-    "nombre": "Espacio integral para personas mayores",
-    "direccion": "Camino Carrasco y Pirán",
-    "lat": -34.872635,
-    "lon": -56.122541,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-03T10:00:00-03:00",
-     "fin": "2026-12-03T12:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-10T10:00:00-03:00",
-     "fin": "2026-12-10T12:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [],
-   "beneficios": [],
-   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-11/20241018dicimouysm2580.jpg",
-   "productor": "Intendencia de Montevideo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Envejecimiento activo",
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "portal_im",
-   "id_externo": "1047",
-   "url": "https://eventos.montevideo.gub.uy/evento/envejecimiento-activo/paseo-para-personas-mayores-colonia",
-   "titulo": "Paseo para personas mayores a Colonia",
-   "categoria": "tour",
-   "categoria_segura": true,
-   "descripcion_corta": "El viernes 4 de diciembre se realizará un nuevo paseo para personas mayores a Colonia, con visitas a distintos puntos de interés de la ciudad. Inscripciones Las inscripciones se realizarán el viernes 20 de noviembre, de 10:00 a 14:00, en las oficinas de la Unidad de Atención y Orientación sobre…",
-   "lugar": {
-    "nombre": "Colonia del Sacramento",
-    "direccion": "Colonia del Sacramento",
-    "lat": -34.46746260954,
-    "lon": -57.843696992634,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-04T08:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [],
-   "beneficios": [],
-   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-11/paseo-de-personas-mayores-a-colonia_55515215587_o.jpg",
-   "productor": "Intendencia de Montevideo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Envejecimiento activo",
    "etiquetas": [],
    "muestra": false,
    "hasta": null
@@ -829,350 +630,6 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "portal_im",
-   "id_externo": "1068",
-   "url": "https://eventos.montevideo.gub.uy/evento/actividades-en-el-parque-maua/ciclo-de-cine-la-perrera",
-   "titulo": "Ciclo de cine: La perrera",
-   "categoria": "cine",
-   "categoria_segura": true,
-   "descripcion_corta": "Sinopsis Desesperado y poco afortunado, haragán y vacilante, David, de veinticinco años, ha fracasado como estudiante y ha perdido la beca que lo mantenía en la capital. Para recuperarla, debe salvar un examen que tendrá lugar recién dentro de un año. Con el propósito de esperar que transcurra el…",
-   "lugar": {
-    "nombre": "Parque Mauá",
-    "direccion": "Rambla Sur",
-    "lat": -34.912177,
-    "lon": -56.196065,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-03T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [],
-   "beneficios": [],
-   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-11/gal-laperrera-04.webp",
-   "productor": "Intendencia de Montevideo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Actividades en el Parque Mauá",
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "portal_im",
-   "id_externo": "1069",
-   "url": "https://eventos.montevideo.gub.uy/evento/actividades-en-el-parque-maua/ciclo-de-cine-los-modernos",
-   "titulo": "Ciclo de cine: Los modernos",
-   "categoria": "cine",
-   "categoria_segura": true,
-   "descripcion_corta": "Sinopsis Tres parejas se enfrentan a la encrucijada de elegir entre la paternidad, la realización profesional y la libertad sexual. A través del humor y la tensión, la historia examina cómo el estilo de vida, el amor y los deseos personales chocan con los valores y las exigencias del mundo…",
-   "lugar": {
-    "nombre": "Parque Mauá",
-    "direccion": "Rambla Sur",
-    "lat": -34.912177,
-    "lon": -56.196065,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-04T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [],
-   "beneficios": [],
-   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-11/3477.jpeg",
-   "productor": "Intendencia de Montevideo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Actividades en el Parque Mauá",
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "portal_im",
-   "id_externo": "1072",
-   "url": "https://eventos.montevideo.gub.uy/evento/festival-callejero-grecia-tomada/feria-de-emprendimientos",
-   "titulo": "Feria de emprendimientos",
-   "categoria": "feria",
-   "categoria_segura": true,
-   "descripcion_corta": "Viernes 4 de diciembre, desde las 17:00.",
-   "lugar": {
-    "nombre": "Calle Grecia",
-    "direccion": "Grecia",
-    "lat": -34.8844345,
-    "lon": -56.2492465,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-04T17:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [],
-   "beneficios": [],
-   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-07/feria_artesanias.jpg",
-   "productor": "Intendencia de Montevideo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Festival callejero Grecia Tomada",
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "portal_im",
-   "id_externo": "1073",
-   "url": "https://eventos.montevideo.gub.uy/evento/festival-callejero-grecia-tomada/desfile-de-comparsa-fortaleza-candombera",
-   "titulo": "Desfile de comparsa Fortaleza Candombera",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "Viernes 4 de diciembre desde las 18:30.",
-   "lugar": {
-    "nombre": "Calle Grecia",
-    "direccion": "Grecia",
-    "lat": -34.8844345,
-    "lon": -56.2492465,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-04T18:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [],
-   "beneficios": [],
-   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-06/20131231dicimouyem0224-4%20candombe.jpg",
-   "productor": "Intendencia de Montevideo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Festival callejero Grecia Tomada",
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "portal_im",
-   "id_externo": "1074",
-   "url": "https://eventos.montevideo.gub.uy/evento/festival-callejero-grecia-tomada/variete-de-circo",
-   "titulo": "Varieté de circo",
-   "categoria": "otros",
-   "categoria_segura": false,
-   "descripcion_corta": "Viernes 4 de diciembre desde las 19:00.",
-   "lugar": {
-    "nombre": "Calle Grecia",
-    "direccion": "Grecia",
-    "lat": -34.8844345,
-    "lon": -56.2492465,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-04T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [],
-   "beneficios": [],
-   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-06/20260702%20circo%20codoacodo.JPG",
-   "productor": "Intendencia de Montevideo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Festival callejero Grecia Tomada",
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "portal_im",
-   "id_externo": "1075",
-   "url": "https://eventos.montevideo.gub.uy/evento/festival-callejero-grecia-tomada/coro-las-voces-del-florencio",
-   "titulo": "Coro Las Voces del Florencio",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "-",
-   "lugar": {
-    "nombre": "Centro Cultural Florencio Sánchez",
-    "direccion": "Grecia 3281",
-    "lat": -34.89227,
-    "lon": -56.247973,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-04T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [],
-   "beneficios": [],
-   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2025-12/624x368_Museos%20en%20la%20noche_Coro%20MUME.jpg",
-   "productor": "Intendencia de Montevideo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Festival callejero Grecia Tomada",
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "portal_im",
-   "id_externo": "1076",
-   "url": "https://eventos.montevideo.gub.uy/evento/festival-callejero-grecia-tomada/orquesta-filarmonica-festival-de-cellos",
-   "titulo": "Orquesta Filarmónica: Festival de Cellos",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "Viernes 4 de diciembre desde las 20:30.",
-   "lugar": {
-    "nombre": "Centro Cultural Florencio Sánchez",
-    "direccion": "Grecia 3281",
-    "lat": -34.89227,
-    "lon": -56.247973,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-04T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [],
-   "beneficios": [],
-   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-11/Orquesta%20filarm%C3%B3nica.jpg",
-   "productor": "Intendencia de Montevideo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Festival callejero Grecia Tomada",
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "portal_im",
-   "id_externo": "1077",
-   "url": "https://eventos.montevideo.gub.uy/evento/festival-callejero-grecia-tomada/rueda-de-candombe",
-   "titulo": "Rueda de candombe",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "Viernes 4 de diciembre desde las 21:30.",
-   "lugar": {
-    "nombre": "Calle Grecia",
-    "direccion": "Grecia",
-    "lat": -34.8844345,
-    "lon": -56.2492465,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-04T21:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [],
-   "beneficios": [],
-   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-09/s%C3%A1bado%20en%20ciudad%20vieja_candombe.jpg",
-   "productor": "Intendencia de Montevideo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Festival callejero Grecia Tomada",
    "etiquetas": [],
    "muestra": false,
    "hasta": null
@@ -1332,6 +789,13 @@
      "sin_hora": false,
      "sala": null,
      "agotada": false
+    },
+    {
+     "inicio": "2026-12-17T15:00:00-03:00",
+     "fin": "2026-12-17T16:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
     }
    ],
    "precio": {
@@ -1386,6 +850,49 @@
    "entradas": [],
    "beneficios": [],
    "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/20240812dicimouyvc0031.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Villa Dolores en Diciembre",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "1086",
+   "url": "https://eventos.montevideo.gub.uy/evento/villa-dolores-en-diciembre/feria-de-ciencia-y-fauna-en-villa-dolores",
+   "titulo": "Feria de Ciencia y Fauna en Villa Dolores",
+   "categoria": "feria",
+   "categoria_segura": true,
+   "descripcion_corta": "La Sociedad Zoológica del Uruguay organiza la Feria de Ciencia y Fauna en el Parque Villa Dolores, con stands, propuestas educativas, talleres, funciones del Planetario y actividades para conocer la fauna. Feria de Ciencia y Fauna 12:00 a 18:00 – Stands y propuestas. Lugar: Árbol de la Vida…",
+   "lugar": {
+    "nombre": "Parque Villa Dolores",
+    "direccion": "Avenida Gral. Rivera 3245",
+    "lat": -34.902578,
+    "lon": -56.144804,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-12T12:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/20220917dicimouyap0238.jpg",
    "productor": "Intendencia de Montevideo",
    "region": "montevideo",
    "enlaces": [],
