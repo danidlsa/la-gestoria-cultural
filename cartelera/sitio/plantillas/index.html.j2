@@ -21,6 +21,7 @@
   <meta name="apple-mobile-web-app-title" content="La Gestoría">
   <meta name="theme-color" content="#3256A8">
   <script src="tema-inicio.js"></script>
+  <script type="application/ld+json">{{ sitio_schema }}</script>
   <!-- Contador de visitas anónimo (GoatCounter, sin cookies). El script se sirve desde el sitio (count.v4.js, licencia ISC);
        solo manda la visita a la cuenta del proyecto. -->
   <script data-goatcounter="https://la-gestoria-cultural.goatcounter.com/count" async src="goatcounter.js"></script>
@@ -368,7 +369,10 @@
         <h2 class="plan-opciones-titulo">Qué hay para elegir</h2>
         <div class="plan-dias" id="plan-dias"></div>
       </section>
-      <ul class="eventos" id="eventos" hidden>
+      {#- Las tarjetas de todos los eventos, generadas acá. Con JavaScript, app.js las copia a la vista que toque y esta
+          lista queda oculta (por la clase con-js, ver tema-inicio.js). No lleva `hidden`: así la leen completa los
+          buscadores y las IAs que no corren JavaScript, y sin JavaScript también se ve. #}
+      <ul class="eventos" id="eventos">
         {%- macro beneficio_texto(beneficio) -%}
         {%- if beneficio.programa in ("2x1 para todos", "Promo grupal", "Otras promos") -%}{{ beneficio.programa }}
         {%- else -%}{{ "2x1" if beneficio.tipo == "2x1" else "Descuento" }} · {{ beneficio.programa }}{%- endif -%}
@@ -461,6 +465,9 @@
     <p><strong>{{ sitio }}</strong> · Montevideo, 2026 · Proyecto sin fines de lucro</p>
     <p>Cada evento enlaza a su fuente original para comprar o reservar.
        <a href="que-es.html">Qué es</a> · <a href="que-es.html#fuentes">Fuentes</a> · <a href="https://docs.google.com/forms/d/e/1FAIpQLSckAwGEcbi1d2X5UHb0nNBAMZ6AnbqtBwHU_MD2ciX_PHLDxg/viewform">Contacto</a> · <a href="https://www.instagram.com/lagestoria.cultural/">Instagram</a> · {% if agrega_tu_evento %}<a href="agrega-tu-evento.html">Agregá tu evento</a> · {% endif %}<a href="https://github.com/danidlsa/la-gestoria-cultural">Código</a> · <a href="que-es.html#privacidad">Privacidad</a> · <a href="eventos.json">Datos</a></p>
+    {%- if paginas_especiales %}
+    <p>Programas completos: {% for p in paginas_especiales %}<a href="{{ p.ruta }}">{{ p.nombre }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+    {%- endif %}
   </footer>
 
   <div class="imprimible" id="imprimible" aria-hidden="true"></div>

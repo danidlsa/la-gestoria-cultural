@@ -1118,3 +1118,21 @@ body.imprimiendo .imprimible { display: block; }
   .ferias-cabeza h3 { padding-right: 78px; }
 }
 .feria-ess .feria-resto { padding: 0 14px 10px; }
+
+/* La página con el programa entero de un especial (ferias-navidenas.html): una lista simple, para leer e imprimir. */
+.programa-especial { max-width: 760px; }
+.programa-especial .programa-titulo { margin: 0 0 12px; font: 800 1.7rem/1.15 var(--display); color: var(--cobalto-texto); }
+.programa-fecha { display: block; font-size: 1.05rem; color: var(--texto-suave); font-weight: 700; margin-top: 4px; }
+.programa-abrir .pastilla { display: inline-block; background: var(--mostaza); color: var(--tinta); border: 2px solid var(--tinta); box-shadow: 3px 3px 0 var(--coral); padding: 8px 14px; border-radius: 999px; text-decoration: none; }
+.programa-grupo { border-top: 2px dashed color-mix(in srgb, var(--texto) 22%, transparent); margin-top: 22px; }
+.programa-grupo h3 { margin: 16px 0 6px; font: 800 1.25rem/1.2 var(--display); }
+.programa-detalle { margin: 0 0 6px; color: var(--texto-suave); font-weight: 600; }
+.programa-lista { list-style: none; padding-left: 0 !important; }
+.programa-lista li { margin-bottom: 12px; line-height: 1.45; }
+.programa-lista strong, .programa-datos, .programa-texto { display: block; }
+.programa-datos { color: var(--texto-suave); font-size: 0.95rem; }
+.programa-texto { font-size: 0.92rem; color: var(--texto-suave); margin-top: 2px; }
+
+/* Las tarjetas que genera Python: con JavaScript, app.js las copia a cada vista y la lista original no se ve. Sin
+   JavaScript (y para buscadores e IAs que no lo corren) se ve entera. */
+.con-js #eventos { display: none; }

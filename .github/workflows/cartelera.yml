@@ -165,3 +165,16 @@ jobs:
     steps:
       - id: deploy
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346  # v5.0.1
+
+      # IndexNow: le avisa a Bing (de donde sacan resultados ChatGPT y Copilot) que la cartelera cambió, para que la
+      # vuelva a leer pronto. Manda las páginas del sitemap; la clave está publicada en /indexnow.txt (ver generar.py).
+      - name: Avisar a Bing (IndexNow)
+        continue-on-error: true
+        run: |
+          sitio=https://lagestoriacultural.uy
+          clave=$(curl -fsS "$sitio/indexnow.txt")
+          urls=$(curl -fsS "$sitio/sitemap.xml" | grep -o '<loc>[^<]*' | sed 's/<loc>//' | jq -R . | jq -sc .)
+          jq -n --arg clave "$clave" --argjson urls "$urls" \
+            '{host: "lagestoriacultural.uy", key: $clave, keyLocation: "https://lagestoriacultural.uy/indexnow.txt", urlList: $urls}' |
+            curl -sS -o /dev/null -w "IndexNow respondió %{http_code}\n" -X POST https://api.indexnow.org/indexnow \
+              -H "Content-Type: application/json; charset=utf-8" --data-binary @-
