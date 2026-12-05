@@ -1,0 +1,69 @@
+name: Estadísticas de Instagram
+
+# Guarda las estadísticas de la cuenta de Instagram de La Gestoría en el repo PRIVADO del histórico (carpeta instagram/):
+# seguidores por día, cada publicación y cada historia (scripts/estadisticas_instagram.py). No toca la página ni la rama
+# datos: en este repo público no queda ninguna cifra. Está acá solo porque acá está la clave de Meta (INSTAGRAM_TOKEN);
+# escribe en el privado con la misma llave que el histórico (HISTORICO_SSH_KEY y vars.HISTORICO_REPO).
+# Meta solo guarda los seguidores diarios 30 días y las historias 24 horas: por eso corre dos veces por día y acumula.
+# 10:37 y 23:37 de Uruguay (UTC-3), lejos de las corridas de los bares, que usan el mismo límite de pedidos de Meta.
+# Se puede correr a mano desde Actions → Estadísticas de Instagram → Run workflow.
+on:
+  schedule:
+    - cron: "37 2,13 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+
+jobs:
+  guardar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5.1.0
+        with:
+          persist-credentials: false
+
+      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2  # v10.3.3
+
+      - name: Instalar dependencias (versiones fijadas)
+        run: uv sync --locked --no-dev
+
+      - name: Traer el repo privado
+        env:
+          HISTORICO_SSH_KEY: ${{ secrets.HISTORICO_SSH_KEY }}
+          HISTORICO_REPO: ${{ vars.HISTORICO_REPO }}
+        run: |
+          install -d -m 700 ~/.ssh
+          printf '%s\n' "$HISTORICO_SSH_KEY" > ~/.ssh/historico && chmod 600 ~/.ssh/historico
+          echo "github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl" > ~/.ssh/github_known_hosts
+          echo "GIT_SSH_COMMAND=ssh -i $HOME/.ssh/historico -o IdentitiesOnly=yes -o UserKnownHostsFile=$HOME/.ssh/github_known_hosts" >> "$GITHUB_ENV"
+          GIT_SSH_COMMAND="ssh -i $HOME/.ssh/historico -o IdentitiesOnly=yes -o UserKnownHostsFile=$HOME/.ssh/github_known_hosts" \
+            git clone -q --depth 1 "git@github.com:${HISTORICO_REPO}.git" privado
+
+      - name: Leer las estadísticas
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+        run: uv run python scripts/estadisticas_instagram.py --dir privado
+
+      # Se guarda también si un paso falló: lo que sí se leyó no se pierde.
+      - name: Guardar en el repo privado
+        if: always()
+        working-directory: privado
+        run: |
+          git config user.name "cartelera-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add instagram 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Sin cambios en las estadísticas."
+          else
+            git commit -q -m "Estadísticas de Instagram $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull -q --rebase origin HEAD
+            git push -q origin HEAD
+          fi
+          rm -f ~/.ssh/historico
