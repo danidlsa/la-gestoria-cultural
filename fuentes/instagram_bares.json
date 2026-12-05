@@ -1,9 +1,11 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-05T13:06:42.816507-03:00",
+ "corrida": "2026-12-05T15:09:30.944555-03:00",
  "ok": true,
- "cantidad": 60,
- "errores": [],
+ "cantidad": 58,
+ "errores": [
+  "Meta cortó por límite de pedidos: 4 cuentas sin leer (van primero la próxima vez)"
+ ],
  "eventos": [
   {
    "fuente": "instagram_bares",
@@ -267,120 +269,31 @@
   },
   {
    "fuente": "instagram_bares",
-   "id_externo": "lalibelulalibrosuy-20261205",
-   "url": "https://www.instagram.com/p/Dgae0IyJCEP/",
-   "titulo": "La Libélula Libros & Café: ÚLTIMO TALLER DE FILOSOFÍA DEL 2026",
-   "categoria": "taller",
+   "id_externo": "diomedes_libros-20261205",
+   "url": "https://www.instagram.com/reel/DgkZur8RRYf/",
+   "titulo": "Diomedes Libros: FERIA TEMÁTICA - BIOGRAFÍAS",
+   "categoria": "feria",
    "categoria_segura": false,
-   "descripcion_corta": "ÚLTIMO TALLER DE FILOSOFÍA DEL 2026 | LA FILOSOFÍA DE ORTEGA Y GASSET ¿Qué significa realmente ser uno mismo en el mundo que nos toca vivir? ¿Hasta qué punto somos libres y cuánto de nosotros está moldeado por nuestro tiempo, nuestra historia y nuestro entorno? Te invitamos al último encuentro del…",
+   "descripcion_corta": "FERIA TEMÁTICA - BIOGRAFÍAS HOY HASTA LAS 21 MAÑANA DE 15 A 21 HORAS BVR. ESPAÑA 2129 ( PARQUE RODÓ)",
    "lugar": {
-    "nombre": "La Libélula Libros & Café",
-    "direccion": "Av. Gral. Rivera 2298",
+    "nombre": "Diomedes Libros",
+    "direccion": "Bulevar España 2129",
     "lat": null,
     "lon": null,
     "barrio": "Cordón",
     "alternativas": [],
-    "instagram": "lalibelulalibrosuy"
+    "instagram": "diomedes_libros"
    },
    "funciones": [
     {
-     "inicio": "2026-12-05T11:00:00-03:00",
+     "inicio": "2026-12-05T15:00:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
      "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 500.0,
-    "hasta": 500.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
+    },
     {
-     "url": "https://www.instagram.com/p/Dgae0IyJCEP/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/1fefd0b7ebed.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "municipiofmvd-20261205",
-   "url": "https://www.instagram.com/p/DgfoaR7Bk4S/",
-   "titulo": "Municipio F: APRENDE TIRO CON ARCO",
-   "categoria": "otros",
-   "categoria_segura": false,
-   "descripcion_corta": "APRENDE TIRO CON ARCO Una actividad gratuita para acercarte a este deporte. . . . Este sábado podés conocer y practicar tiro con arco en el Club Defensores de Maroñas. La propuesta es gratuita y cuenta con el apoyo del Sábado 5 de diciembre | 11 hs Av. José Belloni 3283 096 437 007 Estamos",
-   "lugar": {
-    "nombre": "Municipio F",
-    "direccion": "Av. José Belloni 3283",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-05T11:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DgfoaR7Bk4S/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/4ad1dc6269cb.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "el.mingus-20261205",
-   "url": "https://www.instagram.com/p/DgXe0AsFRZJ/",
-   "titulo": "𝐄𝐥 𝐌𝐢𝐧𝐠𝐮𝐬: Piano Bar",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Sábado 5 de diciembre (al mediodía): Piano Bar",
-   "lugar": {
-    "nombre": "𝐄𝐥 𝐌𝐢𝐧𝐠𝐮𝐬",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-05T12:00:00-03:00",
+     "inicio": "2026-12-06T15:00:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
@@ -390,62 +303,12 @@
    "precio": null,
    "entradas": [
     {
-     "url": "https://www.instagram.com/p/DgXe0AsFRZJ/",
+     "url": "https://www.instagram.com/reel/DgkZur8RRYf/",
      "via": "instagram"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/6887989b468e.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [
-    "bar"
-   ],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "municipioe-20261205-parque-baroffio",
-   "url": "https://www.instagram.com/p/DgNJJ8elQVT/",
-   "titulo": "Municipio E: Vuelve Montevideo Mascotas!",
-   "categoria": "infantil",
-   "categoria_segura": false,
-   "descripcion_corta": "¡Vuelve Montevideo Mascotas! Te invitamos a disfrutar de la quinta edición de este encuentro dedicado a nuestras mascotas y a promover el bienestar animal. Una jornada al aire libre con adopciones responsables, food trucks, juegos y mucho más para compartir en familia. Sábado 5 de diciembre | De 12…",
-   "lugar": {
-    "nombre": "Parque Baroffio",
-    "direccion": "Av. Arq. Eugenio P. Baroffio 2088",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-05T12:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DgNJJ8elQVT/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/8d1fe0b44411.jpg",
+   "imagen_url": null,
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -1140,6 +1003,56 @@
    "enlaces": [],
    "ciclo": null,
    "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "instagram_bares",
+   "id_externo": "barlarondacafe-20261209",
+   "url": "https://www.instagram.com/p/DgjbA9kO-6q/",
+   "titulo": "La Ronda: Noches De Ensayos Abiertos · Víctor Hugo Andrade",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Este miércoles en Noches De Ensayos Abiertos Víctor Hugo Andrade Víctor Hugo Andrade (Montevideo, 1979) es un artista visual uruguayo con una trayectoria consolidada y un lenguaje singular dentro de la escena contemporánea. Su obra: inspirada en el universo del cómic, los íconos de la música…",
+   "lugar": {
+    "nombre": "La Ronda",
+    "direccion": "Ciudadela 1182",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": "barlarondacafe"
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-09T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/DgjbA9kO-6q/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/34086618b01d.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [
+    "bar"
+   ],
    "muestra": false,
    "hasta": null
   },
