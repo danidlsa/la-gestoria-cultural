@@ -419,6 +419,16 @@ _ES_FECHA = re.compile(rf"(?:{_DIA}\b|(?:lun|mar|mie|jue|vie|sab|dom)\.?\s*\d{{1
                        rf"|\d{{1,2}}[/.]\d{{1,2}}\b|hoy\b|manana\b)", re.I)
 
 
+# "📌 El próximo domingo 6 de diciembre, a las 20 horas" también es una fecha.
+_ANTES_DE_LA_FECHA = re.compile(r"^(?:(?:el|la|este|esta)\s+)?(?:proxim[oa]\s+)?", re.I)
+_LUGAR_ABAJO = re.compile(r"📍[^\n]*\n[ \t]*([^\n📍📌📅🕗🎟️]{4,})")
+
+
+def _es_fecha(renglon: str) -> bool:
+    plano = sin_tildes(renglon).strip()
+    return bool(_ES_FECHA.match(plano) or _ES_FECHA.match(_ANTES_DE_LA_FECHA.sub("", plano)))
+
+
 def lugar_del_texto(texto: str) -> tuple[str | None, str | None]:
     """El lugar que dice el post con 📍: "📍La Cretina, Soriano 1236" o "📍 Museo Oceanográfico". (nombre, dirección).
 
@@ -426,8 +436,12 @@ def lugar_del_texto(texto: str) -> tuple[str | None, str | None]:
     """
     # El primer ícono que no marque una fecha: hay quien usa 📌 para el día ("📌SÁBADO 21 DE NOV"). Si hay 📍, ese
     # primero: "🏛️ PASEO BELLO & REBORATI" es el nombre del recorrido y "📍 Desde la Plaza Gomensoro", el lugar.
-    candidatos = [m for m in _PIN.finditer(texto or "") if not _ES_FECHA.match(sin_tildes(m.group(2)).strip())]
+    candidatos = [m for m in _PIN.finditer(texto or "") if not _es_fecha(m.group(2))]
     encontrado = next((m for m in candidatos if m.group(1) == "📍"), candidatos[0] if candidatos else None)
+    # "📍 17 de diciembre | 20 h" y abajo "Espacio Quitapenas, Paysandú 847": el 📍 marca la fecha y el lugar va en el
+    # renglón siguiente.
+    if not encontrado and (abajo := _LUGAR_ABAJO.search(texto or "")) and not _es_fecha(abajo.group(1)):
+        encontrado = re.match(r"(📍)(.+)", "📍" + abajo.group(1))
     if not encontrado and (en := _EN_LUGAR.search(texto or "")):
         return en.group(1).strip(), None
     if not encontrado or _NO_ES_LUGAR.search(encontrado.group(2)):

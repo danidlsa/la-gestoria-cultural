@@ -212,6 +212,7 @@ bar = false
 [[bar]]
 usuario = "ccemontevideo"
 nombre = "Centro Cultural de España"
+alias = ["CCE", "CCE Montevideo", "Azotea del CCE", "Azotea del CCE Montevideo"]  # así se nombra en el 📍
 direccion = "Rincón 629"
 barrio = "Ciudad Vieja"
 bar = false
@@ -927,3 +928,13 @@ notas = "el encuentro de tambores fue el domingo 29/11; \"desde 18 de Diciembre 
 id = "fama.tours-20261213"
 descartar = true
 notas = "Fiesta Criolla en la Estancia Taranco: no es en Montevideo (traslado desde el centro)"
+
+# Revisión del aviso de eventos sin ubicación (5/12/2026).
+[[correccion]]
+id = "horizontes.sonoro-20261217"
+lugar = "Espacio Quitapenas"
+direccion = "Paysandú 847"
+lat = -34.9025432
+lon = -56.1986835
+inicio = "2026-12-17T20:00:00-03:00"
+notas = "el 📍 marca la fecha y el lugar va abajo; la función del 18 es en Casa Lorca, en Minas: no va"

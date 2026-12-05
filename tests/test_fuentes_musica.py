@@ -150,6 +150,13 @@ def test_tikzet_ficha_de_una_sala_chica(pagina):
     assert tikzet.armar_evento({**ficha, "name": "Curso de Cocina Saludable"}, ahora) is None
     otra = tikzet.armar_evento({**ficha, "organization": {"name": "Green Producciones y Eventos"}, "address": "Buenos Aires 314"}, ahora)
     assert (otra.lugar.nombre, otra.productor) == ("Buenos Aires 314", "Green Producciones y Eventos")
+    # La dirección que empieza por el nombre del lugar: la sala es ese lugar y la organización, quien vende.
+    hotel = tikzet.armar_evento({**ficha, "organization": {"name": "Natalia Ehagaraz"},
+                                 "address": "Hotel Esplendor Cervantes, Soriano 868, Montevideo"}, ahora)
+    assert (hotel.lugar.nombre, hotel.lugar.direccion, hotel.productor) == \
+        ("Hotel Esplendor Cervantes", "Soriano 868", "Natalia Ehagaraz")
+    cafe = tikzet.armar_evento({**ficha, "organization": {"name": "Willow"}, "address": "Laberinto café"}, ahora)
+    assert (cafe.lugar.nombre, cafe.productor) == ("Laberinto café", "Willow")
 
 
 def test_tikzet_la_sala_del_pin_manda_sobre_la_organizacion(pagina):

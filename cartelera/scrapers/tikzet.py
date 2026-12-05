@@ -64,6 +64,16 @@ def armar_evento(ficha: dict, ahora: datetime) -> EventoCrudo | None:
     if productora:
         sala = ""
     direccion = texto_plano(ficha.get("address")) or None
+    # Si la dirección empieza por el nombre del lugar ("Hotel Esplendor Cervantes, Soriano 868, Montevideo"), la sala es
+    # ese nombre: la organización es quien vende (una persona, como Natalia Ehagaraz) y no dice dónde es.
+    if direccion and (con_nombre := re.match(r"^\s*([^,\d]+?)\s*,\s*([^,]*\d[^,]*)", direccion)) \
+            and sin_tildes(con_nombre.group(1)).lower() not in ("montevideo", "uruguay"):
+        productora = productora or sala or None
+        sala, direccion = con_nombre.group(1), con_nombre.group(2).strip()
+    # Y si la dirección es solo un nombre ("Laberinto café"), también es el lugar.
+    elif direccion and not re.search(r"[\d,]", direccion) and sin_tildes(direccion).lower() not in ("montevideo", "uruguay"):
+        productora = productora or sala or None
+        sala = direccion
     # Si la descripción dice dónde es ("📍 Sala Ducón, Montevideo"), eso manda: a veces la organización es una
     # productora con un nombre que no lo dice (Piffa).
     # (La descripción viene en HTML, con "&oacute;" y "&#128205;": se lee como texto.)

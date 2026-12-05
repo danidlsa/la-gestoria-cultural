@@ -439,6 +439,15 @@ def test_una_correccion_que_descarta(tmp_path, monkeypatch):
     assert b["id"] == "fama.tours-20261213" and ig.evento_de(b, AHORA) is None
 
 
+def test_la_fecha_con_pin_no_es_el_lugar():
+    # "📌 El próximo domingo 6 de diciembre…" es el día (La Cretina, 5/12/2026): no hay lugar en el texto.
+    assert ig.lugar_del_texto("Mané Pérez presenta\n📌 El próximo domingo 6 de diciembre, a las 20 horas, Mané abre") \
+        == (None, None)
+    # El 📍 marca la fecha y el lugar va en el renglón de abajo (Horizontes Sonoros).
+    texto = "📍 17 de diciembre | 20 h\nEspacio Quitapenas, Paysandú 847 – Montevideo\n\n📍 18 de diciembre | 20 h\nCasa Lorca"
+    assert ig.lugar_del_texto(texto) == ("Espacio Quitapenas", "Paysandú 847")
+
+
 def test_las_horas_en_rango_y_las_convocatorias():
     assert funciones("Sábado 14 de noviembre, 13 (17-22h)") == ["14/11 17:00"]  # la feria abre a las 17
     assert funciones("Viernes 20/11 | 18.30 a 20.30 h") == ["20/11 18:30"]
