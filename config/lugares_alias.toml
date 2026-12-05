@@ -374,3 +374,34 @@ alias = ["Live Era Sala"]
 direccion = "Uruguay 960"
 lat = -34.903487
 lon = -56.195803
+
+# Tikzet ponía de lugar a quien vende ("Natalia Ehagaraz"); desde el 5/12/2026 la sala sale de la dirección.
+[[lugar]]
+id = "hotel-esplendor-cervantes"
+nombre = "Hotel Esplendor Cervantes"
+alias = ["Esplendor Cervantes", "Hotel Cervantes"]
+direccion = "Soriano 868"
+barrio = "Centro"
+lat = -34.9083289
+lon = -56.1974828
+
+# El Paseo Sur Palermo del portal de la Intendencia dice "Barrios Sur y Palermo": el escenario central está en Carlos
+# Gardel y Zelmar Michelini (ubicación aproximada de la esquina, de OpenStreetMap; 5/12/2026).
+[[lugar]]
+id = "barrios-sur-y-palermo"
+nombre = "Barrios Sur y Palermo"
+alias = ["Barrio Sur y Palermo", "Paseo Sur Palermo"]
+direccion = "Carlos Gardel y Zelmar Michelini"
+barrio = "Barrio Sur"
+lat = -34.9118
+lon = -56.1897
+
+# Tikzet da solo "Laberinto café" (eventos de Willow). Ubicación de Google Maps que pasó Daniela (5/12/2026).
+[[lugar]]
+id = "espacio-laberinto-cafe"
+nombre = "Espacio Laberinto Café"
+alias = ["Laberinto café", "Laberinto Cafe", "Espacio Laberinto - Café", "Espacio Laberinto"]
+direccion = "Gabriel Pereira 2990"
+barrio = "Pocitos"
+lat = -34.9066079
+lon = -56.1507661
