@@ -51,7 +51,7 @@ METRICAS_SOLO_FEED = ["profile_visits", "follows"]  # no las tienen los reels
 METRICAS_HISTORIA = ["reach", "views", "replies", "shares", "total_interactions", "profile_visits", "follows"]
 
 NOMBRES = {  # en los CSV, en castellano
-    "follower_count": "seguidores_nuevos", "follows": "seguidores_nuevos", "unfollows": "dejaron_de_seguir",
+    "follower_count": "seguidores_nuevos", "follows": "seguidores_que_trajo", "unfollows": "dejaron_de_seguir",
     "reach": "alcance", "views": "vistas", "accounts_engaged": "cuentas_que_interactuaron",
     "total_interactions": "interacciones", "likes": "me_gusta", "comments": "comentarios", "saves": "guardados",
     "saved": "guardados", "shares": "compartidos", "profile_links_taps": "toques_link_perfil",
@@ -121,9 +121,9 @@ def guardar(nombre: str, datos: dict, columnas: list[str]) -> None:
     with (CARPETA / f"{nombre}.csv").open("w", encoding="utf-8", newline="") as archivo:
         escritor = csv.writer(archivo)
         escritor.writerow([NOMBRES.get(c, c) for c in columnas])
-        for clave in sorted(datos):
+        for clave in sorted(datos, key=lambda k: (datos[k].get("fecha", k), k)):
             fila = datos[clave]
-            escritor.writerow([clave if c in ("fecha", "id") else fila.get(c, "") for c in columnas])
+            escritor.writerow([clave] + [fila.get(c, "") for c in columnas[1:]])
 
 
 def valores(respuesta: dict) -> dict[str, int]:
@@ -152,10 +152,11 @@ def leer_dias(cli: Cliente, ig: str, dias: dict, hoy: date) -> None:
     # Seguidores nuevos por día: una serie de 30 días en un solo pedido. end_time es el final del día que cuenta.
     serie = cli.get(f"{ig}/insights", metric="follower_count", period="day",
                     since=inicio_del_dia(hoy - timedelta(days=DIAS_ATRAS)), until=inicio_del_dia(hoy))
+    # Cada valor va con la fecha de su end_time: así coincide con follows_and_unfollows pedido por día de Uruguay
+    # (comprobado con la primera corrida, 5/12/2026).
     for item in serie.get("data") or []:
         for punto in item.get("values") or []:
-            fin = datetime.fromisoformat(punto["end_time"].replace("+0000", "+00:00"))
-            dia = (fin - timedelta(days=1)).date().isoformat()
+            dia = punto["end_time"][:10]
             dias.setdefault(dia, {})["follower_count"] = punto.get("value", 0)
 
     # El resto, día por día de Uruguay: primero los que faltan, de los más viejos (vencen antes) a los más nuevos.
@@ -240,6 +241,10 @@ def actualizar(ahora: datetime | None = None) -> str:
     ig = cuenta_de_la_gestoria(cli, token)
 
     dias, publicaciones, historias = cargar("dias.json"), cargar("publicaciones.json"), cargar("historias.json")
+    if not (CARPETA / "dias_v2").exists():
+        # La primera corrida (5/12/2026) guardó los seguidores nuevos un día antes: se borran y se vuelven a pedir.
+        for fila in dias.values():
+            fila.pop("follower_count", None)
     perfil = cli.get(ig, fields="followers_count,follows_count,media_count")
     dias.setdefault(hoy.isoformat(), {})["seguidores_total"] = perfil.get("followers_count")
     errores = []
@@ -251,7 +256,7 @@ def actualizar(ahora: datetime | None = None) -> str:
             errores.append(f"{paso.__name__}: {error}")
             log.warning("instagram: %s falló: %s", paso.__name__, error)
 
-    guardar("dias", dias, ["fecha", "seguidores_total", "follower_count", "follows", "unfollows", "reach", "views",
+    guardar("dias", dias, ["fecha", "seguidores_total", "follower_count", "unfollows", "reach", "views",
                            "accounts_engaged", "total_interactions", "likes", "comments", "saves", "shares",
                            "profile_links_taps"])
     guardar("publicaciones", publicaciones, ["id", "fecha", "tipo", "reach", "views", "likes", "comments", "saved",
@@ -259,6 +264,7 @@ def actualizar(ahora: datetime | None = None) -> str:
                                              "texto", "leido"])
     guardar("historias", historias, ["id", "fecha", "hora", "tipo", "reach", "views", "replies", "shares",
                                      "total_interactions", "profile_visits", "follows", "link", "leido"])
+    (CARPETA / "dias_v2").write_text("seguidores nuevos con la fecha de end_time\n", encoding="utf-8")
     resumen = (f"{perfil.get('followers_count')} seguidores; {len(dias)} días, {len(publicaciones)} publicaciones y "
                f"{len(historias)} historias guardadas; {cli.pedidos} pedidos a Meta")
     if errores:

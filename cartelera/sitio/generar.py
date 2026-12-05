@@ -443,14 +443,126 @@ def servicio_del_formulario(enlace: str | None) -> str | None:
     return "Tally" if "tally.so" in enlace else "Google Forms"
 
 
+# --- Para buscadores e IAs (ChatGPT, Perplexity, Copilot) -----------------------------------------------------------
+# IndexNow: cada corrida le avisa a Bing (y a Yandex, Naver, Seznam) qué páginas cambiaron. La clave es pública: va en
+# /indexnow.txt para que comprueben que el aviso viene del dueño del sitio, y el workflow la lee de ahí.
+INDEXNOW_CLAVE = "9a42ec6ed84ca189f3f7a1a7608bf339"
+
+
+def _primera_funcion(evento: dict, desde: str | None = None) -> dict:
+    """La primera función del evento a partir de `desde` (una fecha "2026-12-12"); si no hay, la primera."""
+    funciones = evento["funciones"]
+    return next((f for f in funciones if not desde or f["inicio"][:10] >= desde), funciones[0])
+
+
+def _dia_largo(fecha: str) -> str:
+    """'2026-12-12' -> 'Sábado 12 de diciembre'."""
+    dia = datetime.fromisoformat(fecha[:10])
+    return f"{especiales.NOMBRES_DIA[dia.weekday()].capitalize()} {dia.day} de {especiales.NOMBRES_MES[dia.month - 1]}"
+
+
+def evento_schema(evento: dict, lugar: dict, desde: str | None = None) -> dict:
+    """Un evento como schema.org/Event, lo que leen Google, Bing y las IAs para entender fecha, lugar y precio."""
+    funcion = _primera_funcion(evento, desde)
+    inicio = funcion["inicio"][:10] if funcion.get("sin_hora") else funcion["inicio"]
+    datos = {
+        "@type": "Event", "name": evento["titulo"], "startDate": inicio,
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    }
+    fin = funcion.get("fin") or (evento.get("hasta") if evento.get("muestra") else None)
+    if fin:
+        datos["endDate"] = fin
+    direccion = {"@type": "PostalAddress", "addressLocality": lugar.get("ciudad") or "Montevideo", "addressCountry": "UY"}
+    if lugar.get("direccion"):
+        direccion["streetAddress"] = lugar["direccion"]
+    datos["location"] = {"@type": "Place", "name": lugar.get("nombre") or "Montevideo", "address": direccion}
+    if lugar.get("lat") is not None:
+        datos["location"]["geo"] = {"@type": "GeoCoordinates", "latitude": lugar["lat"], "longitude": lugar["lon"]}
+    if evento.get("descripcion_corta"):
+        datos["description"] = evento["descripcion_corta"]
+    if (evento.get("imagen_url") or "").startswith("https://"):
+        datos["image"] = evento["imagen_url"]
+    enlace = entrada_principal(evento)
+    if enlace:
+        datos["url"] = enlace["url"]
+    precio = evento.get("precio") or {}
+    if presupuesto(precio) == "gratis":
+        datos["isAccessibleForFree"] = True
+        datos["offers"] = {"@type": "Offer", "price": 0, "priceCurrency": "UYU", **({"url": enlace["url"]} if enlace else {})}
+    elif precio.get("desde") is not None:
+        datos["offers"] = {"@type": "Offer", "price": precio["desde"], "priceCurrency": precio.get("moneda") or "UYU",
+                           **({"url": enlace["url"]} if enlace else {})}
+    return datos
+
+
+def json_ld(datos: dict) -> Markup:
+    """Para <script type="application/ld+json">: un "<" en los datos no puede cerrar el script."""
+    return Markup(json.dumps({"@context": "https://schema.org", **datos}, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c"))
+
+
+def pagina_de_especial(especial: dict, lugares: dict[str, dict], ferias: dict | None = None) -> dict:
+    """Lo que lleva la página de un especial (lagestoriacultural.uy/ferias-navidenas.html): el programa entero en HTML,
+    para que lo lean los buscadores y las IAs sin correr JavaScript. Las ferias navideñas van feria por feria; los
+    demás, día por día."""
+    desde = especial["desde"].isoformat()
+    por_id = {e["id"]: e for e in especial["eventos"]}
+
+    def fila(evento: dict) -> dict:
+        funcion = _primera_funcion(evento, desde)
+        lugar = lugares.get(evento["lugar_id"], {})
+        enlace = entrada_principal(evento)
+        return {
+            "titulo": evento["titulo"], "url": enlace["url"] if enlace else None,
+            "lugar": lugar.get("nombre", ""), "direccion": lugar.get("direccion"), "barrio": lugar.get("barrio"),
+            "hora": None if funcion.get("sin_hora") else funcion["inicio"][11:16],
+            "dia": funcion["inicio"][:10], "precio": precio_texto(evento.get("precio")),
+            "descripcion": recortar(evento.get("descripcion_corta") or "", 200),
+        }
+
+    grupos = []
+    if ferias:
+        for feria in ferias["ferias"]:
+            base = por_id.get(feria["base"])
+            if not base:
+                continue
+            lugar = lugares.get(feria["lugar"], {})
+            grupos.append({
+                "titulo": feria["nombre"],
+                "detalle": " · ".join(x for x in (feria["cuando"].capitalize(), lugar.get("nombre"), lugar.get("direccion")) if x),
+                "texto": feria.get("descripcion") or base.get("descripcion_corta") or "",
+                "pagina": feria.get("pagina"),
+                "filas": [fila(por_id[i]) for i in feria["shows"] if i in por_id],
+            })
+        for titulo, ids in (("Ferias de Economía Social y Solidaria", ferias["ess"]), ("Otras ferias y actividades", ferias["otras"])):
+            if ids:
+                grupos.append({"titulo": titulo, "filas": sorted((fila(por_id[i]) for i in ids if i in por_id),
+                                                                  key=lambda f: (f["dia"], f["hora"] or ""))})
+    else:
+        filas = sorted((fila(e) for e in especial["eventos"]), key=lambda f: (f["dia"], f["hora"] or "", f["lugar"]))
+        for dia in dict.fromkeys(f["dia"] for f in filas):
+            grupos.append({"titulo": _dia_largo(dia), "por_dia": True, "filas": [f for f in filas if f["dia"] == dia]})
+
+    return {
+        "id": especial["id"], "nombre": especial["nombre"], "ruta": f"{especial['id']}.html", "anio": especial["desde"].year,
+        "descripcion": especial.get("descripcion") or "", "fecha_texto": especial.get("fecha_texto") or "",
+        "horario_texto": especial.get("horario_texto"), "pagina": especial.get("pagina"),
+        "enlace": especial.get("enlace") or ("ferias" if ferias else None),
+        "cantidad": len(especial["eventos"]), "cantidad_lugares": len({e["lugar_id"] for e in especial["eventos"]}),
+        "grupos": grupos,
+        "schema": [evento_schema(e, lugares.get(e["lugar_id"], {}), desde) for e in especial["eventos"]],
+    }
+
+
 def robots_txt(url_sitio: str) -> str:
     """Todo el sitio se puede indexar; el sitemap dice qué páginas hay."""
     return f"User-agent: *\nAllow: /\n\nSitemap: {url_sitio}sitemap.xml\n"
 
 
-def sitemap_xml(url_sitio: str, actualizado: str, con_agrega: bool = False) -> str:
-    """Las páginas del sitio, con la fecha de la última actualización de la cartelera."""
-    paginas = [("", "daily", "1.0"), ("que-es.html", "monthly", "0.5")]
+def sitemap_xml(url_sitio: str, actualizado: str, con_agrega: bool = False, especiales: tuple[str, ...] = ()) -> str:
+    """Las páginas del sitio, con la fecha de la última actualización de la cartelera. `especiales`: las rutas de las
+    páginas de los especiales en curso (cambian con cada corrida, como la portada)."""
+    paginas = [("", "daily", "1.0"), *((ruta, "daily", "0.8") for ruta in especiales), ("que-es.html", "monthly", "0.5")]
     if con_agrega:
         paginas.append((PAGINA_AGREGA, "monthly", "0.5"))
     urls = "".join(
@@ -531,6 +643,10 @@ def generar() -> Path:
     if not datos["ferias"]:
         especial_ferias = None
     barra = pestana_de_la_barra(lista_especiales, especial_ferias)
+    # Una página con el programa entero de cada especial en curso (para buscadores e IAs; la pestaña es para la gente).
+    paginas_especiales = [pagina_de_especial(e, lugares) for e in lista_especiales if e["eventos"]]
+    if especial_ferias:
+        paginas_especiales.append(pagina_de_especial(especial_ferias, lugares, datos["ferias"]))
 
     # "Festivales" va como etiqueta aparte (incluye festivales de cualquier rubro).
     categorias = [(k, v, por_categoria[k]) for k, v in CATEGORIAS.items() if por_categoria[k] and k != "festival"]
@@ -585,6 +701,10 @@ def generar() -> Path:
         pestana_celu=(lista_especiales[0]["pestana_corta"] or lista_especiales[0]["pestana"].split()[-1]) if len(lista_especiales) == 1 else "Especiales",
         icono_especial=lista_especiales[0]["icono"] if len(lista_especiales) == 1 else None,
         especiales=lista_especiales,
+        paginas_especiales=paginas_especiales,
+        sitio_schema=json_ld({"@type": "WebSite", "name": NOMBRE_SITIO, "url": URL_SITIO, "inLanguage": "es-UY",
+                              "description": "Agenda cultural de Montevideo: teatro, música, cine, museos, talleres y "
+                                             "más, de muchas fuentes en un solo lugar. Gratis y sin publicidad."}),
         # Un "<" en los datos podría cerrar el <script> donde van embebidos: va escapado (JSON lo lee igual).
         datos_json=json.dumps(datos, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c"),
     )
@@ -613,9 +733,18 @@ def generar() -> Path:
                 sitio=NOMBRE_SITIO, url_sitio=URL_SITIO, nombre=especial["nombre"], enlace=especial["enlace"],
                 descripcion=f"{especial['nombre']}: todo el programa en un lugar, para filtrar y armar tu recorrido.",
             ), encoding="utf-8")
+    for pagina_especial in paginas_especiales:
+        (SALIDA / pagina_especial["ruta"]).write_text(entorno.get_template("especial.html.j2").render(
+            sitio=NOMBRE_SITIO, url_sitio=URL_SITIO, especial=pagina_especial, agrega_tu_evento=bool(agrega),
+            generado=fecha_corta(generado) if generado else "",
+            schema=json_ld({"@graph": pagina_especial["schema"]}),
+        ), encoding="utf-8")
     # Para los buscadores.
     (SALIDA / "robots.txt").write_text(robots_txt(URL_SITIO), encoding="utf-8")
-    (SALIDA / "sitemap.xml").write_text(sitemap_xml(URL_SITIO, (generado or datetime.now().isoformat())[:10], bool(agrega)), encoding="utf-8")
+    (SALIDA / "sitemap.xml").write_text(sitemap_xml(
+        URL_SITIO, (generado or datetime.now().isoformat())[:10], bool(agrega), tuple(p["ruta"] for p in paginas_especiales),
+    ), encoding="utf-8")
+    (SALIDA / "indexnow.txt").write_text(INDEXNOW_CLAVE, encoding="utf-8")
     # Los afiches que mandan los organizadores (ver cartelera/scrapers/propuestos.py).
     if (DIR_DATOS / "afiches").is_dir():
         shutil.copytree(DIR_DATOS / "afiches", SALIDA / "afiches")

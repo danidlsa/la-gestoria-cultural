@@ -204,3 +204,42 @@ def test_periodo_de_una_muestra_con_inauguracion():
     assert periodo_muestra({"funciones": funciones, "hasta": None}).startswith("Inaugura el ")
     assert periodo_muestra({"funciones": funciones, "hasta": None}).endswith(" · 19:00")
     assert periodo_muestra({"funciones": funciones[1:], "hasta": None}).startswith("Desde el ")
+
+
+def test_evento_schema_para_buscadores_e_ias():
+    from cartelera.sitio.generar import evento_schema
+    evento = {"titulo": "Concierto", "descripcion_corta": "Un show", "imagen_url": "https://x.uy/a.jpg", "muestra": False,
+              "funciones": [{"inicio": "2026-12-01T21:00:00-03:00", "sin_hora": False, "fin": None},
+                            {"inicio": "2026-12-12T00:00:00-03:00", "sin_hora": True, "fin": None}],
+              "precio": {"desde": 450.0, "hasta": 600.0, "moneda": "UYU", "gratis": False},
+              "entradas": [{"url": "https://tickantel.com.uy/x", "via": "tickantel"}], "fuentes": []}
+    lugar = {"nombre": "Sala Zitarrosa", "direccion": "Av. 18 de Julio 1012", "lat": -34.9, "lon": -56.19}
+    datos = evento_schema(evento, lugar, desde="2026-12-10")
+    assert datos["startDate"] == "2026-12-12"  # la primera función del especial, y sin hora: solo la fecha
+    assert datos["location"]["address"]["streetAddress"] == "Av. 18 de Julio 1012"
+    assert datos["offers"] == {"@type": "Offer", "price": 450.0, "priceCurrency": "UYU", "url": "https://tickantel.com.uy/x"}
+    assert "isAccessibleForFree" not in datos and datos["image"] == "https://x.uy/a.jpg"
+
+
+def test_json_ld_no_cierra_el_script():
+    from cartelera.sitio.generar import json_ld
+    assert "</script>" not in json_ld({"name": "a </script> b"})
+
+
+def test_pagina_de_especial_va_dia_por_dia():
+    from datetime import date
+    from cartelera.sitio.generar import pagina_de_especial
+    def evento(id_, inicio, lugar="sala"):
+        return {"id": id_, "titulo": id_, "lugar_id": lugar, "funciones": [{"inicio": inicio, "sin_hora": False, "fin": None}],
+                "precio": {"gratis": True}, "entradas": [], "fuentes": [{"fuente": "x", "url": f"https://x.uy/{id_}"}]}
+    especial = {"id": "noche-x", "nombre": "Noche X", "desde": date(2026, 12, 11), "fecha_texto": "Viernes 11 de diciembre",
+                "eventos": [evento("b", "2026-12-12T20:00:00-03:00"), evento("a", "2026-12-11T19:00:00-03:00", "otra")]}
+    pagina = pagina_de_especial(especial, {"sala": {"nombre": "Sala", "direccion": "Soriano 1"}})
+    assert pagina["ruta"] == "noche-x.html" and pagina["cantidad"] == 2 and pagina["cantidad_lugares"] == 2
+    assert [g["titulo"] for g in pagina["grupos"]] == ["Viernes 11 de diciembre", "Sábado 12 de diciembre"]
+    assert pagina["grupos"][1]["filas"][0]["direccion"] == "Soriano 1" and len(pagina["schema"]) == 2
+
+
+def test_el_sitemap_lleva_las_paginas_de_especiales():
+    from cartelera.sitio.generar import sitemap_xml
+    assert "<loc>https://ejemplo.uy/ferias-navidenas.html</loc>" in sitemap_xml("https://ejemplo.uy/", "2026-12-05", especiales=("ferias-navidenas.html",))

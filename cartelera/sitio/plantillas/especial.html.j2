@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es-UY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {#- El programa entero de un especial en curso (las ferias navideñas, los Sábados en Ciudad Vieja), en HTML y con
+      datos estructurados (schema.org/Event), para que lo encuentren los buscadores y lo puedan citar las IAs.
+      La pestaña de la agenda es para la gente: filtros, mapa y recorrido. Esta página lleva ahí. #}
+  {%- set titulo = especial.nombre ~ " " ~ especial.anio ~ " en Montevideo: programa completo · " ~ sitio %}
+  {%- set descripcion = (especial.descripcion ~ " " if especial.descripcion else "") ~ "Las " ~ especial.cantidad ~ " actividades, con día, hora, lugar y precio, en un solo lugar." %}
+  {%- set ruta = especial.ruta %}
+{% include "_metadatos.html.j2" %}
+  <!-- Política de contenido: solo corre código del propio sitio (y Leaflet, verificado); ningún script en línea.
+       Las imágenes de los eventos vienen de cada fuente, siempre por https. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' https://cdnjs.cloudflare.com; img-src 'self' https: data:; font-src 'self'; connect-src 'self' https://la-gestoria-cultural.goatcounter.com; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="preload" href="fuentes/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- Ícono de la pestaña: SVG para los navegadores actuales, PNG para los viejos y para la pantalla de inicio del iPhone. -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <!-- Para guardarla en la pantalla de inicio del celular, como una app. -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="apple-mobile-web-app-title" content="La Gestoría">
+  <meta name="theme-color" content="#3256A8">
+  <script src="tema-inicio.js"></script>
+  <script type="application/ld+json">{{ schema }}</script>
+  <!-- Contador de visitas anónimo (GoatCounter, sin cookies). El script se sirve desde el sitio (count.v4.js, licencia ISC);
+       solo manda la visita a la cuenta del proyecto. -->
+  <script data-goatcounter="https://la-gestoria-cultural.goatcounter.com/count" async src="goatcounter.js"></script>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="cabezal">
+    <div class="contenedor cabezal-interior">
+      <div class="marca">
+        <h1><a href="index.html">La Gestoría <span>Cultural</span></a></h1>
+        <p class="bajada">Tu agenda cultural gratuita, sin publicidad y libre de IA para hacer planes en Montevideo.</p>
+      </div>
+      <p class="cifras"><button type="button" class="boton-tema" id="boton-tema" aria-pressed="false" aria-label="Modo oscuro"><span class="tema-icono" aria-hidden="true">☾</span> <span class="tema-texto" aria-hidden="true">Oscuro</span></button></p>
+    </div>
+    <nav class="contenedor secciones" aria-label="Secciones">
+      <a class="pastilla" href="index.html">← Volver a la cartelera</a>
+      <a class="pastilla aparte" href="que-es.html">¿Qué es La Gestoría?</a>
+    </nav>
+  </header>
+
+  <main class="contenedor">
+    <article class="que-es programa-especial">
+      <h2 class="programa-titulo">{{ especial.nombre }}{% if especial.fecha_texto %} <span class="programa-fecha">{{ especial.fecha_texto }}</span>{% endif %}</h2>
+      {%- if especial.descripcion %}
+      <p>{{ especial.descripcion }}</p>
+      {%- endif %}
+      <p>{{ especial.cantidad }} actividades en {{ especial.cantidad_lugares }} lugares de Montevideo{% if especial.horario_texto %}, {{ especial.horario_texto }}{% endif %}.
+        Programa armado por {{ sitio }} a partir de las fuentes oficiales{% if generado %}, actualizado el {{ generado }}{% endif %}.
+        {%- if especial.pagina %} Página oficial: <a href="{{ especial.pagina }}">{{ especial.pagina|enlace_legible }}</a>.{% endif %}</p>
+      <p class="programa-abrir"><a class="pastilla" href="index.html{% if especial.enlace %}#{{ especial.enlace }}{% endif %}">Abrilo en la agenda para filtrar, ver el mapa y armar tu recorrido →</a></p>
+
+      {%- for grupo in especial.grupos %}
+      <section class="programa-grupo">
+        <h3>{{ grupo.titulo }}</h3>
+        {%- if grupo.detalle %}<p class="programa-detalle">{{ grupo.detalle }}</p>{% endif %}
+        {%- if grupo.texto %}<p>{{ grupo.texto }}</p>{% endif %}
+        {%- if grupo.pagina %}<p><a href="{{ grupo.pagina }}">Más información ↗</a></p>{% endif %}
+        {%- if grupo.filas %}
+        <ul class="programa-lista">
+          {%- for fila in grupo.filas %}
+          <li>
+            <strong>{% if fila.url %}<a href="{{ fila.url }}">{{ fila.titulo }}</a>{% else %}{{ fila.titulo }}{% endif %}</strong>
+            <span class="programa-datos">
+              {%- if not grupo.por_dia %}{{ fila.dia|fecha_corta(true) }}{% if fila.hora %} · {% endif %}{% endif %}
+              {%- if fila.hora %}{{ fila.hora }}{% endif %}
+              {%- if fila.lugar %}{% if fila.hora or not grupo.por_dia %} · {% endif %}{{ fila.lugar }}{% if fila.direccion %} ({{ fila.direccion }}{% if fila.barrio %}, {{ fila.barrio }}{% endif %}){% endif %}{% endif %}
+              {%- if fila.precio %} · {{ fila.precio }}{% endif %}</span>
+            {%- if fila.descripcion %}
+            <span class="programa-texto">{{ fila.descripcion }}</span>
+            {%- endif %}
+          </li>
+          {%- endfor %}
+        </ul>
+        {%- endif %}
+      </section>
+      {%- endfor %}
+    </article>
+  </main>
+  <footer class="contenedor pie-pagina">
+    <p><strong>{{ sitio }}</strong> · Montevideo, 2026 · Proyecto sin fines de lucro</p>
+    <p>Cada evento enlaza a su fuente original para comprar o reservar.
+       <a href="que-es.html">Qué es</a> · <a href="que-es.html#fuentes">Fuentes</a> · {% if agrega_tu_evento %}<a href="agrega-tu-evento.html">Agregá tu evento</a> · {% endif %}<a href="que-es.html#privacidad">Privacidad</a> · <a href="eventos.json">Datos</a></p>
+  </footer>
+  <script src="tema.js"></script>
+</body>
+</html>
