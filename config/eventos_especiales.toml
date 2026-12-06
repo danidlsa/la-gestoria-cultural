@@ -75,7 +75,7 @@ pagina = "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/noticias/
 pagina_texto = "gub.uy, Ministerio de Educación y Cultura"
 # En este orden, de Ciudad Vieja hacia afuera. Cada lugar dice la suya en el archivo del programa.
 zonas = [
-    "Ciudad Vieja", "Centro", "Cordón, Aguada y Palermo", "Parque Rodó y Punta Carretas", "Parque Batlle y Buceo",
+    "Ciudad Vieja", "Centro y Palermo", "Cordón y Aguada", "Parque Rodó y Punta Carretas", "Parque Batlle y Buceo",
     "Prado y alrededores", "Cerro", "Colón y Peñarol", "Piedras Blancas y Villa García", "Santiago Vázquez",
 ]
 # El mapa de zonas de "Por museo": cada zona es una mancha de forma irregular en un dibujo de Montevideo, con la costa
@@ -87,10 +87,10 @@ zonas = [
 "Piedras Blancas y Villa García" = [70, 2, 28, 23]
 "Cerro" = [2, 30, 22, 22]
 "Prado y alrededores" = [26, 25, 26, 22]
-"Cordón, Aguada y Palermo" = [53, 26, 26, 24]
+"Cordón y Aguada" = [53, 26, 26, 24]
 "Parque Batlle y Buceo" = [80, 28, 19, 29]
 "Ciudad Vieja" = [15, 53, 34, 30]
-"Centro" = [50, 52, 24, 22]
+"Centro y Palermo" = [50, 52, 24, 22]
 "Parque Rodó y Punta Carretas" = [74, 59, 25, 24]
 
 
