@@ -1,15 +1,15 @@
 name: Estadísticas de Instagram
 
 # Guarda las estadísticas de la cuenta de Instagram de La Gestoría en el repo PRIVADO del histórico (carpeta instagram/):
-# seguidores por día, cada publicación y cada historia (scripts/estadisticas_instagram.py). No toca la página ni la rama
+# seguidores por día y cada publicación (scripts/estadisticas_instagram.py). No toca la página ni la rama
 # datos: en este repo público no queda ninguna cifra. Está acá solo porque acá está la clave de Meta (INSTAGRAM_TOKEN);
 # escribe en el privado con la misma llave que el histórico (HISTORICO_SSH_KEY y vars.HISTORICO_REPO).
-# Meta solo guarda los seguidores diarios 30 días y las historias 24 horas: por eso corre dos veces por día y acumula.
-# 10:37 y 23:37 de Uruguay (UTC-3), lejos de las corridas de los bares, que usan el mismo límite de pedidos de Meta.
+# Meta solo guarda los seguidores diarios 30 días: con una vez por semana alcanza para no perder ninguno, y acumula.
+# Los lunes a las 10:37 de Uruguay (UTC-3), lejos de las corridas de los bares, que usan el mismo límite de pedidos de Meta.
 # Se puede correr a mano desde Actions → Estadísticas de Instagram → Run workflow.
 on:
   schedule:
-    - cron: "37 2,13 * * *"
+    - cron: "37 13 * * 1"
   workflow_dispatch:
 
 permissions: {}
