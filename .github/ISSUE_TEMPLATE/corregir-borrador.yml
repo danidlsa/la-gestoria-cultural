@@ -8,7 +8,7 @@ labels: ["corregir-borrador"]
 body:
   - type: markdown
     attributes:
-      value: Cambiá solo lo que esté mal y mandalo. Si el evento tiene varias fechas, acá aparece la primera; si cambiás el día o la hora, queda una sola función.
+      value: Arriba, en el título, está cómo va a salir. Completá solo lo que esté mal y dejá vacío lo demás (vacío = no cambia). Si el evento tiene varias fechas y cambiás el día o la hora, queda una sola función.
   - type: input
     id: id
     attributes:
@@ -28,7 +28,7 @@ body:
     id: hora
     attributes:
       label: Hora
-      description: "Así: 21:30. Vacía si no tiene hora."
+      description: "Así: 21:30. Para sacarle la hora, escribí: sin hora"
   - type: input
     id: lugar
     attributes:

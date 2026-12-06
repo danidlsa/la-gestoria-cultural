@@ -53,12 +53,12 @@ def borrador(**cambios):
     return {**b, **cambios}
 
 
-def test_el_renglon_trae_un_link_completado(repo):
+def test_el_renglon_trae_un_link_con_lo_que_va_a_salir(repo):
     link = desde_el_link(next(l for l in ig.renglon_del_borrador(borrador(), AHORA).splitlines() if "✏️" in l)
                          .split("(", 1)[1].rstrip(")"))
-    assert link["template"] == "corregir-borrador.yml" and link["title"] == "Corregir: El Bar: Jazz"
-    assert link["id"] == "elbar-20261205" and link["dia"] == "5/12" and link["hora"] == "21:00"
-    assert link["lugar"] == "El Bar" and link["direccion"] == "Ejido 1234" and link["categoria"] == "musica"
+    # Los campos van vacíos (GitHub pisa lo que se edita en un campo completado por el link): lo actual, en el título.
+    assert link == {"template": "corregir-borrador.yml", "id": "elbar-20261205",
+                    "title": "Corregir: El Bar: Jazz · 5/12 21:00 · El Bar · musica"}
 
 
 def test_corregir_solo_lo_que_cambio(repo, monkeypatch):
@@ -98,11 +98,15 @@ def test_corregir_el_lugar_el_dia_sin_hora_y_descartar(repo, monkeypatch):
     monkeypatch.setattr(ig, "avisos_en_github", lambda: [])
     valores = desde_el_link(f.link_para_corregir(borrador(), AHORA))
     f.corregir(9, cuerpo_de_formulario(f.CAMPOS_CORREGIR, {
-        **valores, "dia": "6/12", "hora": "", "lugar": "Plaza Fabini", "direccion": "", "categoria": "Fiesta"}), AHORA)
+        **valores, "dia": "6/12", "hora": "sin hora", "lugar": "Plaza Fabini", "direccion": "", "categoria": "Fiesta"}), AHORA)
     evento = ig.evento_de(borrador(), AHORA)
     assert evento.lugar.nombre == "Plaza Fabini" and evento.lugar.direccion is None and evento.categoria == "fiesta"
     ((funcion,),) = [evento.funciones]
     assert funcion.sin_hora and funcion.inicio.day == 6
+
+    ig.CORRECCIONES_FORMULARIO.unlink()
+    f.corregir(9, cuerpo_de_formulario(f.CAMPOS_CORREGIR, {**valores, "dia": "7/12"}), AHORA)
+    assert [(x.inicio.day, x.inicio.hour) for x in ig.evento_de(borrador(), AHORA).funciones] == [(7, 21)]
 
     with pytest.raises(ValueError, match="categoría"):
         f.corregir(9, cuerpo_de_formulario(f.CAMPOS_CORREGIR, {**valores, "categoria": "rock"}), AHORA)
