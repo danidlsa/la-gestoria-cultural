@@ -1,9 +1,11 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-06T17:44:29.491456-03:00",
+ "corrida": "2026-12-06T18:23:42.739353-03:00",
  "ok": true,
- "cantidad": 53,
- "errores": [],
+ "cantidad": 52,
+ "errores": [
+  "Meta cortó por límite de pedidos: 86 cuentas sin leer (van primero la próxima vez)"
+ ],
  "eventos": [
   {
    "fuente": "instagram_bares",
@@ -159,49 +161,6 @@
    ],
    "beneficios": [],
    "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/0a16326214de.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "diomedes_libros-20261205",
-   "url": "https://www.instagram.com/reel/DgkZur8RRYf/",
-   "titulo": "Diomedes Libros: FERIA TEMÁTICA - BIOGRAFÍAS",
-   "categoria": "feria",
-   "categoria_segura": false,
-   "descripcion_corta": "FERIA TEMÁTICA - BIOGRAFÍAS HOY HASTA LAS 21 MAÑANA DE 15 A 21 HORAS BVR. ESPAÑA 2129 ( PARQUE RODÓ)",
-   "lugar": {
-    "nombre": "Diomedes Libros",
-    "direccion": "Bulevar España 2129",
-    "lat": null,
-    "lon": null,
-    "barrio": "Cordón",
-    "alternativas": [],
-    "instagram": "diomedes_libros"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T15:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/reel/DgkZur8RRYf/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": null,
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
