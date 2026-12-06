@@ -107,9 +107,13 @@ def valores_actuales(b: dict, ahora: datetime) -> dict[str, str]:
 
 
 def link_para_corregir(b: dict, ahora: datetime) -> str:
-    valores = {k: v for k, v in valores_actuales(b, ahora).items() if v}
-    parametros = {"template": PLANTILLA_CORREGIR, "title": TITULO_CORREGIR + ig.recortar(valores["titulo"], 80),
-**valores}
+    """El link al formulario: solo con el borrador. Lo que va a salir se ve en el título del formulario, y los campos
+    quedan vacíos: GitHub vuelve a poner lo que trae el link en un campo cuando se lo edita (6/12/2026), así que
+    completados no se podían cambiar."""
+    v = valores_actuales(b, ahora)
+    cuando = f"{v['dia']} {v['hora'] or 'sin hora'}"
+    resumen = " · ".join(x for x in (ig.recortar(v["titulo"], 70), cuando, v["lugar"], v["categoria"]) if x)
+    parametros = {"template": PLANTILLA_CORREGIR, "title": TITULO_CORREGIR + resumen, "id": v["id"]}
     return f"https://github.com/{_repo()}/issues/new?" + urlencode(parametros, quote_via=quote)
 
 
@@ -202,9 +206,12 @@ def cambios_pedidos(campos: dict[str, str], b: dict, ahora: datetime) -> dict:
     cambios: dict = {}
     if campos["titulo"] and not _igual(campos["titulo"], antes["titulo"]):
         cambios["titulo"] = campos["titulo"].strip()
-    if not _igual(campos["dia"], antes["dia"]) or not _igual(campos["hora"], antes["hora"]):
-        hora = leer_hora(campos["hora"])
-        cambios["inicio"] = _inicio(leer_dia(campos["dia"] or antes["dia"], ahora), hora).isoformat()
+    # Un campo vacío no cambia nada. La hora se saca escribiendo "sin hora".
+    dia = campos["dia"] if campos["dia"] and not _igual(campos["dia"], antes["dia"]) else ""
+    hora_nueva = campos["hora"] if campos["hora"] and not _igual(campos["hora"], antes["hora"]) else ""
+    if dia or hora_nueva:
+        hora = leer_hora(hora_nueva or antes["hora"])
+        cambios["inicio"] = _inicio(leer_dia(dia or antes["dia"], ahora), hora).isoformat()
         cambios["sin_hora"] = hora is None
     if campos["lugar"] and not _igual(campos["lugar"], antes["lugar"]):
         cambios["lugar"] = campos["lugar"].strip()
