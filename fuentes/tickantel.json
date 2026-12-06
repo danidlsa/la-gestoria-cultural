@@ -1,61 +1,13 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-05T23:25:35.123413-03:00",
+ "corrida": "2026-12-06T16:22:22.113456-03:00",
  "ok": true,
- "cantidad": 65,
+ "cantidad": 64,
  "errores": [
   "https://tickantel.com.uy/ng/espectaculo/40021784/la-trampa: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-LaTrampa?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
   "https://tickantel.com.uy/ng/espectaculo/40021961/la-bajada-2026: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-LaBajada?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
  ],
  "eventos": [
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021944",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021944/muestra-academica-de-ballet-2026",
-   "titulo": "Muestra Académica de Ballet 2026",
-   "categoria": "danza",
-   "categoria_segura": false,
-   "descripcion_corta": "La puesta en escena de este Ballet Clásico esta inspirada en la novela de Don Quijote de la Mancha de Miguel de Cervantes y recrea algunas de las hazañas de Don Quijote y su escudero Sancho Panza : La lucha con los Molinos de Viento y las Bodas de Kitri y Basilio. Apto para todo publico – Duración…",
-   "lugar": {
-    "nombre": "Auditorio Nelly Goitiño",
-    "direccion": null,
-    "lat": -34.90642,
-    "lon": -56.19628,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T11:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 600.0,
-    "hasta": 600.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021944/muestra-academica-de-ballet-2026",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021944/BANNER-INES_CAMOU_DONQUIJOTE(1).png",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
   {
    "fuente": "tickantel",
    "id_externo": "40021985",

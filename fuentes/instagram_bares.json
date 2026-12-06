@@ -1,9 +1,11 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-05T23:36:21.229698-03:00",
+ "corrida": "2026-12-06T16:36:23.191942-03:00",
  "ok": true,
- "cantidad": 57,
- "errores": [],
+ "cantidad": 51,
+ "errores": [
+  "Meta cortó por límite de pedidos: 2 cuentas sin leer (van primero la próxima vez)"
+ ],
  "eventos": [
   {
    "fuente": "instagram_bares",
@@ -169,97 +171,6 @@
   },
   {
    "fuente": "instagram_bares",
-   "id_externo": "mambapercusion-20261205",
-   "url": "https://www.instagram.com/p/DfniyXLgX1E/",
-   "titulo": "Estamos muy felices de contarles que se viene la fiesta de fin de año de Mamba a la…",
-   "categoria": "fiesta",
-   "categoria_segura": false,
-   "descripcion_corta": "Estamos muy felices de contarles que se viene la fiesta de fin de año de Mamba a la Calle de Noche con invitadas de lujo El 5 de diciembre nos encontramos en el lugar de siempre para despedir el año como más nos gusta: ¡con música, baile mucho Mamba y acceso gratuito! La primera tanda de accesos ya…",
-   "lugar": {
-    "nombre": "Plaza Viejo Pancho",
-    "direccion": null,
-    "lat": -34.910003,
-    "lon": -56.1576635,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-05T00:00:00-03:00",
-     "fin": null,
-     "sin_hora": true,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DfniyXLgX1E/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/986198210831.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "municipioe-20261205",
-   "url": "https://www.instagram.com/p/Dgi2DCEzPCw/",
-   "titulo": "Municipio E: Vuelve Montevideo Mascotas!",
-   "categoria": "otros",
-   "categoria_segura": false,
-   "descripcion_corta": "Aclaración importante sobre la entrega de contenedores intradomiciliarios a realizarse el día de mañana, Sábado 05 de diciembre por parte de la Intendencia de Montevideo en el barrio Carrasco Norte.",
-   "lugar": {
-    "nombre": "Municipio E",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-05T00:00:00-03:00",
-     "fin": null,
-     "sin_hora": true,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/Dgi2DCEzPCw/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/36102d55df01.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "instagram_bares",
    "id_externo": "diomedes_libros-20261205",
    "url": "https://www.instagram.com/reel/DgkZur8RRYf/",
    "titulo": "Diomedes Libros: FERIA TEMÁTICA - BIOGRAFÍAS",
@@ -298,106 +209,6 @@
    "enlaces": [],
    "ciclo": null,
    "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "bluzzbar-20261205",
-   "url": "https://www.instagram.com/p/Dgaw-THgf1o/",
-   "titulo": "Bluzz: Carmen de los Santos y Barby Aguirre",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Este sábado 5 de diciembre desde las 21h recibimos a carmelasant_ y soybarbyaguirre Toque con entrada libre y colaboración voluntaria. Carmen De los Santos presenta temas de su reciente disco Amater. Acompañada por el pianista Gonzalo Gravina, harán instrumentales y canciones a dos teclados Barby…",
-   "lugar": {
-    "nombre": "Bluzz Bar",
-    "direccion": "Canelones 760",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": "bluzzbar"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-05T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/Dgaw-THgf1o/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/89f4188f2aee.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [
-    "bar"
-   ],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "theshannonuy-20261205",
-   "url": "https://www.instagram.com/p/Dgc0cmzRzuO/",
-   "titulo": "The Shannon: IRISH FESTIVAL",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Sábado 5/Diciembre: IRISH FESTIVAL TREBOADA Y FIGHT CLUB Música celta y lo mejor del Brit Pop y rock - 22 hs Cubierto artístico $250 Club Shannon: CULPA DEL ALEMAN Rock&Pop - 22 hs Cubierto artístico $100 Nota: el cubierto artístico se cobra en efectivo o por transferencia. Gracias por valorar y…",
-   "lugar": {
-    "nombre": "The Shannon irish pub",
-    "direccion": "Bartolomé Mitre 1318",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": "theshannonuy"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-05T22:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 100.0,
-    "hasta": 250.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/Dgc0cmzRzuO/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/07b9433cb047.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [
-    "bar"
-   ],
    "muestra": false,
    "hasta": null
   },
@@ -481,100 +292,6 @@
    ],
    "beneficios": [],
    "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/521f7f14ecf8.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "peatonaltours-20261206",
-   "url": "https://www.instagram.com/p/Df-fdHmyuNL/",
-   "titulo": "Peatonal Tours: ᴛᴏᴜʀ ᴘᴀᴛʀɪᴍᴏɴɪᴀʟ ʏ ᴀʀǫᴜɪᴛᴇᴄᴛóɴɪᴄᴏ",
-   "categoria": "tour",
-   "categoria_segura": true,
-   "descripcion_corta": "CUPOS AGOTADOS TOUR PATRIMONIAL Y ARQUITECTÓNICO Como cierre de año de Paseo Centro y en el marco de la Feria Una celebración a Montevideo , realizaremos un recorrido por nuestra avenida principal descubriendo la historia de los edificios más emblemáticos y junto a ellos sus historias tan…",
-   "lugar": {
-    "nombre": "Plaza Cagancha",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T11:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/Df-fdHmyuNL/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/b8fb350079c0.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "unacelebracionamontevideo-20261206",
-   "url": "https://www.instagram.com/p/Dgdnc4PlsoZ/",
-   "titulo": "Una celebración a Montevideo: Líneas como diario de ciudad.",
-   "categoria": "otros",
-   "categoria_segura": false,
-   "descripcion_corta": "Todo empezó con la idea de una feria y el domingo 6 de diciembre, de 13:00 a 20:00 horas, en ClubCulturalCharco tendremos ilustradores, dibujantes, fotógrafos y otros proyectos que tendrán sus stands para que puedas acercarte a conocer sus trabajos y llevarte algo lindo de recuerdo o para regalar…",
-   "lugar": {
-    "nombre": "Club Cultural Charco",
-    "direccion": "Maldonado 1477",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [
-     "Club Cultural Charco",
-     "Maldonado 1477"
-    ],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T13:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/Dgdnc4PlsoZ/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/1777b9968aad.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
