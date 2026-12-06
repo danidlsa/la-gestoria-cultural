@@ -1,58 +1,10 @@
 {
  "fuente": "tikzet",
- "corrida": "2026-12-05T16:31:28.957968-03:00",
+ "corrida": "2026-12-05T23:35:58.316484-03:00",
  "ok": true,
- "cantidad": 16,
+ "cantidad": 14,
  "errores": [],
  "eventos": [
-  {
-   "fuente": "tikzet",
-   "id_externo": "62b4452f-beeb-4658-ab31-c96ce7864808",
-   "url": "https://www.tikzet.com/events/fiesta-de-fin-de-ano-ysc",
-   "titulo": "Fiesta de fin de año YSC",
-   "categoria": "fiesta",
-   "categoria_segura": false,
-   "descripcion_corta": null,
-   "lugar": {
-    "nombre": "Tropas al oeste S/N",
-    "direccion": "Tropas al oeste S/N",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-05T21:00:00-03:00",
-     "fin": "2026-12-06T03:30:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 300.0,
-    "hasta": 300.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.tikzet.com/events/fiesta-de-fin-de-ano-ysc",
-     "via": "tikzet"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://cdn.tikzet.com/images%2F21482297-8280-463e-81b9-5662bd6add66.original",
-   "productor": "Young Sporting Club",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
   {
    "fuente": "tikzet",
    "id_externo": "488fee8e-a536-4839-9877-84a3ba255236",
@@ -151,54 +103,6 @@
   },
   {
    "fuente": "tikzet",
-   "id_externo": "61733cff-1049-49da-982a-07d021e32ecd",
-   "url": "https://www.tikzet.com/events/ssat-a8b4",
-   "titulo": "SSAT",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Vuelve _ssat en formato acústico a El Hormiguero, siempre acompañado por el beatboxing y la percusión de Alex Beatbox y nuevos invitados especiales para compartir una noche de sábado. *El show es con sillas y las mesas son compartidas.",
-   "lugar": {
-    "nombre": "El Hormiguero",
-    "direccion": "San Salvador 1644",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-05T21:30:00-03:00",
-     "fin": "2026-12-05T23:59:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 300.0,
-    "hasta": 300.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.tikzet.com/events/ssat-a8b4",
-     "via": "tikzet"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://cdn.tikzet.com/images%2F8fbcd66b-a5fe-4b91-ac66-93271191c09b.original",
-   "productor": "El Hormiguero",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tikzet",
    "id_externo": "7ebaa549-795f-4525-9c8f-3a963e1372c9",
    "url": "https://www.tikzet.com/events/javier-ventoso",
    "titulo": "Javier Ventoso",
@@ -237,6 +141,54 @@
    ],
    "beneficios": [],
    "imagen_url": "https://cdn.tikzet.com/images%2Ffe957b7d-f2ed-4c67-a998-1da80da079f2.original",
+   "productor": "El Hormiguero",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "tikzet",
+   "id_externo": "d9dd7c05-722e-48c0-b5a5-cb0a53957c55",
+   "url": "https://www.tikzet.com/events/marcelo-fernandez-damian-gadea",
+   "titulo": "Marcelo Fernández & Damián Gadea",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Marcelo y Damián se juntan en un toque íntimo para recorrer varios años de música compartida. Una noche de claroscuros, con canciones propias y clásicos del costado más nocturno del rock. La banda se arma y se desarma según lo exija la velada. Compartiremos el escenario con grandes músicos y amigos…",
+   "lugar": {
+    "nombre": "El Hormiguero",
+    "direccion": "San Salvador 1644",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-10T21:00:00-03:00",
+     "fin": "2026-12-10T23:59:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 400.0,
+    "hasta": 400.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.tikzet.com/events/marcelo-fernandez-damian-gadea",
+     "via": "tikzet"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cdn.tikzet.com/images%2Fa63c425a-116c-4b51-8860-8df68c76c6d4.original",
    "productor": "El Hormiguero",
    "region": "montevideo",
    "enlaces": [],
@@ -286,54 +238,6 @@
    "beneficios": [],
    "imagen_url": "https://cdn.tikzet.com/images%2Fa6e3f2a6-204c-4a88-b776-9da45bc0b2e4.original",
    "productor": "LaPiqué",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tikzet",
-   "id_externo": "d9dd7c05-722e-48c0-b5a5-cb0a53957c55",
-   "url": "https://www.tikzet.com/events/marcelo-fernandez-damian-gadea",
-   "titulo": "Marcelo Fernández & Damián Gadea",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Marcelo y Damián se juntan en un toque íntimo para recorrer varios años de música compartida. Una noche de claroscuros, con canciones propias y clásicos del costado más nocturno del rock. La banda se arma y se desarma según lo exija la velada. Compartiremos el escenario con grandes músicos y amigos…",
-   "lugar": {
-    "nombre": "El Hormiguero",
-    "direccion": "San Salvador 1644",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-10T21:00:00-03:00",
-     "fin": "2026-12-10T23:59:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 400.0,
-    "hasta": 400.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.tikzet.com/events/marcelo-fernandez-damian-gadea",
-     "via": "tikzet"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://cdn.tikzet.com/images%2Fa63c425a-116c-4b51-8860-8df68c76c6d4.original",
-   "productor": "El Hormiguero",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -631,54 +535,6 @@
   },
   {
    "fuente": "tikzet",
-   "id_externo": "fd89a593-525c-4b6b-b8c0-33b17083165f",
-   "url": "https://www.tikzet.com/events/taller-de-pastas-sin-gluten-b69f",
-   "titulo": "Taller de Pastas Sin Gluten",
-   "categoria": "taller",
-   "categoria_segura": false,
-   "descripcion_corta": "El Taller de Pastas Sin Gluten es una clase totalmente práctica donde elaborás y aprendés cómo usar y combinar harinas integrales para que la masa funcione de verdad, no solo esa vez sino en tu casa también. Trabajás dos masas base: una para pastas largas y cortas, y otra para rellenas. Armás y…",
-   "lugar": {
-    "nombre": "Clorofila Estudio",
-    "direccion": "Maldonado 1976, Parque Rodó, Montevideo, Uruguay",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-19T15:00:00-03:00",
-     "fin": "2026-12-19T18:30:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 2700.0,
-    "hasta": 2700.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.tikzet.com/events/taller-de-pastas-sin-gluten-b69f",
-     "via": "tikzet"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://cdn.tikzet.com/images%2Fba8d2484-1f73-4c8b-b70d-5e4e84d6c2a2.original",
-   "productor": "Clorofila Estudio",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tikzet",
    "id_externo": "422b9299-5749-4c7e-b865-d49445b92276",
    "url": "https://www.tikzet.com/events/metal-combativo-666",
    "titulo": "Metal Combativo 666",
@@ -718,6 +574,54 @@
    "beneficios": [],
    "imagen_url": "https://cdn.tikzet.com/images%2Fb314236e-b6f8-4e08-8233-3d4873e57ff5.original",
    "productor": "Lalucha está en vos",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "tikzet",
+   "id_externo": "fd89a593-525c-4b6b-b8c0-33b17083165f",
+   "url": "https://www.tikzet.com/events/taller-de-pastas-sin-gluten-b69f",
+   "titulo": "Taller de Pastas Sin Gluten",
+   "categoria": "taller",
+   "categoria_segura": false,
+   "descripcion_corta": "El Taller de Pastas Sin Gluten es una clase totalmente práctica donde elaborás y aprendés cómo usar y combinar harinas integrales para que la masa funcione de verdad, no solo esa vez sino en tu casa también. Trabajás dos masas base: una para pastas largas y cortas, y otra para rellenas. Armás y…",
+   "lugar": {
+    "nombre": "Clorofila Estudio",
+    "direccion": "Maldonado 1976, Parque Rodó, Montevideo, Uruguay",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-19T15:00:00-03:00",
+     "fin": "2026-12-19T18:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 2700.0,
+    "hasta": 2700.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.tikzet.com/events/taller-de-pastas-sin-gluten-b69f",
+     "via": "tikzet"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cdn.tikzet.com/images%2Fba8d2484-1f73-4c8b-b70d-5e4e84d6c2a2.original",
+   "productor": "Clorofila Estudio",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,

@@ -1,11 +1,9 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-05T16:31:53.886168-03:00",
+ "corrida": "2026-12-05T23:36:21.229698-03:00",
  "ok": true,
- "cantidad": 58,
- "errores": [
-  "Meta cortó por límite de pedidos: 2 cuentas sin leer (van primero la próxima vez)"
- ],
+ "cantidad": 57,
+ "errores": [],
  "eventos": [
   {
    "fuente": "instagram_bares",
@@ -84,13 +82,6 @@
     "instagram": "sala_zitarrosa"
    },
    "funciones": [
-    {
-     "inicio": "2026-12-05T15:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-19T15:30:00-03:00",
      "fin": null,
@@ -286,13 +277,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-05T15:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-06T15:00:00-03:00",
      "fin": null,
      "sin_hora": false,
@@ -314,99 +298,6 @@
    "enlaces": [],
    "ciclo": null,
    "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "subtemvd-20261205",
-   "url": "https://www.instagram.com/p/DgdEiIqG8OC/",
-   "titulo": "Centro de Exposiciones Subte: PROGRAMA PÚBLICO: MICROU10PÍAS , de Darío Marroche microutopiaspress",
-   "categoria": "exposicion",
-   "categoria_segura": false,
-   "descripcion_corta": "PROGRAMA PÚBLICO: EPISODIO 3: LA SUBTERADORA , de Ana Laura López de la Torre y Niklaus Strobel CUENTOS DE PERFO Sábado 5 de diciembre 18:00 - 21:00 h Centro de Exposiciones Subte / Plaza Juan Pedro Fabini (Entrevero) Invitados: 10 años de Noche de Performance (Ana Aristimuño y Ernesto Rizzo); 10…",
-   "lugar": {
-    "nombre": "Centro de Exposiciones Subte",
-    "direccion": "Plaza Fabini",
-    "lat": -34.90563,
-    "lon": -56.19423,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": "subtemvd"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-05T18:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DgdEiIqG8OC/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/22c8dfceef79.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "theshannonuy-20261205",
-   "url": "https://www.instagram.com/p/DggjLwWKwld/",
-   "titulo": "The Shannon: IRISH FESTIVAL",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Este Sábado 5 de Dicembre, celebraremos un nuevo IRISH FESTIVAL Los invitamos a disfrutar de música irlandesa, desde la tradicional música folk de TREBOADA , hasta el Rock&Roll con el tributo a U2 (la emblemática banda Irlandesa) de nuestros amigos de FIGHT CLUB . Como siempre, los esperamos desde…",
-   "lugar": {
-    "nombre": "The Shannon irish pub",
-    "direccion": "Bartolomé Mitre 1318",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": "theshannonuy"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-05T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 250.0,
-    "hasta": 250.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DggjLwWKwld/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/07b9433cb047.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [
-    "bar"
-   ],
    "muestra": false,
    "hasta": null
   },
@@ -450,6 +341,56 @@
    ],
    "beneficios": [],
    "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/89f4188f2aee.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [
+    "bar"
+   ],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "instagram_bares",
+   "id_externo": "theshannonuy-20261205",
+   "url": "https://www.instagram.com/p/Dgc0cmzRzuO/",
+   "titulo": "The Shannon: IRISH FESTIVAL",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Sábado 5/Diciembre: IRISH FESTIVAL TREBOADA Y FIGHT CLUB Música celta y lo mejor del Brit Pop y rock - 22 hs Cubierto artístico $250 Club Shannon: CULPA DEL ALEMAN Rock&Pop - 22 hs Cubierto artístico $100 Nota: el cubierto artístico se cobra en efectivo o por transferencia. Gracias por valorar y…",
+   "lugar": {
+    "nombre": "The Shannon irish pub",
+    "direccion": "Bartolomé Mitre 1318",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": "theshannonuy"
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-05T22:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 100.0,
+    "hasta": 250.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/Dgc0cmzRzuO/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/07b9433cb047.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -1518,7 +1459,7 @@
   {
    "fuente": "instagram_bares",
    "id_externo": "lamadredelassecond-20261212",
-   "url": "https://www.instagram.com/p/DggZqypxJLJ/",
+   "url": "https://www.instagram.com/p/DglfXwSoMhe/",
    "titulo": "La Madre de las Second Hand: Muchas gracias a todas las personas que nos acompañaron el sábado pasado en Plaza…",
    "categoria": "feria",
    "categoria_segura": true,
@@ -1551,7 +1492,7 @@
    "precio": null,
    "entradas": [
     {
-     "url": "https://www.instagram.com/p/DggZqypxJLJ/",
+     "url": "https://www.instagram.com/p/DglfXwSoMhe/",
      "via": "instagram"
     }
    ],
@@ -2241,7 +2182,7 @@
   {
    "fuente": "instagram_bares",
    "id_externo": "municipiofmvd-20261219",
-   "url": "https://www.instagram.com/reel/DggQbwglCAG/",
+   "url": "https://www.instagram.com/p/Dglfr1NtJPu/",
    "titulo": "Municipio F: Solsticio",
    "categoria": "danza",
    "categoria_segura": false,
@@ -2272,12 +2213,12 @@
    },
    "entradas": [
     {
-     "url": "https://www.instagram.com/reel/DggQbwglCAG/",
+     "url": "https://www.instagram.com/p/Dglfr1NtJPu/",
      "via": "instagram"
     }
    ],
    "beneficios": [],
-   "imagen_url": null,
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/e9d4efbda525.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
