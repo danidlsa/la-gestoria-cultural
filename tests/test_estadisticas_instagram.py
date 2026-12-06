@@ -63,7 +63,7 @@ def en_tmp(tmp_path, monkeypatch):
     return tmp_path
 
 
-def test_guarda_dias_publicaciones_e_historias(en_tmp, monkeypatch):
+def test_guarda_dias_y_publicaciones(en_tmp, monkeypatch):
     pedidos = []
     monkeypatch.setattr(est, "TRANSPORTE", meta(pedidos=pedidos))
     resumen = est.actualizar(AHORA)
@@ -75,11 +75,8 @@ def test_guarda_dias_publicaciones_e_historias(en_tmp, monkeypatch):
     posts = json.loads((est.CARPETA / "publicaciones.json").read_text())
     assert posts["1"]["tipo"] == "carrusel" and posts["1"]["follows"] == 5 and posts["1"]["texto"] == "Bares Notables"
     assert posts["2"]["tipo"] == "reel" and "follows" not in posts["2"]  # los reels no tienen esa métrica
-    historias = json.loads((est.CARPETA / "historias.json").read_text())
-    assert historias["9"]["hora"] == "11:00" and "reach" not in historias["9"]  # pocas vistas: sin números, sin fallar
+    assert not (est.CARPETA / "historias.json").exists()  # las historias ya no se leen
     assert (est.CARPETA / "dias.csv").read_text().startswith("fecha,seguidores_total,seguidores_nuevos,dejaron_de_seguir,")
-    filas = (est.CARPETA / "historias.csv").read_text().splitlines()
-    assert filas[1].startswith("9,2026-12-05,11:00,")  # id, y después la fecha de verdad
     # No pide más días de los que corresponde: 15 que faltan + ayer y anteayer, 2 pedidos cada uno.
     por_dia = [q for r, q in pedidos if r == "17841/insights" and q.get("metric_type") == "total_value"]
     assert len(por_dia) == 2 * (est.DIAS_POR_CORRIDA + 2)

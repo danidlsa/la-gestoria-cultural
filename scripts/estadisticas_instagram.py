@@ -6,16 +6,14 @@ No es parte de la página: no la usa el sitio ni la cartelera. Vive en este repo
 
     uv run python scripts/estadisticas_instagram.py --dir CLON_DEL_REPO_PRIVADO
 
-Meta solo deja ver los seguidores diarios de los últimos 30 días y las métricas de las historias durante 24 horas, así
-que corre dos veces por día y va sumando a lo que ya había, sin borrar nada. En `instagram/` del repo privado:
+Meta solo deja ver los seguidores diarios de los últimos 30 días, así que corre una vez por semana y va sumando a lo que
+ya había, sin borrar nada. En `instagram/` del repo privado:
 
 - `dias.json` (y `dias.csv`): por día, seguidores nuevos, seguidores que se fueron, alcance, vistas, interacciones,
   toques en el link del perfil y el total de seguidores (este último solo desde que corre: Meta no da el de días pasados).
 - `publicaciones.json` (y `.csv`): cada post y reel con su alcance, vistas, me gusta, comentarios, guardados,
   compartidos, visitas al perfil y seguidores que trajo. Los de los últimos DIAS_PUBLICACIONES días se vuelven a leer
   en cada corrida (siguen sumando); los más viejos quedan con su última lectura.
-- `historias.json` (y `.csv`): cada historia con su alcance, vistas, respuestas y seguidores que trajo, con la última
-  lectura antes de que venza.
 
 Necesita que la clave tenga el permiso instagram_manage_insights. Si no lo tiene, falla con un mensaje que lo dice.
 
@@ -48,7 +46,6 @@ METRICAS_DIA = ["reach", "views", "accounts_engaged", "total_interactions", "lik
                 "profile_links_taps"]
 METRICAS_POST = ["reach", "views", "likes", "comments", "saved", "shares", "total_interactions"]
 METRICAS_SOLO_FEED = ["profile_visits", "follows"]  # no las tienen los reels
-METRICAS_HISTORIA = ["reach", "views", "replies", "shares", "total_interactions", "profile_visits", "follows"]
 
 NOMBRES = {  # en los CSV, en castellano
     "follower_count": "seguidores_nuevos", "follows": "seguidores_que_trajo", "unfollows": "dejaron_de_seguir",
@@ -198,30 +195,11 @@ def leer_publicaciones(cli: Cliente, ig: str, publicaciones: dict, ahora: dateti
         fila["leido"] = ahora.astimezone(UY).strftime("%Y-%m-%d %H:%M")
 
 
-def leer_historias(cli: Cliente, ig: str, historias: dict, ahora: datetime) -> None:
-    for historia in cli.get(f"{ig}/stories", fields="id,media_type,permalink,timestamp,caption").get("data") or []:
-        fila = historias.setdefault(historia["id"], {})
-        fila.update(fecha=historia.get("timestamp", "")[:10], hora=_hora_uy(historia.get("timestamp")),
-                    tipo=historia.get("media_type"), link=historia.get("permalink"))
-        try:
-            fila.update(valores(cli.get(f"{historia['id']}/insights", metric=",".join(METRICAS_HISTORIA))))
-        except ValueError as error:  # con menos de 5 vistas Meta no da números (#10)
-            log.info("instagram: sin métricas para la historia %s: %s", historia["id"], error)
-        fila["leido"] = ahora.astimezone(UY).strftime("%Y-%m-%d %H:%M")
-
-
 def _edad(post: dict, ahora: datetime) -> int:
     try:
         return (ahora - datetime.fromisoformat(post["timestamp"].replace("+0000", "+00:00"))).days
     except (KeyError, ValueError):
         return 0
-
-
-def _hora_uy(marca: str | None) -> str:
-    try:
-        return datetime.fromisoformat(marca.replace("+0000", "+00:00")).astimezone(UY).strftime("%H:%M")
-    except (AttributeError, ValueError):
-        return ""
 
 
 def _tipo(post: dict) -> str:
@@ -240,7 +218,7 @@ def actualizar(ahora: datetime | None = None) -> str:
     revisar_permiso(cli, token)
     ig = cuenta_de_la_gestoria(cli, token)
 
-    dias, publicaciones, historias = cargar("dias.json"), cargar("publicaciones.json"), cargar("historias.json")
+    dias, publicaciones = cargar("dias.json"), cargar("publicaciones.json")
     if not (CARPETA / "dias_v2").exists():
         # La primera corrida (5/12/2026) guardó los seguidores nuevos un día antes: se borran y se vuelven a pedir.
         for fila in dias.values():
@@ -248,8 +226,7 @@ def actualizar(ahora: datetime | None = None) -> str:
     perfil = cli.get(ig, fields="followers_count,follows_count,media_count")
     dias.setdefault(hoy.isoformat(), {})["seguidores_total"] = perfil.get("followers_count")
     errores = []
-    for paso, args in ((leer_dias, (dias, hoy)), (leer_publicaciones, (publicaciones, ahora)),
-                       (leer_historias, (historias, ahora))):
+    for paso, args in ((leer_dias, (dias, hoy)), (leer_publicaciones, (publicaciones, ahora))):
         try:
             paso(cli, ig, *args)
         except (ValueError, httpx.HTTPError) as error:  # un paso que falla no frena a los otros
@@ -262,11 +239,9 @@ def actualizar(ahora: datetime | None = None) -> str:
     guardar("publicaciones", publicaciones, ["id", "fecha", "tipo", "reach", "views", "likes", "comments", "saved",
                                              "shares", "total_interactions", "profile_visits", "follows", "link",
                                              "texto", "leido"])
-    guardar("historias", historias, ["id", "fecha", "hora", "tipo", "reach", "views", "replies", "shares",
-                                     "total_interactions", "profile_visits", "follows", "link", "leido"])
     (CARPETA / "dias_v2").write_text("seguidores nuevos con la fecha de end_time\n", encoding="utf-8")
-    resumen = (f"{perfil.get('followers_count')} seguidores; {len(dias)} días, {len(publicaciones)} publicaciones y "
-               f"{len(historias)} historias guardadas; {cli.pedidos} pedidos a Meta")
+    resumen = (f"{perfil.get('followers_count')} seguidores; {len(dias)} días, {len(publicaciones)} publicaciones; "
+               f"{cli.pedidos} pedidos a Meta")
     if errores:
         raise RuntimeError(f"{resumen}. Fallaron: {'; '.join(errores)}")
     return resumen
