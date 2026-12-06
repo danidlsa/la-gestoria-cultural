@@ -1492,9 +1492,10 @@
       programa.appendChild(barra);
     }
     // Desde la tercera actividad, un atajo para mandárselo por WhatsApp: queda guardado aunque se pierda el navegador.
-    barra.replaceChildren(el("span", {}, "★ Tu recorrido: ", el("strong", {}, cuantas(elegidas))),
+    // Sin el botón de WhatsApp queda un null: replaceChildren (a diferencia de el) lo escribiría como texto.
+    barra.replaceChildren(...[el("span", {}, "★ Tu recorrido: ", el("strong", {}, cuantas(elegidas))),
       elegidas >= 3 ? el("button", { type: "button", class: "esp-barra-whatsapp", "data-esp-whatsapp-recorrido": "", title: "Mandátelo por WhatsApp para no perderlo" }, "WhatsApp") : null,
-      el("button", { type: "button", "data-esp-modo": "mio" }, "Verlo en orden →"));
+      el("button", { type: "button", "data-esp-modo": "mio" }, "Verlo en orden →")].filter(Boolean));
   }
 
   function dibujarJornada(jornada, programa) {
