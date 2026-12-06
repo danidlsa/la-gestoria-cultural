@@ -99,6 +99,11 @@ corre_en = "local"
 [mapas_especiales]
 corre_en = "actions"
 
+# Programas de los eventos especiales pasados a mano a un archivo (config/programas/), cuando el oficial es un PDF.
+# Por ahora, Museos en la Noche (MEC). No pide nada a la red: lee el archivo.
+[programas_especiales]
+corre_en = "actions"
+
 # Programas de los eventos especiales publicados en una noticia, con la grilla en el texto (config/eventos_especiales.toml).
 # Por ahora, la Noche de los Cafés y Bares Notables (Municipio B). 23/11/2026.
 # El Municipio B le contesta 403 a GitHub Actions (23/11/2026): responde solo desde Uruguay.
