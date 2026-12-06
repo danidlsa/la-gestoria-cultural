@@ -1493,7 +1493,10 @@
     }
     // Desde la tercera actividad, un atajo para mandárselo por WhatsApp: queda guardado aunque se pierda el navegador.
     // Sin el botón de WhatsApp queda un null: replaceChildren (a diferencia de el) lo escribiría como texto.
-    barra.replaceChildren(...[el("span", {}, "★ Tu recorrido: ", el("strong", {}, cuantas(elegidas))),
+    // En el celular no entran el texto y los dos botones: con WhatsApp, la barra dice solo "★ 3" (ver estilos.css).
+    barra.classList.toggle("con-whatsapp", elegidas >= 3);
+    barra.replaceChildren(...[el("span", {}, "★ ", el("span", { class: "esp-barra-largo" }, "Tu recorrido: "),
+      el("strong", {}, String(elegidas), el("span", { class: "esp-barra-largo" }, elegidas === 1 ? " actividad" : " actividades"))),
       elegidas >= 3 ? el("button", { type: "button", class: "esp-barra-whatsapp", "data-esp-whatsapp-recorrido": "", title: "Mandátelo por WhatsApp para no perderlo" }, "WhatsApp") : null,
       el("button", { type: "button", "data-esp-modo": "mio" }, "Verlo en orden →")].filter(Boolean));
   }
