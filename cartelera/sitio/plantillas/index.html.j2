@@ -62,6 +62,7 @@
       {#- Solo en el celular y solo mientras se muestra un especial: ocupa el lugar de "Mapa", que pasa a "Más". #}
       <button type="button" class="pestana-especial" data-seccion="especiales">
         {%- if icono_especial == "libro" %}<svg class="icono-seccion" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M9 7h7M9 10.5h5"/></svg>
+        {%- elif icono_especial == "museo" %}<svg class="icono-seccion" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 4l9 5.5z"/><path d="M5.5 10v8M10 10v8M14 10v8M18.5 10v8"/><path d="M3.5 21h17M4.5 18.5h15"/></svg>
         {%- elif icono_especial == "taza" %}<svg class="icono-seccion" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h12v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 11h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 2.5c0 1.5 1.5 1.5 1.5 3M12 2.5c0 1.5 1.5 1.5 1.5 3"/></svg>
         {%- else %}<svg class="icono-seccion" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17l-5.9 3.3 1.3-6.5L2.5 9.3l6.6-.8z"/></svg>{% endif -%}
         {{ pestana_celu }}<span class="solo-lectores"> ({{ nombre_pestana }})</span></button>
@@ -261,8 +262,30 @@
 {%- if con_especiales %}
       <section class="especiales" id="especiales" aria-label="{{ nombre_pestana }}" hidden>
         {%- for e in especiales %}
-        <article class="especial{% if e.actividades %} con-programa{% endif %}{% if e.en_curso %} en-curso{% endif %}" id="especial-{{ e.id }}">
+        <article class="especial{% if e.actividades %} con-programa{% endif %}{% if e.en_curso %} en-curso{% endif %}{% if e.tema %} tema-{{ e.tema }}{% endif %}" id="especial-{{ e.id }}">
           <header class="especial-cabeza">
+            {%- if e.tema == "noche" %}
+            {#- Una fachada de museo con columnas bajo la luna, en un cielo con estrellas: dibujo, sin texto. #}
+            <svg class="noche-museo" viewBox="0 0 220 170" aria-hidden="true" focusable="false">
+              <circle cx="168" cy="34" r="20" fill="#F4E9D5"/>
+              <circle cx="178" cy="27" r="18" fill="#1C3166"/>
+              <path d="M40 20l1.6 3.6 3.6 1.6-3.6 1.6-1.6 3.6-1.6-3.6-3.6-1.6 3.6-1.6zM118 12l1.2 2.8 2.8 1.2-2.8 1.2-1.2 2.8-1.2-2.8-2.8-1.2 2.8-1.2zM200 74l1.2 2.8 2.8 1.2-2.8 1.2-1.2 2.8-1.2-2.8-2.8-1.2 2.8-1.2z" fill="#E4A94A"/>
+              <path d="M14 42l1.6 2.4 2.4 1.6-2.4 1.6-1.6 2.4-1.6-2.4-2.4-1.6 2.4-1.6zM78 19l1.2000000000000002 1.7999999999999998 1.7999999999999998 1.2000000000000002-1.7999999999999998 1.2000000000000002-1.2000000000000002 1.7999999999999998-1.2000000000000002-1.7999999999999998-1.7999999999999998-1.2000000000000002 1.7999999999999998-1.2000000000000002zM140 2.5l1.4000000000000001 2.0999999999999996 2.0999999999999996 1.4000000000000001-2.0999999999999996 1.4000000000000001-1.4000000000000001 2.0999999999999996-1.4000000000000001-2.0999999999999996-2.0999999999999996-1.4000000000000001 2.0999999999999996-1.4000000000000001zM208 45l1.2000000000000002 1.7999999999999998 1.7999999999999998 1.2000000000000002-1.7999999999999998 1.2000000000000002-1.2000000000000002 1.7999999999999998-1.2000000000000002-1.7999999999999998-1.7999999999999998-1.2000000000000002 1.7999999999999998-1.2000000000000002zM96 1.5l1.0 1.5 1.5 1.0-1.5 1.0-1.0 1.5-1.0-1.5-1.5-1.0 1.5-1.0zM8 101l1.2000000000000002 1.7999999999999998 1.7999999999999998 1.2000000000000002-1.7999999999999998 1.2000000000000002-1.2000000000000002 1.7999999999999998-1.2000000000000002-1.7999999999999998-1.7999999999999998-1.2000000000000002 1.7999999999999998-1.2000000000000002zM212 108.5l1.4000000000000001 2.0999999999999996 2.0999999999999996 1.4000000000000001-2.0999999999999996 1.4000000000000001-1.4000000000000001 2.0999999999999996-1.4000000000000001-2.0999999999999996-2.0999999999999996-1.4000000000000001 2.0999999999999996-1.4000000000000001zM60 41.5l1.0 1.5 1.5 1.0-1.5 1.0-1.0 1.5-1.0-1.5-1.5-1.0 1.5-1.0z" fill="#F4E9D5"/>
+              <g fill="#F4E9D5" opacity="0.8"><circle cx="26" cy="10" r="1.4"/><circle cx="62" cy="8" r="1.2"/><circle cx="104" cy="26" r="1.3"/><circle cx="146" cy="58" r="1.2"/><circle cx="196" cy="6" r="1.4"/><circle cx="214" cy="86" r="1.2"/><circle cx="4" cy="70" r="1.3"/><circle cx="30" cy="58" r="1.1"/><circle cx="126" cy="32" r="1.1"/><circle cx="200" cy="138" r="1.2"/><circle cx="10" cy="132" r="1.1"/></g>
+              <path d="M30 78 110 42l80 36z" fill="#22335F" stroke="#0A1128" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M58 70 110 47l52 23z" fill="#E4A94A" opacity="0.9"/>
+              <rect x="36" y="78" width="148" height="10" rx="2" fill="#2B3F72" stroke="#0A1128" stroke-width="3"/>
+              <g fill="#F4E9D5" stroke="#0A1128" stroke-width="3">
+                <rect x="46" y="88" width="14" height="54"/><rect x="76" y="88" width="14" height="54"/>
+                <rect x="130" y="88" width="14" height="54"/><rect x="160" y="88" width="14" height="54"/>
+              </g>
+              <rect x="98" y="100" width="24" height="42" rx="12" fill="#E4A94A" stroke="#0A1128" stroke-width="3"/>
+              <path d="M98 142h24l14 0" stroke="none"/>
+              <rect x="28" y="142" width="164" height="9" rx="2" fill="#2B3F72" stroke="#0A1128" stroke-width="3"/>
+              <rect x="20" y="151" width="180" height="9" rx="2" fill="#22335F" stroke="#0A1128" stroke-width="3"/>
+              <path d="M110 100v42" stroke="#0A1128" stroke-width="2" opacity="0.5"/>
+            </svg>
+            {%- endif %}
             <p class="especial-faltan">{{ e.faltan_texto }}</p>
             <h3>{{ e.nombre }}</h3>
             <p class="especial-fecha">{{ e.fecha_texto }}
@@ -270,10 +293,11 @@
               {%- if e.estimada %} <span class="especial-nota">· fecha estimada</span>
               {%- elif e.a_confirmar %} <span class="especial-nota">· fecha a confirmar</span>{% endif %}</p>
             <p class="especial-descripcion">{{ e.descripcion }}</p>
-            {%- if e.actividades %}
+            {%- if e.actividades and e.tema == "noche" %}
+            <p class="especial-cifras"><strong>{{ e.cantidad_lugares }}</strong> {{ e.lugares }} · <strong>{{ e.actividades|length }}</strong> actividades · entrada libre</p>
             {%- endif %}
             {%- if e.pagina %}
-            <p class="especial-oficial">Programa oficial: <a href="{{ e.pagina }}" target="_blank" rel="noopener">{{ e.pagina|enlace_legible }}</a></p>
+            <p class="especial-oficial">Programa oficial: <a href="{{ e.pagina }}" target="_blank" rel="noopener">{{ e.pagina_texto or (e.pagina|enlace_legible) }}</a></p>
             {%- endif %}
           </header>
           {%- if e.actividades %}
@@ -473,6 +497,7 @@
   <div class="imprimible" id="imprimible" aria-hidden="true"></div>
 
   <script id="datos" type="application/json">{{ datos_json|safe }}</script>
+  <script src="navegador.js"></script>
   <script src="app.js"></script>
   <script src="tema.js"></script>
 </body>

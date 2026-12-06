@@ -417,12 +417,17 @@ select {
 .esp-barrio:not([open]) > summary::after { transform: rotate(-90deg); }
 .esp-barrio-nombre { font: 800 1.25rem var(--display); }
 .esp-barrio > summary small { font: 600 0.85rem var(--sans); color: var(--texto-suave); }
-.esp-lugares { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); align-items: start; }
-.esp-lugar { background: var(--superficie); border: 2px solid var(--borde); border-radius: var(--radio); box-shadow: 4px 4px 0 var(--sombra); scroll-margin-top: 90px; transition: box-shadow 0.3s ease; }
-.esp-lugar.resaltada { box-shadow: 0 0 0 4px var(--mostaza), 4px 4px 0 var(--sombra); }
+.esp-lugares { display: grid; gap: 14px; }  /* una sola columna, toda hacia abajo (como "Por hora"), también en la compu */
+.esp-lugar { --hora: var(--cobalto); background: color-mix(in srgb, var(--hora) 6%, var(--superficie)); border: 2px solid var(--borde); border-radius: var(--radio); box-shadow: 4px 4px 0 var(--hora); scroll-margin-top: 90px; transition: box-shadow 0.3s ease; }
+/* Cada lugar con su color, como las horas de "Por hora" (cobalto, coral, mostaza, tinta): se distingue del siguiente. */
+.esp-lugar.acento-coral { --hora: var(--coral); }
+.esp-lugar.acento-mostaza { --hora: var(--mostaza); }
+.esp-lugar.acento-tinta { --hora: var(--tinta); }
+.esp-lugar .esp-act { border-left: 10px solid color-mix(in srgb, var(--hora) 45%, transparent); }
+.esp-lugar.resaltada { box-shadow: 0 0 0 4px var(--mostaza), 4px 4px 0 var(--hora); }
 /* El renglón de cada lugar (nombre y dirección), con un fondo apenas teñido: separa el lugar de sus actividades. */
 .esp-lugar { overflow: hidden; }
-.esp-lugar header { padding: 12px 14px 10px; background: color-mix(in srgb, var(--cobalto) 13%, var(--superficie)); border-bottom: 2px solid var(--borde); }
+.esp-lugar header { padding: 12px 14px 10px; background: color-mix(in srgb, var(--hora) 22%, var(--superficie)); border-left: 10px solid var(--hora); border-bottom: 2px solid var(--borde); }
 .esp-lugar h5 { margin: 0; font: 800 1.1rem/1.2 var(--display); }
 .esp-dir { margin: 2px 0 0; font-size: 0.85rem; color: var(--texto-suave); }
 .esp-dir a { color: var(--cobalto-texto); font-weight: 700; text-underline-offset: 3px; }
@@ -1119,6 +1124,66 @@ body.imprimiendo .imprimible { display: block; }
 }
 .feria-ess .feria-resto { padding: 0 14px 10px; }
 
+/* Museos en la Noche (`tema = "noche"`): la portada en azul de noche, lisa detrás del texto (se lee mejor), con una
+   fachada de museo bajo la luna y las estrellas alrededor del dibujo; el programa, sobre el papel de siempre. En modo oscuro manda el
+   modo oscuro del sitio. */
+.especial.tema-noche { box-shadow: 5px 5px 0 var(--mostaza); }
+.con-programa.tema-noche .especial-cabeza {
+  position: relative; overflow: hidden; padding: 26px 260px 22px 22px;
+  background: #1C3166; color: #FFF8EC;
+}
+.con-programa.tema-noche .especial-cabeza h3 { font-size: clamp(1.9rem, 5vw, 2.9rem); line-height: 1.02; letter-spacing: -0.02em; }
+.tema-noche .especial-cifras { color: #FFF8EC; }
+.tema-noche .especial-faltan { background: var(--mostaza); color: var(--tinta); }
+.noche-museo { position: absolute; right: 20px; bottom: 0; width: 230px; height: auto; }
+@media (max-width: 700px) {
+  .con-programa.tema-noche .especial-cabeza { padding: 22px 18px 20px; }
+  .noche-museo { width: 112px; right: 8px; top: 10px; bottom: auto; }
+  .con-programa.tema-noche .especial-cabeza h3 { padding-right: 104px; }
+}
+
+.esp-zonas-aviso { margin: 0 0 14px; padding: 10px 14px; border: 2px dashed var(--mostaza); border-radius: var(--radio); font-size: 0.92rem; }
+.esp-tramo-lejos { color: var(--coral-texto); }
+.boton-recorrido.boton-whatsapp { background: #25D366; color: #0B2A17; }
+.esp-barra-recorrido .esp-barra-whatsapp { background: #25D366; color: #0B2A17; }
+@media (max-width: 420px) {
+  .esp-barra-recorrido { gap: 8px; padding-left: 12px; font-size: 0.9rem; }
+  .esp-barra-recorrido button { padding: 6px 10px; }
+}
+
+/* El mapa de zonas (Museos en la Noche): manchas de colores y formas irregulares sobre un dibujo de Montevideo; tocar
+   una muestra la lista de sus lugares. Cada mancha es un botón, de al menos 44 px para el dedo. */
+.esp-mapa-zonas { margin: 6px 0 18px; padding: 18px; background: var(--superficie); border: 2px solid var(--borde); border-radius: 20px; box-shadow: 4px 4px 0 var(--mostaza); }
+.esp-mapa-zonas h4 { margin: 0; font: 800 1.5rem/1.15 var(--display); }
+.esp-mapa-zonas-sub { margin: 4px 0 14px; color: var(--texto-suave); }
+.esp-mapa-zonas-dibujo { position: relative; width: 100%; max-width: 980px; margin: 0 auto; aspect-ratio: 1.6; background: #F3E8D6; border: 1px solid #E4D4B6; border-radius: 16px; overflow: hidden; }
+.esp-mapa-zonas-fondo { position: absolute; inset: 0; width: 100%; height: 100%; }
+.esp-mapa-zonas-rio { position: absolute; right: 5%; bottom: 3.5%; font: 700 0.8rem var(--sans); letter-spacing: 0.2em; text-transform: uppercase; color: #477B92; }
+.esp-zona-mancha {
+  position: absolute; min-width: 44px; min-height: 44px; padding: 4px; border: 2.5px solid #19294F; color: #19294F;
+  box-shadow: 3px 4px 0 rgb(25 41 79 / 0.18); cursor: pointer; font-family: var(--sans);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; line-height: 1.12;
+  transform: rotate(var(--giro, 0deg)); transition: transform 0.15s ease, filter 0.15s ease;
+}
+.esp-zona-mancha:hover { transform: rotate(var(--giro, 0deg)) scale(1.04); filter: brightness(1.04); }
+.esp-zona-mancha[aria-pressed="true"] { outline: 4px solid var(--cobalto); outline-offset: 3px; z-index: 1; }
+.esp-zona-mancha strong { font: 800 clamp(0.7rem, 1.6vw, 1.05rem)/1.12 var(--display); }
+.esp-zona-mancha span { margin-top: 4px; font-size: clamp(0.62rem, 1.2vw, 0.82rem); font-weight: 600; }
+.esp-mapa-zonas-panel { max-width: 980px; margin: 14px auto 0; display: flex; justify-content: space-between; align-items: center; gap: 14px; padding: 14px 16px; background: #FFF; color: #19294F; border: 2px solid var(--borde); border-radius: 14px; }
+.esp-mapa-zonas-panel strong { font: 800 1.2rem var(--display); }
+.esp-mapa-zonas-panel p { margin: 3px 0 0; color: #4B5875; }
+.esp-mapa-zonas-panel .boton-recorrido { white-space: nowrap; }
+@media (max-width: 600px) {
+  .esp-mapa-zonas { padding: 12px; margin-left: -4px; margin-right: -4px; }
+  .esp-mapa-zonas h4 { font-size: 1.25rem; }
+  .esp-mapa-zonas-dibujo { aspect-ratio: 0.78; }
+  .esp-zona-mancha { border-width: 2px; padding: 2px; }
+  .esp-zona-mancha strong { font-size: 0.72rem; }
+  .esp-zona-mancha span { font-size: 0.64rem; margin-top: 2px; }
+  .esp-mapa-zonas-rio { font-size: 0.62rem; }
+  .esp-mapa-zonas-panel { flex-direction: column; align-items: stretch; }
+}
+
 /* La página con el programa entero de un especial (ferias-navidenas.html): una lista simple, para leer e imprimir. */
 .programa-especial { max-width: 760px; }
 .programa-especial .programa-titulo { margin: 0 0 12px; font: 800 1.7rem/1.15 var(--display); color: var(--cobalto-texto); }
@@ -1136,3 +1201,32 @@ body.imprimiendo .imprimible { display: block; }
 /* Las tarjetas que genera Python: con JavaScript, app.js las copia a cada vista y la lista original no se ve. Sin
    JavaScript (y para buscadores e IAs que no lo corren) se ve entera. */
 .con-js #eventos { display: none; }
+
+/* Aviso para salir del navegador de Instagram o Facebook (navegador.js). Arriba al entrar; como hoja abajo al sumar
+   algo al plan o antes de ir a sacar entradas. */
+.nav-ig {
+  position: relative; background: var(--mostaza); color: var(--tinta); border-bottom: 2px solid var(--tinta);
+  padding: 12px max(4vw, 14px); font: 0.95rem/1.4 var(--sans);
+}
+.nav-ig p { margin: 0; max-width: 70ch; padding-right: 44px; }
+.nav-ig p + .nav-ig-botones { margin-top: 10px; }
+.nav-ig-x {
+  position: absolute; top: 6px; right: max(2vw, 6px); width: 44px; height: 44px; border: 0; border-radius: 50%;
+  background: transparent; color: var(--tinta); font: 700 1.2rem var(--sans); cursor: pointer;
+}
+.nav-ig-x:focus-visible { outline: 3px solid var(--cobalto); }
+.nav-ig-como { display: block; margin-top: 4px; }
+.nav-ig-botones { display: flex; flex-wrap: wrap; gap: 8px; }
+.nav-ig-botones a, .nav-ig-botones button {
+  min-height: 44px; padding: 10px 16px; border-radius: 999px; border: 2px solid var(--tinta); cursor: pointer;
+  background: transparent; color: var(--tinta); font: 700 0.95rem var(--sans); text-decoration: none;
+  display: inline-flex; align-items: center;
+}
+.nav-ig-botones .nav-ig-principal { background: var(--tinta); color: #fff; }
+.nav-ig-botones :focus-visible { outline: 3px solid var(--cobalto); outline-offset: 2px; }
+.nav-ig-hoja {
+  position: fixed; left: 8px; right: 8px; bottom: calc(76px + env(safe-area-inset-bottom)); z-index: 80; /* arriba de la barra de abajo */
+  border: 2px solid var(--tinta); border-radius: 16px; box-shadow: 4px 4px 0 var(--tinta);
+  max-width: 560px; margin: 0 auto;
+}
+@media print { .nav-ig { display: none; } }

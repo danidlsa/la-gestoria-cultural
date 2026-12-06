@@ -6,6 +6,7 @@ Python. El JavaScript del navegador solo filtra, dibuja el calendario y el mapa.
 
 import html
 import json
+import logging
 import re
 import shutil
 from collections import Counter
@@ -23,10 +24,11 @@ from cartelera.donde_pasa import donde as donde_del_evento
 from cartelera.donde_pasa import reglas_aire_libre
 from cartelera.extraer import recortar
 from cartelera.geo import VARIOS_BARRIOS
-from cartelera.scrapers import ferias_navidenas
+from cartelera.scrapers import ferias_navidenas, programas_especiales
 from cartelera.scrapers.base import MONTEVIDEO
 from cartelera.scrapers.propuestos import configuracion as configuracion_agrega
 
+log = logging.getLogger(__name__)
 DIR_DATOS = Path("datos")
 SALIDA = Path("sitio_generado")
 AQUI = Path(__file__).parent
@@ -80,6 +82,7 @@ FUENTES = {
     "mapas_especiales": "el programa oficial de los eventos especiales", "tikzet": "Tikzet",
     "instagram_bares": "las cuentas de Instagram de bares y salas chicas", "peatonal_tours": "Peatonal Tours",
     "notas_especiales": "el programa oficial de los eventos especiales",
+    "programas_especiales": "el programa oficial de los eventos especiales",
     "ferias_navidenas": "las grillas de las ferias navideñas",
 }
 # Para los botones de compra: dónde se consigue la entrada.
@@ -92,14 +95,14 @@ VIAS = {
     "salacamacua": "la Sala Camacuá", "corchea": "Corchea", "passline": "Passline", "entradasfans": "Entradas Fans",
     "instagram": "Instagram", "propuestos": "su web", "mapas_especiales": "la Intendencia", "tikzet": "Tikzet",
     "peatonal_tours": "Peatonal Tours", "notas_especiales": "el Municipio B",
-    "ferias_navidenas": "la feria",
+    "programas_especiales": "el programa oficial", "ferias_navidenas": "la feria",
 }
 # Vías que son la ficha del evento, no una venta: el botón dice "Ver en …" y no "Entradas en …".
 SOLO_INFORMACION = {
     "cartelera_mvd", "solis", "teatro_de_verano", "sodre", "galpon", "cinemateca", "portal_im", "zitarrosa",
     "sala_del_museo", "gaucho", "piano_piano", "ladiaria", "museos_im", "mnav", "torres_garcia",
     "gurvich", "mapi", "mec_museos", "salacamacua", "corchea", "instagram", "propuestos", "mapas_especiales",
-    "notas_especiales", "ferias_navidenas",
+    "notas_especiales", "ferias_navidenas", "programas_especiales",
 }
 
 
@@ -181,6 +184,7 @@ def especiales_para_el_navegador(armados: list[dict], lugares: dict[str, dict], 
     for a in armados:
         if not a["eventos"]:
             continue
+        zonas = zonas_del_programa(a, lugares)
         ubicados = {
             e["lugar_id"]: (lugares[e["lugar_id"]]["lat"], lugares[e["lugar_id"]]["lon"])
             for e in a["eventos"] if lugares.get(e["lugar_id"], {}).get("lat") is not None
@@ -195,11 +199,43 @@ def especiales_para_el_navegador(armados: list[dict], lugares: dict[str, dict], 
             "vista": a.get("vista", "lugares"), "filtros": a.get("filtros", True),
             # Otro nombre para algún tipo, solo en este especial: `{ teatro = "Artes escénicas" }`.
             "nombresTipo": a.get("nombres_tipo", {}),
-            "actividades": [{"id": e["id"], "desc": e.get("descripcion_corta") or ""} for e in a["eventos"]],
+            "actividades": [{"id": e["id"], "desc": e.get("descripcion_corta") or "",
+                             **({"zona": zonas[e["id"]]} if e["id"] in zonas else {})} for e in a["eventos"]],
             # Para "Mi recorrido": metros y minutos a pie entre cada par de lugares, por la calle.
             "caminatas": calcular_caminatas(ubicados) if len(ubicados) > 1 else {},
+            # Con un programa a mano (Museos en la Noche): sus zonas en orden y la portada de noche.
+            **({"zonas": a["zonas"]} if a.get("zonas") else {}),
+            **({"tema": a["tema"]} if a.get("tema") else {}),
+            **({"mapaZonas": a["mapa_zonas"]} if a.get("mapa_zonas") else {}),
         })
     return resultado
+
+
+def zonas_del_programa(especial: dict, lugares: dict[str, dict]) -> dict[str, str]:
+    """Para un especial con programa a mano: la zona de cada actividad (la de su lugar en el archivo; lo que viene de
+    otra fuente, la del lugar del programa más cercano)."""
+    if not especial.get("programa"):
+        return {}
+    try:
+        programa = programas_especiales.cargar_programa(especial["programa"])
+    except (OSError, ValueError) as error:
+        log.warning("programa de %s: %s", especial["id"], error)
+        return {}
+    anio = especial["desde"].year
+    propios = {programas_especiales.id_externo(especial, anio, lugar["clave"], *extra): lugar
+               for lugar in programa for extra in [(), *((a["clave"],) for a in lugar.get("actividad", []))]}
+    zonas = {}
+    for e in especial["eventos"]:
+        propio = next((propios[f["id_externo"]] for f in e.get("fuentes", [])
+                       if f["fuente"] == programas_especiales.NOMBRE and f["id_externo"] in propios), None)
+        if propio:
+            zonas[e["id"]] = propio["zona"]
+            continue
+        sala = lugares.get(e["lugar_id"], {})
+        if sala.get("lat") is not None:
+            cerca = min(programa, key=lambda l: (l["lat"] - sala["lat"]) ** 2 + (l["lon"] - sala["lon"]) ** 2)
+            zonas[e["id"]] = cerca["zona"]
+    return zonas
 
 
 # Otro especial (la Noche de los Museos) se adueña de la pestaña de la barra si arranca dentro de estos días; si no,

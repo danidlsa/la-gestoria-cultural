@@ -127,6 +127,30 @@
   // "entradas": la persona marcó que ya las tiene (confirmado); si no, es algo que le tienta (tentativo).
   const plan = new Map(); // "id|inicio" -> { id, inicio, sinHora, entradas }
   const clavePlan = (id, inicio) => `${id}|${inicio}`;
+  // Un plan que llegó en la dirección (?plan=…): adentro de Instagram, navegador.js lo mantiene ahí para que pase
+  // a Safari o Chrome al abrir la página afuera. Se suma a lo que ya hubiera en este navegador y se saca de la dirección.
+  try {
+    const params = new URLSearchParams(location.search);
+    const traido = JSON.parse(params.get("plan") || "null");
+    if (Array.isArray(traido)) {
+      const actual = JSON.parse(localStorage.getItem(CLAVE_PLAN) || "[]");
+      const ya = new Set(actual.map(([id, inicio]) => clavePlan(id, inicio)));
+      for (const p of traido) {
+        if (Array.isArray(p) && typeof p[0] === "string" && typeof p[1] === "string" && !ya.has(clavePlan(p[0], p[1]))) {
+          actual.push([p[0], p[1], Boolean(p[2]), p[3] ? 1 : 0]);
+        }
+      }
+      localStorage.setItem(CLAVE_PLAN, JSON.stringify(actual));
+      // Se cuenta solo cuando llega a otro navegador (adentro de Instagram la dirección lo lleva siempre).
+      if (!/Instagram|FBAN|FBAV|FB_IAB/.test(navigator.userAgent)) {
+        addEventListener("load", () => contarUso("plan-traido-de-instagram"), { once: true }); // el contador carga después
+      }
+    }
+    if (params.has("plan")) {
+      params.delete("plan");
+      history.replaceState(null, "", location.pathname + (params.toString() ? `?${params}` : "") + location.hash);
+    }
+  } catch (_) { /* un enlace roto o sin almacenamiento: se sigue con lo que haya */ }
   try {
     for (const [id, inicio, sinHora, entradas] of JSON.parse(localStorage.getItem(CLAVE_PLAN) || "[]")) {
       // Se descarta lo que ya no está en la cartelera (función pasada o evento que se cayó).
@@ -713,8 +737,15 @@
   const hhmm = (iso) => iso.slice(11, 16);
   const funcionDe = (a) => a.evento.funciones[0];
   const lugarDe = (a) => datos.lugares[a.evento.lugar] || {};
-  // Un lugar sin barrio cargado toma el del especial, si lo dice (`barrio` en la config: "Ciudad Vieja").
-  const barrioDe = (a) => lugarDe(a).barrio || jornadaDe.get(a.id)?.barrio || "Otros barrios";
+  // Un lugar sin barrio cargado toma el del especial, si lo dice (`barrio` en la config: "Ciudad Vieja"). Un especial con
+  // zonas (Museos en la Noche, repartido por toda la ciudad) agrupa por zona en vez de por barrio.
+  const barrioDe = (a) => a.zona || lugarDe(a).barrio || jornadaDe.get(a.id)?.barrio || "Otros barrios";
+  // Los barrios por orden alfabético; las zonas, en el orden de la config (de Ciudad Vieja hacia afuera).
+  const posicionZona = (jornada, barrio) => {
+    const i = (jornada?.zonas || []).indexOf(barrio);
+    return i < 0 ? 99 : i;
+  };
+  const compararBarrios = (jornada, x, y) => posicionZona(jornada, x) - posicionZona(jornada, y) || x.localeCompare(y, "es");
   // Lo que dura casi toda la noche va aparte: no es de ninguna hora en particular.
   const esLarga = ([inicio, , fin]) => Boolean(fin) && horaNoche(fin) - horaNoche(inicio) >= 3;
   const singular = (lugares) => lugares.replace(/es$/, "").replace(/s$/, "");
@@ -732,9 +763,11 @@
 
   // Qué partes se usan (para decidir qué dejar en el próximo especial): un evento anónimo de GoatCounter por botón,
   // sin cookies ni datos de nadie. Si el contador no cargó (bloqueadores, sin conexión), no pasa nada.
-  function contarUso(que) {
+  // Con el especial adelante (especiales/museos/sumar-al-recorrido), para saber qué se usó en cada uno.
+  function contarUso(que, jornada) {
+    const ruta = jornada ? `${jornada.enlace || jornada.id}/${que}` : que;
     try {
-      window.goatcounter?.count?.({ path: `especiales/${que}`, title: `Especiales: ${que}`, event: true });
+      window.goatcounter?.count?.({ path: `especiales/${ruta}`, title: `Especiales: ${ruta}`, event: true });
     } catch (_) { /* nada */ }
   }
 
@@ -771,7 +804,7 @@
   const textoMio = (n) => `★ Mi recorrido${n ? ` (${n})` : ""}`;
 
   function controlesJornada(jornada, v) {
-    const barrios = contar(jornada.actividades, barrioDe).sort((a, b) => a[0].localeCompare(b[0], "es"));
+    const barrios = contar(jornada.actividades, barrioDe).sort((a, b) => compararBarrios(jornada, a[0], b[0]));
     const tipos = contar(jornada.actividades, (a) => a.evento.categoria).sort((a, b) => b[1] - a[1]);
     const elegidas = jornada.actividades.filter(enRecorrido).length;
     const buscador = el("input", {
@@ -802,7 +835,7 @@
         elegidos ? el("button", { type: "button", class: "esp-borrar", "data-esp-borrar": "" }, "Borrar") : null,
         el("button", { type: "button", class: "cerrar-filtros", "data-esp-cerrar-filtros": "", "aria-label": "Cerrar filtros" }, "×")),
       // Con un solo barrio, filtrar por barrio no sirve: la fila no va.
-      barrios.length > 1 ? filaDeChips("Barrio", chip("Todos", !v.barrios.length, { "data-esp-barrio": "" }),
+      barrios.length > 1 && !jornada.mapaZonas ? filaDeChips(jornada.zonas ? "Zona" : "Barrio", chip("Todas", !v.barrios.length, { "data-esp-barrio": "" }),
         ...barrios.map(([barrio]) => chip(barrio, v.barrios.includes(barrio), { "data-esp-barrio": barrio }))) : null,
       filaDeChips("Tipo", chip("Todo", !v.tipos.length, { "data-esp-tipo": "" }),
         ...tipos.map(([tipo]) => chip(datos.categorias[tipo] || tipo, v.tipos.includes(tipo), { "data-esp-tipo": tipo }))),
@@ -858,7 +891,7 @@
       if (!porLugar.has(a.evento.lugar)) porLugar.set(a.evento.lugar, []);
       porLugar.get(a.evento.lugar).push(a);
     }
-    return [...porLugar].sort((x, y) => (barrioDe(x[1][0]).localeCompare(barrioDe(y[1][0]), "es"))
+    return [...porLugar].sort((x, y) => compararBarrios(jornadaDe.get(x[1][0].id), barrioDe(x[1][0]), barrioDe(y[1][0]))
       || (datos.lugares[x[0]]?.nombre || "").localeCompare(datos.lugares[y[0]]?.nombre || "", "es"));
   }
 
@@ -872,12 +905,13 @@
     }
     // Cada barrio se pliega tocando su nombre (arranca desplegado); se recuerda, como las horas.
     const v = vistaDe(jornada.id);
+    let n = 0; // cada lugar con un color, en el mismo orden que las horas de "Por hora": así se distingue del siguiente
     return el("div", { class: "esp-por-lugar" }, ...[...porBarrio].map(([barrio, lugares]) => {
       const bloque = el("details", { class: "esp-barrio", "data-esp-bloque": `barrio:${barrio}` },
         el("summary", {}, el("span", { class: "esp-barrio-nombre" }, barrio), el("small", {}, cuantosLugares(lugares.length, jornada.lugares))),
         el("div", { class: "esp-lugares" }, ...lugares.map(([lugarId, actividades]) => {
           const lugar = datos.lugares[lugarId] || {};
-          return el("article", { class: "esp-lugar", id: `esp-lugar-${lugarId}` },
+          return el("article", { class: `esp-lugar acento-${ACENTOS[n++ % ACENTOS.length]}`, id: `esp-lugar-${lugarId}` },
             el("header", {},
               el("h5", {}, lugar.nombre || ""),
               el("p", { class: "esp-dir" }, lugar.direccion ? `${lugar.direccion} · ` : "",
@@ -1137,8 +1171,12 @@
 
   // El camino a pie entre dos lugares, en Google Maps: en el celular abre la app de Google Maps si está instalada
   // (si no, la web). Se abre aparte, solo si la persona lo toca.
-  const enlaceCamino = (desde, hasta) => `https://www.google.com/maps/dir/?api=1&origin=${desde.lat},${desde.lon}`
-    + `&destination=${hasta.lat},${hasta.lon}&travelmode=walking`;
+  const enlaceCamino = (desde, hasta, modo = "walking") => `https://www.google.com/maps/dir/?api=1&origin=${desde.lat},${desde.lon}`
+    + `&destination=${hasta.lat},${hasta.lon}&travelmode=${modo}`;
+  // Más que esto caminando (Museos en la Noche: del Prado a Ciudad Vieja), se sugiere ómnibus o auto.
+  const MAX_CAMINANDO = 25;
+  // Lo que se tarda en ómnibus o auto, a grandes rasgos: esperar o encontrar dónde dejarlo, y unos 4 km cada 10 minutos.
+  const minutosEnVehiculo = (metros) => Math.round(10 + metros / 400);
   const textoDistancia = (metros) => (metros < 1000 ? `${Math.round(metros / 10) * 10} m` : `${(metros / 1000).toFixed(1).replace(".", ",")} km`);
 
   function tramo(jornada, anterior, siguiente) {
@@ -1152,6 +1190,7 @@
     // Lo que dura toda la noche (una feria, un DJ) no "se pisa" con nada: se pasa cuando se quiere.
     const avisar = !esLarga(funcionDe(anterior));
     const avisos = [];
+    let viaje = 0; // minutos de un lugar al otro
     if (anterior.evento.lugar === siguiente.evento.lugar) {
       avisos.push(el("span", {}, "Mismo lugar"));
     } else if (desde.lat != null && hasta.lat != null) {
@@ -1159,11 +1198,23 @@
       const real = jornada.caminatas?.[[anterior.evento.lugar, siguiente.evento.lugar].sort().join("|")];
       const metros = real ? real[0] : distanciaKm(desde, hasta) * 1300;
       const minutos = real ? real[1] : minutosCaminando(distanciaKm(desde, hasta));
-      avisos.push(el("span", { class: "esp-tramo-dato" }, `🚶 ${real ? "" : "unos "}${minutos} min · ${textoDistancia(metros)}`),
-        el("a", { href: enlaceCamino(desde, hasta), target: "_blank", rel: "noopener" }, "Ver el camino ↗"));
-      if (avisar && libres >= 0 && libres < minutos) {
+      const lejos = minutos > MAX_CAMINANDO;
+      viaje = lejos ? minutosEnVehiculo(metros) : minutos;
+      if (lejos) {
+        avisos.push(el("span", { class: "esp-tramo-dato esp-tramo-lejos" }, `🚌 ${textoDistancia(metros)}`),
+          el("a", { href: enlaceCamino(desde, hasta, "transit"), target: "_blank", rel: "noopener" }, "Ver cómo ir ↗"));
+      } else {
+        avisos.push(el("span", { class: "esp-tramo-dato" }, `🚶 ${real ? "" : "unos "}${minutos} min · ${textoDistancia(metros)}`),
+          el("a", { href: enlaceCamino(desde, hasta), target: "_blank", rel: "noopener" }, "Ver el camino ↗"));
+      }
+      if (avisar && libres >= 0 && libres < viaje) {
         avisos.push(el("strong", { class: "esp-alerta" }, finA ? "Vas a llegar justo" : "Puede que llegues justo"));
       }
+    }
+    // Un museo que cierra antes de que llegues (lo de toda la noche, como "abierto de 19 a 23").
+    const [, , finB] = funcionDe(siguiente);
+    if (avisar && finB && esLarga(funcionDe(siguiente)) && terminaA * 60 + viaje > horaNoche(finB) * 60) {
+      avisos.push(el("strong", { class: "esp-alerta" }, `Cierra a las ${hhmm(finB)}: puede que no llegues`));
     }
     if (avisar && libres < 0) {
       avisos.push(el("strong", { class: "esp-alerta" }, finA || horaNoche(iniB) <= horaNoche(iniA)
@@ -1203,7 +1254,7 @@
     history.replaceState(null, "", location.pathname + location.search);
     if (jornadas.some((j) => j.id === jornada.id)) {
       estado.seccion = "especiales";
-      contarUso("abierto-por-atajo");
+      contarUso("abierto-por-atajo", jornada);
     }
   }
 
@@ -1217,7 +1268,7 @@
       for (const a of actividades) if (!enRecorrido(a)) alternarPlan(a.id, funcionDe(a)[0]);
       vistaDe(jornada.id).modo = "mio";
       estado.seccion = "especiales";
-      contarUso("recorrido-abierto-por-enlace");
+      contarUso("recorrido-abierto-por-enlace", jornada);
       return;
     }
   }
@@ -1298,12 +1349,16 @@
         botonesActividad(a)));
     });
     const mapa = el("div", { class: "esp-recorrido-mapa" });
+    // Repartido por toda la ciudad (Museos en la Noche): si el recorrido cruza zonas, un aviso para planear los traslados.
+    const zonas = jornada.zonas ? [...new Set(lista.map(barrioDe))] : [];
     contenedor.replaceChildren(el("div", { class: "esp-recorrido" },
       el("div", { class: "esp-recorrido-cabeza" },
         el("p", { class: "esp-recorrido-titulo" }, `Tu recorrido: ${cuantas(lista.length)} en ${cuantosLugares(new Set(lista.map((a) => a.evento.lugar)).size, jornada.lugares)}`),
         el("div", { class: "esp-recorrido-acciones" },
           el("button", { type: "button", class: "boton-recorrido", "data-esp-compartir-recorrido": "" }, "Compartir"),
           el("button", { type: "button", class: "boton-recorrido secundario", "data-seccion": "plan" }, "Al calendario"))),
+      zonas.length > 1 ? el("p", { class: "esp-zonas-aviso" }, el("strong", {}, `Tu recorrido pasa por ${zonas.length} zonas`),
+        ` (${zonas.join(", ")}): calculá el tiempo para ir de una a otra.`) : null,
       el("div", { class: "esp-recorrido-columnas" },
         el("ol", { class: "esp-paradas" }, ...paradas),
         mapa),
@@ -1313,7 +1368,8 @@
         el("p", {}, el("strong", {}, "Guardá tu plan antes de salir. "),
           "Tu recorrido queda solo en este navegador: si cambiás de celular, borrás los datos o pasan unos días sin entrar, se puede perder."),
         el("div", { class: "esp-guardalo-botones" },
-          el("button", { type: "button", class: "boton-recorrido", "data-esp-pdf-recorrido": "" }, "Guardar en PDF"),
+          el("button", { type: "button", class: "boton-recorrido boton-whatsapp", "data-esp-whatsapp-recorrido": "" }, "Mandátelo por WhatsApp"),
+          el("button", { type: "button", class: "boton-recorrido secundario", "data-esp-pdf-recorrido": "" }, "Guardar en PDF"),
           el("button", { type: "button", class: "boton-recorrido secundario", "data-esp-copiar-recorrido": "" }, "Copiar enlace"))),
       el("p", { class: "esp-nota" }, "Los tiempos son caminando por la calle, calculados con ",
         el("a", { href: "https://routing.openstreetmap.de/about.html", target: "_blank", rel: "noopener" }, "OSRM de FOSSGIS"),
@@ -1352,8 +1408,15 @@
     } else if (jornada.vista === "tipo") {
       resultados.replaceChildren(vistaPorTipo(jornada, lista));
     } else if (jornada.grilla === false) {
-      // Un especial sin grilla (Sábados en Ciudad Vieja: es de día y casi todo dura horas): siempre la lista.
-      resultados.replaceChildren(vistaPorLugar(jornada, lista));
+      // Un especial sin grilla (Sábados en Ciudad Vieja: es de día y casi todo dura horas; Museos en la Noche: mucho
+      // dura toda la noche o no tiene hora fija): siempre la lista. Con `mapaZonas`, la lista empieza por el mapa: se
+      // toca una zona y aparecen sus lugares.
+      if (jornada.mapaZonas) {
+        resultados.replaceChildren(mapaDeZonas(jornada, v));
+        if (v.barrios.length || v.verTodas || v.tipos.length || v.texto.trim()) resultados.appendChild(vistaPorLugar(jornada, lista));
+      } else {
+        resultados.replaceChildren(vistaPorLugar(jornada, lista));
+      }
     } else if (ANCHA.matches) {
       resultados.replaceChildren();
       resultados.appendChild(vistaGrilla(jornada, lista, resultados));
@@ -1365,6 +1428,54 @@
         chip("Lista", formaCelu === "lista", { "data-esp-forma": "lista" }), chip("Grilla", formaCelu === "grilla", { "data-esp-forma": "grilla" }));
       resultados.replaceChildren(forma, formaCelu === "lista" ? vistaPorLugar(jornada, lista) : vistaGrillaCelu(jornada, lista));
     }
+  }
+
+  // El mapa de zonas (Museos en la Noche): una mancha de forma irregular por zona, sobre un dibujo de Montevideo con
+  // la costa abajo. Tocar una es elegir esa zona (en vez del filtro de zonas) y abajo aparece la lista de sus lugares.
+  // No es un mapa exacto: dónde va cada mancha ([x, y, ancho, alto] en %) viene de la config.
+  const COLORES_ZONA = ["#E9AD4F", "#F1B49C", "#C9D3EA", "#F2CE8B", "#B9C8E4", "#EBC2A1", "#E5B5A6", "#D9DEE8"];
+  const FORMAS_ZONA = [
+    "43% 57% 53% 47% / 51% 42% 58% 49%", "58% 42% 38% 62% / 45% 55% 45% 55%", "37% 63% 56% 44% / 60% 38% 62% 40%",
+    "52% 48% 64% 36% / 38% 58% 42% 62%", "62% 38% 44% 56% / 55% 47% 53% 45%", "46% 54% 37% 63% / 42% 61% 39% 58%",
+  ];
+  const GIROS_ZONA = [-3, 2, -1.5, 3, -2.5, 1.5, -1, 2.5];
+  function mapaDeZonas(jornada, v) {
+    const cuantos = new Map();
+    for (const a of filtrarJornada(jornada, { ...v, barrios: [] })) {
+      if (!cuantos.has(barrioDe(a))) cuantos.set(barrioDe(a), new Set());
+      cuantos.get(barrioDe(a)).add(a.evento.lugar);
+    }
+    const zonas = (jornada.zonas || Object.keys(jornada.mapaZonas)).filter((zona) => jornada.mapaZonas[zona] && cuantos.get(zona)?.size);
+    const elegida = v.barrios.length === 1 ? v.barrios[0] : null;
+    const total = zonas.reduce((suma, zona) => suma + cuantos.get(zona).size, 0);
+    const plantilla = document.createElement("template");
+    plantilla.innerHTML = `<svg class="esp-mapa-zonas-fondo" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 66 Q8 64 15 70 Q24 79 30 84 Q40 90 52 85 Q62 80 72 86 Q86 92 100 82 L100 100 L0 100Z" fill="#C8E4E9"/>
+      <path d="M0 66 Q8 64 15 70 Q24 79 30 84 Q40 90 52 85 Q62 80 72 86 Q86 92 100 82" fill="none" stroke="#70AAB9" stroke-width="2" stroke-dasharray="6 6" vector-effect="non-scaling-stroke"/>
+    </svg>`;
+    const mapa = el("div", { class: "esp-mapa-zonas-dibujo" }, plantilla.content.firstChild,
+      el("span", { class: "esp-mapa-zonas-rio", "aria-hidden": "true" }, "Río de la Plata"),
+      ...zonas.map((zona, i) => {
+        const [x, y, w, h] = jornada.mapaZonas[zona];
+        const n = cuantos.get(zona).size;
+        return el("button", {
+          type: "button", class: "esp-zona-mancha", "data-esp-zona": zona, "aria-pressed": String(elegida === zona),
+          "aria-label": `${zona}: ${cuantosLugares(n, jornada.lugares)}`,
+          style: `left:${x}%;top:${y}%;width:${w}%;height:${h}%;background:${COLORES_ZONA[i % COLORES_ZONA.length]};border-radius:${FORMAS_ZONA[i % FORMAS_ZONA.length]};--giro:${GIROS_ZONA[i % GIROS_ZONA.length]}deg`,
+        }, el("strong", {}, zona.replace(/ y alrededores$/, "").replace(/, /g, " · ")), el("span", {}, cuantosLugares(n, jornada.lugares)));
+      }));
+    const panel = el("div", { class: "esp-mapa-zonas-panel", "aria-live": "polite" },
+      el("div", {},
+        el("strong", {}, elegida || (v.barrios.length > 1 ? `${v.barrios.length} zonas` : "Elegí una zona")),
+        el("p", {}, elegida ? `${cuantosLugares(cuantos.get(elegida)?.size || 0, jornada.lugares)}: los ves abajo.`
+          : `${cuantosLugares(total, jornada.lugares)} en ${zonas.length} zonas.`)),
+      v.barrios.length || v.verTodas
+        ? el("button", { type: "button", class: "boton-recorrido secundario", "data-esp-zona": "" }, v.verTodas && !v.barrios.length ? "Esconder la lista" : "Ver todas las zonas")
+        : el("button", { type: "button", class: "boton-recorrido", "data-esp-ver-todas": "" }, "Ver todos en una lista"));
+    return el("section", { class: "esp-mapa-zonas", "aria-label": "Elegí una zona" },
+      el("h4", {}, "Explorá por zona"),
+      el("p", { class: "esp-mapa-zonas-sub" }, "Tocá una zona para ver qué hay en esa parte de la ciudad."),
+      mapa, panel);
   }
 
   // Abajo de la pantalla, mientras se mira el programa: cuánto llevás elegido y un atajo a tu recorrido.
@@ -1380,20 +1491,27 @@
       barra = el("div", { class: "esp-barra-recorrido" });
       programa.appendChild(barra);
     }
+    // Desde la tercera actividad, un atajo para mandárselo por WhatsApp: queda guardado aunque se pierda el navegador.
     barra.replaceChildren(el("span", {}, "★ Tu recorrido: ", el("strong", {}, cuantas(elegidas))),
+      elegidas >= 3 ? el("button", { type: "button", class: "esp-barra-whatsapp", "data-esp-whatsapp-recorrido": "", title: "Mandátelo por WhatsApp para no perderlo" }, "WhatsApp") : null,
       el("button", { type: "button", "data-esp-modo": "mio" }, "Verlo en orden →"));
   }
 
   function dibujarJornada(jornada, programa) {
     const v = vistaDe(jornada.id);
-    programa.replaceChildren(controlesJornada(jornada, v), el("p", { class: "esp-resumen", "aria-live": "polite" }), el("div", { class: "esp-resultados" }));
+    programa.replaceChildren(...[controlesJornada(jornada, v), el("p", { class: "esp-resumen", "aria-live": "polite" }), el("div", { class: "esp-resultados" })].filter(Boolean));
     dibujarResultadosJornada(jornada, programa);
     barraRecorrido(jornada, programa);
   }
 
+  const especialesVistos = new Set(); // para contar una vez por visita que se abrió la pestaña de cada especial
   function dibujarEspeciales() {
     for (const programa of document.querySelectorAll("[data-programa-especial]")) {
       const jornada = jornadas.find((j) => j.id === programa.dataset.programaEspecial);
+      if (jornada && !especialesVistos.has(jornada.id)) {
+        especialesVistos.add(jornada.id);
+        contarUso("pestana-abierta", jornada);
+      }
       if (jornada) dibujarJornada(jornada, programa);
       else programa.replaceChildren(el("p", { class: "especial-sin-programa" }, "Ya terminó: sus actividades no están más en la cartelera."));
     }
@@ -1607,7 +1725,7 @@
       let enfocar = null;
       if (d.agregarFuncion) {
         // El "＋" lo resuelve el manejador general (corre después de este): acá se actualiza lo del recorrido.
-        if (!plan.has(d.agregarFuncion)) contarUso("sumar-al-recorrido");
+        if (!plan.has(d.agregarFuncion)) contarUso("sumar-al-recorrido", jornada);
         setTimeout(() => {
           for (const otro of programa.querySelectorAll(".agregar-plan")) etiquetarRecorrido(otro);
           for (const fila of programa.querySelectorAll(".esp-act, .eg-act")) {
@@ -1626,23 +1744,35 @@
       }
       if (d.espFicha) { abrirFicha(jornada, boton); return; }
       if ("espCerrarFicha" in d) { cerrarFicha(); return; }
+      if ("espWhatsappRecorrido" in d) {
+        contarUso("recorrido-whatsapp", jornada);
+        compartirRecorrido(jornada, jornada.actividades.filter(enRecorrido).sort(ordenNoche), "whatsapp");
+        return;
+      }
       if ("espPdfRecorrido" in d) {
-        contarUso("recorrido-pdf");
+        contarUso("recorrido-pdf", jornada);
         imprimirRecorrido(jornada, jornada.actividades.filter(enRecorrido).sort(ordenNoche));
         return;
       }
       if ("espCompartirRecorrido" in d || "espCopiarRecorrido" in d) {
-        contarUso("espCopiarRecorrido" in d ? "recorrido-enlace" : "recorrido-compartir");
+        contarUso("espCopiarRecorrido" in d ? "recorrido-enlace" : "recorrido-compartir", jornada);
         const lista = jornada.actividades.filter(enRecorrido).sort(ordenNoche);
         compartirRecorrido(jornada, lista, "espCopiarRecorrido" in d ? "copiar" : "compartir")
           .then((aviso) => { if (aviso) mostrarGlobito(boton, aviso); });
         return;
       }
-      if (d.espModo) { v.modo = d.espModo; enfocar = `[data-esp-modo="${d.espModo}"]`; contarUso(`modo-${d.espModo}`); }
+      if (d.espModo) { v.modo = d.espModo; enfocar = `[data-esp-modo="${d.espModo}"]`; contarUso(`modo-${d.espModo}`, jornada); }
+      else if ("espZona" in d) {
+        v.barrios = d.espZona && !(v.barrios.length === 1 && v.barrios[0] === d.espZona) ? [d.espZona] : [];
+        v.verTodas = false;
+        enfocar = d.espZona ? `[data-esp-zona="${CSS.escape(d.espZona)}"]` : null;
+        if (d.espZona) contarUso("mapa-zona", jornada);
+      }
+      else if ("espVerTodas" in d) { v.verTodas = true; contarUso("mapa-ver-todas", jornada); }
       else if ("espBarrio" in d) { v.barrios = d.espBarrio ? alternar(v.barrios, d.espBarrio) : []; enfocar = `[data-esp-barrio="${CSS.escape(d.espBarrio)}"]`; }
       else if ("espTipo" in d) { v.tipos = d.espTipo ? alternar(v.tipos, d.espTipo) : []; enfocar = `[data-esp-tipo="${d.espTipo}"]`; }
       else if ("espBorrar" in d) Object.assign(v, { barrios: [], tipos: [], texto: "" });
-      else if (d.espForma) { v.formaCelu = d.espForma; enfocar = `[data-esp-forma="${d.espForma}"]`; contarUso(`celu-${d.espForma}`); }
+      else if (d.espForma) { v.formaCelu = d.espForma; enfocar = `[data-esp-forma="${d.espForma}"]`; contarUso(`celu-${d.espForma}`, jornada); }
       else if (d.espLugar) { irALugar(jornada, programa, d.espLugar); return; }
       else return;
       const desdeLaBarra = Boolean(boton.closest(".esp-barra-recorrido"));

@@ -7,16 +7,21 @@ activo = true
 # viene y tiene programa. Los demás quedan guardados acá abajo, sin mostrarse (y sin avisos).
 # Cada uno que se muestra lleva la fecha de esa edición (`desde`, y `hasta` si dura más de un día): cuando termina,
 # la pestaña desaparece sola, aunque siga en esta lista. Sin fecha, uno que se repite pasaría solo a la edición siguiente.
-mostrar = ["noche-de-los-cafes-y-bares-notables", "sabados-en-ciudad-vieja", "ferias-navidenas"]
+mostrar = ["museos-en-la-noche", "noche-de-los-cafes-y-bares-notables", "sabados-en-ciudad-vieja", "ferias-navidenas"]
 
 # `sitio` no se muestra en la web (varios no eran el sitio correcto): solo va en el aviso interno, para revisar.
-# `pagina` sí se muestra: es la página oficial del programa. `pestana` y `pestana_corta` son el nombre de la pestaña
+# `pagina` sí se muestra: es la página oficial del programa (con `pagina_texto`, el enlace dice eso en vez de la dirección). `pestana` y `pestana_corta` son el nombre de la pestaña
 # (en la compu y en la barra de abajo del celular, donde reemplaza a "Mapa" mientras se muestra); `icono`, su dibujo;
 # `enlace`, el atajo para difundirlo (lagestoriacultural.uy/<enlace>); `etiquetas`, las que llevan sus actividades ("bar"); `grilla = false` esconde la vista grilla; `vista = "tipo"`
 # muestra el programa por tipo de evento en vez de por lugar (`nombres_tipo` cambia el nombre de algún tipo solo en ese especial,
 # como `{ teatro = "Artes escénicas" }`), y `filtros = false` saca los filtros. Con `mapa` (el id de un mapa de Google My Maps),
 # `desde` y `horario`, la fuente "mapas_especiales" lee el programa del mapa y cada actividad es un evento. Con `nota` (una
-# noticia con la grilla en el texto, como las del Municipio B) y `desde`, lo mismo hace la fuente "notas_especiales".
+# noticia con la grilla en el texto, como las del Municipio B) y `desde`, lo mismo hace la fuente "notas_especiales". Con
+# `programa` (un archivo de config/programas/ pasado a mano, cuando el oficial es un PDF), la fuente "programas_especiales".
+# Con programa, `zonas` agrupa los lugares por zona (la de cada lugar va en el archivo) en vez de por barrio, y `mapa_zonas` las
+# muestra en un mapa para elegir una; las demás
+# fuentes que traen actividades del especial en uno de sus lugares no se suman (el programa ya las tiene).
+# `tema = "noche"` le pone a la pestaña los colores de noche.
 # La pestaña "Especiales" muestra cada uno con su próxima fecha y, cuando aparece el programa en las fuentes,
 # con sus actividades. Un mes antes, si todavía no hay nada, GitHub Actions abre un issue para avisar.
 #
@@ -47,7 +52,7 @@ palabras = ["dia del patrimonio", "\\bpatrimonio 20\\d\\d"]
 [[especial]]
 id = "museos-en-la-noche"
 nombre = "Museos en la Noche"
-descripcion = "Más de cien museos y espacios abren de noche, con entrada libre, espectáculos y visitas especiales."
+descripcion = "Museos y espacios culturales abren de noche, con entrada libre: visitas guiadas, conciertos, talleres y actividades para los más chicos."
 cuando = "un viernes de diciembre (suele ser el segundo)"
 regla = "dia_del_mes"
 mes = 12
@@ -56,6 +61,38 @@ ordinal = 2
 dias = 1
 sitio = "https://museos.uy/"
 palabras = ["museos en la noche"]
+# Edición 2026: el programa es un PDF del MEC (versión 3, del 3/12), pasado a mano a config/programas/.
+desde = 2026-12-11
+horario = ["18:00", "00:00"]  # la apertura es a las 18 (en el Cerro); casi todo es de 19 a 0
+programa = "config/programas/museos-en-la-noche-2026.toml"
+lugares = "museos"
+enlace = "museos"
+pestana_corta = "Museos"
+icono = "museo"
+tema = "noche"
+grilla = false  # mucho dura toda la noche o no tiene hora fija: la lista, sin grilla
+pagina = "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/noticias/museos-noche-141-espacios-museisticos-abren-sus-puertas-todo-pais"
+pagina_texto = "gub.uy, Ministerio de Educación y Cultura"
+# En este orden, de Ciudad Vieja hacia afuera. Cada lugar dice la suya en el archivo del programa.
+zonas = [
+    "Ciudad Vieja", "Centro", "Cordón, Aguada y Palermo", "Parque Rodó y Punta Carretas", "Parque Batlle y Buceo",
+    "Prado y alrededores", "Cerro", "Colón y Peñarol", "Piedras Blancas y Villa García", "Santiago Vázquez",
+]
+# El mapa de zonas de "Por museo": cada zona es una mancha de forma irregular en un dibujo de Montevideo, con la costa
+# abajo: [x, y, ancho, alto], en % del dibujo, de oeste a este y de norte a sur. No es un mapa exacto: se acomoda para
+# que se lea bien y no se pisen. Tocar una muestra la lista de sus lugares (reemplaza al filtro de zonas).
+[especial.mapa_zonas]
+"Santiago Vázquez" = [2, 3, 23, 22]
+"Colón y Peñarol" = [26, 2, 28, 21]
+"Piedras Blancas y Villa García" = [70, 2, 28, 23]
+"Cerro" = [2, 30, 22, 22]
+"Prado y alrededores" = [26, 25, 26, 22]
+"Cordón, Aguada y Palermo" = [53, 26, 26, 24]
+"Parque Batlle y Buceo" = [80, 28, 19, 29]
+"Ciudad Vieja" = [15, 53, 34, 30]
+"Centro" = [50, 52, 24, 22]
+"Parque Rodó y Punta Carretas" = [74, 59, 25, 24]
+
 
 [[especial]]
 id = "noche-de-las-librerias"

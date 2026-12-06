@@ -115,6 +115,18 @@ def actividades(especial: dict, ventana: tuple[date, date], eventos: list[dict],
     return sorted(encontrados, key=lambda e: e["funciones"][0]["inicio"])
 
 
+DEL_PROGRAMA = "programas_especiales"
+
+
+def sin_repetir_programa(encontrados: list[dict]) -> list[dict]:
+    """Con un programa a mano, lo que otras fuentes anuncian del especial en uno de sus lugares ya está en el programa
+    (el MNAV avisa de sus visitas; el Gurvich, de que abre esa noche): se deja solo lo del programa. Lo de otros lugares
+    (que el programa no tiene) se queda."""
+    del_programa = lambda e: any(f["fuente"] == DEL_PROGRAMA for f in e.get("fuentes", []))  # noqa: E731
+    lugares = {e["lugar_id"] for e in encontrados if del_programa(e)}
+    return [e for e in encontrados if del_programa(e) or e["lugar_id"] not in lugares]
+
+
 def termina(especial: dict) -> datetime | None:
     """Cuándo termina la edición: con `horario`, a esa hora (la noche del viernes, el sábado a la 1); si no, al
     terminar su último día. Sin fecha confirmada, no se sabe."""
@@ -166,6 +178,8 @@ def armar(eventos: list[dict], ciclos: list[dict], hoy: date, especiales: list[d
     for especial in elegidos() if especiales is None else especiales:
         edicion = proxima_edicion(especial, hoy)
         encontrados = actividades(especial, edicion["ventana"], eventos, titulos_ciclos)
+        if especial.get("programa"):
+            encontrados = sin_repetir_programa(encontrados)
         if edicion["a_confirmar"] and edicion["desde"] <= hoy and not encontrados:
             # Ya arrancó el mes y no hay nada: lo más probable es que haya pasado (los datos son solo de lo que viene).
             edicion = proxima_edicion(especial, edicion["hasta"] + timedelta(days=1))
@@ -184,7 +198,7 @@ def armar(eventos: list[dict], ciclos: list[dict], hoy: date, especiales: list[d
             estimada, a_confirmar = False, False
         armados.append({
             **{k: especial[k] for k in ("id", "nombre", "descripcion", "cuando", "sitio")},
-            "pagina": especial.get("pagina"), "horario": especial.get("horario"),
+            "pagina": especial.get("pagina"), "pagina_texto": especial.get("pagina_texto"), "horario": especial.get("horario"),
             # La fecha cargada a mano (`desde`/`hasta`): cuando pasa, el especial se apaga y no salta a la del año que viene.
             "fecha_cargada": especial.get("hasta", especial.get("desde")),
             "lugares": especial.get("lugares", "lugares"),
@@ -194,6 +208,8 @@ def armar(eventos: list[dict], ciclos: list[dict], hoy: date, especiales: list[d
             "grilla": especial.get("grilla", True), "barrio": especial.get("barrio"),
             "vista": especial.get("vista", "lugares"), "filtros": especial.get("filtros", True),
             "nombres_tipo": especial.get("nombres_tipo", {}),
+            "programa": especial.get("programa"), "zonas": especial.get("zonas", []),
+            "tema": especial.get("tema"), "mapa_zonas": especial.get("mapa_zonas"),
             "desde": desde, "hasta": hasta, "estimada": estimada, "a_confirmar": a_confirmar,
             "en_curso": desde <= hoy <= hasta,
             "dias_para": (desde - hoy).days,
