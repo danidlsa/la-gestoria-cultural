@@ -1,11 +1,9 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-06T18:23:42.739353-03:00",
+ "corrida": "2026-12-06T23:18:45.191843-03:00",
  "ok": true,
- "cantidad": 52,
- "errores": [
-  "Meta cortó por límite de pedidos: 86 cuentas sin leer (van primero la próxima vez)"
- ],
+ "cantidad": 49,
+ "errores": [],
  "eventos": [
   {
    "fuente": "instagram_bares",
@@ -276,9 +274,9 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-06T16:00:00-03:00",
+     "inicio": "2026-12-06T00:00:00-03:00",
      "fin": null,
-     "sin_hora": false,
+     "sin_hora": true,
      "sala": null,
      "agotada": false
     }
@@ -297,149 +295,6 @@
    "enlaces": [],
    "ciclo": null,
    "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "latabernadebrecha-20261206",
-   "url": "https://www.instagram.com/p/Dgmtfn3FpnJ/",
-   "titulo": "La Taberna de Brecha: Un ciclo que nos alegró todos los martes y hoy nos trae un domingazo",
-   "categoria": "otros",
-   "categoria_segura": false,
-   "descripcion_corta": "Un ciclo que nos alegró todos los martes y hoy nos trae un domingazo. Nos vemos esta tarde en nuestro deck Entrada libre / 18:00 h. Durazno y Jackson.",
-   "lugar": {
-    "nombre": "La Taberna de Brecha",
-    "direccion": "Durazno y Jackson",
-    "lat": -34.909634,
-    "lon": -56.172902,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": "latabernadebrecha"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T18:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/Dgmtfn3FpnJ/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/f3e3b72d4303.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [
-    "bar"
-   ],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "paseo_cultural_ciudad_vieja-20261206",
-   "url": "https://www.instagram.com/p/DgnfBE-JeWg/",
-   "titulo": "Paseo Cultural Ciudad Vieja: La música barroca italiana llega a Montevideo",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "La música barroca italiana llega a Montevideo. El Festival Internacional de Órgano del Uruguay presenta un concierto especial con la participación del organista italiano Matteo Imbruno, quien ofrecerá un programa dedicado a grandes obras del Barroco italiano. Una oportunidad para disfrutar de la…",
-   "lugar": {
-    "nombre": "Paseo Cultural Ciudad Vieja",
-    "direccion": "Solís 1469",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T18:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DgnfBE-JeWg/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/2fff83313627.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "lacretinacasa-20261206",
-   "url": "https://www.instagram.com/p/DgcymScBowm/",
-   "titulo": "La Cretina: Mané Pérez & Compañía presenta: EL TIEMPO EN EL INTENTO",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "ÚLTIMAS ENTRADAS mane._.perez & Compañía presenta: EL TIEMPO EN EL INTENTO El próximo domingo 6 de diciembre, a las 20 horas, Mané abre las puertas de su universo musical y se presenta por primera vez con una banda de mujeres para compartir sus canciones. Durante años, Mané Pérez hizo que sus…",
-   "lugar": {
-    "nombre": "La Cretina",
-    "direccion": "Soriano 1236",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": "lacretinacasa"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DgcymScBowm/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/e007ff46442c.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [
-    "bar"
-   ],
    "muestra": false,
    "hasta": null
   },
@@ -1954,7 +1809,7 @@
   {
    "fuente": "instagram_bares",
    "id_externo": "municipiofmvd-20261219",
-   "url": "https://www.instagram.com/p/Dglfr1NtJPu/",
+   "url": "https://www.instagram.com/reel/DgnwRfwDQs2/",
    "titulo": "Municipio F: Solsticio",
    "categoria": "danza",
    "categoria_segura": false,
@@ -1985,7 +1840,7 @@
    },
    "entradas": [
     {
-     "url": "https://www.instagram.com/p/Dglfr1NtJPu/",
+     "url": "https://www.instagram.com/reel/DgnwRfwDQs2/",
      "via": "instagram"
     }
    ],

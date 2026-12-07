@@ -1,8 +1,8 @@
 {
  "fuente": "cinemateca",
- "corrida": "2026-12-06T18:16:57.195684-03:00",
+ "corrida": "2026-12-06T23:11:56.604901-03:00",
  "ok": true,
- "cantidad": 23,
+ "cantidad": 20,
  "errores": [],
  "eventos": [
   {
@@ -23,13 +23,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-06T15:35:00-03:00",
-     "fin": "2026-12-06T17:45:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-07T21:25:00-03:00",
      "fin": "2026-12-07T23:35:00-03:00",
@@ -124,13 +117,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-06T15:40:00-03:00",
-     "fin": "2026-12-06T17:23:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-07T22:05:00-03:00",
      "fin": "2026-12-07T23:48:00-03:00",
      "sin_hora": false,
@@ -207,85 +193,6 @@
   },
   {
    "fuente": "cinemateca",
-   "id_externo": "9098",
-   "url": "https://cinemateca.org.uy/peliculas/9098",
-   "titulo": "La vida secreta de Kika",
-   "categoria": "cine",
-   "categoria_segura": true,
-   "descripcion_corta": "De Alexe Poukine. La ópera prima de Alexe Poukine es una apuesta por el riesgo. No teme encarar temas como el adulterio, el duelo, la precariedad laboral o los fetiches, por no hablar del sostén principal de la trama: las trabajadoras sexuales. Kika no es más que una mujer que ha perdido sus puntos…",
-   "lugar": {
-    "nombre": "Cinemateca",
-    "direccion": "Bartolomé Mitre 1236",
-    "lat": -34.908515,
-    "lon": -56.2008552,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T15:50:00-03:00",
-     "fin": "2026-12-06T17:40:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 480.0,
-    "hasta": 480.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cinemateca.org.uy/peliculas/9098",
-     "via": "cinemateca"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socios Cinemateca",
-     "tipo": "Precio de socio",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "BROU",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Udelar",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Antel",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    }
-   ],
-   "imagen_url": "https://cinemateca.org.uy/web/image/kc_cinema.film/40382/image_still_binary",
-   "productor": "Cinemateca Uruguaya",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "cinemateca",
    "id_externo": "9691",
    "url": "https://cinemateca.org.uy/peliculas/9691",
    "titulo": "Minotauro",
@@ -302,13 +209,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-06T17:45:00-03:00",
-     "fin": "2026-12-06T20:06:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-07T17:10:00-03:00",
      "fin": "2026-12-07T19:31:00-03:00",
@@ -403,13 +303,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-06T17:55:00-03:00",
-     "fin": "2026-12-06T19:25:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-07T17:00:00-03:00",
      "fin": "2026-12-07T18:30:00-03:00",
      "sin_hora": false,
@@ -502,13 +395,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-06T19:45:00-03:00",
-     "fin": "2026-12-06T21:15:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-07T19:35:00-03:00",
      "fin": "2026-12-07T21:05:00-03:00",
@@ -859,164 +745,6 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "cinemateca",
-   "id_externo": "9720",
-   "url": "https://cinemateca.org.uy/peliculas/9720",
-   "titulo": "Es todo por hoy",
-   "categoria": "cine",
-   "categoria_segura": true,
-   "descripcion_corta": "De Marko Đorđević. Es verano en Kragujevac. Dos hermanos y la pequeña sobrina de la casa preparan su postre favorito, cubitos de coco, para que el hermano mayor vuelva de Belgrado. Cuando Vaso llega, los días comunes se llenan de risas, juegos y abrazos. El tiempo parece detenerse, y la alegría de…",
-   "lugar": {
-    "nombre": "Cinemateca",
-    "direccion": "Bartolomé Mitre 1236",
-    "lat": -34.908515,
-    "lon": -56.2008552,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T18:05:00-03:00",
-     "fin": "2026-12-06T19:50:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 480.0,
-    "hasta": 480.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cinemateca.org.uy/peliculas/9720",
-     "via": "cinemateca"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socios Cinemateca",
-     "tipo": "Precio de socio",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "BROU",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Udelar",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Antel",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    }
-   ],
-   "imagen_url": "https://cinemateca.org.uy/web/image/kc_cinema.film/40919/image_still_binary",
-   "productor": "Cinemateca Uruguaya",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Balkan film festival 2026 - 10 años",
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "cinemateca",
-   "id_externo": "9721",
-   "url": "https://cinemateca.org.uy/peliculas/9721",
-   "titulo": "Yugo Florida",
-   "categoria": "cine",
-   "categoria_segura": true,
-   "descripcion_corta": "De Vladimir Tagić. Zoran trabaja frente a los monitores de un reality, vigilando a los participantes mientras duermen. Su vida transcurre entre un compañero de apartamento fumón y una ex inalcanzable, hasta que a su padre, con quien tiene una relación difícil, le diagnostican una enfermedad…",
-   "lugar": {
-    "nombre": "Cinemateca",
-    "direccion": "Bartolomé Mitre 1236",
-    "lat": -34.908515,
-    "lon": -56.2008552,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T20:10:00-03:00",
-     "fin": "2026-12-06T22:02:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 480.0,
-    "hasta": 480.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cinemateca.org.uy/peliculas/9721",
-     "via": "cinemateca"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socios Cinemateca",
-     "tipo": "Precio de socio",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "BROU",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Udelar",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Antel",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    }
-   ],
-   "imagen_url": "https://cinemateca.org.uy/web/image/kc_cinema.film/40920/image_still_binary",
-   "productor": "Cinemateca Uruguaya",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Balkan film festival 2026 - 10 años",
    "etiquetas": [],
    "muestra": false,
    "hasta": null

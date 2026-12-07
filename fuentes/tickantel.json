@@ -1,269 +1,13 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-06T18:14:03.170224-03:00",
+ "corrida": "2026-12-06T23:09:00.872670-03:00",
  "ok": true,
- "cantidad": 64,
+ "cantidad": 61,
  "errores": [
   "https://tickantel.com.uy/ng/espectaculo/40021784/la-trampa: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-LaTrampa?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
   "https://tickantel.com.uy/ng/espectaculo/40021961/la-bajada-2026: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-LaBajada?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
  ],
  "eventos": [
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021685",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021685/tmc-voces-del-cuarteto-de-beethoven-a-villa-lobo",
-   "titulo": "TMC: Voces del Cuarteto: de Beethoven a Villa-Lobo",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Gastón Bentancor, violín 1 Milica Trickovic, violín 2 Yixon Marín, viola Magela Suárez, cello Giacomo Puccini – Crisantemi Heitor Villa-Lobos – Cuarteto de cuerdas n.º 1 I. Cantilena. Andante II. Brincadeira. Allegretto scherzando III. Canto lírico. Moderato IV. Cançoneta. Andantino quasi…",
-   "lugar": {
-    "nombre": "Auditorio Vaz Ferreira",
-    "direccion": null,
-    "lat": -34.9026912,
-    "lon": -56.1776624,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T18:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 250.0,
-    "hasta": 250.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021685/tmc-voces-del-cuarteto-de-beethoven-a-villa-lobo",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021685/Dic,_6_-_ADAPTACIONES_CUARTETO_RISI_Tickantel.png",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40022027",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40022027/premio-a-las-artes",
-   "titulo": "Premio a las Artes",
-   "categoria": "teatro",
-   "categoria_segura": false,
-   "descripcion_corta": "La Dirección Nacional de Cultura del Ministerio de Educación y Cultura celebrará la segunda edición del Premio a las Artes, el próximo 6 de diciembre, a las 19 h, en la Sala Principal del Teatro Solís. Este espacio de reconocimiento busca destacar la excelencia, la diversidad y el impacto del…",
-   "lugar": {
-    "nombre": "Teatro Solís",
-    "direccion": null,
-    "lat": -34.90786,
-    "lon": -56.20101,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40022027/premio-a-las-artes",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022027/700x390_banner_web_generico_TS.png",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40022021",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40022021/the-channeling",
-   "titulo": "The channeling",
-   "categoria": "otros",
-   "categoria_segura": false,
-   "descripcion_corta": "THE CHANNELING Cuando una joven youtuber desaparece mientras investiga a un controvertido líder espiritual que asegura canalizar a un colectivo extraterrestre, el material recuperado empieza a sugerir que el contacto pudo haber sido real... y que la señal sigue activa. Dirección:Maximiliano…",
-   "lugar": {
-    "nombre": "Auditorio Nelly Goitiño",
-    "direccion": null,
-    "lat": -34.90642,
-    "lon": -56.19628,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-13T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 400.0,
-    "hasta": 400.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40022021/the-channeling",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022021/700_x_390_lc.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021857",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021857/juan-jose-de-mello",
-   "titulo": "Juan José de Mello",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Juan José de Mello “Aníbal Sampayo, la voz del río” es un espectáculo musical que cuenta, además, con la proyección de imágenes alusivas, acompañando las presentaciones de temas por el propio Sampayo, por Zitarrosa, Willy De León, Eduardo Briganti, Alfredo Percovich y Marcos Velázquez, masterizadas…",
-   "lugar": {
-    "nombre": "Auditorio Adela Reta",
-    "direccion": null,
-    "lat": -34.90428,
-    "lon": -56.19871,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021857/juan-jose-de-mello",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021857/Banner.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021983",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021983/la-hija-condor",
-   "titulo": "La hija cóndor",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "“LA HIJA CÓNDOR” Clara (Marisol Vallejos Montaño) es una joven quechua de 19 años que vive en medio de las montañas de Los Andes, en Ayopaya, junto a su anciana madre adoptiva Ana (María Magdalena Sanizo). Ana es la partera de las comunidades quechuas de la zona y Clara, por designio tradicional…",
-   "lugar": {
-    "nombre": "Auditorio Nelly Goitiño",
-    "direccion": null,
-    "lat": -34.90642,
-    "lon": -56.19628,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-10T17:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-12T17:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 400.0,
-    "hasta": 400.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021983/la-hija-condor",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021983/700_x_390_lhc.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
   {
    "fuente": "tickantel",
    "id_externo": "40021799",
@@ -519,6 +263,61 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021686/Adaptaciones_PECADO_LUZ_tickantel.png",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40021983",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40021983/la-hija-condor",
+   "titulo": "La hija cóndor",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "“LA HIJA CÓNDOR” Clara (Marisol Vallejos Montaño) es una joven quechua de 19 años que vive en medio de las montañas de Los Andes, en Ayopaya, junto a su anciana madre adoptiva Ana (María Magdalena Sanizo). Ana es la partera de las comunidades quechuas de la zona y Clara, por designio tradicional…",
+   "lugar": {
+    "nombre": "Auditorio Nelly Goitiño",
+    "direccion": null,
+    "lat": -34.90642,
+    "lon": -56.19628,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-10T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-12T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 400.0,
+    "hasta": 400.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40021983/la-hija-condor",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021983/700_x_390_lhc.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -804,7 +603,7 @@
      "fin": null,
      "sin_hora": false,
      "sala": null,
-     "agotada": false
+     "agotada": true
     },
     {
      "inicio": "2026-12-11T20:00:00-03:00",
@@ -966,13 +765,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-06T17:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-11T17:00:00-03:00",
      "fin": null,
@@ -1321,7 +1113,7 @@
      "fin": null,
      "sin_hora": false,
      "sala": null,
-     "agotada": false
+     "agotada": true
     }
    ],
    "precio": {
@@ -1386,6 +1178,54 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021930/Banner.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022021",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022021/the-channeling",
+   "titulo": "The channeling",
+   "categoria": "otros",
+   "categoria_segura": false,
+   "descripcion_corta": "THE CHANNELING Cuando una joven youtuber desaparece mientras investiga a un controvertido líder espiritual que asegura canalizar a un colectivo extraterrestre, el material recuperado empieza a sugerir que el contacto pudo haber sido real... y que la señal sigue activa. Dirección:Maximiliano…",
+   "lugar": {
+    "nombre": "Auditorio Nelly Goitiño",
+    "direccion": null,
+    "lat": -34.90642,
+    "lon": -56.19628,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-13T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 400.0,
+    "hasta": 400.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022021/the-channeling",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022021/700_x_390_lc.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],

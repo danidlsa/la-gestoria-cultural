@@ -1,8 +1,8 @@
 {
  "fuente": "redtickets",
- "corrida": "2026-12-06T18:15:56.101981-03:00",
+ "corrida": "2026-12-06T23:10:48.903347-03:00",
  "ok": true,
- "cantidad": 251,
+ "cantidad": 234,
  "errores": [],
  "eventos": [
   {
@@ -23,20 +23,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-06T16:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-06T17:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-06T18:00:00-03:00",
      "fin": null,
@@ -1188,60 +1174,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "32928",
-   "url": "https://www.redtickets.uy/evento/ExpoCannabis-Uruguay-2026/32928/",
-   "titulo": "ExpoCannabis Uruguay 2026",
-   "categoria": "festival",
-   "categoria_segura": true,
-   "descripcion_corta": "ExpoCannabis Uruguay es la plataforma de información sobre cannabis y cáñamo más importante de la industria en América Latina. Uruguay es el primer país en el mundo en tener una regulación total a nivel nacional del mercado de cannabis. El evento llama la atención mucho más allá de las fronteras…",
-   "lugar": {
-    "nombre": "Centro de Eventos del Parque de Innovación del LATU",
-    "direccion": "Av. Dra. María Luisa Saldún de Rodríguez",
-    "lat": -34.879002,
-    "lon": -56.080881,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T13:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 80.0,
-    "hasta": 850.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/ExpoCannabis-Uruguay-2026/32928/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://www.redtickets.uy/evento/ExpoCannabis-Uruguay-2026/32928/"
-    }
-   ],
-   "imagen_url": "https://files.redtickets.uy/imagenes/52443d3a-f7bc-49c4-94af-e2a9d022c3f6_Event_32928.jpg",
-   "productor": "@latinnabis",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35176",
    "url": "https://www.redtickets.uy/evento/INDOOR-KARTING-MONTEVIDEO--Diciembre/35176/",
    "titulo": "INDOOR KARTING MONTEVIDEO - Diciembre",
@@ -1258,13 +1190,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-06T16:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-09T19:00:00-03:00",
      "fin": null,
@@ -1409,413 +1334,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35026",
-   "url": "https://www.redtickets.uy/evento/DANZERIA--La-ultima-del-ano-/35026/",
-   "titulo": "DANZERIA - La última del año -",
-   "categoria": "fiesta",
-   "categoria_segura": true,
-   "descripcion_corta": "ÚLTIMA DANZERÍA DEL AÑO! Domingo 6 de diciembre · Plaza Mateo De 17:00 a 23:00 hs. LINE UP GREGGIO — Uno de los productores del momento, por primera vez en Uruguay. WHO ELSE — Vuelve un amigo de la casa a nuestra cabina. ELÍAS TABARES — DJ y productor uruguayo que debuta en Danzería abriendo la…",
-   "lugar": {
-    "nombre": "Plaza Mateo",
-    "direccion": "Rbla. Pdte. Wilson esq, 11200 Montevideo",
-    "lat": -34.915753,
-    "lon": -56.168935,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T17:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 600.0,
-    "hasta": 1050.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/DANZERIA--La-ultima-del-ano-/35026/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/5c68fb1f-c308-4972-af3d-ca3be0cd03ed_Event_35026.jpg",
-   "productor": "Rito Producciones",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "19195",
-   "url": "https://www.redtickets.uy/evento/MAGOS-BRUJAS-Y-HECHICEROS--Ultima-funcion/19195/",
-   "titulo": "MAGOS, BRUJAS Y HECHICEROS - Última función",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "MAGOS, BRUJAS Y HECHICEROS. En la Escuela de Magia y Hechicería \"Rosecross\" las cosas están saliendo un poquito mal... Por esta causa es que se reclutan aprendices de magos, brujas y hechiceros para emprender un aventura magidivertida. Para que todo vuelva a la normalidad, los estudiantes dirigidos…",
-   "lugar": {
-    "nombre": "Castillo Pittamiglio",
-    "direccion": "Rbla. Gandhi 633, 11300 Montevideo, Depa",
-    "lat": -34.921,
-    "lon": -56.149856,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T17:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 800.0,
-    "hasta": 1400.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/MAGOS-BRUJAS-Y-HECHICEROS--Ultima-funcion/19195/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/bc5619ca-cb7c-4320-8401-aecac8b7abc7_Event_19195.jpg",
-   "productor": "COMPAÑÍA AVENTURA",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "34556",
-   "url": "https://www.redtickets.uy/evento/Festival-Fresco--Una-actividad-de-Alto-Club/34556/",
-   "titulo": "Festival Fresco | Una actividad de Alto Club",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "Abran la pista que se viene una fecha cargada de rap, club y pogo. 🎤 Line-up: En vivo y en directo: @willybronca_ (Arg), @krisalanizz (Arg), @kiratrecedoce , junto a las cabinas de @rasenk._ y Sagitario ( @diego.fabrizio_ ), y las visuales de Vj @luc.bardo . 🔥 Música al mango, la barra haciendo…",
-   "lugar": {
-    "nombre": "Tazu Bar Cultural",
-    "direccion": "Canelones 782",
-    "lat": -34.909444,
-    "lon": -56.199444,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T18:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 760.0,
-    "hasta": 990.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/Festival-Fresco--Una-actividad-de-Alto-Club/34556/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/ab05b451-d61d-4918-86e7-8347f6d31810_Event_34556.jpg",
-   "productor": "Mariel Miranda",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "33998",
-   "url": "https://www.redtickets.uy/evento/RADAR/33998/",
-   "titulo": "RADAR",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "RADAR es un evento creado para descubrir, impulsar y conectar a los nuevos talentos de la escena musical uruguaya. Una noche donde artistas emergentes tienen la oportunidad de llevar su música al escenario, compartir con nuevos públicos y formar parte de una experiencia pensada para darle…",
-   "lugar": {
-    "nombre": "Sala Rondeau",
-    "direccion": "Av Gral Rondeau 1904, 11800 Montevideo,",
-    "lat": -34.894936,
-    "lon": -56.192403,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 330.0,
-    "hasta": 418.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/RADAR/33998/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "2x1 para todos",
-     "tipo": "2x1",
-     "url": "https://www.redtickets.uy/evento/RADAR/33998/"
-    }
-   ],
-   "imagen_url": "https://files.redtickets.uy/imagenes/bd794054-0e55-4c8f-811e-48d2c99bf9c9_Event_33998.jpg",
-   "productor": "Sala Rondeau",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "34297",
-   "url": "https://www.redtickets.uy/evento/El-Nudo-de-Gidion/34297/",
-   "titulo": "El Nudo de Gidion",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "En un aula vacía, una madre y una maestra se encuentran después de un hecho irreparable. Lo que comienza como una conversación para intentar desanudar lo ocurrido, se transforma en un enfrentamiento que pone en tela de juicio la responsabilidad institucional, la educación, la violencia, y los…",
-   "lugar": {
-    "nombre": "Teatro El Tinglado",
-    "direccion": "Colonia 2035, 11200 Montevideo, Departam",
-    "lat": -34.898852,
-    "lon": -56.172319,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 680.0,
-    "hasta": 680.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/El-Nudo-de-Gidion/34297/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://www.redtickets.uy/evento/El-Nudo-de-Gidion/34297/"
-    }
-   ],
-   "imagen_url": "https://files.redtickets.uy/imagenes/8f9bfbfd-2c5b-4ff4-be4b-21c6ab40a5d5_Event_34297.jpg",
-   "productor": "Ensayo Infinito",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "34613",
-   "url": "https://www.redtickets.uy/evento/LA-FORMULA-FEM--NOCHE-DE-NEON/34613/",
-   "titulo": "LA FÓRMULA FEM — NOCHE DE NEÓN",
-   "categoria": "fiesta",
-   "categoria_segura": true,
-   "descripcion_corta": "Se viene una edición diferente de LA FÓRMULA. 🔥💜 Llega FÓRMULA FEM — NOCHE DE NEÓN, una noche dedicada exclusivamente a las mujeres artistas de la escena urbana uruguaya. 🎤💃🏻 Prepará tu mejor outfit, sumale algo flúor y venite con todo el flow urbano a vivir una noche llena de música, talento y…",
-   "lugar": {
-    "nombre": "QAtrevido",
-    "direccion": "San José 907, Montevideo",
-    "lat": -34.907129,
-    "lon": -56.196424,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 200.0,
-    "hasta": 200.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/LA-FORMULA-FEM--NOCHE-DE-NEON/34613/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/62508c84-4412-47ed-bb0b-fcc7c30a26ca_Event_34613.jpg",
-   "productor": "Q&#039;Atrevido",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "33515",
-   "url": "https://www.redtickets.uy/evento/Los-hombres-de-Vitruvio/33515/",
-   "titulo": "Los hombres de Vitruvio",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "Seis hombres son convocados a un programa televisivo sobre nuevas masculinidades. Un político, un periodista, un actor, un deportista, un empresario y un joven. Lo que comienza como una entrevista pronto se transforma en un encierro. Sin teléfonos. Sin salida. Sin control. Un espacio de exposición…",
-   "lugar": {
-    "nombre": "Arteatro",
-    "direccion": "Canelones 1136, 11100 Montevideo, Depart",
-    "lat": -34.908833,
-    "lon": -56.191511,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T19:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    }
-   ],
-   "precio": {
-    "desde": 700.0,
-    "hasta": 700.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/Los-hombres-de-Vitruvio/33515/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://www.redtickets.uy/evento/Los-hombres-de-Vitruvio/33515/"
-    },
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "2x1",
-     "url": "https://www.redtickets.uy/evento/Los-hombres-de-Vitruvio/33515/"
-    }
-   ],
-   "imagen_url": "https://files.redtickets.uy/imagenes/9f062930-da5e-4f7d-a231-f35b24d4b373_Event_33515.jpg",
-   "productor": "Juan Calvo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "33916",
-   "url": "https://www.redtickets.uy/evento/1Er-Encuentro-internacional-de-CHIRIGOTAS/33916/",
-   "titulo": "1Er Encuentro internacional de CHIRIGOTAS",
-   "categoria": "festival",
-   "categoria_segura": true,
-   "descripcion_corta": "El género más emblemático del carnaval de Cádiz, la chirigota -viva influencia de la murga uruguaya- cruza el océano Atlántico para ser parte del 1er Encuentro Internacional de Chirigotas. Desde la hermosa y festiva ciudad andaluza llega La Chirigota del Perchero, un grupo de experimentados…",
-   "lugar": {
-    "nombre": "Teatro MANDRÁGORA Escuela de Artes",
-    "direccion": "Dr Javier Barrios Amorín 1312, 11200 Mon",
-    "lat": -34.906059,
-    "lon": -56.184418,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T19:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 550.0,
-    "hasta": 550.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/1Er-Encuentro-internacional-de-CHIRIGOTAS/33916/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/114c551d-c6fc-4c3a-a6bb-7f7e5d37425d_Event_33916.jpg",
-   "productor": "Francisco Benítez",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35135",
    "url": "https://www.redtickets.uy/evento/MATRIMONIO-POR-CONVENIENCIA/35135/",
    "titulo": "MATRIMONIO POR CONVENIENCIA",
@@ -1862,225 +1380,6 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/c7577277-1e82-4857-8e65-7ef82e749f42_Event_35135.jpg",
    "productor": "TEATRON",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "33592",
-   "url": "https://www.redtickets.uy/evento/Un-lugar-al-que-volver/33592/",
-   "titulo": "Un lugar al que volver",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "En una habitación de hospital, Inés, una joven impredecible que ensaya constantemente su propio documental autobiográfico, atraviesa una internación tan ambigua como inquietante. Convencida de que su vida debe ser narrada como una ficción cinematográfica, convierte cada situación cotidiana en una…",
-   "lugar": {
-    "nombre": "Teatro Circular",
-    "direccion": "Av Gral Rondeau 1388",
-    "lat": -34.905243,
-    "lon": -56.191147,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T19:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 600.0,
-    "hasta": 600.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/Un-lugar-al-que-volver/33592/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://www.redtickets.uy/evento/Un-lugar-al-que-volver/33592/"
-    },
-    {
-     "programa": "Club El País",
-     "tipo": "2x1",
-     "url": "https://www.redtickets.uy/evento/Un-lugar-al-que-volver/33592/"
-    },
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "2x1",
-     "url": "https://www.redtickets.uy/evento/Un-lugar-al-que-volver/33592/"
-    },
-    {
-     "programa": "Otras promos",
-     "tipo": "2x1",
-     "url": "https://www.redtickets.uy/evento/Un-lugar-al-que-volver/33592/"
-    }
-   ],
-   "imagen_url": "https://files.redtickets.uy/imagenes/45f309c3-ff4b-4c27-ad9d-2316b2051978_Event_33592.jpg",
-   "productor": "Teatro Circular de Montevideo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "34626",
-   "url": "https://www.redtickets.uy/evento/KATSEYE--The-Tribute-Experience-Latam-Tour-2026/34626/",
-   "titulo": "KATSEYE - The Tribute Experience Latam Tour 2026",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "💜 ¡URUGUAY, PREPÁRATE PARA CANTARLO TODO! 🔥 Llega KATSEYE – The Tribute Experience, World Tour 2026, un concierto tributo para vivir la música de KATSEYE con seis artistas en escena, coreografías llenas de fuerza y esos hits que no puedes dejar de escuchar. ✨🎤 ¡EYEKONS: Arma tu mejor outfit…",
-   "lugar": {
-    "nombre": "Radisson Montevideo Victoria Plaza Hotel",
-    "direccion": "Pl. Independencia 759, 11100 Montevideo,",
-    "lat": -34.90581,
-    "lon": -56.199503,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T19:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 880.0,
-    "hasta": 2280.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/KATSEYE--The-Tribute-Experience-Latam-Tour-2026/34626/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/62937680-07af-4658-92de-ed2ac5ca0252_Event_0.jpg",
-   "productor": "rh",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "34408",
-   "url": "https://www.redtickets.uy/evento/Vinocio/34408/",
-   "titulo": "Vinocio",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "Después de conquistar al público argentino y hacerse cada vez más fuerte en la escena musical, Vinocio cruza el charco para llegar a Uruguay con todo su sonido y energía. La banda se presenta en la Sociedad Urbana Villa Dolores para una noche de música en vivo, buena vibra y canciones que siguen…",
-   "lugar": {
-    "nombre": "Sociedad Urbana Villa Dolores",
-    "direccion": "Alejo Rosell y Rius 1483, Montevideo",
-    "lat": -34.900614,
-    "lon": -56.146561,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 650.0,
-    "hasta": 700.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/Vinocio/34408/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socios SUVD",
-     "tipo": "SOCIOS SUVD",
-     "url": "https://www.redtickets.uy/evento/Vinocio/34408/"
-    }
-   ],
-   "imagen_url": "https://files.redtickets.uy/imagenes/515ed4d1-23f0-40ce-8541-a8d1e3608a94_Event_34408.jpg",
-   "productor": "SOCIEDAD URBANA VILLA DOLORES",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "34123",
-   "url": "https://www.redtickets.uy/evento/Mane-Perez--Compania-presenta-EL-TIEMPO-EN-EL-INTENTO/34123/",
-   "titulo": "Mané Pérez & Compañía presenta: EL TIEMPO EN EL INTENTO",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "Mané Pérez & Compañía presenta: EL TIEMPO EN EL INTENTO El próximo domingo 6 de diciembre, a las 20 horas, Mané abre las puertas de su universo musical y se presenta por primera vez con una banda de mujeres para compartir sus canciones. Durante años, Mané Pérez hizo que sus canciones crecieran en…",
-   "lugar": {
-    "nombre": "La Cretina",
-    "direccion": "Soriano 1236, 11100 Montevideo, Departam",
-    "lat": -34.907876,
-    "lon": -56.189303,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    }
-   ],
-   "precio": {
-    "desde": 495.0,
-    "hasta": 495.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/Mane-Perez--Compania-presenta-EL-TIEMPO-EN-EL-INTENTO/34123/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/7ef94890-4cbc-4b1f-9611-ce8bf4c4cd7e_Event_34123.jpg",
-   "productor": "La Cretina",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -2221,220 +1520,6 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/ce4043ad-b950-41b7-a495-de39936f4907_Event_34304.jpg",
    "productor": "Helton Bryner Rubin Solano",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "33990",
-   "url": "https://www.redtickets.uy/evento/VOCES-ANONIMAS--Silent-Horror-Tour-La-Llorona-del-Parque-Rivera--6-de-Diciembre/33990/",
-   "titulo": "VOCES ANÓNIMAS | Silent Horror Tour: La Llorona del Parque Rivera - 6 de Diciembre",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Horror Silent Tour: Parque Rivera La llorona del Parque Rivera es una de la leyendas más populares y fascinantes de Uruguay. Por eso, queremos proponerte una actividad mágica que jamás olvidarás. El 04 de Octubre vamos a recorrer el Parque Rivera para conectarnos más que nunca con esta conocida…",
-   "lugar": {
-    "nombre": "Estacionamiento del Estadio Charrúa",
-    "direccion": "Av. Bolivia",
-    "lat": -34.878386,
-    "lon": -56.089315,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 759.0,
-    "hasta": 759.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/VOCES-ANONIMAS--Silent-Horror-Tour-La-Llorona-del-Parque-Rivera--6-de-Diciembre/33990/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/11565d62-9ecb-4799-ac38-c6154c27fad2_Event_33990.jpg",
-   "productor": "Museo del Terror - Voces Anónimas",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "33962",
-   "url": "https://www.redtickets.uy/evento/Adicto-Sala-Atahualpa/33962/",
-   "titulo": "Adicto (Sala Atahualpa)",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "Texto ganador del Concurso de Dramaturgia COFONTE–AGADU 2024. Espectáculo seleccionado por el programa Fortalecimiento de las Artes 2026. Una palabra alcanza para creer que sabemos quién es Vitto, pero esta vez, la historia la cuenta él. Solo frente a nosotros, habla, se ríe, provoca, recuerda, se…",
-   "lugar": {
-    "nombre": "Teatro El Galpón",
-    "direccion": "Av. 18 de Julio 1618",
-    "lat": -34.90403,
-    "lon": -56.181082,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 300.0,
-    "hasta": 600.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/Adicto-Sala-Atahualpa/33962/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular, 50% OFF Socio Espectacular",
-     "url": "https://www.redtickets.uy/evento/Adicto-Sala-Atahualpa/33962/"
-    },
-    {
-     "programa": "Socios El Galpón",
-     "tipo": "Socio El Galpón, 50% OFF Socio El Galpón",
-     "url": "https://www.redtickets.uy/evento/Adicto-Sala-Atahualpa/33962/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://www.redtickets.uy/evento/Adicto-Sala-Atahualpa/33962/"
-    }
-   ],
-   "imagen_url": "https://files.redtickets.uy/imagenes/4b5a2fe9-e286-46ff-ad69-a629b827f78e_Event_33962.jpg",
-   "productor": "Teatro El Galpón",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "19650",
-   "url": "https://www.redtickets.uy/evento/LABERINTUM-El-castillo-siniestro-Ultima-funcion/19650/",
-   "titulo": "LABERINTUM. El castillo siniestro. Última función",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "Bienvenidos al horror... LABERINTUM. El castillo siniestro CASTILLO PITTAMIGLIO. Rambla Gandhi 633 Atrévete a atravesar el Laberintum. Un viaje a través del horror que se apodera del alma de sus moradores. Una mujer devastada arrastrará a los valientes a una espiral de desesperación y locura…",
-   "lugar": {
-    "nombre": "Castillo Pittamiglio",
-    "direccion": "Rbla. Gandhi 633, 11300 Montevideo, Depa",
-    "lat": -34.921,
-    "lon": -56.149856,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 800.0,
-    "hasta": 1400.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/LABERINTUM-El-castillo-siniestro-Ultima-funcion/19650/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/ac15c856-8ee3-427b-b6a7-3fcce67a5715_Event_19650.jpg",
-   "productor": "COMPAÑÍA AVENTURA",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "34103",
-   "url": "https://www.redtickets.uy/evento/JOACO-BURGOS-POR-PRIMERA-VEZ-EN-MONTEVIDEO/34103/",
-   "titulo": "JOACO BURGOS POR PRIMERA VEZ EN MONTEVIDEO",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "El pianista, cantante y compositor argentino llega por primera vez a Montevideo para presentar \"Desde Lo Profundo\", su tercer álbum de estudio. Con 22 años, tres discos editados y un recorrido que incluye escenarios junto a Jamiroquai y Morat, además de colaboraciones con figuras como Fito Páez…",
-   "lugar": {
-    "nombre": "Inmigrantes MVD",
-    "direccion": "Juan Paullier 1252, 11200 Montevideo, De",
-    "lat": -34.904758,
-    "lon": -56.1676,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-06T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 600.0,
-    "hasta": 850.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/JOACO-BURGOS-POR-PRIMERA-VEZ-EN-MONTEVIDEO/34103/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Otras promos",
-     "tipo": "2x1",
-     "url": "https://www.redtickets.uy/evento/JOACO-BURGOS-POR-PRIMERA-VEZ-EN-MONTEVIDEO/34103/"
-    }
-   ],
-   "imagen_url": "https://files.redtickets.uy/imagenes/d6a3b2c2-d48f-453a-a6f2-c5012378c2b9_Event_34103.jpg",
-   "productor": "Inmigrantes MVD",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -4441,122 +3526,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35116",
-   "url": "https://www.redtickets.uy/evento/SOLO-PETRU--PRECIOS-POPULARES-en-TEATRON/35116/",
-   "titulo": "SOLO PETRU - PRECIOS POPULARES en TEATRON",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "🎭✨ ¡INAUGURAMOS LOS PRECIOS POPULARES EN TEATRÓN! Porque disfrutar del teatro y reírse a carcajadas tiene que estar al alcance de todos. ❤️ 🎉 Estrenamos un nuevo ciclo con el genial PETRU VALENSKI en SOLO PETRU . ¡Una noche de humor para no parar de reír! 🔥 ¡ENTRADAS A SOLO $200! 🎟️ Precio especial…",
-   "lugar": {
-    "nombre": "Teatrón",
-    "direccion": "Av.Gral Rivera 3406, 11300 Montevideo, D",
-    "lat": -34.902037,
-    "lon": -56.140804,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-08T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    },
-    {
-     "inicio": "2026-12-15T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-30T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 200.0,
-    "hasta": 385.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/SOLO-PETRU--PRECIOS-POPULARES-en-TEATRON/35116/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Otras promos",
-     "tipo": "Ticket Promo",
-     "url": "https://www.redtickets.uy/evento/SOLO-PETRU--PRECIOS-POPULARES-en-TEATRON/35116/"
-    }
-   ],
-   "imagen_url": "https://files.redtickets.uy/imagenes/e636e74a-9dbb-4a72-b66b-6341dc539421_Event_35116.jpg",
-   "productor": "TEATRON",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "35405",
-   "url": "https://www.redtickets.uy/evento/Despedida-de-primavera/35405/",
-   "titulo": "Despedida de primavera",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "🎹 Concierto de Despedida de Primavera Este martes 8 de diciembre, a las 20:00 hs, Martin Münch despide la primavera con un concierto de piano en el Templo Inglés de la Ciudad Vieja, uno de los espacios de mejor acústica de Montevideo. El programa recorre tres siglos de música: Vivaldi, Mozart y…",
-   "lugar": {
-    "nombre": "Templo Inglés",
-    "direccion": "Templo Inglés, Reconquista 522, 11000 Mo",
-    "lat": -34.909389,
-    "lon": -56.203674,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-08T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 499.0,
-    "hasta": 499.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/Despedida-de-primavera/35405/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/514b4a84-a6ef-42af-95d4-52fc0b29e3d5_Event_0.jpg",
-   "productor": "Montevideo en primavera - Trio Belle Epoque",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "33485",
    "url": "https://www.redtickets.uy/evento/ULTIMA-LINEA-TRIO--JAZZ/33485/",
    "titulo": "ÚLTIMA LÍNEA TRÍO - JAZZ",
@@ -4617,6 +3586,122 @@
    ],
    "imagen_url": "https://files.redtickets.uy/imagenes/dfd3c190-8189-4e0a-98a5-10da1e18b8a9_Event_33485.jpg",
    "productor": "Alianza Francesa de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35405",
+   "url": "https://www.redtickets.uy/evento/Despedida-de-primavera/35405/",
+   "titulo": "Despedida de primavera",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "🎹 Concierto de Despedida de Primavera Este martes 8 de diciembre, a las 20:00 hs, Martin Münch despide la primavera con un concierto de piano en el Templo Inglés de la Ciudad Vieja, uno de los espacios de mejor acústica de Montevideo. El programa recorre tres siglos de música: Vivaldi, Mozart y…",
+   "lugar": {
+    "nombre": "Templo Inglés",
+    "direccion": "Templo Inglés, Reconquista 522, 11000 Mo",
+    "lat": -34.909389,
+    "lon": -56.203674,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-08T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 499.0,
+    "hasta": 499.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/Despedida-de-primavera/35405/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/514b4a84-a6ef-42af-95d4-52fc0b29e3d5_Event_0.jpg",
+   "productor": "Montevideo en primavera - Trio Belle Epoque",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35116",
+   "url": "https://www.redtickets.uy/evento/SOLO-PETRU--PRECIOS-POPULARES-en-TEATRON/35116/",
+   "titulo": "SOLO PETRU - PRECIOS POPULARES en TEATRON",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "🎭✨ ¡INAUGURAMOS LOS PRECIOS POPULARES EN TEATRÓN! Porque disfrutar del teatro y reírse a carcajadas tiene que estar al alcance de todos. ❤️ 🎉 Estrenamos un nuevo ciclo con el genial PETRU VALENSKI en SOLO PETRU . ¡Una noche de humor para no parar de reír! 🔥 ¡ENTRADAS A SOLO $200! 🎟️ Precio especial…",
+   "lugar": {
+    "nombre": "Teatrón",
+    "direccion": "Av.Gral Rivera 3406, 11300 Montevideo, D",
+    "lat": -34.902037,
+    "lon": -56.140804,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-08T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": true
+    },
+    {
+     "inicio": "2026-12-15T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-30T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 200.0,
+    "hasta": 385.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/SOLO-PETRU--PRECIOS-POPULARES-en-TEATRON/35116/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Otras promos",
+     "tipo": "Ticket Promo",
+     "url": "https://www.redtickets.uy/evento/SOLO-PETRU--PRECIOS-POPULARES-en-TEATRON/35116/"
+    }
+   ],
+   "imagen_url": "https://files.redtickets.uy/imagenes/e636e74a-9dbb-4a72-b66b-6341dc539421_Event_35116.jpg",
+   "productor": "TEATRON",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -5020,6 +4105,65 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "34735",
+   "url": "https://www.redtickets.uy/evento/EL-CUMPLE-DE-MABEL--La-fiesta-mas-divertida---DICIEMBRE/34735/",
+   "titulo": "EL CUMPLE DE MABEL - La fiesta más divertida  - DICIEMBRE",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": "Siii es diciembre y lo vamos a dar TODOOOO Festeja tu cumple, despedí el año, la Navidad o la visita del Papa, pero festejemos!! Así que en esta edición venite con tu grupete de gym, runners, compas de laburo, yoga o de cocina asiática que tenemos EDICIÓN DE LUXE! En la pista nuestra reina…",
+   "lugar": {
+    "nombre": "Sala del Museo del Carnaval",
+    "direccion": "Maciel 218, 11000 Montevideo, Departamen",
+    "lat": -34.905789,
+    "lon": -56.212222,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-10T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 680.0,
+    "hasta": 880.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/EL-CUMPLE-DE-MABEL--La-fiesta-mas-divertida---DICIEMBRE/34735/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "la diaria",
+     "tipo": "2x1",
+     "url": "https://www.redtickets.uy/evento/EL-CUMPLE-DE-MABEL--La-fiesta-mas-divertida---DICIEMBRE/34735/"
+    },
+    {
+     "programa": "Santander",
+     "tipo": "Canje de Puntos Soy Santander",
+     "url": "https://www.redtickets.uy/evento/EL-CUMPLE-DE-MABEL--La-fiesta-mas-divertida---DICIEMBRE/34735/"
+    }
+   ],
+   "imagen_url": "https://files.redtickets.uy/imagenes/053eb790-3468-4960-83ff-4e6e7bb8f183_Event_34735.jpg",
+   "productor": "Sala Del Museo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "34844",
    "url": "https://www.redtickets.uy/evento/SOBREDOSIS-DE-SODA/34844/",
    "titulo": "SOBREDOSIS DE SODA",
@@ -5170,6 +4314,54 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "34610",
+   "url": "https://www.redtickets.uy/evento/CELEBRACIONES--ENSAMBLE-LIRA/34610/",
+   "titulo": "CELEBRACIONES - ENSAMBLE LIRA",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Cada música guarda una historia. Cada historia, una razón para celebrar. El Ensamble Liria, junto a músicos invitados, presenta Celebraciones, un espectáculo que explora las distintas maneras en que la música nos conecta con aquello que da sentido a nuestras vidas. Desde la solemnidad de la música…",
+   "lugar": {
+    "nombre": "La Colmena | Espacio de Arte",
+    "direccion": "Maldonado 2182",
+    "lat": -34.908117,
+    "lon": -56.167763,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-10T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 550.0,
+    "hasta": 660.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/CELEBRACIONES--ENSAMBLE-LIRA/34610/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/57e9448c-08bd-4df8-86a9-ea73774e161f_Event_34610.jpg",
+   "productor": "La Colmena",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "34354",
    "url": "https://www.redtickets.uy/evento/DANIEL-MORENO--Resistire/34354/",
    "titulo": "DANIEL MORENO - \"Resistiré\"",
@@ -5257,113 +4449,6 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/6f3c907e-faf5-4b11-b012-a8e800393745_Event_35099.jpg",
    "productor": "Museo del Terror - Voces Anónimas",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "34735",
-   "url": "https://www.redtickets.uy/evento/EL-CUMPLE-DE-MABEL--La-fiesta-mas-divertida---DICIEMBRE/34735/",
-   "titulo": "EL CUMPLE DE MABEL - La fiesta más divertida  - DICIEMBRE",
-   "categoria": "fiesta",
-   "categoria_segura": true,
-   "descripcion_corta": "Siii es diciembre y lo vamos a dar TODOOOO Festeja tu cumple, despedí el año, la Navidad o la visita del Papa, pero festejemos!! Así que en esta edición venite con tu grupete de gym, runners, compas de laburo, yoga o de cocina asiática que tenemos EDICIÓN DE LUXE! En la pista nuestra reina…",
-   "lugar": {
-    "nombre": "Sala del Museo del Carnaval",
-    "direccion": "Maciel 218, 11000 Montevideo, Departamen",
-    "lat": -34.905789,
-    "lon": -56.212222,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-10T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 680.0,
-    "hasta": 880.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/EL-CUMPLE-DE-MABEL--La-fiesta-mas-divertida---DICIEMBRE/34735/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://www.redtickets.uy/evento/EL-CUMPLE-DE-MABEL--La-fiesta-mas-divertida---DICIEMBRE/34735/"
-    },
-    {
-     "programa": "Santander",
-     "tipo": "Canje de Puntos Soy Santander",
-     "url": "https://www.redtickets.uy/evento/EL-CUMPLE-DE-MABEL--La-fiesta-mas-divertida---DICIEMBRE/34735/"
-    }
-   ],
-   "imagen_url": "https://files.redtickets.uy/imagenes/053eb790-3468-4960-83ff-4e6e7bb8f183_Event_34735.jpg",
-   "productor": "Sala Del Museo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "34610",
-   "url": "https://www.redtickets.uy/evento/CELEBRACIONES--ENSAMBLE-LIRA/34610/",
-   "titulo": "CELEBRACIONES - ENSAMBLE LIRA",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "Cada música guarda una historia. Cada historia, una razón para celebrar. El Ensamble Liria, junto a músicos invitados, presenta Celebraciones, un espectáculo que explora las distintas maneras en que la música nos conecta con aquello que da sentido a nuestras vidas. Desde la solemnidad de la música…",
-   "lugar": {
-    "nombre": "La Colmena | Espacio de Arte",
-    "direccion": "Maldonado 2182",
-    "lat": -34.908117,
-    "lon": -56.167763,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-10T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 550.0,
-    "hasta": 660.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/CELEBRACIONES--ENSAMBLE-LIRA/34610/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/57e9448c-08bd-4df8-86a9-ea73774e161f_Event_34610.jpg",
-   "productor": "La Colmena",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -5637,54 +4722,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35204",
-   "url": "https://www.redtickets.uy/evento/Lucia-Gonzalez--Espiritu-Olimpico-en-La-Cretina/35204/",
-   "titulo": "Lucía González & Espíritu Olímpico en La Cretina",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "Lucía González se presenta en vivo en La Cretina con una banda renovada adelantando canciones de su próximo álbum, en esta oportunidad compartiendo fecha con la banda Espíritu Olímpico. Jueves 10 de diciembre, 21 hs. La Cretina.",
-   "lugar": {
-    "nombre": "La Cretina",
-    "direccion": "Soriano 1236, 11100 Montevideo, Departam",
-    "lat": -34.907876,
-    "lon": -56.189303,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-10T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 495.0,
-    "hasta": 495.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/Lucia-Gonzalez--Espiritu-Olimpico-en-La-Cretina/35204/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/3bbe804d-df92-4772-b522-eea7d6a587b6_Event_35204.jpg",
-   "productor": "La Cretina",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "34265",
    "url": "https://www.redtickets.uy/evento/EL-FESTI-FINAL/34265/",
    "titulo": "EL FESTI FINAL",
@@ -5724,6 +4761,54 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/1e2040a4-eb30-4a28-94fb-86e6c3070581_Event_34265.jpg",
    "productor": "Q&#039;Atrevido",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35204",
+   "url": "https://www.redtickets.uy/evento/Lucia-Gonzalez--Espiritu-Olimpico-en-La-Cretina/35204/",
+   "titulo": "Lucía González & Espíritu Olímpico en La Cretina",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Lucía González se presenta en vivo en La Cretina con una banda renovada adelantando canciones de su próximo álbum, en esta oportunidad compartiendo fecha con la banda Espíritu Olímpico. Jueves 10 de diciembre, 21 hs. La Cretina.",
+   "lugar": {
+    "nombre": "La Cretina",
+    "direccion": "Soriano 1236, 11100 Montevideo, Departam",
+    "lat": -34.907876,
+    "lon": -56.189303,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-10T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 495.0,
+    "hasta": 495.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/Lucia-Gonzalez--Espiritu-Olimpico-en-La-Cretina/35204/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/3bbe804d-df92-4772-b522-eea7d6a587b6_Event_35204.jpg",
+   "productor": "La Cretina",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -5836,54 +4921,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35062",
-   "url": "https://www.redtickets.uy/evento/Coffee-Party--Modo-despecho/35062/",
-   "titulo": "Coffee Party - Modo despecho",
-   "categoria": "fiesta",
-   "categoria_segura": true,
-   "descripcion_corta": "Archiva ese chat y activa el MODO DESPECHO... Se viene una nueva Coffee Party y esta vez no le escribís, le cantás! Una noche para reírnos del amor, cantar a los gritos y soltar lo que haga falta. No necesitás un ex, alcanza con un casi algo o una canción de las que no se cantan, se sienten 😉 Te…",
-   "lugar": {
-    "nombre": "La vida en Rosa",
-    "direccion": "Acevedo Díaz 1769, 11800 Montevideo, Dep",
-    "lat": -34.894372,
-    "lon": -56.167512,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-11T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    }
-   ],
-   "precio": {
-    "desde": 220.0,
-    "hasta": 330.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/Coffee-Party--Modo-despecho/35062/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/9ab6d8fd-fa2b-4272-ad3d-e9a7236348a2_Event_0.jpg",
-   "productor": "JUPITER PRODUCER",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "31406",
    "url": "https://www.redtickets.uy/evento/TE-PIDO-MIL-DISCULPAS-STAND-UP--MONTEVIDEO--1112/31406/",
    "titulo": "TE PIDO MIL DISCULPAS STAND UP - MONTEVIDEO - 11/12",
@@ -5923,6 +4960,54 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/256eb6c5-8c40-46c9-874f-7bc993c8be72_Event_31406.jpg",
    "productor": "rh",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35062",
+   "url": "https://www.redtickets.uy/evento/Coffee-Party--Modo-despecho/35062/",
+   "titulo": "Coffee Party - Modo despecho",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": "Archiva ese chat y activa el MODO DESPECHO... Se viene una nueva Coffee Party y esta vez no le escribís, le cantás! Una noche para reírnos del amor, cantar a los gritos y soltar lo que haga falta. No necesitás un ex, alcanza con un casi algo o una canción de las que no se cantan, se sienten 😉 Te…",
+   "lugar": {
+    "nombre": "La vida en Rosa",
+    "direccion": "Acevedo Díaz 1769, 11800 Montevideo, Dep",
+    "lat": -34.894372,
+    "lon": -56.167512,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-11T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": true
+    }
+   ],
+   "precio": {
+    "desde": 220.0,
+    "hasta": 330.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/Coffee-Party--Modo-despecho/35062/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/9ab6d8fd-fa2b-4272-ad3d-e9a7236348a2_Event_0.jpg",
+   "productor": "JUPITER PRODUCER",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -6300,54 +5385,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "34990",
-   "url": "https://www.redtickets.uy/evento/PISO-10--EL-FESTEJO-1112/34990/",
-   "titulo": "PISO 10 - EL FESTEJO 11.12",
-   "categoria": "fiesta",
-   "categoria_segura": true,
-   "descripcion_corta": "EL FESTEJO DE PISO 10 (+18) Un año entero juntos. Ahora lo festejamos en grande. 📅 Viernes 11 de diciembre 📍 Museo Oceanográfico, Montevideo 🎤 Piso 10 + artistas invitados",
-   "lugar": {
-    "nombre": "Museo Oceanográfico",
-    "direccion": "Rbla. República de Chile 4215, 11300 Mon",
-    "lat": -34.903292,
-    "lon": -56.123554,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-11T23:55:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 920.0,
-    "hasta": 1725.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/PISO-10--EL-FESTEJO-1112/34990/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/65b750ff-a86b-4329-ab79-8a371620c9f4_Event_34990.jpg",
-   "productor": "piso10",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "34372",
    "url": "https://www.redtickets.uy/evento/CHINA-10-ANOS--NENGO-FLOW-EN-VIVO/34372/",
    "titulo": "CHINA 10 AÑOS - ÑENGO FLOW EN VIVO",
@@ -6396,24 +5433,24 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35306",
-   "url": "https://www.redtickets.uy/evento/TRASNOCHE-VIERNES-11/35306/",
-   "titulo": "TRASNOCHE VIERNES 11",
+   "id_externo": "34990",
+   "url": "https://www.redtickets.uy/evento/PISO-10--EL-FESTEJO-1112/34990/",
+   "titulo": "PISO 10 - EL FESTEJO 11.12",
    "categoria": "fiesta",
    "categoria_segura": true,
-   "descripcion_corta": "Trasnoche en Qatrevido",
+   "descripcion_corta": "EL FESTEJO DE PISO 10 (+18) Un año entero juntos. Ahora lo festejamos en grande. 📅 Viernes 11 de diciembre 📍 Museo Oceanográfico, Montevideo 🎤 Piso 10 + artistas invitados",
    "lugar": {
-    "nombre": "QAtrevido",
-    "direccion": "San José 907",
-    "lat": -34.907129,
-    "lon": -56.196424,
+    "nombre": "Museo Oceanográfico",
+    "direccion": "Rbla. República de Chile 4215, 11300 Mon",
+    "lat": -34.903292,
+    "lon": -56.123554,
     "barrio": null,
     "alternativas": [],
     "instagram": null
    },
    "funciones": [
     {
-     "inicio": "2026-12-11T23:59:00-03:00",
+     "inicio": "2026-12-11T23:55:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
@@ -6421,20 +5458,20 @@
     }
    ],
    "precio": {
-    "desde": 100.0,
-    "hasta": 300.0,
+    "desde": 920.0,
+    "hasta": 1725.0,
     "moneda": "UYU",
     "gratis": false
    },
    "entradas": [
     {
-     "url": "https://www.redtickets.uy/evento/TRASNOCHE-VIERNES-11/35306/",
+     "url": "https://www.redtickets.uy/evento/PISO-10--EL-FESTEJO-1112/34990/",
      "via": "redtickets"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/be198a1a-e74a-4094-bdcf-24cda79e208e_Event_35306.jpg",
-   "productor": "Q&#039;Atrevido",
+   "imagen_url": "https://files.redtickets.uy/imagenes/65b750ff-a86b-4329-ab79-8a371620c9f4_Event_34990.jpg",
+   "productor": "piso10",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -6492,6 +5529,54 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "35306",
+   "url": "https://www.redtickets.uy/evento/TRASNOCHE-VIERNES-11/35306/",
+   "titulo": "TRASNOCHE VIERNES 11",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": "Trasnoche en Qatrevido",
+   "lugar": {
+    "nombre": "QAtrevido",
+    "direccion": "San José 907",
+    "lat": -34.907129,
+    "lon": -56.196424,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-11T23:59:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 100.0,
+    "hasta": 300.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/TRASNOCHE-VIERNES-11/35306/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/be198a1a-e74a-4094-bdcf-24cda79e208e_Event_35306.jpg",
+   "productor": "Q&#039;Atrevido",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "34983",
    "url": "https://www.redtickets.uy/evento/CEFU-despide-el-ano-EN-TREN/34983/",
    "titulo": "CEFU despide el año EN TREN",
@@ -6531,54 +5616,6 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/b2633cb9-69f1-498d-b9f1-1a8c8356169c_Event_34983.jpg",
    "productor": "Círculo de Estudios Ferroviarios del Uruguay",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "34560",
-   "url": "https://www.redtickets.uy/evento/III-JORNADA-INTERNACIONAL-DE-CAPACITACION-PARA-EL-PROFESIONAL-VETERINARIO-Y-EL-TUTOR-DE-GATO/34560/",
-   "titulo": "III JORNADA INTERNACIONAL DE CAPACITACIÓN PARA EL PROFESIONAL VETERINARIO Y EL TUTOR DE GATO",
-   "categoria": "charla",
-   "categoria_segura": true,
-   "descripcion_corta": "III Jornada Internacional de Capacitación para el Profesional Veterinario y el Tutor de Gato ¡Mucho más que una capacitación! Un gran encuentro por el bienestar animal. El próximo sábado 12 de diciembre de 2026 , la Intendencia de Montevideo será escenario de una jornada dedicada al conocimiento…",
-   "lugar": {
-    "nombre": "Intendencia de Montevideo",
-    "direccion": "Av. 18 de Julio 1360, 11200 Montevideo,",
-    "lat": -34.906534,
-    "lon": -56.186072,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-12T14:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 495.0,
-    "hasta": 495.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/III-JORNADA-INTERNACIONAL-DE-CAPACITACION-PARA-EL-PROFESIONAL-VETERINARIO-Y-EL-TUTOR-DE-GATO/34560/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/58d5f388-acc9-43c5-8ad3-3bea81ab084f_Event_0.jpg",
-   "productor": "CAFELINO Café &amp; Adoption Center",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -6650,6 +5687,54 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "34560",
+   "url": "https://www.redtickets.uy/evento/III-JORNADA-INTERNACIONAL-DE-CAPACITACION-PARA-EL-PROFESIONAL-VETERINARIO-Y-EL-TUTOR-DE-GATO/34560/",
+   "titulo": "III JORNADA INTERNACIONAL DE CAPACITACIÓN PARA EL PROFESIONAL VETERINARIO Y EL TUTOR DE GATO",
+   "categoria": "charla",
+   "categoria_segura": true,
+   "descripcion_corta": "III Jornada Internacional de Capacitación para el Profesional Veterinario y el Tutor de Gato ¡Mucho más que una capacitación! Un gran encuentro por el bienestar animal. El próximo sábado 12 de diciembre de 2026 , la Intendencia de Montevideo será escenario de una jornada dedicada al conocimiento…",
+   "lugar": {
+    "nombre": "Intendencia de Montevideo",
+    "direccion": "Av. 18 de Julio 1360, 11200 Montevideo,",
+    "lat": -34.906534,
+    "lon": -56.186072,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-12T14:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 495.0,
+    "hasta": 495.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/III-JORNADA-INTERNACIONAL-DE-CAPACITACION-PARA-EL-PROFESIONAL-VETERINARIO-Y-EL-TUTOR-DE-GATO/34560/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/58d5f388-acc9-43c5-8ad3-3bea81ab084f_Event_0.jpg",
+   "productor": "CAFELINO Café &amp; Adoption Center",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "35110",
    "url": "https://www.redtickets.uy/evento/MONTEVIDEO-SONORO-MALVIN/35110/",
    "titulo": "MONTEVIDEO SONORO: MALVIN",
@@ -6695,54 +5780,6 @@
    ],
    "imagen_url": "https://files.redtickets.uy/imagenes/34ac7f9a-6cae-4aed-8fcd-b920ebedf022_Event_0.jpg",
    "productor": "Sebastián Casafúa",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "35081",
-   "url": "https://www.redtickets.uy/evento/CUENTOS-DE-LA-LLAMA-LECTORA/35081/",
-   "titulo": "CUENTOS DE LA LLAMA LECTORA",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "Llega Margarita, La Llama Lectora, desde Chile a Montevideo! ¿Cómo es que una Llama sabe leer? ¿Qué cuento va a contar? “Cuentos de la Llama Lectora” fusiona lenguajes escénicos y nos sumerge en la posibilidad del viaje que la lectura nos abre. Así nos adentraremos en la leyenda de \"Katari y la…",
-   "lugar": {
-    "nombre": "Lustrino - Espacio Cultural",
-    "direccion": "Espacio Cultural - Carlos Roxlo 1359, 11200 Montevideo, Dep",
-    "lat": -34.904767,
-    "lon": -56.181377,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-12T17:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 490.0,
-    "hasta": 490.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/CUENTOS-DE-LA-LLAMA-LECTORA/35081/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/a7b90472-a71f-4f62-be4b-c81268c89c4a_Event_35081.jpg",
-   "productor": "Lustrino - Espacio Cultural",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -6806,24 +5843,24 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35108",
-   "url": "https://www.redtickets.uy/evento/MONTEVIDEO-SONORO--BARRIO-SUR/35108/",
-   "titulo": "MONTEVIDEO SONORO : BARRIO SUR",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Sumergite en un paseo musical inmersivo por la ciudad, recorriendo barrios y calles y transportándote en el tiempo. Con la narración en vivo de Carlos Dopico repasando aquellas composiciones que nacieron en esas esquinas o refieren a ese contexto geográfico. Montevideo Sonoro es una experiencia…",
+   "id_externo": "35081",
+   "url": "https://www.redtickets.uy/evento/CUENTOS-DE-LA-LLAMA-LECTORA/35081/",
+   "titulo": "CUENTOS DE LA LLAMA LECTORA",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Llega Margarita, La Llama Lectora, desde Chile a Montevideo! ¿Cómo es que una Llama sabe leer? ¿Qué cuento va a contar? “Cuentos de la Llama Lectora” fusiona lenguajes escénicos y nos sumerge en la posibilidad del viaje que la lectura nos abre. Así nos adentraremos en la leyenda de \"Katari y la…",
    "lugar": {
-    "nombre": "Plaza Alfredo Zitarrosa",
-    "direccion": "Dr. Aquiles R. Lanza 1002-1050, 11100 Mo",
-    "lat": -34.911478,
-    "lon": -56.187201,
+    "nombre": "Lustrino - Espacio Cultural",
+    "direccion": "Espacio Cultural - Carlos Roxlo 1359, 11200 Montevideo, Dep",
+    "lat": -34.904767,
+    "lon": -56.181377,
     "barrio": null,
     "alternativas": [],
     "instagram": null
    },
    "funciones": [
     {
-     "inicio": "2026-12-12T19:00:00-03:00",
+     "inicio": "2026-12-12T17:00:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
@@ -6831,26 +5868,20 @@
     }
    ],
    "precio": {
-    "desde": 790.0,
-    "hasta": 790.0,
+    "desde": 490.0,
+    "hasta": 490.0,
     "moneda": "UYU",
     "gratis": false
    },
    "entradas": [
     {
-     "url": "https://www.redtickets.uy/evento/MONTEVIDEO-SONORO--BARRIO-SUR/35108/",
+     "url": "https://www.redtickets.uy/evento/CUENTOS-DE-LA-LLAMA-LECTORA/35081/",
      "via": "redtickets"
     }
    ],
-   "beneficios": [
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://www.redtickets.uy/evento/MONTEVIDEO-SONORO--BARRIO-SUR/35108/"
-    }
-   ],
-   "imagen_url": "https://files.redtickets.uy/imagenes/93c4b1f8-fa30-4ee6-8f06-6cad623698c4_Event_0.jpg",
-   "productor": "Sebastián Casafúa",
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/a7b90472-a71f-4f62-be4b-c81268c89c4a_Event_35081.jpg",
+   "productor": "Lustrino - Espacio Cultural",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -6956,6 +5987,60 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "35108",
+   "url": "https://www.redtickets.uy/evento/MONTEVIDEO-SONORO--BARRIO-SUR/35108/",
+   "titulo": "MONTEVIDEO SONORO : BARRIO SUR",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Sumergite en un paseo musical inmersivo por la ciudad, recorriendo barrios y calles y transportándote en el tiempo. Con la narración en vivo de Carlos Dopico repasando aquellas composiciones que nacieron en esas esquinas o refieren a ese contexto geográfico. Montevideo Sonoro es una experiencia…",
+   "lugar": {
+    "nombre": "Plaza Alfredo Zitarrosa",
+    "direccion": "Dr. Aquiles R. Lanza 1002-1050, 11100 Mo",
+    "lat": -34.911478,
+    "lon": -56.187201,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-12T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 790.0,
+    "hasta": 790.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/MONTEVIDEO-SONORO--BARRIO-SUR/35108/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "la diaria",
+     "tipo": "2x1",
+     "url": "https://www.redtickets.uy/evento/MONTEVIDEO-SONORO--BARRIO-SUR/35108/"
+    }
+   ],
+   "imagen_url": "https://files.redtickets.uy/imagenes/93c4b1f8-fa30-4ee6-8f06-6cad623698c4_Event_0.jpg",
+   "productor": "Sebastián Casafúa",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "34569",
    "url": "https://www.redtickets.uy/evento/EL-CHACAL--MONTEVIDEO/34569/",
    "titulo": "EL CHACAL – MONTEVIDEO",
@@ -7004,17 +6089,17 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "32988",
-   "url": "https://www.redtickets.uy/evento/KREATOR/32988/",
-   "titulo": "KREATOR",
+   "id_externo": "32455",
+   "url": "https://www.redtickets.uy/evento/RIO-DEL-POP-FEST/32455/",
+   "titulo": "RÍO DEL POP FEST",
    "categoria": "musica",
    "categoria_segura": true,
-   "descripcion_corta": "SHOW ATP",
+   "descripcion_corta": "¿Quién dijo que en Uruguay no hay Pop? RÍO DEL POP FEST reúne en una misma noche a Eros White y Gia Love, dos de los nombres más destacados del pop local, y suma a bautibit, una de las nuevas estrellas del Pop argentino, que cruza el charco por primera vez para presentarse en Uruguay. La noche más…",
    "lugar": {
-    "nombre": "Montevideo Music Box",
-    "direccion": "Av. Dámaso A. Larrañaga 3195, 11600 Mont",
-    "lat": -34.880615,
-    "lon": -56.15275,
+    "nombre": "Sala Rondeau",
+    "direccion": "Av Gral Rondeau 1904, 11800 Montevideo,",
+    "lat": -34.894936,
+    "lon": -56.192403,
     "barrio": null,
     "alternativas": [],
     "instagram": null
@@ -7029,20 +6114,20 @@
     }
    ],
    "precio": {
-    "desde": 1580.0,
-    "hasta": 4280.0,
+    "desde": 550.0,
+    "hasta": 650.0,
     "moneda": "UYU",
     "gratis": false
    },
    "entradas": [
     {
-     "url": "https://www.redtickets.uy/evento/KREATOR/32988/",
+     "url": "https://www.redtickets.uy/evento/RIO-DEL-POP-FEST/32455/",
      "via": "redtickets"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/d22ff58d-e6ff-45cd-8b24-0fb8f0b0b2b9_Event_0.jpg",
-   "productor": "rh",
+   "imagen_url": "https://files.redtickets.uy/imagenes/67d98625-2cb2-4c46-8f87-d064cebdbb0c_Event_32455.jpg",
+   "productor": "Sala Rondeau",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -7100,17 +6185,17 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "32455",
-   "url": "https://www.redtickets.uy/evento/RIO-DEL-POP-FEST/32455/",
-   "titulo": "RÍO DEL POP FEST",
+   "id_externo": "32988",
+   "url": "https://www.redtickets.uy/evento/KREATOR/32988/",
+   "titulo": "KREATOR",
    "categoria": "musica",
    "categoria_segura": true,
-   "descripcion_corta": "¿Quién dijo que en Uruguay no hay Pop? RÍO DEL POP FEST reúne en una misma noche a Eros White y Gia Love, dos de los nombres más destacados del pop local, y suma a bautibit, una de las nuevas estrellas del Pop argentino, que cruza el charco por primera vez para presentarse en Uruguay. La noche más…",
+   "descripcion_corta": "SHOW ATP",
    "lugar": {
-    "nombre": "Sala Rondeau",
-    "direccion": "Av Gral Rondeau 1904, 11800 Montevideo,",
-    "lat": -34.894936,
-    "lon": -56.192403,
+    "nombre": "Montevideo Music Box",
+    "direccion": "Av. Dámaso A. Larrañaga 3195, 11600 Mont",
+    "lat": -34.880615,
+    "lon": -56.15275,
     "barrio": null,
     "alternativas": [],
     "instagram": null
@@ -7125,20 +6210,20 @@
     }
    ],
    "precio": {
-    "desde": 550.0,
-    "hasta": 650.0,
+    "desde": 1580.0,
+    "hasta": 4280.0,
     "moneda": "UYU",
     "gratis": false
    },
    "entradas": [
     {
-     "url": "https://www.redtickets.uy/evento/RIO-DEL-POP-FEST/32455/",
+     "url": "https://www.redtickets.uy/evento/KREATOR/32988/",
      "via": "redtickets"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/67d98625-2cb2-4c46-8f87-d064cebdbb0c_Event_32455.jpg",
-   "productor": "Sala Rondeau",
+   "imagen_url": "https://files.redtickets.uy/imagenes/d22ff58d-e6ff-45cd-8b24-0fb8f0b0b2b9_Event_0.jpg",
+   "productor": "rh",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -7304,6 +6389,118 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "29185",
+   "url": "https://www.redtickets.uy/evento/NTVG-Florece-en-el-Caos--Velodromo/29185/",
+   "titulo": "NTVG Florece en el Caos - Velodromo",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Presentación último disco FLORECE EN EL CAOS No Te Va Gustar Notevagustar NTVG Términos y condiciones: En caso de postergación del evento por razones de fuerza mayor, la entrada mantendrá plena validez para la nueva fecha, sin derecho a devolución por dicha postergación.",
+   "lugar": {
+    "nombre": "Velódromo Municipal de Montevideo",
+    "direccion": "Av. Ramón V. Benzano 3471, 11600 Montevi",
+    "lat": -34.897827,
+    "lon": -56.155907,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-12T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 1690.0,
+    "hasta": 1990.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/NTVG-Florece-en-el-Caos--Velodromo/29185/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Santander",
+     "tipo": "Canje de Puntos Soy Santander",
+     "url": "https://www.redtickets.uy/evento/NTVG-Florece-en-el-Caos--Velodromo/29185/"
+    },
+    {
+     "programa": "Club El País",
+     "tipo": "2x1",
+     "url": "https://www.redtickets.uy/evento/NTVG-Florece-en-el-Caos--Velodromo/29185/"
+    },
+    {
+     "programa": "la diaria",
+     "tipo": "2x1",
+     "url": "https://www.redtickets.uy/evento/NTVG-Florece-en-el-Caos--Velodromo/29185/"
+    }
+   ],
+   "imagen_url": "https://files.redtickets.uy/imagenes/ab38d82c-3423-4a9d-89bf-35eb88f2978a_Event_29185.jpg",
+   "productor": "PIANO PIANO",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "15008",
+   "url": "https://www.redtickets.uy/evento/LUIS-ORPI-El-peor-de-mis-personajes/15008/",
+   "titulo": "LUIS ORPI (El peor de mis personajes)",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Ya decía bien el escritor francés La Rochefoucauld que «la fortuna y el humor gobiernan al mundo». A vos te tocó el humor, Pitti, porque de guita no tenés un mango (y ni pienses en hacerla con este libro). La colección de anécdotas, sucesos e insucesos que compiló Luis Pitti Orpí para este tratado…",
+   "lugar": {
+    "nombre": "Vieja Farmacia Solís",
+    "direccion": "Av. Agraciada 2623, 11800 Montevideo, De",
+    "lat": -34.883768,
+    "lon": -56.194264,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-12T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 660.0,
+    "hasta": 760.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/LUIS-ORPI-El-peor-de-mis-personajes/15008/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/34b60965-4af2-4333-9c1e-9b5bf43cc9b9_Event_15008.jpg",
+   "productor": "VIEJA FARMACIA SOLIS",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "34178",
    "url": "https://www.redtickets.uy/evento/Benja-Torres-presenta-COMO-EN-CASA/34178/",
    "titulo": "Benja Torres presenta: COMO EN CASA",
@@ -7404,118 +6601,6 @@
    ],
    "imagen_url": "https://files.redtickets.uy/imagenes/e88d181c-a8ef-4b4e-9d04-59b9539de439_Event_34282.jpg",
    "productor": "Inmigrantes MVD",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "15008",
-   "url": "https://www.redtickets.uy/evento/LUIS-ORPI-El-peor-de-mis-personajes/15008/",
-   "titulo": "LUIS ORPI (El peor de mis personajes)",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "Ya decía bien el escritor francés La Rochefoucauld que «la fortuna y el humor gobiernan al mundo». A vos te tocó el humor, Pitti, porque de guita no tenés un mango (y ni pienses en hacerla con este libro). La colección de anécdotas, sucesos e insucesos que compiló Luis Pitti Orpí para este tratado…",
-   "lugar": {
-    "nombre": "Vieja Farmacia Solís",
-    "direccion": "Av. Agraciada 2623, 11800 Montevideo, De",
-    "lat": -34.883768,
-    "lon": -56.194264,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-12T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 660.0,
-    "hasta": 760.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/LUIS-ORPI-El-peor-de-mis-personajes/15008/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/34b60965-4af2-4333-9c1e-9b5bf43cc9b9_Event_15008.jpg",
-   "productor": "VIEJA FARMACIA SOLIS",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "29185",
-   "url": "https://www.redtickets.uy/evento/NTVG-Florece-en-el-Caos--Velodromo/29185/",
-   "titulo": "NTVG Florece en el Caos - Velodromo",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "Presentación último disco FLORECE EN EL CAOS No Te Va Gustar Notevagustar NTVG Términos y condiciones: En caso de postergación del evento por razones de fuerza mayor, la entrada mantendrá plena validez para la nueva fecha, sin derecho a devolución por dicha postergación.",
-   "lugar": {
-    "nombre": "Velódromo Municipal de Montevideo",
-    "direccion": "Av. Ramón V. Benzano 3471, 11600 Montevi",
-    "lat": -34.897827,
-    "lon": -56.155907,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-12T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 1690.0,
-    "hasta": 1990.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/NTVG-Florece-en-el-Caos--Velodromo/29185/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Santander",
-     "tipo": "Canje de Puntos Soy Santander",
-     "url": "https://www.redtickets.uy/evento/NTVG-Florece-en-el-Caos--Velodromo/29185/"
-    },
-    {
-     "programa": "Club El País",
-     "tipo": "2x1",
-     "url": "https://www.redtickets.uy/evento/NTVG-Florece-en-el-Caos--Velodromo/29185/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://www.redtickets.uy/evento/NTVG-Florece-en-el-Caos--Velodromo/29185/"
-    }
-   ],
-   "imagen_url": "https://files.redtickets.uy/imagenes/ab38d82c-3423-4a9d-89bf-35eb88f2978a_Event_29185.jpg",
-   "productor": "PIANO PIANO",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -7675,6 +6760,54 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "35332",
+   "url": "https://www.redtickets.uy/evento/Sabado-1212-margen-en-la-terraza--30/35332/",
+   "titulo": "Sabado 12/12 margen en la terraza (+30)",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": "Margen en la terraza +30 anticipada sin horario",
+   "lugar": {
+    "nombre": "Plaza Mateo",
+    "direccion": "Rbla. Pdte. Wilson esq, 11200 Montevideo",
+    "lat": -34.915753,
+    "lon": -56.168935,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-12T23:55:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 440.0,
+    "hasta": 440.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/Sabado-1212-margen-en-la-terraza--30/35332/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/b2dae875-7e53-40b2-a5a0-55119c6fc392_Event_0.jpg",
+   "productor": "Plaza Mateo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "34435",
    "url": "https://www.redtickets.uy/evento/MTV-HITZ---TK-90/34435/",
    "titulo": "MTV HITZ + TK 90",
@@ -7723,24 +6856,24 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35332",
-   "url": "https://www.redtickets.uy/evento/Sabado-1212-margen-en-la-terraza--30/35332/",
-   "titulo": "Sabado 12/12 margen en la terraza (+30)",
+   "id_externo": "35039",
+   "url": "https://www.redtickets.uy/evento/LA-FESTA-2026--Fiesta-masiva--15/35039/",
+   "titulo": "LA FESTA 2026 - Fiesta masiva (+15)",
    "categoria": "fiesta",
    "categoria_segura": true,
-   "descripcion_corta": "Margen en la terraza +30 anticipada sin horario",
+   "descripcion_corta": "Una nueva edicion de la unica fiesta masiva +15 de Uruguay. 4.000 personas vibrando en una fiesta unica, en el MUSEO OCEANOGRAFICO. Evento apto para personas entre 15 y 17 años.",
    "lugar": {
-    "nombre": "Plaza Mateo",
-    "direccion": "Rbla. Pdte. Wilson esq, 11200 Montevideo",
-    "lat": -34.915753,
-    "lon": -56.168935,
+    "nombre": "Museo Oceanográfico",
+    "direccion": "Rbla. República de Chile 4215, 11300 Mon",
+    "lat": -34.903292,
+    "lon": -56.123554,
     "barrio": null,
     "alternativas": [],
     "instagram": null
    },
    "funciones": [
     {
-     "inicio": "2026-12-12T23:55:00-03:00",
+     "inicio": "2026-12-12T23:59:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
@@ -7748,20 +6881,68 @@
     }
    ],
    "precio": {
-    "desde": 440.0,
-    "hasta": 440.0,
+    "desde": 575.0,
+    "hasta": 1150.0,
     "moneda": "UYU",
     "gratis": false
    },
    "entradas": [
     {
-     "url": "https://www.redtickets.uy/evento/Sabado-1212-margen-en-la-terraza--30/35332/",
+     "url": "https://www.redtickets.uy/evento/LA-FESTA-2026--Fiesta-masiva--15/35039/",
      "via": "redtickets"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/b2dae875-7e53-40b2-a5a0-55119c6fc392_Event_0.jpg",
-   "productor": "Plaza Mateo",
+   "imagen_url": "https://files.redtickets.uy/imagenes/40c6a33f-8014-4448-a867-3684fe818bf3_Event_35039.jpg",
+   "productor": "By Hormiga",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35206",
+   "url": "https://www.redtickets.uy/evento/WASABI-FEST-en-Montevideo-Music-Box/35206/",
+   "titulo": "WASABI FEST en Montevideo Music Box",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": "LA FIESTA MAS PICANTE VUELVE A URUGUAY Info de Mesas Vips - +549 11 3206 8698",
+   "lugar": {
+    "nombre": "Montevideo Music Box",
+    "direccion": "Av. Dámaso A. Larrañaga 3195",
+    "lat": -34.880615,
+    "lon": -56.15275,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-12T23:59:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 690.0,
+    "hasta": 1035.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/WASABI-FEST-en-Montevideo-Music-Box/35206/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/cd8e0ff3-6ca3-4d87-98ab-26ba685dbb26_Event_35206.jpg",
+   "productor": "MMBox",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -7926,102 +7107,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35039",
-   "url": "https://www.redtickets.uy/evento/LA-FESTA-2026--Fiesta-masiva--15/35039/",
-   "titulo": "LA FESTA 2026 - Fiesta masiva (+15)",
-   "categoria": "fiesta",
-   "categoria_segura": true,
-   "descripcion_corta": "Una nueva edicion de la unica fiesta masiva +15 de Uruguay. 4.000 personas vibrando en una fiesta unica, en el MUSEO OCEANOGRAFICO. Evento apto para personas entre 15 y 17 años.",
-   "lugar": {
-    "nombre": "Museo Oceanográfico",
-    "direccion": "Rbla. República de Chile 4215, 11300 Mon",
-    "lat": -34.903292,
-    "lon": -56.123554,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-12T23:59:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 575.0,
-    "hasta": 1150.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/LA-FESTA-2026--Fiesta-masiva--15/35039/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/40c6a33f-8014-4448-a867-3684fe818bf3_Event_35039.jpg",
-   "productor": "By Hormiga",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "35206",
-   "url": "https://www.redtickets.uy/evento/WASABI-FEST-en-Montevideo-Music-Box/35206/",
-   "titulo": "WASABI FEST en Montevideo Music Box",
-   "categoria": "fiesta",
-   "categoria_segura": true,
-   "descripcion_corta": "LA FIESTA MAS PICANTE VUELVE A URUGUAY Info de Mesas Vips - +549 11 3206 8698",
-   "lugar": {
-    "nombre": "Montevideo Music Box",
-    "direccion": "Av. Dámaso A. Larrañaga 3195",
-    "lat": -34.880615,
-    "lon": -56.15275,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-12T23:59:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 690.0,
-    "hasta": 1035.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/WASABI-FEST-en-Montevideo-Music-Box/35206/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/cd8e0ff3-6ca3-4d87-98ab-26ba685dbb26_Event_35206.jpg",
-   "productor": "MMBox",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "33727",
    "url": "https://www.redtickets.uy/evento/ANIMAL--30-ANIVERSARIO-El-nuevo-camino-del-hombre/33727/",
    "titulo": "ANIMAL - 30 ANIVERSARIO (El nuevo camino del hombre)",
@@ -8118,6 +7203,54 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "32538",
+   "url": "https://www.redtickets.uy/evento/RODRI-SUAREZ--Una-madre-insoportable--MONTEVIDEO/32538/",
+   "titulo": "RODRI SUÁREZ - Una madre insoportable - MONTEVIDEO",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "NUEVA FUNCIÓN A PEDIDO DEL PÚBLICO Estrenando Rodrigo Suárez, una obra divertida y muy actual: Una madre agotada. Dramática y con muy poca paciencia llega a un punto de su vida en el que siente que ya no puede más. Entre las tareas de la casa, un marido que nunca hace lo que promete y un hijo que…",
+   "lugar": {
+    "nombre": "Teatro del Notariado",
+    "direccion": "Guayabo 1729, 11200 Montevideo, Departam",
+    "lat": -34.903847,
+    "lon": -56.178616,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-13T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 890.0,
+    "hasta": 890.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/RODRI-SUAREZ--Una-madre-insoportable--MONTEVIDEO/32538/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/ec8dec29-ede1-4102-8f3e-b56c74a8e4e6_Event_32538.jpg",
+   "productor": "Teatro del Notariado",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "35075",
    "url": "https://www.redtickets.uy/evento/La-Jamba-Capitulo-IV/35075/",
    "titulo": "La Jamba Capítulo IV",
@@ -8163,54 +7296,6 @@
    ],
    "imagen_url": "https://files.redtickets.uy/imagenes/8182bb55-df53-4895-9b45-3915fdfe2c52_Event_35075.jpg",
    "productor": "Sala Rondeau",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "32538",
-   "url": "https://www.redtickets.uy/evento/RODRI-SUAREZ--Una-madre-insoportable--MONTEVIDEO/32538/",
-   "titulo": "RODRI SUÁREZ - Una madre insoportable - MONTEVIDEO",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "NUEVA FUNCIÓN A PEDIDO DEL PÚBLICO Estrenando Rodrigo Suárez, una obra divertida y muy actual: Una madre agotada. Dramática y con muy poca paciencia llega a un punto de su vida en el que siente que ya no puede más. Entre las tareas de la casa, un marido que nunca hace lo que promete y un hijo que…",
-   "lugar": {
-    "nombre": "Teatro del Notariado",
-    "direccion": "Guayabo 1729, 11200 Montevideo, Departam",
-    "lat": -34.903847,
-    "lon": -56.178616,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-13T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 890.0,
-    "hasta": 890.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/RODRI-SUAREZ--Una-madre-insoportable--MONTEVIDEO/32538/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/ec8dec29-ede1-4102-8f3e-b56c74a8e4e6_Event_32538.jpg",
-   "productor": "Teatro del Notariado",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -8874,6 +7959,130 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "32410",
+   "url": "https://www.redtickets.uy/evento/JAVIER-SANTAOLALLA-Sala-Campodonico/32410/",
+   "titulo": "JAVIER SANTAOLALLA (Sala Campodónico)",
+   "categoria": "charla",
+   "categoria_segura": true,
+   "descripcion_corta": "Javier Santaolalla, creador y conductor del Club de la Tusa, presenta un evento único que combina música, poesía y ciencia para explorar las emociones humanas más profundas. Doctor en Física de Partículas y divulgador científico, busca en este evento transformar el desamor en arte, uniéndolo con…",
+   "lugar": {
+    "nombre": "Teatro El Galpón",
+    "direccion": "Av. 18 de Julio 1618",
+    "lat": -34.90403,
+    "lon": -56.181082,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-17T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-18T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 2280.0,
+    "hasta": 3080.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/JAVIER-SANTAOLALLA-Sala-Campodonico/32410/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Club El País",
+     "tipo": "2x1",
+     "url": "https://www.redtickets.uy/evento/JAVIER-SANTAOLALLA-Sala-Campodonico/32410/"
+    },
+    {
+     "programa": "la diaria",
+     "tipo": "2x1",
+     "url": "https://www.redtickets.uy/evento/JAVIER-SANTAOLALLA-Sala-Campodonico/32410/"
+    },
+    {
+     "programa": "Socio Espectacular",
+     "tipo": "Socio Espectacular - Platea Central VIP A, Socio Espectacular - Platea Central B",
+     "url": "https://www.redtickets.uy/evento/JAVIER-SANTAOLALLA-Sala-Campodonico/32410/"
+    },
+    {
+     "programa": "Socios El Galpón",
+     "tipo": "Socio El Galpón - Platea Central VIP A, Socio El Galpón - Platea Central B",
+     "url": "https://www.redtickets.uy/evento/JAVIER-SANTAOLALLA-Sala-Campodonico/32410/"
+    }
+   ],
+   "imagen_url": "https://files.redtickets.uy/imagenes/e2b863f6-66f9-4f1e-94fe-3ef71fa11068_Event_32410.jpg",
+   "productor": "Teatro El Galpón",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35390",
+   "url": "https://www.redtickets.uy/evento/ETE-Y-LOS-PROBLEMS-1712/35390/",
+   "titulo": "ETÉ Y LOS PROBLEMS 17/12",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "SHOW ATP",
+   "lugar": {
+    "nombre": "Live Era",
+    "direccion": "Uruguay 960, 11200 Montevideo, Departame",
+    "lat": -34.903487,
+    "lon": -56.195803,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-17T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 980.0,
+    "hasta": 980.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/ETE-Y-LOS-PROBLEMS-1712/35390/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/ba2b2819-6aa1-4e38-9d72-77379cb6f105_Event_35390.jpg",
+   "productor": "Live Era",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "34945",
    "url": "https://www.redtickets.uy/evento/Samba-Do-Marcio--DICIEMBRE/34945/",
    "titulo": "Samba Do Marcio - DICIEMBRE",
@@ -8976,130 +8185,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35390",
-   "url": "https://www.redtickets.uy/evento/ETE-Y-LOS-PROBLEMS-1712/35390/",
-   "titulo": "ETÉ Y LOS PROBLEMS 17/12",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "SHOW ATP",
-   "lugar": {
-    "nombre": "Live Era",
-    "direccion": "Uruguay 960, 11200 Montevideo, Departame",
-    "lat": -34.903487,
-    "lon": -56.195803,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-17T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 980.0,
-    "hasta": 980.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/ETE-Y-LOS-PROBLEMS-1712/35390/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/ba2b2819-6aa1-4e38-9d72-77379cb6f105_Event_35390.jpg",
-   "productor": "Live Era",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "32410",
-   "url": "https://www.redtickets.uy/evento/JAVIER-SANTAOLALLA-Sala-Campodonico/32410/",
-   "titulo": "JAVIER SANTAOLALLA (Sala Campodónico)",
-   "categoria": "charla",
-   "categoria_segura": true,
-   "descripcion_corta": "Javier Santaolalla, creador y conductor del Club de la Tusa, presenta un evento único que combina música, poesía y ciencia para explorar las emociones humanas más profundas. Doctor en Física de Partículas y divulgador científico, busca en este evento transformar el desamor en arte, uniéndolo con…",
-   "lugar": {
-    "nombre": "Teatro El Galpón",
-    "direccion": "Av. 18 de Julio 1618",
-    "lat": -34.90403,
-    "lon": -56.181082,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-17T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-18T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 2280.0,
-    "hasta": 3080.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/JAVIER-SANTAOLALLA-Sala-Campodonico/32410/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Club El País",
-     "tipo": "2x1",
-     "url": "https://www.redtickets.uy/evento/JAVIER-SANTAOLALLA-Sala-Campodonico/32410/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://www.redtickets.uy/evento/JAVIER-SANTAOLALLA-Sala-Campodonico/32410/"
-    },
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular - Platea Central VIP A, Socio Espectacular - Platea Central B",
-     "url": "https://www.redtickets.uy/evento/JAVIER-SANTAOLALLA-Sala-Campodonico/32410/"
-    },
-    {
-     "programa": "Socios El Galpón",
-     "tipo": "Socio El Galpón - Platea Central VIP A, Socio El Galpón - Platea Central B",
-     "url": "https://www.redtickets.uy/evento/JAVIER-SANTAOLALLA-Sala-Campodonico/32410/"
-    }
-   ],
-   "imagen_url": "https://files.redtickets.uy/imagenes/e2b863f6-66f9-4f1e-94fe-3ef71fa11068_Event_32410.jpg",
-   "productor": "Teatro El Galpón",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35205",
    "url": "https://www.redtickets.uy/evento/SHAKIFEST-EN-LA-CRETINA/35205/",
    "titulo": "SHAKIFEST EN LA CRETINA",
@@ -9187,6 +8272,54 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/203df793-1757-4452-b112-88666d172b36_Event_34732.jpg",
    "productor": "Adrian Ramirez",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "34769",
+   "url": "https://www.redtickets.uy/evento/QATREVIDO--EL-DESPECHO-MAS-GRANDE/34769/",
+   "titulo": "Q'ATREVIDO - EL DESPECHO MAS GRANDE",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": ".",
+   "lugar": {
+    "nombre": "Montevideo Music Box",
+    "direccion": "Av. Dámaso A. Larrañaga 3195, 11600 Mont",
+    "lat": -34.880615,
+    "lon": -56.15275,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-17T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 400.0,
+    "hasta": 400.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/QATREVIDO--EL-DESPECHO-MAS-GRANDE/34769/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/17e9a571-2d66-4215-93c2-3b59449d5fbd_Event_34769.jpg",
+   "productor": "Q&#039;Atrevido",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -9459,54 +8592,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "34769",
-   "url": "https://www.redtickets.uy/evento/QATREVIDO--EL-DESPECHO-MAS-GRANDE/34769/",
-   "titulo": "Q'ATREVIDO - EL DESPECHO MAS GRANDE",
-   "categoria": "fiesta",
-   "categoria_segura": true,
-   "descripcion_corta": ".",
-   "lugar": {
-    "nombre": "Montevideo Music Box",
-    "direccion": "Av. Dámaso A. Larrañaga 3195, 11600 Mont",
-    "lat": -34.880615,
-    "lon": -56.15275,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-17T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 400.0,
-    "hasta": 400.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/QATREVIDO--EL-DESPECHO-MAS-GRANDE/34769/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/17e9a571-2d66-4215-93c2-3b59449d5fbd_Event_34769.jpg",
-   "productor": "Q&#039;Atrevido",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "34976",
    "url": "https://www.redtickets.uy/evento/DENIS-ELIAS-en-TEATRON--CENA-SHOW-BAILE/34976/",
    "titulo": "DENIS ELIAS en TEATRÓN - CENA SHOW BAILE",
@@ -9657,54 +8742,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "34680",
-   "url": "https://www.redtickets.uy/evento/Tadu-presenta-sanantonio/34680/",
-   "titulo": "Tadu presenta \"sanantonio\"",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "Tadu presenta su nuevo proyecto \"sanantonio\" El viernes 18/12 a las 20hs en Inmigrantes (Paullier 1252). Nos vemos ahi.",
-   "lugar": {
-    "nombre": "Inmigrantes MVD",
-    "direccion": "Juan Paullier 1252, 11200 Montevideo, De",
-    "lat": -34.904758,
-    "lon": -56.1676,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-18T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 385.0,
-    "hasta": 385.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/Tadu-presenta-sanantonio/34680/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/e652255f-bfca-4232-bec3-cf5e1b5ff2ff_Event_34680.jpg",
-   "productor": "Inmigrantes MVD",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35235",
    "url": "https://www.redtickets.uy/evento/NESTOR-EN-BLOQUE--1812--MBC-NUEVOCENTRO/35235/",
    "titulo": "NESTOR EN BLOQUE - 18/12 - MBC NUEVOCENTRO",
@@ -9753,6 +8790,54 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "34680",
+   "url": "https://www.redtickets.uy/evento/Tadu-presenta-sanantonio/34680/",
+   "titulo": "Tadu presenta \"sanantonio\"",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Tadu presenta su nuevo proyecto \"sanantonio\" El viernes 18/12 a las 20hs en Inmigrantes (Paullier 1252). Nos vemos ahi.",
+   "lugar": {
+    "nombre": "Inmigrantes MVD",
+    "direccion": "Juan Paullier 1252, 11200 Montevideo, De",
+    "lat": -34.904758,
+    "lon": -56.1676,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-18T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 385.0,
+    "hasta": 385.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/Tadu-presenta-sanantonio/34680/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/e652255f-bfca-4232-bec3-cf5e1b5ff2ff_Event_34680.jpg",
+   "productor": "Inmigrantes MVD",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "34873",
    "url": "https://www.redtickets.uy/evento/JULIO-MAZZIOTTI-EN-URUGUAY/34873/",
    "titulo": "JULIO MAZZIOTTI EN URUGUAY",
@@ -9792,54 +8877,6 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/1306d7fc-7e59-4ac3-9f6b-8163e3be1f37_Event_34873.jpg",
    "productor": "La Colmena",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "33878",
-   "url": "https://www.redtickets.uy/evento/TRIBUTO-A-OASIS-SUPERNOVA/33878/",
-   "titulo": "TRIBUTO A OASIS SUPERNOVA",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "SUPERNOVA! Tributo a Oasis cumple 4 años, despide el 2026 y sobran motivos para celebrar a lo grande. El próximo viernes 18 de diciembre llegamos a Sala Valentín (Bartolomé Mitre 1321) para festejar cuatro años de banda con nuestro Tributo a Oasis, recorriendo los grandes himnos, clásicos y…",
-   "lugar": {
-    "nombre": "Bartolomé Mitre 1321",
-    "direccion": "Sala Valentín",
-    "lat": -34.907138,
-    "lon": -56.201924,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-18T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 440.0,
-    "hasta": 550.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/TRIBUTO-A-OASIS-SUPERNOVA/33878/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/a21b1cdb-5636-4ccf-b46e-5b7e802f8166_Event_33878.jpg",
-   "productor": "VALENTIN LIVE",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -9945,6 +8982,54 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "33878",
+   "url": "https://www.redtickets.uy/evento/TRIBUTO-A-OASIS-SUPERNOVA/33878/",
+   "titulo": "TRIBUTO A OASIS SUPERNOVA",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "SUPERNOVA! Tributo a Oasis cumple 4 años, despide el 2026 y sobran motivos para celebrar a lo grande. El próximo viernes 18 de diciembre llegamos a Sala Valentín (Bartolomé Mitre 1321) para festejar cuatro años de banda con nuestro Tributo a Oasis, recorriendo los grandes himnos, clásicos y…",
+   "lugar": {
+    "nombre": "Bartolomé Mitre 1321",
+    "direccion": "Sala Valentín",
+    "lat": -34.907138,
+    "lon": -56.201924,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-18T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 440.0,
+    "hasta": 550.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/TRIBUTO-A-OASIS-SUPERNOVA/33878/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/a21b1cdb-5636-4ccf-b46e-5b7e802f8166_Event_33878.jpg",
+   "productor": "VALENTIN LIVE",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "35336",
    "url": "https://www.redtickets.uy/evento/PIFFA-BLISTERS-y-FINAL-ALTERNATIVO/35336/",
    "titulo": "PIFFA, BLISTERS y FINAL ALTERNATIVO",
@@ -9990,54 +9075,6 @@
    ],
    "imagen_url": "https://files.redtickets.uy/imagenes/d66df48b-9a9a-4ef6-9fa2-bd9ca20c1233_Event_0.jpg",
    "productor": "Martin Diaz",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "34480",
-   "url": "https://www.redtickets.uy/evento/Hashtag-crew--X-La-mansion-1812/34480/",
-   "titulo": "Hashtag crew  X La mansion 18/12",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "HASHTAG x LA MANSIÓN — 18 DE DICIEMBRE Despedimos el año con una nueva edición de Hashtag. Una noche de música en vivo que reúne artistas de la escena urbana en un mismo escenario. Un espacio para compartir música, descubrir propuestas y conectar con una escena que sigue creciendo desde la…",
-   "lugar": {
-    "nombre": "25 de Mayo 263",
-    "direccion": "25 de Mayo 263, 11000 Montevideo, Depart",
-    "lat": -34.907359,
-    "lon": -56.210401,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-18T21:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 200.0,
-    "hasta": 200.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/Hashtag-crew--X-La-mansion-1812/34480/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/7fa1e9da-4ca6-41f1-8269-348563e1ab14_Event_34480.jpg",
-   "productor": "Totto Producciones",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -10095,6 +9132,54 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "34480",
+   "url": "https://www.redtickets.uy/evento/Hashtag-crew--X-La-mansion-1812/34480/",
+   "titulo": "Hashtag crew  X La mansion 18/12",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "HASHTAG x LA MANSIÓN — 18 DE DICIEMBRE Despedimos el año con una nueva edición de Hashtag. Una noche de música en vivo que reúne artistas de la escena urbana en un mismo escenario. Un espacio para compartir música, descubrir propuestas y conectar con una escena que sigue creciendo desde la…",
+   "lugar": {
+    "nombre": "25 de Mayo 263",
+    "direccion": "25 de Mayo 263, 11000 Montevideo, Depart",
+    "lat": -34.907359,
+    "lon": -56.210401,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-18T21:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 200.0,
+    "hasta": 200.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/Hashtag-crew--X-La-mansion-1812/34480/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/7fa1e9da-4ca6-41f1-8269-348563e1ab14_Event_34480.jpg",
+   "productor": "Totto Producciones",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "34000",
    "url": "https://www.redtickets.uy/evento/POST---BUHO-CIERRE-DEL-ANO-EN-PIVO--Metal--Rock-Bar/34000/",
    "titulo": "POST + BUHO CIERRE DEL AÑO EN PIVO  Metal & Rock Bar",
@@ -10134,54 +9219,6 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/e398d164-395b-4f1d-9002-2ab608fe56f4_Event_34000.jpg",
    "productor": "Gabriel Brikman",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "34861",
-   "url": "https://www.redtickets.uy/evento/Festi-Farolito-1812/34861/",
-   "titulo": "Festi Farolito 18/12",
-   "categoria": "fiesta",
-   "categoria_segura": true,
-   "descripcion_corta": "Ultima del Año 2 pistas 235 en vivo",
-   "lugar": {
-    "nombre": "Plaza Mateo",
-    "direccion": "Rbla. Pdte. Wilson esq, 11200 Montevideo",
-    "lat": -34.915753,
-    "lon": -56.168935,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-18T23:55:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 330.0,
-    "hasta": 495.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/Festi-Farolito-1812/34861/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/d78c3125-0b70-4f85-8201-061576428eb3_Event_0.jpg",
-   "productor": "Plaza Mateo",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -10239,24 +9276,24 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "34958",
-   "url": "https://www.redtickets.uy/evento/LA-GRAN-ZAPADA--18-DIC--NESTOR--JUNIOR--SILVER-CHANCE/34958/",
-   "titulo": "LA GRAN ZAPADA / 18 DIC / NESTOR , JUNIOR & SILVER CHANCE",
+   "id_externo": "34861",
+   "url": "https://www.redtickets.uy/evento/Festi-Farolito-1812/34861/",
+   "titulo": "Festi Farolito 18/12",
    "categoria": "fiesta",
    "categoria_segura": true,
-   "descripcion_corta": "CIERRE DE TEMPORADA DE LA GRAN ZAPADA, 8VA EDICION 🔥 ¡LA ÚLTIMA ZAPADA DEL AÑO! 🔥 Y qué mejor manera de despedir el año que con una noche llena de buena música. 🎶🥁 Se vienen tres grandes artistas para hacer vibrar la noche: 🎤 JUNIOR 🎤 LA SILVER CHANCE Y además la vuelta del rey 🎤 NÉSTOR EN BLOQUE 🥂…",
+   "descripcion_corta": "Ultima del Año 2 pistas 235 en vivo",
    "lugar": {
-    "nombre": "Complejo Sala Show",
-    "direccion": "Río Branco 1627, 11100 Montevideo, Depar",
-    "lat": -34.901084,
-    "lon": -56.196562,
+    "nombre": "Plaza Mateo",
+    "direccion": "Rbla. Pdte. Wilson esq, 11200 Montevideo",
+    "lat": -34.915753,
+    "lon": -56.168935,
     "barrio": null,
     "alternativas": [],
     "instagram": null
    },
    "funciones": [
     {
-     "inicio": "2026-12-18T23:59:00-03:00",
+     "inicio": "2026-12-18T23:55:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
@@ -10264,20 +9301,20 @@
     }
    ],
    "precio": {
-    "desde": 550.0,
-    "hasta": 748.0,
+    "desde": 330.0,
+    "hasta": 495.0,
     "moneda": "UYU",
     "gratis": false
    },
    "entradas": [
     {
-     "url": "https://www.redtickets.uy/evento/LA-GRAN-ZAPADA--18-DIC--NESTOR--JUNIOR--SILVER-CHANCE/34958/",
+     "url": "https://www.redtickets.uy/evento/Festi-Farolito-1812/34861/",
      "via": "redtickets"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/a19bf910-27db-43c0-803f-d480c97f11fe_Event_0.jpg",
-   "productor": "Mango Club",
+   "imagen_url": "https://files.redtickets.uy/imagenes/d78c3125-0b70-4f85-8201-061576428eb3_Event_0.jpg",
+   "productor": "Plaza Mateo",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -10380,6 +9417,54 @@
    ],
    "imagen_url": "https://files.redtickets.uy/imagenes/066a201c-35d3-411d-9ae1-39be3afba409_Event_34611.jpg",
    "productor": "Sala Del Museo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "34958",
+   "url": "https://www.redtickets.uy/evento/LA-GRAN-ZAPADA--18-DIC--NESTOR--JUNIOR--SILVER-CHANCE/34958/",
+   "titulo": "LA GRAN ZAPADA / 18 DIC / NESTOR , JUNIOR & SILVER CHANCE",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": "CIERRE DE TEMPORADA DE LA GRAN ZAPADA, 8VA EDICION 🔥 ¡LA ÚLTIMA ZAPADA DEL AÑO! 🔥 Y qué mejor manera de despedir el año que con una noche llena de buena música. 🎶🥁 Se vienen tres grandes artistas para hacer vibrar la noche: 🎤 JUNIOR 🎤 LA SILVER CHANCE Y además la vuelta del rey 🎤 NÉSTOR EN BLOQUE 🥂…",
+   "lugar": {
+    "nombre": "Complejo Sala Show",
+    "direccion": "Río Branco 1627, 11100 Montevideo, Depar",
+    "lat": -34.901084,
+    "lon": -56.196562,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-18T23:59:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 550.0,
+    "hasta": 748.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/LA-GRAN-ZAPADA--18-DIC--NESTOR--JUNIOR--SILVER-CHANCE/34958/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/a19bf910-27db-43c0-803f-d480c97f11fe_Event_0.jpg",
+   "productor": "Mango Club",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -10588,6 +9673,54 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "34433",
+   "url": "https://www.redtickets.uy/evento/CONNIE-BALLARINI/34433/",
+   "titulo": "CONNIE BALLARINI",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Connie Ballarini no es solo comediante. Es actriz, youtuber, instagramer, tiktoker, hija de Lili, Tinderwoman, Culo de queso y una creadora de contenido inigualable. Esta polifacética artista lleva el humor a nuevos límites con su show en constante evolución, que mezcla diálogos interactivos con el…",
+   "lugar": {
+    "nombre": "Teatro Stella D'Italia. La Gaviota.",
+    "direccion": "Mercedes 1805, 11200 Montevideo, Departa",
+    "lat": -34.900541,
+    "lon": -56.178195,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-19T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 1980.0,
+    "hasta": 1980.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/CONNIE-BALLARINI/34433/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/a00516a5-350d-4c82-aa2a-1fdb7bdfc841_Event_0.jpg",
+   "productor": "rh",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "34286",
    "url": "https://www.redtickets.uy/evento/MG-Cuarteto-de-Nos--Montevideo/34286/",
    "titulo": "M&G Cuarteto de Nos - Montevideo",
@@ -10636,24 +9769,24 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "34433",
-   "url": "https://www.redtickets.uy/evento/CONNIE-BALLARINI/34433/",
-   "titulo": "CONNIE BALLARINI",
-   "categoria": "teatro",
+   "id_externo": "35313",
+   "url": "https://www.redtickets.uy/evento/EL-CLUB-DE-LA-CUMBIA--DICIEMBRE/35313/",
+   "titulo": "EL CLUB DE LA CUMBIA - DICIEMBRE",
+   "categoria": "fiesta",
    "categoria_segura": true,
-   "descripcion_corta": "Connie Ballarini no es solo comediante. Es actriz, youtuber, instagramer, tiktoker, hija de Lili, Tinderwoman, Culo de queso y una creadora de contenido inigualable. Esta polifacética artista lleva el humor a nuevos límites con su show en constante evolución, que mezcla diálogos interactivos con el…",
+   "descripcion_corta": "El Club vuelve a Sala del Museo! El after más largo presenta la última edición del año, IMPERDIBLE! 19 Diciembre 2026 20hs. Apto para mayores de 18 años.",
    "lugar": {
-    "nombre": "Teatro Stella D'Italia. La Gaviota.",
-    "direccion": "Mercedes 1805, 11200 Montevideo, Departa",
-    "lat": -34.900541,
-    "lon": -56.178195,
+    "nombre": "Sala del Museo del Carnaval",
+    "direccion": "Maciel 218, 11000 Montevideo, Departamen",
+    "lat": -34.905789,
+    "lon": -56.212222,
     "barrio": null,
     "alternativas": [],
     "instagram": null
    },
    "funciones": [
     {
-     "inicio": "2026-12-19T19:00:00-03:00",
+     "inicio": "2026-12-19T20:00:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
@@ -10661,20 +9794,26 @@
     }
    ],
    "precio": {
-    "desde": 1980.0,
-    "hasta": 1980.0,
+    "desde": 1080.0,
+    "hasta": 1280.0,
     "moneda": "UYU",
     "gratis": false
    },
    "entradas": [
     {
-     "url": "https://www.redtickets.uy/evento/CONNIE-BALLARINI/34433/",
+     "url": "https://www.redtickets.uy/evento/EL-CLUB-DE-LA-CUMBIA--DICIEMBRE/35313/",
      "via": "redtickets"
     }
    ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/a00516a5-350d-4c82-aa2a-1fdb7bdfc841_Event_0.jpg",
-   "productor": "rh",
+   "beneficios": [
+    {
+     "programa": "Santander",
+     "tipo": "Canje de Puntos Soy Santander",
+     "url": "https://www.redtickets.uy/evento/EL-CLUB-DE-LA-CUMBIA--DICIEMBRE/35313/"
+    }
+   ],
+   "imagen_url": "https://files.redtickets.uy/imagenes/e65dbcd0-ebef-4783-8885-dbdcaa0112c5_Event_35313.jpg",
+   "productor": "Sala Del Museo",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -10834,60 +9973,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35313",
-   "url": "https://www.redtickets.uy/evento/EL-CLUB-DE-LA-CUMBIA--DICIEMBRE/35313/",
-   "titulo": "EL CLUB DE LA CUMBIA - DICIEMBRE",
-   "categoria": "fiesta",
-   "categoria_segura": true,
-   "descripcion_corta": "El Club vuelve a Sala del Museo! El after más largo presenta la última edición del año, IMPERDIBLE! 19 Diciembre 2026 20hs. Apto para mayores de 18 años.",
-   "lugar": {
-    "nombre": "Sala del Museo del Carnaval",
-    "direccion": "Maciel 218, 11000 Montevideo, Departamen",
-    "lat": -34.905789,
-    "lon": -56.212222,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-19T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 1080.0,
-    "hasta": 1280.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/EL-CLUB-DE-LA-CUMBIA--DICIEMBRE/35313/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Santander",
-     "tipo": "Canje de Puntos Soy Santander",
-     "url": "https://www.redtickets.uy/evento/EL-CLUB-DE-LA-CUMBIA--DICIEMBRE/35313/"
-    }
-   ],
-   "imagen_url": "https://files.redtickets.uy/imagenes/e65dbcd0-ebef-4783-8885-dbdcaa0112c5_Event_35313.jpg",
-   "productor": "Sala Del Museo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35104",
    "url": "https://www.redtickets.uy/evento/FIESTA-CEIBOS/35104/",
    "titulo": "FIESTA CEIBOS",
@@ -10927,6 +10012,75 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/172689ab-2747-44da-8ec9-8d8e04bb7776_Event_0.jpg",
    "productor": "Ceibos Club",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "30560",
+   "url": "https://www.redtickets.uy/evento/CUARTETO-DE-NOS--ASI-SOY-YO/30560/",
+   "titulo": "CUARTETO DE NOS - ASÍ SOY YO",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Show musical de El Cuarteto de Nos en la Rambla de Punta Carretas EN CASO DE SUSPENSIÓN POR INCLEMENCIAS CLIMÁTICAS, EL SHOW SE REPROGRAMARÁ PARA UNA NUEVA FECHA TENIENDO COMO PRIORIDAD EL DÍA SIGUIENTE SECTOR CASA DE DAMIAN CONTARÁ CON INGRESO EXCLUSIVO Y ZONA DE BAÑOS EXCLUSIVA SECTOR…",
+   "lugar": {
+    "nombre": "Rambla Club de Golf",
+    "direccion": "3RFM+PM6, Rbla. Pdte. Wilson, 11300 Mont",
+    "lat": -34.925712,
+    "lon": -56.165869,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-19T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 890.0,
+    "hasta": 3590.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/CUARTETO-DE-NOS--ASI-SOY-YO/30560/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Promo grupal",
+     "tipo": "CAMPO T5 - GAUCHO POWER - Amigos Piano Piano 20% OFF, PREFERENCIAL DR HERMES T2 - Amigos Piano Piano 20% OFF",
+     "url": "https://www.redtickets.uy/evento/CUARTETO-DE-NOS--ASI-SOY-YO/30560/"
+    },
+    {
+     "programa": "Santander",
+     "tipo": "PREFERENCIAL - Canje de Puntos Soy Santander, CAMPO GAUCHO POWER - Canje de Puntos Soy Santander, CAMPO T0 - GAUCHO POWER (Preventa Santander)",
+     "url": "https://www.redtickets.uy/evento/CUARTETO-DE-NOS--ASI-SOY-YO/30560/"
+    },
+    {
+     "programa": "la diaria",
+     "tipo": "2x1",
+     "url": "https://www.redtickets.uy/evento/CUARTETO-DE-NOS--ASI-SOY-YO/30560/"
+    },
+    {
+     "programa": "Club El País",
+     "tipo": "2x1",
+     "url": "https://www.redtickets.uy/evento/CUARTETO-DE-NOS--ASI-SOY-YO/30560/"
+    }
+   ],
+   "imagen_url": "https://files.redtickets.uy/imagenes/a9e7add9-9352-4a80-9a8f-ef3bb0de48e1_Event_30560.jpg",
+   "productor": "PIANO PIANO",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -11221,75 +10375,6 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/a064113e-7035-4b18-8516-c64a2ea09313_Event_34701.jpg",
    "productor": "Gelos Producciones",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "30560",
-   "url": "https://www.redtickets.uy/evento/CUARTETO-DE-NOS--ASI-SOY-YO/30560/",
-   "titulo": "CUARTETO DE NOS - ASÍ SOY YO",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "Show musical de El Cuarteto de Nos en la Rambla de Punta Carretas EN CASO DE SUSPENSIÓN POR INCLEMENCIAS CLIMÁTICAS, EL SHOW SE REPROGRAMARÁ PARA UNA NUEVA FECHA TENIENDO COMO PRIORIDAD EL DÍA SIGUIENTE SECTOR CASA DE DAMIAN CONTARÁ CON INGRESO EXCLUSIVO Y ZONA DE BAÑOS EXCLUSIVA SECTOR…",
-   "lugar": {
-    "nombre": "Rambla Club de Golf",
-    "direccion": "3RFM+PM6, Rbla. Pdte. Wilson, 11300 Mont",
-    "lat": -34.925712,
-    "lon": -56.165869,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-19T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 890.0,
-    "hasta": 3590.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/CUARTETO-DE-NOS--ASI-SOY-YO/30560/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Promo grupal",
-     "tipo": "CAMPO T5 - GAUCHO POWER - Amigos Piano Piano 20% OFF, PREFERENCIAL DR HERMES T2 - Amigos Piano Piano 20% OFF",
-     "url": "https://www.redtickets.uy/evento/CUARTETO-DE-NOS--ASI-SOY-YO/30560/"
-    },
-    {
-     "programa": "Santander",
-     "tipo": "PREFERENCIAL - Canje de Puntos Soy Santander, CAMPO GAUCHO POWER - Canje de Puntos Soy Santander, CAMPO T0 - GAUCHO POWER (Preventa Santander)",
-     "url": "https://www.redtickets.uy/evento/CUARTETO-DE-NOS--ASI-SOY-YO/30560/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://www.redtickets.uy/evento/CUARTETO-DE-NOS--ASI-SOY-YO/30560/"
-    },
-    {
-     "programa": "Club El País",
-     "tipo": "2x1",
-     "url": "https://www.redtickets.uy/evento/CUARTETO-DE-NOS--ASI-SOY-YO/30560/"
-    }
-   ],
-   "imagen_url": "https://files.redtickets.uy/imagenes/a9e7add9-9352-4a80-9a8f-ef3bb0de48e1_Event_30560.jpg",
-   "productor": "PIANO PIANO",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -12440,54 +11525,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35359",
-   "url": "https://www.redtickets.uy/evento/Tarde-Buena/35359/",
-   "titulo": "Tarde Buena",
-   "categoria": "fiesta",
-   "categoria_segura": true,
-   "descripcion_corta": "🎄🍻 ¡SE VIENE OTRA EDICIÓN DE LA TARDE BUENA! 🍻🎄 Hay clásicos que se disfrutan y otros que se esperan todo el año… ❤️ Vuelve la Tarde Buena, ese encuentro que ya es parte del barrio, para brindar, compartir, disfrutar de buena música y, sobre todo, volver a encontrarnos con nuestra hermosa…",
-   "lugar": {
-    "nombre": "Hotel del Prado",
-    "direccion": "Av. Gabriela Mistral 4223, 11900 Montevi",
-    "lat": -34.85503,
-    "lon": -56.207084,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-24T12:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/Tarde-Buena/35359/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/43a0321c-7199-42f1-9fb1-251e5fcd9466_Event_35359.jpg",
-   "productor": "pradobierhaus@gmail.com",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35351",
    "url": "https://www.redtickets.uy/evento/NAVIDAD---CORDON-BEER/35351/",
    "titulo": "NAVIDAD -  CORDON BEER",
@@ -12527,6 +11564,54 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/b259aa70-8bbf-423d-a0b7-655e2a5b9a6f_Event_35351.jpg",
    "productor": "Cordon Beer",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35359",
+   "url": "https://www.redtickets.uy/evento/Tarde-Buena/35359/",
+   "titulo": "Tarde Buena",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": "🎄🍻 ¡SE VIENE OTRA EDICIÓN DE LA TARDE BUENA! 🍻🎄 Hay clásicos que se disfrutan y otros que se esperan todo el año… ❤️ Vuelve la Tarde Buena, ese encuentro que ya es parte del barrio, para brindar, compartir, disfrutar de buena música y, sobre todo, volver a encontrarnos con nuestra hermosa…",
+   "lugar": {
+    "nombre": "Hotel del Prado",
+    "direccion": "Av. Gabriela Mistral 4223, 11900 Montevi",
+    "lat": -34.85503,
+    "lon": -56.207084,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-24T12:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": true
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/Tarde-Buena/35359/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/43a0321c-7199-42f1-9fb1-251e5fcd9466_Event_35359.jpg",
+   "productor": "pradobierhaus@gmail.com",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -12590,54 +11675,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35064",
-   "url": "https://www.redtickets.uy/evento/Cena-de-Noche-buena--Polo-Bamba-Restaurante-planta-baja/35064/",
-   "titulo": "Cena de Noche buena - Polo Bamba Restaurante, planta baja",
-   "categoria": "fiesta",
-   "categoria_segura": true,
-   "descripcion_corta": "MENU CENA NOCHE BUENA POLO BAMBA RESTAURANTE Abreboca Bombón de roquefort, sableé de parmesano, dátiles Entrada fría Salmón curado, remolacha, crema de lima Entrada caliente Espárragos asados, bearnesa de sésamo negro, pistacho, pickles de uva Principal Cordero braseado, daikón, pepino asado Postre…",
-   "lugar": {
-    "nombre": "Hotel Montevideo",
-    "direccion": "José Benito Lamas 2901, 11300 Montevideo",
-    "lat": -34.913071,
-    "lon": -56.153315,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-24T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 61.0,
-    "hasta": 161.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/Cena-de-Noche-buena--Polo-Bamba-Restaurante-planta-baja/35064/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/4262be21-b900-4c99-9c5d-df3d5cf3cf1f_Event_35064.jpg",
-   "productor": "Hotel Montevideo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35061",
    "url": "https://www.redtickets.uy/evento/Cena-de-Noche-buena--Polo-Bamba-Skybar-piso-10/35061/",
    "titulo": "Cena de Noche buena - Polo Bamba Skybar, piso 10",
@@ -12686,24 +11723,24 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35127",
-   "url": "https://www.redtickets.uy/evento/Roto-Navidad/35127/",
-   "titulo": "Roto Navidad",
+   "id_externo": "35064",
+   "url": "https://www.redtickets.uy/evento/Cena-de-Noche-buena--Polo-Bamba-Restaurante-planta-baja/35064/",
+   "titulo": "Cena de Noche buena - Polo Bamba Restaurante, planta baja",
    "categoria": "fiesta",
    "categoria_segura": true,
-   "descripcion_corta": "Roto Navidad Apertura 02:00 General +19 Vip + 22",
+   "descripcion_corta": "MENU CENA NOCHE BUENA POLO BAMBA RESTAURANTE Abreboca Bombón de roquefort, sableé de parmesano, dátiles Entrada fría Salmón curado, remolacha, crema de lima Entrada caliente Espárragos asados, bearnesa de sésamo negro, pistacho, pickles de uva Principal Cordero braseado, daikón, pepino asado Postre…",
    "lugar": {
-    "nombre": "Plaza Mateo",
-    "direccion": "Rbla. Pdte. Wilson esq, 11200 Montevideo",
-    "lat": -34.915753,
-    "lon": -56.168935,
+    "nombre": "Hotel Montevideo",
+    "direccion": "José Benito Lamas 2901, 11300 Montevideo",
+    "lat": -34.913071,
+    "lon": -56.153315,
     "barrio": null,
     "alternativas": [],
     "instagram": null
    },
    "funciones": [
     {
-     "inicio": "2026-12-24T23:55:00-03:00",
+     "inicio": "2026-12-24T20:30:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
@@ -12711,20 +11748,20 @@
     }
    ],
    "precio": {
-    "desde": 440.0,
-    "hasta": 550.0,
+    "desde": 61.0,
+    "hasta": 161.0,
     "moneda": "UYU",
     "gratis": false
    },
    "entradas": [
     {
-     "url": "https://www.redtickets.uy/evento/Roto-Navidad/35127/",
+     "url": "https://www.redtickets.uy/evento/Cena-de-Noche-buena--Polo-Bamba-Restaurante-planta-baja/35064/",
      "via": "redtickets"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/d6e3d3bd-96f0-417e-ba53-4bd52af7fbbb_Event_0.jpg",
-   "productor": "Plaza Mateo",
+   "imagen_url": "https://files.redtickets.uy/imagenes/4262be21-b900-4c99-9c5d-df3d5cf3cf1f_Event_35064.jpg",
+   "productor": "Hotel Montevideo",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -12782,6 +11819,54 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "35127",
+   "url": "https://www.redtickets.uy/evento/Roto-Navidad/35127/",
+   "titulo": "Roto Navidad",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": "Roto Navidad Apertura 02:00 General +19 Vip + 22",
+   "lugar": {
+    "nombre": "Plaza Mateo",
+    "direccion": "Rbla. Pdte. Wilson esq, 11200 Montevideo",
+    "lat": -34.915753,
+    "lon": -56.168935,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-24T23:55:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 440.0,
+    "hasta": 550.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/Roto-Navidad/35127/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/d6e3d3bd-96f0-417e-ba53-4bd52af7fbbb_Event_0.jpg",
+   "productor": "Plaza Mateo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "35131",
    "url": "https://www.redtickets.uy/evento/Permitidos-Navidad/35131/",
    "titulo": "Permitidos Navidad",
@@ -12830,54 +11915,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "34721",
-   "url": "https://www.redtickets.uy/evento/NO-SLEEP-pres-CHRISTMAS-SESSION--OSCAR-L--WESKA/34721/",
-   "titulo": "NO SLEEP pres. CHRISTMAS SESSION | OSCAR L & WESKA",
-   "categoria": "fiesta",
-   "categoria_segura": true,
-   "descripcion_corta": null,
-   "lugar": {
-    "nombre": "The Cube",
-    "direccion": "Rincón 687",
-    "lat": -34.905411,
-    "lon": -56.201545,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-25T02:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 950.0,
-    "hasta": 1250.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/NO-SLEEP-pres-CHRISTMAS-SESSION--OSCAR-L--WESKA/34721/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/af81ddff-3124-4b20-a2c3-f2b5d791557b_Event_34721.jpg",
-   "productor": "No Sleep Club",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35283",
    "url": "https://www.redtickets.uy/evento/DANZERIA--AREA-T--CHRISTMAS-EDITION/35283/",
    "titulo": "DANZERÍA × ÁREA T — CHRISTMAS EDITION",
@@ -12917,6 +11954,54 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/2e83590f-9822-4dfe-87bd-bae85a760f16_Event_35283.jpg",
    "productor": "Rito Producciones",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "34721",
+   "url": "https://www.redtickets.uy/evento/NO-SLEEP-pres-CHRISTMAS-SESSION--OSCAR-L--WESKA/34721/",
+   "titulo": "NO SLEEP pres. CHRISTMAS SESSION | OSCAR L & WESKA",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "The Cube",
+    "direccion": "Rincón 687",
+    "lat": -34.905411,
+    "lon": -56.201545,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-25T02:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 950.0,
+    "hasta": 1250.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/NO-SLEEP-pres-CHRISTMAS-SESSION--OSCAR-L--WESKA/34721/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/af81ddff-3124-4b20-a2c3-f2b5d791557b_Event_34721.jpg",
+   "productor": "No Sleep Club",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
