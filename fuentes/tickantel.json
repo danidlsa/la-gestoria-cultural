@@ -1,10 +1,9 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-06T23:41:17.418817-03:00",
+ "corrida": "2026-12-07T21:35:00.113864-03:00",
  "ok": true,
- "cantidad": 61,
+ "cantidad": 62,
  "errores": [
-  "https://tickantel.com.uy/ng/espectaculo/40021784/la-trampa: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-LaTrampa?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
   "https://tickantel.com.uy/ng/espectaculo/40021961/la-bajada-2026: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-LaBajada?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
  ],
  "eventos": [
@@ -328,56 +327,6 @@
   },
   {
    "fuente": "tickantel",
-   "id_externo": "40022031",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40022031/biopera-full-dome",
-   "titulo": "Biópera Full Dome",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Biópera es una ópera experimental e inmersiva de bioarte con hongos vivos. En el Planetario de Montevideo se presenta en formato fulldome (360°), con sonido envolvente. Unos sensores registran en vivo los cambios que ocurren en el cuerpo de los hongos, y esa señal genera en tiempo real sonido y…",
-   "lugar": {
-    "nombre": "Planetario de Montevideo",
-    "direccion": null,
-    "lat": -34.9023524,
-    "lon": -56.1445355,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-10T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-10T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40022031/biopera-full-dome",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022031/IMG_2467.jpeg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tickantel",
    "id_externo": "40022020",
    "url": "https://tickantel.com.uy/ng/espectaculo/40022020/la-mujer-del-rio",
    "titulo": "La mujer del río",
@@ -423,6 +372,56 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022020/700_x_390_lmdr.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022031",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022031/biopera-full-dome",
+   "titulo": "Biópera Full Dome",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Biópera es una ópera experimental e inmersiva de bioarte con hongos vivos. En el Planetario de Montevideo se presenta en formato fulldome (360°), con sonido envolvente. Unos sensores registran en vivo los cambios que ocurren en el cuerpo de los hongos, y esa señal genera en tiempo real sonido y…",
+   "lugar": {
+    "nombre": "Planetario de Montevideo",
+    "direccion": null,
+    "lat": -34.9023524,
+    "lon": -56.1445355,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-10T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-10T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022031/biopera-full-dome",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022031/IMG_2467.jpeg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -610,7 +609,7 @@
      "fin": null,
      "sin_hora": false,
      "sala": null,
-     "agotada": false
+     "agotada": true
     }
    ],
    "precio": {
@@ -3088,6 +3087,70 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021528/BANNER_BABASONICOS_pvt.png",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40021784",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40021784/la-trampa",
+   "titulo": "La Trampa",
+   "categoria": "otros",
+   "categoria_segura": false,
+   "descripcion_corta": "¡El reencuentro más esperado de la música uruguaya ya tiene fecha! A 9 años de su último show, La Trampa vuelve a reunirse con su público en una noche histórica. La cita es para el próximo 12, 13, 15 y 16 de mayo de 2027 en el Antel Arena, con el show “Canciones al viento”. ¡Asegurá tu lugar para…",
+   "lugar": {
+    "nombre": "Antel Arena",
+    "direccion": null,
+    "lat": -34.8629904,
+    "lon": -56.1535167,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-05-12T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": true
+    },
+    {
+     "inicio": "2027-05-13T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": true
+    },
+    {
+     "inicio": "2027-05-15T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": true
+    },
+    {
+     "inicio": "2027-05-16T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40021784/la-trampa",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021784/GRILLA-WEB-700x390_4.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],

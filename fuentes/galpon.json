@@ -1,6 +1,6 @@
 {
  "fuente": "galpon",
- "corrida": "2026-12-06T23:45:45.091093-03:00",
+ "corrida": "2026-12-07T21:43:52.695359-03:00",
  "ok": true,
  "cantidad": 10,
  "errores": [],
@@ -73,79 +73,6 @@
   },
   {
    "fuente": "galpon",
-   "id_externo": "la-gaviota-ensayo-abierto",
-   "url": "https://www.teatroelgalpon.org.uy/espectaculos/la-gaviota-ensayo-abierto/",
-   "titulo": "La Gaviota, ensayo abierto",
-   "categoria": "teatro",
-   "categoria_segura": false,
-   "descripcion_corta": "** Hasta el viernes 4 de diciembre **¿Qué ocurre cuando, apenas un día antes del estreno, las actrices principales de un clásico como La gaviota, de Chéjov, tienen que ser sustituidas?",
-   "lugar": {
-    "nombre": "Teatro El Galpón",
-    "direccion": "Av. 18 de Julio 1618",
-    "lat": -34.90403,
-    "lon": -56.181082,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-10T20:30:00-03:00",
-     "fin": "2026-12-10T21:45:00-03:00",
-     "sin_hora": false,
-     "sala": "Sala Atahualpa",
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-11T20:30:00-03:00",
-     "fin": "2026-12-11T21:45:00-03:00",
-     "sin_hora": false,
-     "sala": "Sala Atahualpa",
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 650.0,
-    "hasta": 650.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://redtickets.uy/evento/La-gaviota-ensayo-abierto-Sala-Atahualpa/34322/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio El Galpón y Espectacular libre",
-     "url": "https://www.teatroelgalpon.org.uy/espectaculos/la-gaviota-ensayo-abierto/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://www.teatroelgalpon.org.uy/espectaculos/la-gaviota-ensayo-abierto/"
-    },
-    {
-     "programa": "BROU",
-     "tipo": "2x1",
-     "url": "https://www.teatroelgalpon.org.uy/espectaculos/la-gaviota-ensayo-abierto/"
-    }
-   ],
-   "imagen_url": "https://www.teatroelgalpon.org.uy/wp-content/uploads/2026/10/LA-GAVIOTA-2560X1000.jpg",
-   "productor": "Producción de Teatro El Galpón Creado a partir de “La gaviota” de Antón Chéjov. Dramaturgia: Santiago Cortegoso y Neto Portela (Galicia).: Concepción artística: Fran Núñez (Galicia). Directora en Uruguay: Graciela Escuder",
-   "region": "montevideo",
-   "enlaces": [
-    "https://redtickets.uy/evento/La-gaviota-ensayo-abierto-Sala-Atahualpa/34322/"
-   ],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "galpon",
    "id_externo": "festival-de-dramaturgia-emergente-de-teatro-el-galpon",
    "url": "https://www.teatroelgalpon.org.uy/espectaculos/festival-de-dramaturgia-emergente-de-teatro-el-galpon/",
    "titulo": "Última lectura dramatizada",
@@ -162,13 +89,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-07T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": "Sala Atahualpa",
-     "agotada": false
-    },
     {
      "inicio": "2026-12-08T20:30:00-03:00",
      "fin": null,
@@ -615,6 +535,79 @@
    "region": "montevideo",
    "enlaces": [
     "https://redtickets.uy/evento/ANTONIO-OROZCO-TOUR-AMERICA-UNICO-Sala-Campodonico/34470/"
+   ],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "galpon",
+   "id_externo": "la-gaviota-ensayo-abierto",
+   "url": "https://www.teatroelgalpon.org.uy/espectaculos/la-gaviota-ensayo-abierto/",
+   "titulo": "La Gaviota, ensayo abierto",
+   "categoria": "teatro",
+   "categoria_segura": false,
+   "descripcion_corta": "** Hasta el viernes 4 de diciembre **¿Qué ocurre cuando, apenas un día antes del estreno, las actrices principales de un clásico como La gaviota, de Chéjov, tienen que ser sustituidas?",
+   "lugar": {
+    "nombre": "Teatro El Galpón",
+    "direccion": "Av. 18 de Julio 1618",
+    "lat": -34.90403,
+    "lon": -56.181082,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-10T20:30:00-03:00",
+     "fin": "2026-12-10T21:45:00-03:00",
+     "sin_hora": false,
+     "sala": "Sala Atahualpa",
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-11T20:30:00-03:00",
+     "fin": "2026-12-11T21:45:00-03:00",
+     "sin_hora": false,
+     "sala": "Sala Atahualpa",
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 650.0,
+    "hasta": 650.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://redtickets.uy/evento/La-gaviota-ensayo-abierto-Sala-Atahualpa/34322/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Socio Espectacular",
+     "tipo": "Socio El Galpón y Espectacular libre",
+     "url": "https://www.teatroelgalpon.org.uy/espectaculos/la-gaviota-ensayo-abierto/"
+    },
+    {
+     "programa": "la diaria",
+     "tipo": "2x1",
+     "url": "https://www.teatroelgalpon.org.uy/espectaculos/la-gaviota-ensayo-abierto/"
+    },
+    {
+     "programa": "BROU",
+     "tipo": "2x1",
+     "url": "https://www.teatroelgalpon.org.uy/espectaculos/la-gaviota-ensayo-abierto/"
+    }
+   ],
+   "imagen_url": "https://www.teatroelgalpon.org.uy/wp-content/uploads/2026/10/LA-GAVIOTA-2560X1000.jpg",
+   "productor": "Producción de Teatro El Galpón Creado a partir de “La gaviota” de Antón Chéjov. Dramaturgia: Santiago Cortegoso y Neto Portela (Galicia).: Concepción artística: Fran Núñez (Galicia). Directora en Uruguay: Graciela Escuder",
+   "region": "montevideo",
+   "enlaces": [
+    "https://redtickets.uy/evento/La-gaviota-ensayo-abierto-Sala-Atahualpa/34322/"
    ],
    "ciclo": null,
    "etiquetas": [],

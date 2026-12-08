@@ -1,10 +1,53 @@
 {
  "fuente": "mec_museos",
- "corrida": "2026-12-06T23:47:41.130161-03:00",
+ "corrida": "2026-12-07T21:45:51.567939-03:00",
  "ok": true,
- "cantidad": 2,
+ "cantidad": 5,
  "errores": [],
  "eventos": [
+  {
+   "fuente": "mec_museos",
+   "id_externo": "ceremonia-entrega-del-premio-nacional-artesania",
+   "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/calendario-actividades/ceremonia-entrega-del-premio-nacional-artesania",
+   "titulo": "Ceremonia de entrega del Premio Nacional de Artesanía",
+   "categoria": "otros",
+   "categoria_segura": false,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "Museo Juan Manuel Blanes",
+    "direccion": "Av. Millán 4015",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-10T14:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/calendario-actividades/ceremonia-entrega-del-premio-nacional-artesania",
+     "via": "mec_museos"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": "Ministerio de Educación y Cultura",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
   {
    "fuente": "mec_museos",
    "id_externo": "inauguracion-exposicion-espacio-soberano",
@@ -50,6 +93,49 @@
   },
   {
    "fuente": "mec_museos",
+   "id_externo": "museo-torres-garcia-invita-inauguracion-muestra-curiosos-ojos",
+   "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/calendario-actividades/museo-torres-garcia-invita-inauguracion-muestra-curiosos-ojos",
+   "titulo": "El Museo Torres García invita a la inauguración de la muestra «Curiosos ojos»",
+   "categoria": "exposicion",
+   "categoria_segura": false,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "Museo Torres García",
+    "direccion": "Sarandí 683",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-10T18:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/calendario-actividades/museo-torres-garcia-invita-inauguracion-muestra-curiosos-ojos",
+     "via": "mec_museos"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": "Ministerio de Educación y Cultura",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "mec_museos",
    "id_externo": "museos-noche",
    "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/calendario-actividades/museos-noche",
    "titulo": "Museos en la Noche",
@@ -78,6 +164,49 @@
    "entradas": [
     {
      "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/calendario-actividades/museos-noche",
+     "via": "mec_museos"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": "Ministerio de Educación y Cultura",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "mec_museos",
+   "id_externo": "presentacion-revista-cuenca-diaria",
+   "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/calendario-actividades/presentacion-revista-cuenca-diaria",
+   "titulo": "Presentación de la Revista Cuenca de La Diaria",
+   "categoria": "otros",
+   "categoria_segura": false,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "Museo Nacional de Artes Visuales",
+    "direccion": "Tomás Giribaldi 2283, Montevideo",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-15T18:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/calendario-actividades/presentacion-revista-cuenca-diaria",
      "via": "mec_museos"
     }
    ],
