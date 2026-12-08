@@ -1,6 +1,6 @@
 {
  "fuente": "tikzet",
- "corrida": "2026-12-07T21:48:34.860577-03:00",
+ "corrida": "2026-12-08T17:58:34.212825-03:00",
  "ok": true,
  "cantidad": 14,
  "errores": [],
@@ -247,54 +247,6 @@
   },
   {
    "fuente": "tikzet",
-   "id_externo": "b23cec88-7737-4c84-aeeb-3d9edb1958ad",
-   "url": "https://www.tikzet.com/events/lia-almada-trio-florencia-cabezudo-sexteto",
-   "titulo": "Lía Almada Trío + Florencia Cabezudo Sexteto",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Florencia Cabezudo Sexteto es el nuevo proyecto de la compositora y guitarrista, licenciada enJazz y Música Creativa de la UTEC, con orientación en Composición y Arreglos. La formaciónse completa con Emiliano Pereira en clarinete, Gleisis Estrada en flugelhorn, Felipe Ahunchain en piano, Andrés…",
-   "lugar": {
-    "nombre": "El Chamuyo",
-    "direccion": "25 de mayo 591",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-20T21:00:00-03:00",
-     "fin": "2026-12-21T03:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 400.0,
-    "hasta": 400.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.tikzet.com/events/lia-almada-trio-florencia-cabezudo-sexteto",
-     "via": "tikzet"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://cdn.tikzet.com/images%2F1657a72d-9204-461d-ac52-e54de35d7704.original",
-   "productor": "El Chamuyo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tikzet",
    "id_externo": "b65bd993-b41d-47b6-b915-f0f764136c60",
    "url": "https://www.tikzet.com/events/aripuca-trio",
    "titulo": "Aripuca Trio",
@@ -334,6 +286,54 @@
    "beneficios": [],
    "imagen_url": "https://cdn.tikzet.com/images%2F3f82d635-9394-4488-b37f-8bddd092446d.original",
    "productor": "El Hormiguero",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "tikzet",
+   "id_externo": "b23cec88-7737-4c84-aeeb-3d9edb1958ad",
+   "url": "https://www.tikzet.com/events/lia-almada-trio-florencia-cabezudo-sexteto",
+   "titulo": "Lía Almada Trío + Florencia Cabezudo Sexteto",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Florencia Cabezudo Sexteto es el nuevo proyecto de la compositora y guitarrista, licenciada enJazz y Música Creativa de la UTEC, con orientación en Composición y Arreglos. La formaciónse completa con Emiliano Pereira en clarinete, Gleisis Estrada en flugelhorn, Felipe Ahunchain en piano, Andrés…",
+   "lugar": {
+    "nombre": "El Chamuyo",
+    "direccion": "25 de mayo 591",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-20T21:00:00-03:00",
+     "fin": "2026-12-21T03:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 400.0,
+    "hasta": 400.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.tikzet.com/events/lia-almada-trio-florencia-cabezudo-sexteto",
+     "via": "tikzet"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cdn.tikzet.com/images%2F1657a72d-9204-461d-ac52-e54de35d7704.original",
+   "productor": "El Chamuyo",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,

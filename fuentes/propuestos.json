@@ -1,8 +1,8 @@
 {
  "fuente": "propuestos",
- "corrida": "2026-12-07T21:48:28.656156-03:00",
+ "corrida": "2026-12-08T17:58:24.449306-03:00",
  "ok": true,
- "cantidad": 6,
+ "cantidad": 7,
  "errores": [
   "El Ritual de Gelos: falta la sala, el link o una fecha que se entienda"
  ],
@@ -73,13 +73,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-07T11:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-08T11:00:00-03:00",
      "fin": null,
@@ -343,6 +336,54 @@
    ],
    "beneficios": [],
    "imagen_url": "https://lagestoriacultural.uy/afiches/e1014534235c.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "propuestos",
+   "id_externo": "b26238609f0b",
+   "url": "https://www.passline.com/eventos/vinilo-inmersivo",
+   "titulo": "Vinilo Inmersivo (+18)",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Mágico Sonido presenta un after office con un DJ set de Claudio Martínez, íntegramente en vinilo y con auriculares inalámbricos. El set inmersivo va de 21 a 22:30 h. Los auriculares están incluidos; traé documento para retirarlos.",
+   "lugar": {
+    "nombre": "Viti - Bar de Vinos",
+    "direccion": "Colón 1543, Ciudad Vieja",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-18T18:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 460.0,
+    "hasta": 600.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.passline.com/eventos/vinilo-inmersivo",
+     "via": "passline"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/b26238609f0b.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],

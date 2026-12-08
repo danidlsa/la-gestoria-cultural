@@ -1,10 +1,64 @@
 {
  "fuente": "cartelera_mvd",
- "corrida": "2026-12-07T21:43:21.435262-03:00",
+ "corrida": "2026-12-08T17:52:46.560424-03:00",
  "ok": true,
- "cantidad": 18,
+ "cantidad": 21,
  "errores": [],
  "eventos": [
+  {
+   "fuente": "cartelera_mvd",
+   "id_externo": "30327",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?30327",
+   "titulo": "7 pecados salvajes",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "En su cuarta temporada, esta obra regresa con una puesta en escena renovada y nuevos personajes. Un viaje entre el bien y el mal donde se exploran a través del humor los aspectos más oscuros de la naturaleza humana. Envidia, ira, gula, pereza, avaricia, soberbia y lujuria representados en cada acto…",
+   "lugar": {
+    "nombre": "Arteatro",
+    "direccion": "Canelones 1136",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-26T21:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 500.0,
+    "hasta": 500.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?30327",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Socio Espectacular",
+     "tipo": "2x1",
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?30327"
+    }
+   ],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/41171.jpg",
+   "productor": "Fabián Soneira",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
   {
    "fuente": "cartelera_mvd",
    "id_externo": "34624",
@@ -280,6 +334,81 @@
   },
   {
    "fuente": "cartelera_mvd",
+   "id_externo": "34260",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?34260",
+   "titulo": "Elena",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Después de más de veinte años internada en un hospital psiquiátrico, Elena recibe la visita de sus hijos. Lo que parece ser un último encuentro antes de la despedida pronto se convierte en un intenso enfrentamiento con el pasado. Entre viejas heridas, silencios y verdades que nadie se animó a…",
+   "lugar": {
+    "nombre": "Arteatro",
+    "direccion": "Canelones 1136",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-03-06T21:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-13T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-20T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-27T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 500.0,
+    "hasta": 500.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?34260",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Socio Espectacular",
+     "tipo": "2x1",
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?34260"
+    }
+   ],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42487.jpg",
+   "productor": "Fabián Soneira",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "cartelera_mvd",
    "id_externo": "32267",
    "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?32267",
    "titulo": "Festival de Dramaturgia Emergente – Nornas: la última barahúnda",
@@ -531,6 +660,70 @@
   },
   {
    "fuente": "cartelera_mvd",
+   "id_externo": "35111",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35111",
+   "titulo": "Kinky Boots",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Inspirada en hechos reales y en la película homónima, Kinky Boots cuenta la historia de Charlie Price, quien hereda una fábrica de zapatos al borde de la quiebra. Su encuentro con Lola, una carismática artista drag, lo inspira a crear una audaz línea de botas que podría salvar el negocio. Con…",
+   "lugar": {
+    "nombre": "El Galpón - Sala César Campodónico",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-03-31T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 1595.0,
+    "hasta": 1995.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35111",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "la diaria",
+     "tipo": "Beneficios: Itaú, El País, La Diaria",
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35111"
+    },
+    {
+     "programa": "Club El País",
+     "tipo": "Beneficios: Itaú, El País, La Diaria",
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35111"
+    },
+    {
+     "programa": "Itaú",
+     "tipo": "Beneficios: Itaú, El País, La Diaria",
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35111"
+    }
+   ],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42486.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "cartelera_mvd",
    "id_externo": "34863",
    "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?34863",
    "titulo": "La rebelión de la carne",
@@ -673,13 +866,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-07T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-14T20:30:00-03:00",
      "fin": null,

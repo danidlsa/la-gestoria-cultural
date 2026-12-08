@@ -1,10 +1,650 @@
 {
  "fuente": "galpon",
- "corrida": "2026-12-07T21:43:52.695359-03:00",
+ "corrida": "2026-12-08T17:53:24.694838-03:00",
  "ok": true,
- "cantidad": 10,
+ "cantidad": 11,
  "errores": [],
  "eventos": [
+  {
+   "fuente": "galpon",
+   "id_externo": "kinky-boots",
+   "url": "https://www.teatroelgalpon.org.uy/espectaculos/kinky-boots/",
+   "titulo": "Kinky Boots",
+   "categoria": "humor",
+   "categoria_segura": false,
+   "descripcion_corta": "Kinky Boots es una comedia musical vibrante, divertida y emotiva que combina humor, música, baile y un profundo mensaje sobre la aceptación, la diversidad y la libertad de ser uno mismo.",
+   "lugar": {
+    "nombre": "Teatro El Galpón",
+    "direccion": "Av. 18 de Julio 1618",
+    "lat": -34.90403,
+    "lon": -56.181082,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-09T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-10T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-11T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-13T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-16T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-17T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-18T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-20T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-23T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-24T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-25T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-27T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-30T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-31T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-01T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-03T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-06T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-07T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-08T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-10T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-13T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-14T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-15T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-17T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-20T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-21T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-22T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-24T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-27T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-28T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-29T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-31T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-03T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-04T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-05T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-07T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-10T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-11T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-12T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-14T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-17T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-18T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-19T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-21T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-24T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-25T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-26T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-28T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-03T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-04T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-05T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-07T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-10T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-11T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-12T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-14T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-17T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-18T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-19T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-21T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-24T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-25T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-26T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-28T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-31T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-04-01T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-04-02T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-04-04T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-04-07T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-04-08T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-04-09T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-04-11T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-04-14T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-04-15T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-04-16T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-04-18T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-04-21T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-04-22T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-04-23T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-04-25T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-04-28T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-04-29T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-04-30T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-05-02T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-05-05T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-05-06T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://redtickets.uy/evento/KINKY-BOOTS-Sala-Campodonico/35477/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://www.teatroelgalpon.org.uy/wp-content/uploads/2026/12/IMG_1310.png",
+   "productor": "Teatro El Galpón",
+   "region": "montevideo",
+   "enlaces": [
+    "https://redtickets.uy/evento/KINKY-BOOTS-Sala-Campodonico/35477/"
+   ],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
   {
    "fuente": "galpon",
    "id_externo": "inestable-de-sutottos",
@@ -65,74 +705,6 @@
    "region": "montevideo",
    "enlaces": [
     "https://redtickets.uy/evento/INESTABLE--de-SUTOTTOS-Sala-Campodonico/35117/"
-   ],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "galpon",
-   "id_externo": "festival-de-dramaturgia-emergente-de-teatro-el-galpon",
-   "url": "https://www.teatroelgalpon.org.uy/espectaculos/festival-de-dramaturgia-emergente-de-teatro-el-galpon/",
-   "titulo": "Última lectura dramatizada",
-   "categoria": "teatro",
-   "categoria_segura": false,
-   "descripcion_corta": "Festival de Dramaturgia Emergente del 17 de noviembre al 9 de diciembre Cuatro espectáculos que resultaron seleccionados tras el llamado realizado por El Galpón. Cada uno realizará dos funciones en la Sala Cero los martes y miércoles. El Festival se complementará con la realización de lecturas…",
-   "lugar": {
-    "nombre": "Teatro El Galpón",
-    "direccion": "Av. 18 de Julio 1618",
-    "lat": -34.90403,
-    "lon": -56.181082,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-08T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": "Sala Atahualpa",
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-09T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": "Sala Atahualpa",
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 650.0,
-    "hasta": 650.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://redtickets.uy/productor/TeatroElGalpon",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Generales $ 650 Socio Espectacular y El Galpón libre con cupo limitado",
-     "url": "https://www.teatroelgalpon.org.uy/espectaculos/festival-de-dramaturgia-emergente-de-teatro-el-galpon/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://www.teatroelgalpon.org.uy/espectaculos/festival-de-dramaturgia-emergente-de-teatro-el-galpon/"
-    }
-   ],
-   "imagen_url": "https://www.teatroelgalpon.org.uy/wp-content/uploads/2026/11/WEB.png",
-   "productor": "Teatro El Galpón",
-   "region": "montevideo",
-   "enlaces": [
-    "https://redtickets.uy/productor/TeatroElGalpon"
    ],
    "ciclo": null,
    "etiquetas": [],
@@ -395,51 +967,6 @@
   },
   {
    "fuente": "galpon",
-   "id_externo": "julian-hernandez-experto-en-medicina-china-tu-cuerpo-no-se-equivoca",
-   "url": "https://www.teatroelgalpon.org.uy/espectaculos/julian-hernandez-experto-en-medicina-china-tu-cuerpo-no-se-equivoca/",
-   "titulo": "JULIÁN HERNÁNDEZ - Experto en medicina china - \"Tu cuerpo no se equivoca\"",
-   "categoria": "charla",
-   "categoria_segura": false,
-   "descripcion_corta": "¿Y si un síntoma no fuera sólo algo que hay que eliminar, sino un mensaje que necesita ser escuchado? Esa pregunta atraviesa “Tu cuerpo no se equivoca”, la charla en la que Julián Hernández explora la relación entre las emociones, la historia personal, los vínculos y el cuerpo desde la perspectiva…",
-   "lugar": {
-    "nombre": "Teatro El Galpón",
-    "direccion": "Av. 18 de Julio 1618",
-    "lat": -34.90403,
-    "lon": -56.181082,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-01-28T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": "Sala César Campodónico",
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://redtickets.uy/evento/JULIAN-HERNANDEZ-Experto-en-Medicina-China-Sala-Campodonico/34704/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://www.teatroelgalpon.org.uy/wp-content/uploads/2026/11/galpon_2560x1000.jpg",
-   "productor": "Teatro El Galpón",
-   "region": "montevideo",
-   "enlaces": [
-    "https://redtickets.uy/evento/JULIAN-HERNANDEZ-Experto-en-Medicina-China-Sala-Campodonico/34704/"
-   ],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "galpon",
    "id_externo": "chungo-luis-zahera",
    "url": "https://www.teatroelgalpon.org.uy/espectaculos/chungo-luis-zahera/",
    "titulo": "Chungo - Luis Zahera",
@@ -608,6 +1135,119 @@
    "region": "montevideo",
    "enlaces": [
     "https://redtickets.uy/evento/La-gaviota-ensayo-abierto-Sala-Atahualpa/34322/"
+   ],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "galpon",
+   "id_externo": "festival-de-dramaturgia-emergente-de-teatro-el-galpon",
+   "url": "https://www.teatroelgalpon.org.uy/espectaculos/festival-de-dramaturgia-emergente-de-teatro-el-galpon/",
+   "titulo": "Última lectura dramatizada",
+   "categoria": "teatro",
+   "categoria_segura": false,
+   "descripcion_corta": "Festival de Dramaturgia Emergente del 17 de noviembre al 9 de diciembre Cuatro espectáculos que resultaron seleccionados tras el llamado realizado por El Galpón. Cada uno realizará dos funciones en la Sala Cero los martes y miércoles. El Festival se complementará con la realización de lecturas…",
+   "lugar": {
+    "nombre": "Teatro El Galpón",
+    "direccion": "Av. 18 de Julio 1618",
+    "lat": -34.90403,
+    "lon": -56.181082,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-08T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala Atahualpa",
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-09T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala Atahualpa",
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 650.0,
+    "hasta": 650.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://redtickets.uy/productor/TeatroElGalpon",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Socio Espectacular",
+     "tipo": "Generales $ 650 Socio Espectacular y El Galpón libre con cupo limitado",
+     "url": "https://www.teatroelgalpon.org.uy/espectaculos/festival-de-dramaturgia-emergente-de-teatro-el-galpon/"
+    },
+    {
+     "programa": "la diaria",
+     "tipo": "2x1",
+     "url": "https://www.teatroelgalpon.org.uy/espectaculos/festival-de-dramaturgia-emergente-de-teatro-el-galpon/"
+    }
+   ],
+   "imagen_url": "https://www.teatroelgalpon.org.uy/wp-content/uploads/2026/11/WEB.png",
+   "productor": "Teatro El Galpón",
+   "region": "montevideo",
+   "enlaces": [
+    "https://redtickets.uy/productor/TeatroElGalpon"
+   ],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "galpon",
+   "id_externo": "julian-hernandez-experto-en-medicina-china-tu-cuerpo-no-se-equivoca",
+   "url": "https://www.teatroelgalpon.org.uy/espectaculos/julian-hernandez-experto-en-medicina-china-tu-cuerpo-no-se-equivoca/",
+   "titulo": "JULIÁN HERNÁNDEZ - Experto en medicina china - \"Tu cuerpo no se equivoca\"",
+   "categoria": "charla",
+   "categoria_segura": false,
+   "descripcion_corta": "¿Y si un síntoma no fuera sólo algo que hay que eliminar, sino un mensaje que necesita ser escuchado? Esa pregunta atraviesa “Tu cuerpo no se equivoca”, la charla en la que Julián Hernández explora la relación entre las emociones, la historia personal, los vínculos y el cuerpo desde la perspectiva…",
+   "lugar": {
+    "nombre": "Teatro El Galpón",
+    "direccion": "Av. 18 de Julio 1618",
+    "lat": -34.90403,
+    "lon": -56.181082,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-28T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala César Campodónico",
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://redtickets.uy/evento/JULIAN-HERNANDEZ-Experto-en-Medicina-China-Sala-Campodonico/34704/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://www.teatroelgalpon.org.uy/wp-content/uploads/2026/11/galpon_2560x1000.jpg",
+   "productor": "Teatro El Galpón",
+   "region": "montevideo",
+   "enlaces": [
+    "https://redtickets.uy/evento/JULIAN-HERNANDEZ-Experto-en-Medicina-China-Sala-Campodonico/34704/"
    ],
    "ciclo": null,
    "etiquetas": [],

@@ -1,8 +1,8 @@
 {
  "fuente": "programas_especiales",
- "corrida": "2026-12-07T21:51:22.740175-03:00",
+ "corrida": "2026-12-08T18:00:59.672731-03:00",
  "ok": true,
- "cantidad": 112,
+ "cantidad": 113,
  "errores": [],
  "eventos": [
   {
@@ -1641,10 +1641,10 @@
    "fuente": "programas_especiales",
    "id_externo": "museos-en-la-noche-2026-cultus",
    "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/noticias/museos-noche-141-espacios-museisticos-abren-sus-puertas-todo-pais",
-   "titulo": "Exposición colectiva de artistas emergentes",
+   "titulo": "Ilustración editorial: muestra de Federico Murro",
    "categoria": "exposicion",
    "categoria_segura": true,
-   "descripcion_corta": "Artistas seleccionados por convocatoria abierta: nuevas voces del arte uruguayo.",
+   "descripcion_corta": "La ilustración editorial de Federico Murro, en una muestra para la Noche de los Museos.",
    "lugar": {
     "nombre": "Casa Cultus",
     "direccion": "Piedras 604",
@@ -1658,6 +1658,54 @@
     {
      "inicio": "2026-12-11T19:00:00-03:00",
      "fin": "2026-12-12T00:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": null,
+    "hasta": null,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/noticias/museos-noche-141-espacios-museisticos-abren-sus-puertas-todo-pais",
+     "via": "programas_especiales"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Museos en la Noche 2026",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "programas_especiales",
+   "id_externo": "museos-en-la-noche-2026-cultus-conversatorio-murro",
+   "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/noticias/museos-noche-141-espacios-museisticos-abren-sus-puertas-todo-pais",
+   "titulo": "Conversatorio con Federico Murro y Marcelo Pereira",
+   "categoria": "charla",
+   "categoria_segura": true,
+   "descripcion_corta": "Charla con el periodista Marcelo Pereira sobre el oficio, la mirada y el proceso creativo detrás de las obras.",
+   "lugar": {
+    "nombre": "Casa Cultus",
+    "direccion": "Piedras 604",
+    "lat": -34.90356,
+    "lon": -56.20434,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-11T19:00:00-03:00",
+     "fin": null,
      "sin_hora": false,
      "sala": null,
      "agotada": false
