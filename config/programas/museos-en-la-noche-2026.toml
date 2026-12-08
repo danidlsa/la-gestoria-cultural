@@ -371,8 +371,16 @@ zona = "Ciudad Vieja"
 abre = "19:00"
 cierra = "00:00"
 tipo = "exposicion"
-titulo = "Exposición colectiva de artistas emergentes"
-detalle = "Artistas seleccionados por convocatoria abierta: nuevas voces del arte uruguayo."
+# Cambio de Casa Cultus (posteo de cultus_uy, 8/12): suspendieron la colectiva del programa del MEC.
+titulo = "Ilustración editorial: muestra de Federico Murro"
+detalle = "La ilustración editorial de Federico Murro, en una muestra para la Noche de los Museos."
+
+[[lugar.actividad]]
+clave = "conversatorio-murro"
+hora = "19:00"
+tipo = "charla"
+titulo = "Conversatorio con Federico Murro y Marcelo Pereira"
+detalle = "Charla con el periodista Marcelo Pereira sobre el oficio, la mirada y el proceso creativo detrás de las obras."
 
 [[lugar]]
 clave = "embajada-mexico"

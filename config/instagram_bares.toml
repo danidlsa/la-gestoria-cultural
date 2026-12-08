@@ -87,6 +87,8 @@ usuario = "barandorra"
 direccion = "Canelones entre Aquiles Lanza y Ejido"
 lat = -34.908481
 lon = -56.187691
+# A veces pone la fecha solo en el afiche (los 13 años, 1/12/2026: "11 dic 18 hrs" en la imagen, nada en el texto).
+ocr = true
 
 [[bar]]
 usuario = "santacatalinabar"
