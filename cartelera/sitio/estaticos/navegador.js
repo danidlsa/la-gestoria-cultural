@@ -78,8 +78,8 @@
     if (sesion.get("cerrado")) return;
     const cerrar = cruz();
     const caja = el("aside", { class: "nav-ig", role: "note", "aria-label": `Estás en el navegador de ${app}` }, cerrar,
-      el("p", {}, el("strong", {}, `Ojo: estás en el navegador de ${app}. `),
-        "Para sacar entradas y que tu plan no se pierda, abrí La Gestoría en ", android ? "Chrome" : "Safari", ". ",
+      el("p", {}, el("strong", {}, `¡Hola! Estás en el navegador de ${app}. `),
+        "Para una mejor experiencia (y poder guardar tu plan, gestionar entradas, etc.), te recomendamos abrir La Gestoría en Chrome, Safari o tu navegador de preferencia. ",
         el("span", { class: "nav-ig-como" }, comoSalir())),
       botones());
     cerrar.addEventListener("click", () => { caja.remove(); sesion.set("cerrado"); contar("cerro-aviso"); });
