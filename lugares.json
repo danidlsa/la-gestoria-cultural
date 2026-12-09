@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T19:38:40.989465-03:00",
+ "generado": "2026-12-09T09:56:15.566283-03:00",
  "cantidad": 227,
  "lugares": [
   {
@@ -45,21 +45,6 @@
    "lat": -34.903955,
    "lon": -56.1778439,
    "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "alianza-francesa",
-   "nombre": "Alianza Francesa",
-   "alias": [
-    "Sala Cultural de la Alianza Francesa",
-    "Alianza Francesa de Montevideo",
-    "Alliance Française"
-   ],
-   "direccion": "Bvar. Artigas 1271",
-   "lat": -34.90511,
-   "lon": -56.16407,
-   "barrio": "Parque Rodó",
    "ciudad": "Montevideo",
    "instagram": null
   },
@@ -143,8 +128,7 @@
     "Sodre",
     "Sala Hugo Balzo",
     "Sodre-Salga Hugo Balzo",
-    "Sodre - Sala Hugo Balzo",
-    "Auditorio Nacional del SODRE"
+    "Sodre - Sala Hugo Balzo"
    ],
    "direccion": null,
    "lat": -34.90428,
@@ -899,17 +883,6 @@
    "instagram": null
   },
   {
-   "id": "feltrinelli",
-   "nombre": "Feltrinelli",
-   "alias": [],
-   "direccion": "Sarandí 675",
-   "lat": -34.9064668,
-   "lon": -56.2015075,
-   "barrio": "Ciudad Vieja",
-   "ciudad": "Montevideo",
-   "instagram": "feltrinellilibrerias_mvd"
-  },
-  {
    "id": "feria-nocturna-parque-batlle",
    "nombre": "Feria Nocturna Parque Batlle",
    "alias": [],
@@ -1122,17 +1095,6 @@
    "direccion": "Aquiles Lanza 1235",
    "lat": -34.9078682,
    "lon": -56.1878561,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "juan-benito-blanco-3112",
-   "nombre": "Juan Benito Blanco 3112",
-   "alias": [],
-   "direccion": "Juan Benito Blanco, 11300 Montevideo, De",
-   "lat": -34.91254,
-   "lon": -56.147797,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -1444,6 +1406,17 @@
    "instagram": null
   },
   {
+   "id": "museo-fernando-garcia",
+   "nombre": "Museo Fernando García",
+   "alias": [],
+   "direccion": "Cno. Carrasco 7445, 11300 Montevideo, Departamento de Montevideo",
+   "lat": -34.866986653758,
+   "lon": -56.06098988466,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
    "id": "museo-figari",
    "nombre": "Museo Figari",
    "alias": [],
@@ -1516,8 +1489,8 @@
    "nombre": "Museo Juan Manuel Blanes",
    "alias": [],
    "direccion": "Av. Millán 4015",
-   "lat": -34.85337,
-   "lon": -56.19846,
+   "lat": -34.881671999999995,
+   "lon": -56.197087999999994,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -1710,7 +1683,9 @@
   {
    "id": "museo-de-arte-precolombino-e-indigena-mapi",
    "nombre": "Museo de Arte Precolombino e Indígena (MAPI)",
-   "alias": [],
+   "alias": [
+    "Museo de Arte Precolombino e Indígena"
+   ],
    "direccion": "25 de Mayo 279",
    "lat": -34.90715,
    "lon": -56.21011,
@@ -1725,6 +1700,17 @@
    "direccion": "Circunvalación Durango esq. 25 de Mayo",
    "lat": -34.90692,
    "lon": -56.20831,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "museo-de-azulejo",
+   "nombre": "Museo de Azulejo",
+   "alias": [],
+   "direccion": "Yí 1444",
+   "lat": -34.904135,
+   "lon": -56.189186,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -1745,8 +1731,8 @@
    "nombre": "Museo de Historia del Arte",
    "alias": [],
    "direccion": "Ejido 1326",
-   "lat": -34.90624,
-   "lon": -56.18653,
+   "lat": -34.906343,
+   "lon": -56.186544,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -1782,6 +1768,17 @@
    "direccion": "Shakespeare 1619",
    "lat": -34.8257,
    "lon": -56.20184,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "museo-de-la-movilidad-y-las-identidades",
+   "nombre": "Museo de la Movilidad y las Identidades",
+   "alias": [],
+   "direccion": "Bartolomé Mitre 1550",
+   "lat": -34.903332,
+   "lon": -56.203544,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -1913,9 +1910,9 @@
    "id": "planetario-de-montevideo",
    "nombre": "Planetario de Montevideo",
    "alias": [],
-   "direccion": null,
-   "lat": -34.9023524,
-   "lon": -56.1445355,
+   "direccion": "Avenida General Rivera 3275",
+   "lat": -34.902026,
+   "lon": -56.144568,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -2536,8 +2533,8 @@
    "nombre": "Templo Inglés",
    "alias": [],
    "direccion": "Templo Inglés, Reconquista 522, 11000 Mo",
-   "lat": -34.909389,
-   "lon": -56.203674,
+   "lat": -34.909385,
+   "lon": -56.20359,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null

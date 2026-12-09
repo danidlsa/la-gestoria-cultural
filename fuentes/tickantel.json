@@ -1,158 +1,12 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-08T19:27:17.943826-03:00",
+ "corrida": "2026-12-09T09:44:08.928880-03:00",
  "ok": true,
- "cantidad": 63,
+ "cantidad": 61,
  "errores": [
   "https://tickantel.com.uy/ng/espectaculo/40021961/la-bajada-2026: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-LaBajada?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
  ],
  "eventos": [
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021799",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021799/gala-lirica-zarzuela-y-canciones-italianas",
-   "titulo": "Gala Lírica - Zarzuela y canciones italianas",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "ProOpera presenta una Gala Lírica con artistas del Teatro Colón de Buenos Aires. La mezzosoprano Cecilia Díaz y el barítono Leonardo Estévez, acompañados al piano por Juan Ufor, ofrecerán un programa dedicado a la zarzuela y las canciones italianas. Fecha: 8 de diciembre de 2026 – 20:00 h. Lugar…",
-   "lugar": {
-    "nombre": "Auditorio Vaz Ferreira",
-    "direccion": null,
-    "lat": -34.9026912,
-    "lon": -56.1776624,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-08T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 1000.0,
-    "hasta": 1000.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021799/gala-lirica-zarzuela-y-canciones-italianas",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021799/Banner8_12.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021489",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021489/festival-musica-que-transforma",
-   "titulo": "Festival Música Que Transforma",
-   "categoria": "infantil",
-   "categoria_segura": false,
-   "descripcion_corta": "El Festival Música que Transforma reúne cada año en Montevideo a las agrupaciones sinfónicas y corales del Programa Un Niño Un Instrumento de los núcleos de todo el país. Son conciertos muy especiales, que permiten compartir con el público el crecimiento y la evolución artística de los niños y…",
-   "lugar": {
-    "nombre": "Auditorio Nelly Goitiño",
-    "direccion": null,
-    "lat": -34.90642,
-    "lon": -56.19628,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-08T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-15T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021489/festival-musica-que-transforma",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021489/Banner.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021783",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021783/pasos-largos",
-   "titulo": "Pasos Largos",
-   "categoria": "humor",
-   "categoria_segura": false,
-   "descripcion_corta": "Unipersonal de Teatro de objetos para adultos. Coproducción Uruguay/Argentina apoyada por Iberescena. Función festejo por sus 10 años. Una mujer y tres vestidos que se transforman en escena consignan tres pasos ─tres momentos─ en la vida de un personaje. De lo poético al humor ácido, la…",
-   "lugar": {
-    "nombre": "Auditorio Adela Reta",
-    "direccion": null,
-    "lat": -34.90428,
-    "lon": -56.19871,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-08T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021783/pasos-largos",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021783/Banner.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
   {
    "fuente": "tickantel",
    "id_externo": "40022064",
@@ -172,28 +26,14 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-09T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-09T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-16T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-16T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-16T22:00:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
@@ -1321,6 +1161,54 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021842/Banner.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40021489",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40021489/festival-musica-que-transforma",
+   "titulo": "Festival Música Que Transforma",
+   "categoria": "infantil",
+   "categoria_segura": false,
+   "descripcion_corta": "El Festival Música que Transforma reúne cada año en Montevideo a las agrupaciones sinfónicas y corales del Programa Un Niño Un Instrumento de los núcleos de todo el país. Son conciertos muy especiales, que permiten compartir con el público el crecimiento y la evolución artística de los niños y…",
+   "lugar": {
+    "nombre": "Auditorio Nelly Goitiño",
+    "direccion": null,
+    "lat": -34.90642,
+    "lon": -56.19628,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-15T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40021489/festival-musica-que-transforma",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021489/Banner.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
