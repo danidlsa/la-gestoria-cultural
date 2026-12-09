@@ -35,6 +35,7 @@ def registro(evento: dict, lugares: dict[str, dict]) -> dict:
         "ciclo": evento.get("ciclo_nombre"),
         "muestra": evento.get("muestra", False),
         "hasta": evento.get("hasta"),
+        "suspendido": evento.get("suspendido", False),
         "lugar": {
             "id": evento["lugar_id"],
             "nombre": lugar.get("nombre"),

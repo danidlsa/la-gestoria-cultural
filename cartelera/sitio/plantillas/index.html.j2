@@ -407,14 +407,15 @@
         {%- set nivel = evento.precio|presupuesto %}
         {%- set principal = evento|entrada_principal %}
         {%- set enlace = principal.url if principal else evento.fuentes[0].url %}
-        <li class="evento cat-{{ evento.categoria }}" data-id="{{ evento.id }}">
+        <li class="evento cat-{{ evento.categoria }}{{ ' suspendido' if evento.suspendido }}" data-id="{{ evento.id }}">
           <a class="flyer" href="{{ enlace }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
             {%- if evento.imagen_url %}
             <img src="{{ evento.imagen_url }}" alt="" loading="lazy" referrerpolicy="no-referrer">
             {%- endif %}
             <span class="flyer-respaldo">{{ nombres_categoria[evento.categoria] }}</span>
             <span class="insignias">
-              {%- if nivel == "gratis" %}<span class="insignia insignia-gratis">Gratis</span>{% endif %}
+              {%- if evento.suspendido %}<span class="insignia insignia-suspendido">Suspendido</span>{% endif %}
+              {%- if nivel == "gratis" and not evento.suspendido %}<span class="insignia insignia-gratis">Gratis</span>{% endif %}
               {%- if evento.beneficios|selectattr("tipo", "equalto", "2x1")|list %}<span class="insignia insignia-promo">2x1</span>{% endif %}
               {%- if evento.funciones|selectattr("agotada")|list|length == evento.funciones|length %}<span class="insignia insignia-agotado">Agotado</span>{% endif %}
             </span>

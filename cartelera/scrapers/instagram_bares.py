@@ -324,6 +324,43 @@ _ES_MUESTRA = re.compile(r"\b(muestras?|exposicion(es)?|exhibicion|expositiva|ex
 _CIERRE = re.compile(rf"\bhasta\s+el\s+(?:{_DIA}\s+)?(\d{{1,2}})\s*(?:(?:de\s+|/\s*){_MES}\b|/(\d{{1,2}})\b)")
 
 
+# Un evento que se suspende o se cancela ("Por la alerta meteorológica se suspende hasta nuevo aviso", "SUSPENDIDO").
+# Pero no el aviso de siempre de lo que es al aire libre: "en caso de lluvia se suspende".
+_SUSPENDE = re.compile(r"\b(se\s+suspende|suspendid[oa]s?|suspendemos|se\s+cancela|cancelad[oa]s?|cancelamos)\b")
+_SI_LLUEVE = re.compile(r"(en\s+caso\s+de|si\s+(llueve|hay|el\s+tiempo)|de\s+llover|ante\s+(lluvia|mal\s+tiempo)"
+                        r"|por\s+lluvia\s+se\s+pasa|condiciones?\s+climaticas?\s+desfavorables?)[^.!\n]{0,40}$")
+# Un aviso de suspensión sin fecha suspende lo que la cuenta tenía en los días siguientes al aviso.
+DIAS_DEL_AVISO = 3
+
+
+def anuncia_suspension(texto: str) -> bool:
+    """Si el texto dice que el evento se suspende o se cancela (y no "en caso de lluvia se suspende")."""
+    plano = sin_tildes(letras_comunes(texto or "").lower())
+    return any(not _SI_LLUEVE.search(plano[:m.start()]) for m in _SUSPENDE.finditer(plano))
+
+
+def marcar_suspendidos(borradores: dict[str, dict], avisos: list[dict]) -> None:
+    """Marca los borradores que un aviso de suspensión sin fecha dejó sin efecto.
+
+    Un post como "Por motivos de advertencia meteorológica se suspende hasta nuevo aviso" no dice qué día: suspende lo
+    que la cuenta anunció antes para los días siguientes al aviso. También el post del evento, si lo editaron para
+    decir que se suspende y ya no trae la fecha.
+    """
+    for b in borradores.values():
+        if b.get("suspendido"):
+            continue
+        for aviso in avisos:
+            if aviso["url"] in b.get("posts", []):
+                b["suspendido"] = True
+                break
+            desde = datetime.fromisoformat(aviso["publicado"])
+            if aviso["usuario"] != b.get("usuario") or not b.get("publicado") or datetime.fromisoformat(b["publicado"]) >= desde:
+                continue
+            if any(desde <= f.inicio <= desde + timedelta(days=DIAS_DEL_AVISO) for f in _funciones(b)):
+                b["suspendido"] = True
+                break
+
+
 def es_inauguracion_de_muestra(texto: str) -> bool:
     plano = sin_tildes(texto or "")
     return bool(_INAUGURA.search(plano) and _ES_MUESTRA.search(plano))
@@ -688,6 +725,7 @@ def _un_borrador(cuenta: dict, perfil: dict, post: dict, publicado: datetime, fu
         "categoria": cuenta.get("categoria"),
         "muestra": muestra,
         "hasta": hasta.isoformat() if hasta else None,
+        "suspendido": anuncia_suspension(texto),
         # Lo que pasa en el bar lleva la etiqueta "Bares" en el sitio; no si es en otro lugar, ni si la cuenta no es de
         # un bar (una sala o un mercado: `bar = false` en la lista).
         "bar": conocido.get("bar", True) if conocido else not otro_lugar and cuenta.get("bar", True),
@@ -968,6 +1006,7 @@ def evento_de(b: dict, ahora: datetime) -> EventoCrudo | None:
         precio=precio_del_texto(texto),
         entradas=[Entrada(url=b["url"], via="instagram")],
         etiquetas=["bar"] if b.get("bar") else [],
+        suspendido=bool(b.get("suspendido")),
         # En el sitio sale con su período ("Inaugura el jue 3 dic · 19:00", después "En exhibición").
         muestra=bool(b.get("muestra")),
         hasta=date.fromisoformat(b["hasta"]) if b.get("muestra") and b.get("hasta") else None,
@@ -1128,8 +1167,9 @@ def por_defecto(ruta: Path | None = None) -> dict[str, str]:
 # cumple 80 y lo festejamos el día antes"): una sola función, a esa hora. Y la categoría, si las palabras confunden.
 # Con descartar = true, el borrador no sale (por ejemplo, un evento fuera de Montevideo que se aprobó igual).
 # Desde el formulario del celular, el día puede quedar sin hora (sin_hora = true, con el inicio a las 00:00).
+# Con suspendido = true sale con la etiqueta "Suspendido" (y con suspendido = false, no, si el texto confundió).
 _CORREGIBLE = ("lugar", "direccion", "barrio", "lat", "lon", "bar", "titulo", "inicio", "sin_hora", "categoria", "muestra",
-               "hasta", "descartar")
+               "hasta", "descartar", "suspendido")
 
 
 def correcciones(ruta: Path | None = None) -> dict[str, dict]:
@@ -1229,6 +1269,8 @@ def scrapear(cliente, ahora: datetime) -> tuple[list[EventoCrudo], list[str]]:
         esta_corrida: dict[str, dict] = {}
         # Los posts que se leyeron y ya no dan nada (no son muy viejos, pero ahora las reglas dicen que no es un evento).
         descartados: set[str] = set()
+        # Los posts que avisan que algo se suspende, sin fecha propia (ver marcar_suspendidos).
+        suspensiones: list[dict] = []
         estado: dict[str, str] = {}
         leidos: list[dict] = []
         ocr_antes, ocr_ahora = cargar_ocr(), {}
@@ -1283,7 +1325,12 @@ def scrapear(cliente, ahora: datetime) -> tuple[list[EventoCrudo], list[str]]:
                     sumar(esta_corrida, nuevo)
                 publicado = datetime.fromisoformat(post["timestamp"].replace("+0000", "+00:00"))
                 if not nuevos and ahora - publicado <= ANTIGUEDAD_MAXIMA:
-                    descartados.add(post.get("permalink"))
+                    if anuncia_suspension(post.get("caption") or ""):
+                        # No se descarta: el evento sigue, con la etiqueta "Suspendido".
+                        suspensiones.append({"usuario": usuario, "url": post.get("permalink"),
+                                             "publicado": publicado.astimezone(ahora.tzinfo).isoformat()})
+                    else:
+                        descartados.add(post.get("permalink"))
             estado[usuario] = f"leída: {len(posts)} posts, {len(esta_corrida) - antes} borradores"
 
         # Lo que ya no sale de los posts (por ejemplo, porque cambiaron las reglas) se va, salvo que esté aprobado:
@@ -1321,6 +1368,7 @@ def scrapear(cliente, ahora: datetime) -> tuple[list[EventoCrudo], list[str]]:
                  f"; sin poder leer: {', '.join(sin_leer)}" if sin_leer else "")
 
         borradores = {i: b for i, b in borradores.items() if vigente(b, ahora)}
+        marcar_suspendidos(borradores, suspensiones)
         avisos = avisos_en_github()
         if avisos is not None:
             cuerpos = [a.get("body", "") for a in avisos]

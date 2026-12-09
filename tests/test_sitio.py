@@ -219,6 +219,8 @@ def test_evento_schema_para_buscadores_e_ias():
     assert datos["location"]["address"]["streetAddress"] == "Av. 18 de Julio 1012"
     assert datos["offers"] == {"@type": "Offer", "price": 450.0, "priceCurrency": "UYU", "url": "https://tickantel.com.uy/x"}
     assert "isAccessibleForFree" not in datos and datos["image"] == "https://x.uy/a.jpg"
+    assert datos["eventStatus"] == "https://schema.org/EventScheduled"
+    assert evento_schema({**evento, "suspendido": True}, lugar)["eventStatus"] == "https://schema.org/EventPostponed"
 
 
 def test_json_ld_no_cierra_el_script():

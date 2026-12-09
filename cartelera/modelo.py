@@ -107,6 +107,9 @@ class EventoCrudo(BaseModel):
     # Una exposición: se muestra con su período ("Hasta el 28 feb") y no como una función por día.
     muestra: bool = False
     hasta: date | None = None  # cierre de la exposición, si la fuente lo informa
+    # Se suspendió o se canceló, pero sigue en la cartelera con la etiqueta "Suspendido" (por ahora, los bares de
+    # Instagram: ver instagram_bares.suspension). Las demás fuentes sacan directamente lo cancelado.
+    suspendido: bool = False
 
 
 class ResultadoFuente(BaseModel):
@@ -163,6 +166,7 @@ class Evento(BaseModel):
     ciclo_nombre: str | None = None  # el que informa la fuente; si no hay, se detecta por el título
     muestra: bool = False
     hasta: date | None = None
+    suspendido: bool = False  # sale con la etiqueta "Suspendido"
     funciones: list[Funcion]
     precio: Precio | None = None
     entradas: list[Entrada] = []

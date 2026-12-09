@@ -503,7 +503,8 @@ def evento_schema(evento: dict, lugar: dict, desde: str | None = None) -> dict:
     inicio = funcion["inicio"][:10] if funcion.get("sin_hora") else funcion["inicio"]
     datos = {
         "@type": "Event", "name": evento["titulo"], "startDate": inicio,
-        "eventStatus": "https://schema.org/EventScheduled",
+        # Suspendido "hasta nuevo aviso": postergado sin fecha nueva.
+        "eventStatus": "https://schema.org/" + ("EventPostponed" if evento.get("suspendido") else "EventScheduled"),
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     }
     fin = funcion.get("fin") or (evento.get("hasta") if evento.get("muestra") else None)
