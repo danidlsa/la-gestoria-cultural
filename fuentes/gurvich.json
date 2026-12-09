@@ -1,6 +1,6 @@
 {
  "fuente": "gurvich",
- "corrida": "2026-12-09T09:50:47.566651-03:00",
+ "corrida": "2026-12-09T10:53:38.194595-03:00",
  "ok": true,
  "cantidad": 2,
  "errores": [],
@@ -466,7 +466,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": true,
-   "hasta": "2027-06-15"
+   "hasta": "2027-06-15",
+   "suspendido": false
   },
   {
    "fuente": "gurvich",
@@ -509,7 +510,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   }
  ]
 }

@@ -1,67 +1,12 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-09T09:44:08.928880-03:00",
+ "corrida": "2026-12-09T10:46:56.096149-03:00",
  "ok": true,
  "cantidad": 61,
  "errores": [
   "https://tickantel.com.uy/ng/espectaculo/40021961/la-bajada-2026: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-LaBajada?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
  ],
  "eventos": [
-  {
-   "fuente": "tickantel",
-   "id_externo": "40022064",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40022064/necrotours",
-   "titulo": "NecroTours",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "En este evento los visitantes podrán hacer un walking tour en el que descubrirán símbolos ocultos, panteones colosales, obras con mensajes subliminales de un cementerio laico donde se conjugan todas las teologías e incluso pensamientos de culturas lejanas. Entrada $550 9/12: 19:00hs Simbología…",
-   "lugar": {
-    "nombre": "Cementerio Central",
-    "direccion": null,
-    "lat": -34.91322,
-    "lon": -56.18744,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-16T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-16T22:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 550.0,
-    "hasta": 550.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40022064/necrotours",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022064/Necro700x390.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
   {
    "fuente": "tickantel",
    "id_externo": "40021686",
@@ -108,7 +53,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -163,7 +109,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -218,7 +165,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -268,7 +216,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -311,7 +260,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -417,7 +367,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -472,7 +423,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -541,7 +493,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -584,7 +537,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -639,7 +593,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -687,7 +642,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -735,7 +691,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -783,7 +740,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -831,7 +789,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -879,7 +838,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -927,7 +887,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -975,7 +936,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -1023,7 +985,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -1071,7 +1034,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -1119,7 +1083,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -1167,7 +1132,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -1215,7 +1181,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -1270,7 +1237,64 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022064",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022064/necrotours",
+   "titulo": "NecroTours",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "En este evento los visitantes podrán hacer un walking tour en el que descubrirán símbolos ocultos, panteones colosales, obras con mensajes subliminales de un cementerio laico donde se conjugan todas las teologías e incluso pensamientos de culturas lejanas. Entrada $550 16/12: 20:30hs Crímenes y…",
+   "lugar": {
+    "nombre": "Cementerio Central",
+    "direccion": null,
+    "lat": -34.91322,
+    "lon": -56.18744,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-16T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-16T22:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 550.0,
+    "hasta": 550.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022064/necrotours",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022064/Necro700x390.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -1313,7 +1337,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -1361,7 +1386,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -1404,7 +1430,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -1452,7 +1479,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -1507,7 +1535,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -1550,7 +1579,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -1593,7 +1623,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -1641,7 +1672,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -1689,7 +1721,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -1737,7 +1770,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -1834,7 +1868,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -1889,7 +1924,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -1937,7 +1973,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -1980,7 +2017,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -2051,7 +2089,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -2094,7 +2133,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -2137,7 +2177,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -2180,7 +2221,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -2277,7 +2319,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -2374,7 +2417,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -2457,7 +2501,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -2500,7 +2545,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -2543,7 +2589,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -2586,7 +2633,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -2629,7 +2677,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -2672,7 +2721,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -2715,7 +2765,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -2758,7 +2809,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -2801,7 +2853,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -2844,7 +2897,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -2887,7 +2941,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -2935,7 +2990,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -2978,7 +3034,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -3021,7 +3078,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -3064,7 +3122,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -3128,7 +3187,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "tickantel",
@@ -3171,7 +3231,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   }
  ]
 }

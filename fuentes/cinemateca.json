@@ -1,8 +1,8 @@
 {
  "fuente": "cinemateca",
- "corrida": "2026-12-09T09:47:07.423819-03:00",
+ "corrida": "2026-12-09T10:49:40.191326-03:00",
  "ok": true,
- "cantidad": 18,
+ "cantidad": 20,
  "errores": [],
  "eventos": [
   {
@@ -26,6 +26,20 @@
     {
      "inicio": "2026-12-09T17:00:00-03:00",
      "fin": "2026-12-09T18:43:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-12T15:35:00-03:00",
+     "fin": "2026-12-12T17:18:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-13T15:35:00-03:00",
+     "fin": "2026-12-13T17:18:00-03:00",
      "sin_hora": false,
      "sala": null,
      "agotada": false
@@ -82,7 +96,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "cinemateca",
@@ -105,6 +120,20 @@
     {
      "inicio": "2026-12-09T17:15:00-03:00",
      "fin": "2026-12-09T19:13:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-12T16:00:00-03:00",
+     "fin": "2026-12-12T17:58:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-13T16:00:00-03:00",
+     "fin": "2026-12-13T17:58:00-03:00",
      "sin_hora": false,
      "sala": null,
      "agotada": false
@@ -161,7 +190,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "cinemateca",
@@ -275,7 +305,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "cinemateca",
@@ -298,6 +329,48 @@
     {
      "inicio": "2026-12-09T19:35:00-03:00",
      "fin": "2026-12-09T21:05:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-10T21:45:00-03:00",
+     "fin": "2026-12-10T23:15:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-11T21:45:00-03:00",
+     "fin": "2026-12-11T23:15:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-12T22:00:00-03:00",
+     "fin": "2026-12-12T23:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-13T22:00:00-03:00",
+     "fin": "2026-12-13T23:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-14T21:10:00-03:00",
+     "fin": "2026-12-14T22:40:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-15T21:40:00-03:00",
+     "fin": "2026-12-15T23:10:00-03:00",
      "sin_hora": false,
      "sala": null,
      "agotada": false
@@ -354,7 +427,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "cinemateca",
@@ -433,7 +507,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "cinemateca",
@@ -554,7 +629,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "cinemateca",
@@ -668,7 +744,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "cinemateca",
@@ -747,7 +824,8 @@
    "ciclo": "Los socios programan X",
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "cinemateca",
@@ -826,7 +904,123 @@
    "ciclo": "Spotlight Chile. Foco: Sebastián Lelio",
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "cinemateca",
+   "id_externo": "9161",
+   "url": "https://cinemateca.org.uy/peliculas/9161",
+   "titulo": "Una familia",
+   "categoria": "cine",
+   "categoria_segura": true,
+   "descripcion_corta": "De Mees Peijnenburg. Eli y Nina, hermano y hermana adolescentes, parecen llevar una vida despreocupada. Eli está compitiendo en el equipo de natación y Nina está enamorada de su novia Steffie. El divorcio de sus padres, Maria y Jacob, los deja divididos entre su madre y su padre. Mientras estos se…",
+   "lugar": {
+    "nombre": "Cinemateca",
+    "direccion": "Bartolomé Mitre 1236",
+    "lat": -34.908515,
+    "lon": -56.2008552,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-10T19:45:00-03:00",
+     "fin": "2026-12-10T21:14:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-11T19:45:00-03:00",
+     "fin": "2026-12-11T21:14:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-12T20:10:00-03:00",
+     "fin": "2026-12-12T21:39:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-13T20:10:00-03:00",
+     "fin": "2026-12-13T21:39:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-14T19:45:00-03:00",
+     "fin": "2026-12-14T21:14:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-15T19:45:00-03:00",
+     "fin": "2026-12-15T21:14:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 480.0,
+    "hasta": 480.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cinemateca.org.uy/peliculas/9161",
+     "via": "cinemateca"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Socios Cinemateca",
+     "tipo": "Precio de socio",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Socio Espectacular",
+     "tipo": "Socio Espectacular",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "BROU",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Udelar",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "la diaria",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Antel",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    }
+   ],
+   "imagen_url": "https://cinemateca.org.uy/web/image/kc_cinema.film/40445/image_still_binary",
+   "productor": "Cinemateca Uruguaya",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "cinemateca",
@@ -940,7 +1134,123 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "cinemateca",
+   "id_externo": "9732",
+   "url": "https://cinemateca.org.uy/peliculas/9732",
+   "titulo": "Dos pianos",
+   "categoria": "cine",
+   "categoria_segura": true,
+   "descripcion_corta": "De Arnaud Desplechin. Mathias Vogler (François Civil) es un pianista que regresa a Francia después de muchos años de ausencia. Su antigua mentora, Elena (Charlotte Rampling), quiere que vuelva a tocar con ella en una serie de conciertos en Lyon, pero su regreso se ve alterado cuando encuentra a un…",
+   "lugar": {
+    "nombre": "Cinemateca",
+    "direccion": "Bartolomé Mitre 1236",
+    "lat": -34.908515,
+    "lon": -56.2008552,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-10T21:35:00-03:00",
+     "fin": "2026-12-10T23:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-11T21:35:00-03:00",
+     "fin": "2026-12-11T23:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-12T21:50:00-03:00",
+     "fin": "2026-12-12T23:45:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-13T21:05:00-03:00",
+     "fin": "2026-12-13T23:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-14T21:35:00-03:00",
+     "fin": "2026-12-14T23:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-15T21:35:00-03:00",
+     "fin": "2026-12-15T23:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 480.0,
+    "hasta": 480.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cinemateca.org.uy/peliculas/9732",
+     "via": "cinemateca"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Socios Cinemateca",
+     "tipo": "Precio de socio",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Socio Espectacular",
+     "tipo": "Socio Espectacular",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "BROU",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Udelar",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "la diaria",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Antel",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    }
+   ],
+   "imagen_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTid7Q5bff_dYIt3mpL20w7kWbfq4fgrkP4lgL6P1XFJR931JqtP_G0erNw&amp;s=10",
+   "productor": "Cinemateca Uruguaya",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "cinemateca",
@@ -961,8 +1271,8 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-10T17:00:00-03:00",
-     "fin": "2026-12-10T18:49:00-03:00",
+     "inicio": "2026-12-10T17:05:00-03:00",
+     "fin": "2026-12-10T18:54:00-03:00",
      "sin_hora": false,
      "sala": null,
      "agotada": false
@@ -1019,7 +1329,8 @@
    "ciclo": "Los socios programan X",
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "cinemateca",
@@ -1098,7 +1409,8 @@
    "ciclo": "Spotlight Chile. Foco: Sebastián Lelio",
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "cinemateca",
@@ -1119,8 +1431,8 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-11T17:00:00-03:00",
-     "fin": "2026-12-11T18:36:00-03:00",
+     "inicio": "2026-12-11T17:05:00-03:00",
+     "fin": "2026-12-11T18:41:00-03:00",
      "sin_hora": false,
      "sala": null,
      "agotada": false
@@ -1177,7 +1489,8 @@
    "ciclo": "Los socios programan X",
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "cinemateca",
@@ -1256,7 +1569,8 @@
    "ciclo": "Spotlight Chile. Foco: Sebastián Lelio",
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "cinemateca",
@@ -1342,7 +1656,8 @@
    "ciclo": "Los socios programan X",
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "cinemateca",
@@ -1428,7 +1743,8 @@
    "ciclo": "Los socios programan X",
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "cinemateca",
@@ -1507,7 +1823,8 @@
    "ciclo": "Los socios programan X",
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "cinemateca",
@@ -1593,7 +1910,8 @@
    "ciclo": "Los socios programan X",
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   }
  ]
 }

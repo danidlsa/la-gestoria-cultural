@@ -1,8 +1,8 @@
 {
  "fuente": "mec_museos",
- "corrida": "2026-12-09T09:50:53.561316-03:00",
+ "corrida": "2026-12-09T10:53:42.313309-03:00",
  "ok": true,
- "cantidad": 5,
+ "cantidad": 6,
  "errores": [],
  "eventos": [
   {
@@ -46,7 +46,52 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "mec_museos",
+   "id_externo": "ceremonia-premiacion-inauguracion-exposicion-del-premio",
+   "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/calendario-actividades/ceremonia-premiacion-inauguracion-exposicion-del-premio",
+   "titulo": "Ceremonia de premiación e inauguración de la exposición del Premio Nacional de Artesanía 2026",
+   "categoria": "exposicion",
+   "categoria_segura": false,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "Museo Juan Manuel Blanes",
+    "direccion": "Av. Millán 4015",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-10T14:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/calendario-actividades/ceremonia-premiacion-inauguracion-exposicion-del-premio",
+     "via": "mec_museos"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": "Ministerio de Educación y Cultura",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "mec_museos",
@@ -89,7 +134,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "mec_museos",
@@ -132,7 +178,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "mec_museos",
@@ -175,7 +222,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "mec_museos",
@@ -218,7 +266,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   }
  ]
 }
