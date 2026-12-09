@@ -63,15 +63,19 @@ def armar_evento(ficha: dict, ahora: datetime) -> EventoCrudo | None:
     productora = sala if re.search(r"producci[oó]n|productora|eventos\b|crew\b", sala, re.I) else None
     if productora:
         sala = ""
+    # Quien vende no es la sala ni una productora (una persona que alquila un salón de hotel): ver `por_defecto` abajo.
+    vende_otro = False
     direccion = texto_plano(ficha.get("address")) or None
     # Si la dirección empieza por el nombre del lugar ("Hotel Esplendor Cervantes, Soriano 868, Montevideo"), la sala es
     # ese nombre: la organización es quien vende (una persona, como Natalia Ehagaraz) y no dice dónde es.
     if direccion and (con_nombre := re.match(r"^\s*([^,\d]+?)\s*,\s*([^,]*\d[^,]*)", direccion)) \
             and sin_tildes(con_nombre.group(1)).lower() not in ("montevideo", "uruguay"):
+        vende_otro = not productora and bool(sala)
         productora = productora or sala or None
         sala, direccion = con_nombre.group(1), con_nombre.group(2).strip()
     # Y si la dirección es solo un nombre ("Laberinto café"), también es el lugar.
     elif direccion and not re.search(r"[\d,]", direccion) and sin_tildes(direccion).lower() not in ("montevideo", "uruguay"):
+        vende_otro = not productora and bool(sala)
         productora = productora or sala or None
         sala = direccion
     # Si la descripción dice dónde es ("📍 Sala Ducón, Montevideo"), eso manda: a veces la organización es una
@@ -96,8 +100,10 @@ def armar_evento(ficha: dict, ahora: datetime) -> EventoCrudo | None:
     if not funciones:
         return None
     descripcion = texto_plano(ficha.get("description"))
-    # Casi todo lo que se vende por Tikzet en Montevideo son shows de música en salas chicas.
-    categoria = clasificar(titulo, descripcion, por_defecto="musica")
+    # Casi todo lo que se vende por Tikzet en Montevideo son shows de música en salas chicas. Pero si lo vende alguien que
+    # no es la sala y el texto no dice qué es, no se adivina: "Manifestá tu 2027" (Natalia Ehagaraz en el Hotel Esplendor,
+    # 12/12/2026, sin descripción) es una conferencia y salía como música.
+    categoria = clasificar(titulo, descripcion, por_defecto="otros" if vende_otro else "musica")
     hora = funciones[0].inicio.time()
     if categoria == "musica" and (hora >= HORA_DE_FIESTA or hora.hour < 6) and re.search(r"\b(club|party|fiesta|dj)\b", titulo, re.I):
         categoria = "fiesta"

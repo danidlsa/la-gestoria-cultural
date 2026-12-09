@@ -60,11 +60,18 @@ def por_titulo(titulo: str | None) -> str | None:
 _ENGANOSAS = re.compile(r"\bopera\s+prima\b")
 
 
+# Una conferencia lo dice en algún lado ("conferencia con Natalia…") y el resto del texto habla de otras cosas (música,
+# teatro, la presentación de un libro): eso manda. Una "conferencia de prensa" no.
+_CONFERENCIA = re.compile(r"\b(?:conferencias?(?! de prensa)|conversatorios?)\b")
+
+
 def clasificar(*textos: str | None, por_defecto: str = "otros") -> str:
     """Devuelve la categoría que dice el título (el primer texto), o la primera cuyas palabras clave aparecen."""
     if categoria := por_titulo(textos[0] if textos else None):
         return categoria
     plano = _ENGANOSAS.sub(" pelicula ", sin_tildes(" ".join(t for t in textos if t)))
+    if _CONFERENCIA.search(plano):
+        return "charla"
     for categoria, patron in _COMPILADAS:
         if patron.search(plano):
             return categoria

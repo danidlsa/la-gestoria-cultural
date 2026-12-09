@@ -126,3 +126,11 @@ def test_una_comida_no_es_un_evento_pero_una_cena_show_si():
     assert not es_comida("HUMORISIMAS CENA SHOW - GRAN REGRESO")
     assert not es_comida("LA DECANA - CENA SHOW BAILE en TEATRÓN")
     assert not es_comida("Cena show de tango")
+
+
+def test_una_conferencia_manda_sobre_el_resto_del_texto():
+    from cartelera.categorias import clasificar
+
+    assert clasificar("Manifestá tu 2027", "Conferencia con Natalia Ehagaraz, con música en vivo") == "charla"
+    assert clasificar("Conversatorio: el tango hoy") == "charla"
+    assert clasificar("Gira 2027", "Anunciada en conferencia de prensa: el concierto del año") == "musica"

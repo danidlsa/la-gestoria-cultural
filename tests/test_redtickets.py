@@ -120,3 +120,35 @@ def test_reusar_evento_de_la_corrida_anterior_sin_lo_vencido(pagina, ahora):
 def test_una_entrada_puede_nombrar_varios_programas():
     assert beneficios.programas("BROU y La Diaria 2x1") == ["la diaria", "BROU"]
     assert beneficios.programas("Cortesia") == []
+
+
+def _en_fiestas(pagina, ahora, titulo: str, hora: str) -> str:
+    """La categoría que queda si RedTickets pone el evento de ejemplo en "Fiestas", con otro título y hora."""
+    html = (pagina("redtickets_evento.html").replace('"id": "6", "name": "Teatro"', '"id": "9", "name": "Fiestas"')
+            .replace("LA REBELIÓN DE LA CARNE (Sala Cero)", titulo).replace('"caption": "20:30"', f'"caption": "{hora}"')
+            .replace("Una pieza unipersonal interdisciplinaria entre la danza, el teatro y la performance.", ""))
+    return redtickets.parsear_evento(html, URL, "34406", ahora).categoria
+
+
+def test_concierto_que_redtickets_pone_en_fiestas(pagina, ahora):
+    # pablopablo "piano piano tour" (9/12/2026, 21 h) estaba en Fiestas y es un concierto.
+    assert _en_fiestas(pagina, ahora, "pablopablo “piano piano tour”", "21:00") == "musica"
+
+
+@pytest.mark.parametrize("titulo, hora", [
+    ("pablopablo “piano piano tour”", "23:30"),  # a la medianoche sí es fiesta
+    ("Fiesta de fin de año con banda en vivo", "21:00"),
+    ("EL CLUB DE LA CUMBIA - DICIEMBRE", "20:00"),
+    ("Previa de Noche Buena en vivo", "11:00"),
+    ("Kenox private party", "19:00"),
+])
+def test_las_fiestas_siguen_siendo_fiestas(pagina, ahora, titulo, hora):
+    assert _en_fiestas(pagina, ahora, titulo, hora) == "fiesta"
+
+
+def test_el_reuso_de_la_corrida_anterior_tambien_corrige_la_categoria(pagina, ahora):
+    html = (pagina("redtickets_evento.html").replace('"id": "6", "name": "Teatro"', '"id": "9", "name": "Fiestas"')
+            .replace("LA REBELIÓN DE LA CARNE (Sala Cero)", "pablopablo “piano piano tour”"))
+    guardado = redtickets.parsear_evento(html, URL, "34406", ahora).model_copy(update={
+        "categoria": "fiesta", "descripcion_corta": "Una de las voces más singulares de la nueva música en español"})
+    assert redtickets._vigente_otra_vez(guardado, ahora).categoria == "musica"

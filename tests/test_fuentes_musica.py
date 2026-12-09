@@ -159,6 +159,24 @@ def test_tikzet_ficha_de_una_sala_chica(pagina):
     assert (cafe.lugar.nombre, cafe.productor) == ("Laberinto café", "Willow")
 
 
+def test_tikzet_sin_descripcion_y_vendido_por_otro_no_es_musica_por_defecto(pagina):
+    """"Manifestá tu 2027" (12/12/2026) no tiene descripción y lo vende una persona en un hotel: salía como música."""
+    import json
+    from datetime import datetime
+
+    from cartelera.scrapers import tikzet
+
+    ahora = datetime(2026, 11, 9, 12, 0, tzinfo=MONTEVIDEO)
+    ficha = json.loads(pagina("tikzet_ficha.json"))
+    ficha = ficha.get("event", ficha)
+    manifesta = {**ficha, "name": "Manifestá tu 2027", "description": "", "organization": {"name": "Natalia Ehagaraz"},
+                 "address": "Hotel Esplendor Cervantes, Soriano 868, Montevideo"}
+    assert tikzet.armar_evento(manifesta, ahora).categoria == "otros"
+    assert tikzet.armar_evento({**manifesta, "description": "Una conferencia sobre el año que viene"}, ahora).categoria == "charla"
+    # La sala que vende sus propios shows sin descripción sigue siendo música.
+    assert tikzet.armar_evento({**ficha, "name": "Javier Ventoso", "description": ""}, ahora).categoria == "musica"
+
+
 def test_tikzet_la_sala_del_pin_manda_sobre_la_organizacion(pagina):
     """Piffa es una productora, pero su nombre no lo dice: la sala es la que nombra el 📍."""
     import json
