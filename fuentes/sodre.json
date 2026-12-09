@@ -1,8 +1,8 @@
 {
  "fuente": "sodre",
- "corrida": "2026-12-09T10:49:32.684144-03:00",
+ "corrida": "2026-12-09T11:39:25.279325-03:00",
  "ok": true,
- "cantidad": 23,
+ "cantidad": 24,
  "errores": [],
  "eventos": [
   {
@@ -1175,6 +1175,87 @@
    "region": "montevideo",
    "enlaces": [
     "https://tickantel.com.uy/ng/espectaculo/40022057/muestra-de-trabajo-2026"
+   ],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "sodre",
+   "id_externo": "13983",
+   "url": "https://sodre.gub.uy/espectaculos/trio-de-dos/",
+   "titulo": "Trio de dos",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Jorge Esmoris y Diego Bello presentan este espectáculo",
+   "lugar": {
+    "nombre": "Auditorio Nelly Goitiño",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-05T21:00:00-03:00",
+     "fin": "2027-02-05T23:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-06T21:00:00-03:00",
+     "fin": "2027-02-06T23:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-07T20:00:00-03:00",
+     "fin": "2027-02-07T22:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-12T21:00:00-03:00",
+     "fin": "2027-02-12T23:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-13T21:00:00-03:00",
+     "fin": "2027-02-13T23:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-14T20:00:00-03:00",
+     "fin": "2027-02-14T22:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022055/trio-de-dos",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://sodre.gub.uy/espectaculos/wp-content/uploads/sites/2/2026/12/DESTACADOweb.900x492-ESMORIS_BELLO-1-768x420.jpg",
+   "productor": "Espectáculos del Sodre",
+   "region": "montevideo",
+   "enlaces": [
+    "https://tickantel.com.uy/ng/espectaculo/40022055/trio-de-dos"
    ],
    "ciclo": null,
    "etiquetas": [],
