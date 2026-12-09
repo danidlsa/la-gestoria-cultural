@@ -435,6 +435,7 @@ def fusionar(crudos: list[EventoCrudo], lugar_id: str, corridas: dict[str, datet
         ciclo_nombre=next((c.ciclo for c in crudos if c.ciclo), None),
         etiquetas=sorted({e for c in crudos for e in c.etiquetas}),
         muestra=any(c.muestra for c in crudos),
+        suspendido=any(c.suspendido for c in crudos),
         hasta=max((c.hasta for c in crudos if c.hasta), default=None),
         productor=next((c.productor for c in crudos if c.productor), None),
         region=principal.region,

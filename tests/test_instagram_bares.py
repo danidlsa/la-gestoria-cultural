@@ -945,3 +945,48 @@ def test_si_meta_corta_se_frena_y_las_que_faltan_van_primero_la_proxima_vez(tmp_
     cupo[0] = 10
     _, errores = ig.scrapear(None, AHORA)
     assert pedidas == ["bar4", "bar5", "bar1", "bar2", "bar3"] and errores == []
+
+
+def test_lo_que_se_suspende():
+    assert ig.anuncia_suspension("Por motivos de advertencia meteorológica y ciclón se suspende hasta nuevo aviso.")
+    assert ig.anuncia_suspension("SUSPENDIDO! Noches de ensayos abiertos")
+    assert ig.anuncia_suspension("𝗖𝗔𝗡𝗖𝗘𝗟𝗔𝗗𝗢: el show de hoy")
+    # El aviso de siempre de lo que es al aire libre no es una suspensión.
+    assert not ig.anuncia_suspension("Sábado 14 a las 18 en la plaza. En caso de lluvia se suspende.")
+    assert not ig.anuncia_suspension("Si llueve, la feria se suspende y pasa al domingo")
+    assert not ig.anuncia_suspension("Jueves 12 a las 21: show de jazz")
+    (b,) = ig.borradores_del_post(_post(1, "SUSPENDIDO\nJueves 12 de noviembre a las 21: show de jazz"), {"usuario": "elbar"}, {}, AHORA)
+    assert b["suspendido"] and ig.evento_de(b, AHORA).suspendido
+
+
+def test_un_aviso_de_suspension_sin_fecha(tmp_path, monkeypatch):
+    # La Ronda (9/12/2026): el ensayo abierto del miércoles estaba aprobado y un post nuevo, sin fecha, dice "se suspende
+    # hasta nuevo aviso". El evento sigue en la cartelera, con la etiqueta "Suspendido"; lo de otros días, no.
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / "bares.toml").write_text('[[bar]]\nusuario = "elbar"\n')
+    monkeypatch.setattr(ig, "CONFIG", tmp_path / "bares.toml")
+    monkeypatch.setenv("INSTAGRAM_TOKEN", "x")
+    base = {"usuario": "elbar", "titulo": "Ensayo abierto", "lugar": "Bar", "texto": "t", "aprobado": True,
+            "url": "https://www.instagram.com/p/7/", "posts": ["https://www.instagram.com/p/7/"],
+            "publicado": "2026-11-06T22:00:00-03:00"}
+    ig.guardar_borradores({
+        "elbar-20261111": {**base, "id": "elbar-20261111", "funciones": [{"inicio": "2026-11-11T20:00:00-03:00", "sin_hora": False}]},
+        "elbar-20261125": {**base, "id": "elbar-20261125", "funciones": [{"inicio": "2026-11-25T20:00:00-03:00", "sin_hora": False}]},
+    })
+    aviso = _post(8, "Por motivos de advertencia meteorológica y ciclón se suspende hasta nuevo aviso.\n"
+                     "El bar permanecerá abierto con normalidad.", "2026-11-10")
+    monkeypatch.setattr(ig, "TRANSPORTE", httpx.MockTransport(lambda pedido: httpx.Response(200, json=(
+        {"instagram_business_account": {"id": "1"}} if pedido.url.path.endswith("/me")
+        else {"business_discovery": {"name": "Bar", "media": {"data": [aviso]}}}))))
+    monkeypatch.setattr(ig, "avisos_en_github", lambda: None)
+    monkeypatch.setattr(ig, "poner_afiche", lambda *a: None)
+    eventos, _ = ig.scrapear(None, AHORA)
+    assert {e.id_externo: e.suspendido for e in eventos} == {"elbar-20261111": True, "elbar-20261125": False}
+
+
+def test_una_correccion_que_suspende(tmp_path, monkeypatch):
+    monkeypatch.setattr(ig, "CONFIG", tmp_path / "bares.toml")
+    (tmp_path / "bares.toml").write_text('[[bar]]\nusuario = "elbar"\n'
+                                         '[[correccion]]\nid = "elbar-20261112"\nsuspendido = true\n', encoding="utf-8")
+    (b,) = ig.borradores_del_post(_post(1, "Jueves 12 de noviembre a las 21: show de jazz"), ig.cuentas()[0], {}, AHORA)
+    assert not b["suspendido"] and ig.evento_de(b, AHORA).suspendido

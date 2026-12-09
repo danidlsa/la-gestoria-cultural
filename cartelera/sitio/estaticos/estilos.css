@@ -318,6 +318,10 @@ select {
 .insignia-gratis { background: var(--mostaza); color: var(--tinta); transform: rotate(-4deg); }
 .insignia-promo { background: var(--coral); color: var(--tinta); transform: rotate(3deg); }
 .insignia-agotado { background: var(--tinta); color: var(--crema); }
+/* Suspendido: sigue en la cartelera (para quien ya lo tenía anotado), con la etiqueta y el afiche apagado. */
+.insignia-suspendido { background: var(--coral); color: var(--tinta); }
+.evento.suspendido .flyer img { filter: grayscale(1); opacity: 0.6; }
+.evento.suspendido .cuando time { text-decoration: line-through; }
 
 .cuerpo { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 3px; flex: 1; }
 .tipo { margin: 0; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--cobalto-texto); }
