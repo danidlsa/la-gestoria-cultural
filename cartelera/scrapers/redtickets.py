@@ -24,6 +24,10 @@ CATEGORIAS = {
     "2": None, "4": None, "8": None, "13": None, "28": None,  # deportes, cursos, fútbol, empresarial, afiliados
 }
 MARGEN_PASADO = timedelta(hours=6)
+# RedTickets también pone en "Fiestas" algunos conciertos (pablopablo "piano piano tour", 9/12/2026, a las 21). Si la
+# función es antes de la hora de fiesta, el título no tiene nada de fiesta y el texto dice música, es música.
+HORA_DE_FIESTA = time(23, 0)
+_TITULO_DE_FIESTA = re.compile(r"\b(fiesta|party|dj|after|boliche|club|previa|fest|festi|farra\w*|trasnoche|baile)\b")
 # Tipos de entrada que no son el precio general: cortesías, beneficios y descuentos de clubes.
 _NO_GENERAL = re.compile(r"cortes|invitac|acredit|socio|2x1|% ?off|descuento|beneficio|libre|\bsua\b", re.I)
 _ENLACE_EVENTO = re.compile(r"/evento/[^\"'/\s]+/(\d+)/")
@@ -87,6 +91,14 @@ def _funciones(fechas: list[dict], ahora: datetime) -> tuple[list[Funcion], list
     return funciones, precios
 
 
+def _concierto_en_fiestas(titulo: str, descripcion: str | None, funciones: list[Funcion]) -> bool:
+    """Si un evento que RedTickets puso en "Fiestas" es en realidad un concierto (ver HORA_DE_FIESTA)."""
+    de_noche = any(f.sin_hora or f.inicio.time() >= HORA_DE_FIESTA or f.inicio.hour < 6 for f in funciones)
+    if de_noche or _TITULO_DE_FIESTA.search(sin_tildes(titulo)):
+        return False
+    return clasificar(titulo, descripcion) == "musica"
+
+
 def parsear_evento(pagina: str, url: str, id_externo: str, ahora: datetime) -> EventoCrudo | None:
     """Arma el evento con sus funciones futuras. None si no le queda ninguna; Excluido si no va."""
     ficha = objeto_json_que_contiene(pagina, "Producer") or {}
@@ -115,6 +127,8 @@ def parsear_evento(pagina: str, url: str, id_externo: str, ahora: datetime) -> E
     gratis = bool(compra.get("isFree") or info.get("isFree")) or (bool(generales) and max(generales) == 0)
     # Una entrada a $0 entre otras pagas suele ser para menores: no es el precio "desde".
     generales = [p for p in generales if p > 0] or generales
+    if categoria == "fiesta" and _concierto_en_fiestas(titulo, descripcion, funciones):
+        categoria = "musica"
     if es_deporte(titulo):
         raise Excluido("deporte")
     if esta_cancelado(titulo):
@@ -189,7 +203,12 @@ def _vigente_otra_vez(evento: EventoCrudo, ahora: datetime) -> EventoCrudo | Non
         f for f in evento.funciones
         if not (f.inicio.date() < ahora.date() if f.sin_hora else f.inicio < ahora - MARGEN_PASADO)
     ]
-    return evento.model_copy(update={"funciones": funciones}) if funciones else None
+    if not funciones:
+        return None
+    cambios: dict = {"funciones": funciones}
+    if evento.categoria == "fiesta" and _concierto_en_fiestas(evento.titulo, evento.descripcion_corta, funciones):
+        cambios["categoria"] = "musica"
+    return evento.model_copy(update=cambios)
 
 
 def scrapear(cliente: Cliente, ahora: datetime) -> tuple[list[EventoCrudo], list[str]]:
