@@ -175,6 +175,48 @@ tipo = "tour"
 titulo = "Visita comentada: Diagnóstico: melancolía"
 detalle = "A cargo de sus autores: Fernando Foglino, Florencia Thul y Martín Pérez."
 
+# No está en el PDF del MEC: agregado el 10/12 del afiche del museo (@museodelazulejo). Coordenadas de Nominatim.
+[[lugar]]
+clave = "azulejo"
+nombre = "Museo del Azulejo"
+direccion = "Yí 1444, casi Mercedes"
+lat = -34.90406
+lon = -56.18918
+zona = "Centro y Palermo"
+abre = "19:00"
+cierra = "22:00"  # el afiche no dice hora de cierre: la última actividad es a las 21
+tipo = "exposicion"
+titulo = "La colección del museo y la exposición de En_Clave TEA"
+detalle = "Exposición «El arte es una fuerza vital que recrea emociones y verdades diferentes», de En_Clave TEA."
+
+[[lugar.actividad]]
+clave = "paysandu"
+hora = "19:00"
+tipo = "charla"
+titulo = "Azulejos de mi país: Paysandú"
+detalle = "Presentación audiovisual de azulejería sanducera."
+
+[[lugar.actividad]]
+clave = "en-clave-tea"
+hora = "19:30"
+tipo = "tour"
+titulo = "Recorrido acompañado: En_Clave TEA"
+detalle = "Por la exposición «El arte es una fuerza vital que recrea emociones y verdades diferentes»."
+
+[[lugar.actividad]]
+clave = "bozzolo"
+hora = "20:00"
+tipo = "exposicion"
+titulo = "Inauguración de la colección Bozzolo"
+detalle = "La última fábrica uruguaya de azulejos."
+
+[[lugar.actividad]]
+clave = "ladrones-de-gallinas"
+hora = "21:00"
+tipo = "musica"
+titulo = "Cierre con Ladrones de Gallinas"
+detalle = "Música mutante y de fusión en el jardín del museo."
+
 [[lugar]]
 clave = "gran-logia"
 nombre = "Gran Logia Femenina del Uruguay"
