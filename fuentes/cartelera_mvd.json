@@ -1,8 +1,8 @@
 {
  "fuente": "cartelera_mvd",
- "corrida": "2026-12-09T22:42:32.647140-03:00",
+ "corrida": "2026-12-10T13:37:58.593313-03:00",
  "ok": true,
- "cantidad": 20,
+ "cantidad": 19,
  "errores": [],
  "eventos": [
   {
@@ -79,13 +79,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-09T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-10T21:00:00-03:00",
      "fin": null,
      "sin_hora": false,
@@ -132,14 +125,14 @@
   },
   {
    "fuente": "cartelera_mvd",
-   "id_externo": "33526",
-   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33526",
-   "titulo": "Código rojo",
-   "categoria": "teatro",
+   "id_externo": "35119",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35119",
+   "titulo": "Cuentos de La Llama Lectora",
+   "categoria": "infantil",
    "categoria_segura": true,
-   "descripcion_corta": "Unos divertidos personajes nos adentran en distintas Microobras de comedias que exploran la vida en pareja. No hay una sola historia, hay varias. Y en todas pasa lo mismo: gente común enfrentándose a ese momento exacto en el que la paciencia se termina y empieza el disparate. Función: miércoles 9…",
+   "descripcion_corta": "Llega desde Chile: Cuentos de la Llama Lectora , un espectáculo para las infancias. Tomando el formato de cuentacuentos, la puesta en escena se alimenta de máscaras, música en vivo y danza. Función: sábado 12 de diciembre 17:00 horas - Sala Lustrino (Carlos Roxlo 1359 bis esq. Av. 18 de Julio).",
    "lugar": {
-    "nombre": "Anima Espacio Cultural",
+    "nombre": "Lustrino Espacio Cultural",
     "direccion": null,
     "lat": null,
     "lon": null,
@@ -149,7 +142,7 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-09T21:00:00-03:00",
+     "inicio": "2026-12-12T17:00:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
@@ -157,30 +150,19 @@
     }
    ],
    "precio": {
-    "desde": 330.0,
-    "hasta": 330.0,
+    "desde": 490.0,
+    "hasta": 490.0,
     "moneda": "UYU",
     "gratis": false
    },
    "entradas": [
     {
-     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33526",
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35119",
      "via": "cartelera_mvd"
     }
    ],
-   "beneficios": [
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "2x1",
-     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33526"
-    },
-    {
-     "programa": "Club El País",
-     "tipo": "2x1",
-     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33526"
-    }
-   ],
-   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42456.jpg",
+   "beneficios": [],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42501.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -405,66 +387,6 @@
    ],
    "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42487.jpg",
    "productor": "Fabián Soneira",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "cartelera_mvd",
-   "id_externo": "32267",
-   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?32267",
-   "titulo": "Festival de Dramaturgia Emergente – Nornas: la última barahúnda",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "¿Qué sucede cuando las tejedoras del destino deciden bajarse del telar? Entre el caos y la carcajada, Nornas - La última barahúnda es un espectáculo de bufonas que se instala en los márgenes de lo divino y lo ridículo. Tres criaturas imperfectas, incorrectas y encantadoramente irreverentes tejen su…",
-   "lugar": {
-    "nombre": "El Galpón - Sala Cero",
-    "direccion": "Av. 18 de Julio 1618",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-09T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 650.0,
-    "hasta": 1200.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?32267",
-     "via": "cartelera_mvd"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular y El Galpón libre con cupo limitado",
-     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?32267"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?32267"
-    }
-   ],
-   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42433.jpg",
-   "productor": "Rossana Tocoli",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,

@@ -1,8 +1,8 @@
 {
  "fuente": "piano_piano",
- "corrida": "2026-12-09T22:44:04.217228-03:00",
+ "corrida": "2026-12-10T13:39:29.899512-03:00",
  "ok": true,
- "cantidad": 11,
+ "cantidad": 13,
  "errores": [],
  "eventos": [
   {
@@ -90,6 +90,98 @@
    "region": "montevideo",
    "enlaces": [
     "https://redtickets.uy/evento/EL-CUARTETO-DE-NOS/30560/"
+   ],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "piano_piano",
+   "id_externo": "2027-01-06-BRESH – Open Park",
+   "url": "https://pianopiano.uy/agenda/",
+   "titulo": "BRESH – Open Park",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "Open Park - Punta del Este",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-06T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://app.entraste.com/events/bresh-pde",
+     "via": "piano_piano"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://pianopiano.uy/wp-content/uploads/@federicamph-169-piano-piano-1.jpg",
+   "productor": "Piano Piano",
+   "region": "montevideo",
+   "enlaces": [
+    "https://app.entraste.com/events/bresh-pde"
+   ],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "piano_piano",
+   "id_externo": "2027-01-07-El Club de la Cumbia",
+   "url": "https://pianopiano.uy/agenda/",
+   "titulo": "El Club de la Cumbia",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "Open Park - Punta del Este",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-07T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://redtickets.uy/evento/EL-CLUB-DE-LA-CUMBIA--Open-Park/35314/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://pianopiano.uy/wp-content/uploads/9P3A6924-piano-piano-1.jpg",
+   "productor": "Piano Piano",
+   "region": "montevideo",
+   "enlaces": [
+    "https://redtickets.uy/evento/EL-CLUB-DE-LA-CUMBIA--Open-Park/35314/"
    ],
    "ciclo": null,
    "etiquetas": [],

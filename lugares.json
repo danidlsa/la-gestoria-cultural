@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-09T22:49:50.480002-03:00",
- "cantidad": 228,
+ "generado": "2026-12-10T13:45:22.645865-03:00",
+ "cantidad": 229,
  "lugares": [
   {
    "id": "25-de-mayo-263",
@@ -832,11 +832,9 @@
    "instagram": null
   },
   {
-   "id": "espacio-zorilla",
-   "nombre": "Espacio Zorilla",
-   "alias": [
-    "Espacio Zorrilla"
-   ],
+   "id": "espacio-zorrilla",
+   "nombre": "Espacio Zorrilla",
+   "alias": [],
    "direccion": "Cerrito 475",
    "lat": -34.904859,
    "lon": -56.206546,
@@ -1087,6 +1085,17 @@
    "instagram": null
   },
   {
+   "id": "jardin-botanico",
+   "nombre": "Jardín Botánico",
+   "alias": [],
+   "direccion": "Av. 19 de Abril 1181",
+   "lat": -34.861277,
+   "lon": -56.198477,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
    "id": "jose-enrique-rodo-1995",
    "nombre": "José Enrique Rodó 1995",
    "alias": [],
@@ -1109,12 +1118,12 @@
    "instagram": null
   },
   {
-   "id": "latu-laboratorio-tecnologico-del-uruguay",
-   "nombre": "LATU - Laboratorio Tecnológico del Uruguay",
+   "id": "latu",
+   "nombre": "LATU",
    "alias": [
-    "LATU"
+    "LATU - Laboratorio Tecnológico del Uruguay"
    ],
-   "direccion": "Laboratorio Tecnológico del Uruguay - Carrasco, Montevideo",
+   "direccion": "Carrasco, Montevideo",
    "lat": -34.87943,
    "lon": -56.07673,
    "barrio": null,
@@ -1153,17 +1162,6 @@
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": "lacretinacasa"
-  },
-  {
-   "id": "la-ronda",
-   "nombre": "La Ronda",
-   "alias": [],
-   "direccion": "Ciudadela 1182",
-   "lat": -34.9096038,
-   "lon": -56.2000503,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": "barlarondacafe"
   },
   {
    "id": "la-vida-en-rosa",
@@ -1215,8 +1213,10 @@
   },
   {
    "id": "lustrino-espacio-cultural",
-   "nombre": "Lustrino - Espacio Cultural",
-   "alias": [],
+   "nombre": "Lustrino Espacio Cultural",
+   "alias": [
+    "Lustrino - Espacio Cultural"
+   ],
    "direccion": "Espacio Cultural - Carlos Roxlo 1359, 11200 Montevideo, Dep",
    "lat": -34.904767,
    "lon": -56.181377,
@@ -2630,6 +2630,17 @@
    "direccion": "Colón 1543, Ciudad Vieja",
    "lat": -34.9055634,
    "lon": -56.2103159,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "wtc-sala-auditorio",
+   "nombre": "WTC (Sala Auditorio)",
+   "alias": [],
+   "direccion": "Dr. Luis Bonavita 1294",
+   "lat": -34.902821,
+   "lon": -56.134717,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
