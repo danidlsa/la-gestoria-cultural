@@ -1,6 +1,6 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-10T13:32:38.097432-03:00",
+ "corrida": "2026-12-10T16:10:52.891301-03:00",
  "ok": true,
  "cantidad": 63,
  "errores": [],
@@ -36,6 +36,20 @@
      "sin_hora": false,
      "sala": null,
      "agotada": false
+    },
+    {
+     "inicio": "2026-12-17T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-19T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
     }
    ],
    "precio": {
@@ -52,62 +66,6 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021983/700_x_390_lhc.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40022020",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40022020/la-mujer-del-rio",
-   "titulo": "La mujer del río",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "LA MUJER DEL RÍO Érica intenta reconstruir su vida junto a su hija tras un pasado marcado por la violencia. La salida de prisión de su ex pareja reabre heridas que parecían cerradas y la enfrenta nuevamente a un vínculo del que creía haber salido. Coproducción argentino-uruguaya entre Banda Aparte…",
-   "lugar": {
-    "nombre": "Auditorio Nelly Goitiño",
-    "direccion": null,
-    "lat": -34.90642,
-    "lon": -56.19628,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-10T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-12T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 400.0,
-    "hasta": 400.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40022020/la-mujer-del-rio",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022020/700_x_390_lmdr.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -170,17 +128,87 @@
   },
   {
    "fuente": "tickantel",
-   "id_externo": "40021903",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021903/gala-de-tango",
-   "titulo": "Gala de Tango",
-   "categoria": "danza",
+   "id_externo": "40022020",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022020/la-mujer-del-rio",
+   "titulo": "La mujer del río",
+   "categoria": "musica",
    "categoria_segura": false,
-   "descripcion_corta": "Vuelve la Gran Gala de Tango. La danza, la pasión y la poesía del género ciudadano, con el sello inconfundible de la Orquesta Filarmónica de Montevideo. Un espectáculo que celebra la riqueza de uno de los géneros musicales más representativos de nuestra identidad cultural. Con la voz de Valeria…",
+   "descripcion_corta": "LA MUJER DEL RÍO Érica intenta reconstruir su vida junto a su hija tras un pasado marcado por la violencia. La salida de prisión de su ex pareja reabre heridas que parecían cerradas y la enfrenta nuevamente a un vínculo del que creía haber salido. Coproducción argentino-uruguaya entre Banda Aparte…",
    "lugar": {
-    "nombre": "Teatro Solís",
+    "nombre": "Auditorio Nelly Goitiño",
     "direccion": null,
-    "lat": -34.90786,
-    "lon": -56.20101,
+    "lat": -34.90642,
+    "lon": -56.19628,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-10T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-12T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-17T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-19T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 400.0,
+    "hasta": 400.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022020/la-mujer-del-rio",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022020/700_x_390_lmdr.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022033",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022033/muestra-final-area-contemporanea-2026",
+   "titulo": "Muestra final Área Contemporánea 2026",
+   "categoria": "exposicion",
+   "categoria_segura": false,
+   "descripcion_corta": "Muestra final del Área Contemporánea. Este espectáculo forma parte del cierre de cursos 2026 del Área Contemporánea de la ENFAS. El Área presenta cuatro montajes, siendo este el proyecto final que sintetiza el proceso vivido y pone en escena el trabajo técnico y artístico desarrollado a lo largo…",
+   "lugar": {
+    "nombre": "Auditorio Nelly Goitiño",
+    "direccion": null,
+    "lat": -34.90642,
+    "lon": -56.19628,
     "barrio": null,
     "alternativas": [],
     "instagram": null
@@ -191,18 +219,30 @@
      "fin": null,
      "sin_hora": false,
      "sala": null,
-     "agotada": false
+     "agotada": true
+    },
+    {
+     "inicio": "2026-12-11T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": true
     }
    ],
-   "precio": null,
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
    "entradas": [
     {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021903/gala-de-tango",
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022033/muestra-final-area-contemporanea-2026",
      "via": "tickantel"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021903/BANNER_TICKANTEL_OFM_GRAN_GALA_TANGO_DIC_700x390.png",
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022033/Banner.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -321,17 +361,17 @@
   },
   {
    "fuente": "tickantel",
-   "id_externo": "40022033",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40022033/muestra-final-area-contemporanea-2026",
-   "titulo": "Muestra final Área Contemporánea 2026",
-   "categoria": "exposicion",
+   "id_externo": "40021903",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40021903/gala-de-tango",
+   "titulo": "Gala de Tango",
+   "categoria": "danza",
    "categoria_segura": false,
-   "descripcion_corta": "Muestra final del Área Contemporánea. Este espectáculo forma parte del cierre de cursos 2026 del Área Contemporánea de la ENFAS. El Área presenta cuatro montajes, siendo este el proyecto final que sintetiza el proceso vivido y pone en escena el trabajo técnico y artístico desarrollado a lo largo…",
+   "descripcion_corta": "Vuelve la Gran Gala de Tango. La danza, la pasión y la poesía del género ciudadano, con el sello inconfundible de la Orquesta Filarmónica de Montevideo. Un espectáculo que celebra la riqueza de uno de los géneros musicales más representativos de nuestra identidad cultural. Con la voz de Valeria…",
    "lugar": {
-    "nombre": "Auditorio Nelly Goitiño",
+    "nombre": "Teatro Solís",
     "direccion": null,
-    "lat": -34.90642,
-    "lon": -56.19628,
+    "lat": -34.90786,
+    "lon": -56.20101,
     "barrio": null,
     "alternativas": [],
     "instagram": null
@@ -342,30 +382,18 @@
      "fin": null,
      "sin_hora": false,
      "sala": null,
-     "agotada": true
-    },
-    {
-     "inicio": "2026-12-11T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
+     "agotada": false
     }
    ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
+   "precio": null,
    "entradas": [
     {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40022033/muestra-final-area-contemporanea-2026",
+     "url": "https://tickantel.com.uy/ng/espectaculo/40021903/gala-de-tango",
      "via": "tickantel"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022033/Banner.jpg",
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021903/BANNER_TICKANTEL_OFM_GRAN_GALA_TANGO_DIC_700x390.png",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -416,6 +444,34 @@
     },
     {
      "inicio": "2026-12-13T20:45:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-17T20:45:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-18T20:45:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-19T20:45:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-20T20:45:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
@@ -520,6 +576,20 @@
      "sin_hora": false,
      "sala": null,
      "agotada": false
+    },
+    {
+     "inicio": "2026-12-18T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-20T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
     }
    ],
    "precio": {
@@ -565,6 +635,13 @@
    "funciones": [
     {
      "inicio": "2026-12-11T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-18T19:00:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
@@ -957,6 +1034,13 @@
    "funciones": [
     {
      "inicio": "2026-12-13T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-20T19:00:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
@@ -1971,6 +2055,50 @@
   },
   {
    "fuente": "tickantel",
+   "id_externo": "40020161",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40020161/cns-concierto-de-navidad",
+   "titulo": "CNS - Concierto de Navidad",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "CNS - Concierto de Navidad Edad máxima (inclusive) con acceso gratuito permitido: 3 años. Este espectáculo cuenta con dispositivo de hipoacusia, disponibles en la recepción del Auditorio.",
+   "lugar": {
+    "nombre": "Auditorio Adela Reta",
+    "direccion": null,
+    "lat": -34.90428,
+    "lon": -56.19871,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-23T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40020161/cns-concierto-de-navidad",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020161/GALA-DE_NAVIDAD_Adaptaciones_Tickantel_Banner.png",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
    "id_externo": "40021906",
    "url": "https://tickantel.com.uy/ng/espectaculo/40021906/el-duo-de-la-africana",
    "titulo": "El dúo de \"La Africana\"",
@@ -2032,50 +2160,6 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021906/Tickantel_Funciones_(1).png",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40020161",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40020161/cns-concierto-de-navidad",
-   "titulo": "CNS - Concierto de Navidad",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "CNS - Concierto de Navidad Edad máxima (inclusive) con acceso gratuito permitido: 3 años. Este espectáculo cuenta con dispositivo de hipoacusia, disponibles en la recepción del Auditorio.",
-   "lugar": {
-    "nombre": "Auditorio Adela Reta",
-    "direccion": null,
-    "lat": -34.90428,
-    "lon": -56.19871,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-23T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40020161/cns-concierto-de-navidad",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020161/Banner.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],

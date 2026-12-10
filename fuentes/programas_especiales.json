@@ -1,8 +1,8 @@
 {
  "fuente": "programas_especiales",
- "corrida": "2026-12-10T13:45:22.308392-03:00",
+ "corrida": "2026-12-10T16:22:53.383358-03:00",
  "ok": true,
- "cantidad": 113,
+ "cantidad": 118,
  "errores": [],
  "eventos": [
   {
@@ -809,6 +809,251 @@
    "funciones": [
     {
      "inicio": "2026-12-11T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": null,
+    "hasta": null,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/noticias/museos-noche-141-espacios-museisticos-abren-sus-puertas-todo-pais",
+     "via": "programas_especiales"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Museos en la Noche 2026",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "programas_especiales",
+   "id_externo": "museos-en-la-noche-2026-azulejo",
+   "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/noticias/museos-noche-141-espacios-museisticos-abren-sus-puertas-todo-pais",
+   "titulo": "La colección del museo y la exposición de En_Clave TEA",
+   "categoria": "exposicion",
+   "categoria_segura": true,
+   "descripcion_corta": "Exposición «El arte es una fuerza vital que recrea emociones y verdades diferentes», de En_Clave TEA.",
+   "lugar": {
+    "nombre": "Museo del Azulejo",
+    "direccion": "Yí 1444, casi Mercedes",
+    "lat": -34.90406,
+    "lon": -56.18918,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-11T19:00:00-03:00",
+     "fin": "2026-12-11T22:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": null,
+    "hasta": null,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/noticias/museos-noche-141-espacios-museisticos-abren-sus-puertas-todo-pais",
+     "via": "programas_especiales"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Museos en la Noche 2026",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "programas_especiales",
+   "id_externo": "museos-en-la-noche-2026-azulejo-paysandu",
+   "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/noticias/museos-noche-141-espacios-museisticos-abren-sus-puertas-todo-pais",
+   "titulo": "Azulejos de mi país: Paysandú",
+   "categoria": "charla",
+   "categoria_segura": true,
+   "descripcion_corta": "Presentación audiovisual de azulejería sanducera.",
+   "lugar": {
+    "nombre": "Museo del Azulejo",
+    "direccion": "Yí 1444, casi Mercedes",
+    "lat": -34.90406,
+    "lon": -56.18918,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-11T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": null,
+    "hasta": null,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/noticias/museos-noche-141-espacios-museisticos-abren-sus-puertas-todo-pais",
+     "via": "programas_especiales"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Museos en la Noche 2026",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "programas_especiales",
+   "id_externo": "museos-en-la-noche-2026-azulejo-en-clave-tea",
+   "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/noticias/museos-noche-141-espacios-museisticos-abren-sus-puertas-todo-pais",
+   "titulo": "Recorrido acompañado: En_Clave TEA",
+   "categoria": "tour",
+   "categoria_segura": true,
+   "descripcion_corta": "Por la exposición «El arte es una fuerza vital que recrea emociones y verdades diferentes».",
+   "lugar": {
+    "nombre": "Museo del Azulejo",
+    "direccion": "Yí 1444, casi Mercedes",
+    "lat": -34.90406,
+    "lon": -56.18918,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-11T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": null,
+    "hasta": null,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/noticias/museos-noche-141-espacios-museisticos-abren-sus-puertas-todo-pais",
+     "via": "programas_especiales"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Museos en la Noche 2026",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "programas_especiales",
+   "id_externo": "museos-en-la-noche-2026-azulejo-bozzolo",
+   "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/noticias/museos-noche-141-espacios-museisticos-abren-sus-puertas-todo-pais",
+   "titulo": "Inauguración de la colección Bozzolo",
+   "categoria": "exposicion",
+   "categoria_segura": true,
+   "descripcion_corta": "La última fábrica uruguaya de azulejos.",
+   "lugar": {
+    "nombre": "Museo del Azulejo",
+    "direccion": "Yí 1444, casi Mercedes",
+    "lat": -34.90406,
+    "lon": -56.18918,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-11T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": null,
+    "hasta": null,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/noticias/museos-noche-141-espacios-museisticos-abren-sus-puertas-todo-pais",
+     "via": "programas_especiales"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Museos en la Noche 2026",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "programas_especiales",
+   "id_externo": "museos-en-la-noche-2026-azulejo-ladrones-de-gallinas",
+   "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/noticias/museos-noche-141-espacios-museisticos-abren-sus-puertas-todo-pais",
+   "titulo": "Cierre con Ladrones de Gallinas",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Música mutante y de fusión en el jardín del museo.",
+   "lugar": {
+    "nombre": "Museo del Azulejo",
+    "direccion": "Yí 1444, casi Mercedes",
+    "lat": -34.90406,
+    "lon": -56.18918,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-11T21:00:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
