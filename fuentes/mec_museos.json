@@ -1,8 +1,8 @@
 {
  "fuente": "mec_museos",
- "corrida": "2026-12-09T11:43:36.262193-03:00",
+ "corrida": "2026-12-09T22:44:54.501044-03:00",
  "ok": true,
- "cantidad": 6,
+ "cantidad": 7,
  "errores": [],
  "eventos": [
   {
@@ -211,6 +211,50 @@
    "entradas": [
     {
      "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/calendario-actividades/museos-noche",
+     "via": "mec_museos"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": "Ministerio de Educación y Cultura",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "mec_museos",
+   "id_externo": "museos-noche-recorridos-guiados-95-anos-orquesta-sinfonica",
+   "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/calendario-actividades/museos-noche-recorridos-guiados-95-anos-orquesta-sinfonica",
+   "titulo": "Museos en la Noche: recorridos guiados por los 95 años de la Orquesta Sinfónica Nacional del Sodre",
+   "categoria": "tour",
+   "categoria_segura": false,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "Archivo Nacional de la Imagen y la Palabra | Sarandí y Misiones",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-11T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/calendario-actividades/museos-noche-recorridos-guiados-95-anos-orquesta-sinfonica",
      "via": "mec_museos"
     }
    ],

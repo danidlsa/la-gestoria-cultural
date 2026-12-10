@@ -1,8 +1,8 @@
 {
  "fuente": "cinemateca",
- "corrida": "2026-12-09T11:39:31.760016-03:00",
+ "corrida": "2026-12-09T22:41:06.975210-03:00",
  "ok": true,
- "cantidad": 20,
+ "cantidad": 18,
  "errores": [],
  "eventos": [
   {
@@ -23,13 +23,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-09T17:00:00-03:00",
-     "fin": "2026-12-09T18:43:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-12T15:35:00-03:00",
      "fin": "2026-12-12T17:18:00-03:00",
@@ -118,13 +111,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-09T17:15:00-03:00",
-     "fin": "2026-12-09T19:13:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-12T16:00:00-03:00",
      "fin": "2026-12-12T17:58:00-03:00",
      "sin_hora": false,
@@ -211,13 +197,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-09T19:05:00-03:00",
-     "fin": "2026-12-09T21:59:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-10T16:50:00-03:00",
      "fin": "2026-12-10T19:44:00-03:00",
@@ -326,13 +305,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-09T19:35:00-03:00",
-     "fin": "2026-12-09T21:05:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-10T21:45:00-03:00",
      "fin": "2026-12-10T23:15:00-03:00",
@@ -742,166 +714,6 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "cinemateca",
-   "id_externo": "9729",
-   "url": "https://cinemateca.org.uy/peliculas/9729",
-   "titulo": "Desaparecida",
-   "categoria": "cine",
-   "categoria_segura": true,
-   "descripcion_corta": "De George Sluizer. Una pareja holandesa pasa sus vacaciones en Francia. En una gasolinera, la mujer desaparece sin dejar rastro. Rex dedica tres años de su vida a intentar encontrar a su novia sin éxito. Un día empieza a recibir postales de alguien que promete revelarle lo que pasó. El supuesto…",
-   "lugar": {
-    "nombre": "Cinemateca",
-    "direccion": "Bartolomé Mitre 1236",
-    "lat": -34.908515,
-    "lon": -56.2008552,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-09T17:05:00-03:00",
-     "fin": "2026-12-09T18:46:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 480.0,
-    "hasta": 480.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cinemateca.org.uy/peliculas/9729",
-     "via": "cinemateca"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socios Cinemateca",
-     "tipo": "Precio de socio",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "BROU",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Udelar",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Antel",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    }
-   ],
-   "imagen_url": "https://assets.eyefilm.nl/images/production/_1280x720_crop_center-center_none/still_Spoorloos-George-Sluizer-NL-1988-1.jpg",
-   "productor": "Cinemateca Uruguaya",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Los socios programan X",
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "cinemateca",
-   "id_externo": "9722",
-   "url": "https://cinemateca.org.uy/peliculas/9722",
-   "titulo": "La sagrada familia",
-   "categoria": "cine",
-   "categoria_segura": true,
-   "descripcion_corta": "De Sebastián Lelio. Marco, un joven estudiante de arquitectura mantiene una tensa relación con su padre, un destacado y egocéntrico arquitecto. La madre intenta en todo momento suavizar estas tensiones. La familia está pasando las vacaciones de Semana Santa en la casa de la playa, donde esperan a…",
-   "lugar": {
-    "nombre": "Cinemateca",
-    "direccion": "Bartolomé Mitre 1236",
-    "lat": -34.908515,
-    "lon": -56.2008552,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-09T19:15:00-03:00",
-     "fin": "2026-12-09T21:05:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 480.0,
-    "hasta": 480.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cinemateca.org.uy/peliculas/9722",
-     "via": "cinemateca"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socios Cinemateca",
-     "tipo": "Precio de socio",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "BROU",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Udelar",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Antel",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    }
-   ],
-   "imagen_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHUCzj3WG5vmnN9wbFSrQUO1ULCz7voFGPA89pRElh4FnS1gFI1A7XZryp&amp;s=10",
-   "productor": "Cinemateca Uruguaya",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Spotlight Chile. Foco: Sebastián Lelio",
    "etiquetas": [],
    "muestra": false,
    "hasta": null,

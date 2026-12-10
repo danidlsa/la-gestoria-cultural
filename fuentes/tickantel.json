@@ -1,61 +1,10 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-09T11:36:45.394644-03:00",
+ "corrida": "2026-12-09T22:34:08.082418-03:00",
  "ok": true,
  "cantidad": 61,
- "errores": [
-  "https://tickantel.com.uy/ng/espectaculo/40021961/la-bajada-2026: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-LaBajada?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
- ],
+ "errores": [],
  "eventos": [
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021686",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021686/tmc-pecado-y-luz",
-   "titulo": "TMC: Pecado y Luz",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Maite García, soprano Denise Girard, soprano Fabián Milkewitz, barítono Andrea Cruz, piano Programa Hugo Wolf — Der Feuerreiter, n.º 44 de Mörike-Lieder — Das Köhlerweib ist trunken, n.º 5 de Alte Weisen — Ich hab’ in Penna einen Liebsten wohnen, n.º 46 de Italienisches Liederbuch Ludwig van…",
-   "lugar": {
-    "nombre": "Auditorio Vaz Ferreira",
-    "direccion": null,
-    "lat": -34.9026912,
-    "lon": -56.1776624,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-09T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 250.0,
-    "hasta": 250.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021686/tmc-pecado-y-luz",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021686/Adaptaciones_PECADO_LUZ_tickantel.png",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
   {
    "fuente": "tickantel",
    "id_externo": "40021983",
@@ -2214,7 +2163,56 @@
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020169/BannerNuev.jpg",
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020169/BANNER_OJNS_gala.30dict.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022074",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022074/magnone-ibarburu-en-familia-2",
+   "titulo": "MAGNONE IBARBURU  En familia 2",
+   "categoria": "infantil",
+   "categoria_segura": false,
+   "descripcion_corta": "Alberto y Estela Magnone, Nicolás y Martín Ibarburu, quienes desde hace décadas forman parte de la escena musical uruguaya, se reúnen junto a distintas generaciones de su familia en un recital que celebra una historia compartida alrededor de la música. Participarán también artistas invitados",
+   "lugar": {
+    "nombre": "Sala Zitarrosa",
+    "direccion": null,
+    "lat": -34.90626,
+    "lon": -56.19441,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-25T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 800.0,
+    "hasta": 800.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022074/magnone-ibarburu-en-familia-2",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022074/Tickantel_1.png",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],

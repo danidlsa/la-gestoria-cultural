@@ -1,10 +1,49 @@
 {
  "fuente": "teatro_de_verano",
- "corrida": "2026-12-09T11:41:26.091358-03:00",
+ "corrida": "2026-12-09T22:43:00.586883-03:00",
  "ok": true,
- "cantidad": 10,
+ "cantidad": 11,
  "errores": [],
  "eventos": [
+  {
+   "fuente": "teatro_de_verano",
+   "id_externo": "248",
+   "url": "https://teatrodeverano.montevideo.gub.uy/Programacion/Cierre-de-Movida-Joven-uc248",
+   "titulo": "Cierre de Movida Joven",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "15 de diciembre, 18:00 h.",
+   "lugar": {
+    "nombre": "Teatro de Verano Ramón Collazo",
+    "direccion": "Rambla Wilson s/n, Parque Rodó",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-15T18:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://teatrodeverano.montevideo.gub.uy/imgnoticias/202612/W655_H370/1046.jpg",
+   "productor": "Teatro de Verano",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
   {
    "fuente": "teatro_de_verano",
    "id_externo": "140-etapa-1",
