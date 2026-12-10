@@ -405,3 +405,12 @@ direccion = "Gabriel Pereira 2990"
 barrio = "Pocitos"
 lat = -34.9066079
 lon = -56.1507661
+
+[[lugar]]
+# La cartelera de la Intendencia le dice "Museo de Azulejo"; el nombre es "del". El id queda como estaba.
+id = "museo-de-azulejo"
+nombre = "Museo del Azulejo"
+alias = ["Museo de Azulejo", "Museo del Azulejo de Montevideo"]
+direccion = "Yí 1444"
+lat = -34.90406
+lon = -56.18918
