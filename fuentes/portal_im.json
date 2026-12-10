@@ -1,8 +1,8 @@
 {
  "fuente": "portal_im",
- "corrida": "2026-12-09T11:00:14.206738-03:00",
+ "corrida": "2026-12-10T11:00:15.334341-03:00",
  "ok": true,
- "cantidad": 29,
+ "cantidad": 30,
  "errores": [],
  "eventos": [
   {
@@ -56,7 +56,7 @@
    "titulo": "Talleres de música: canto colectivo",
    "categoria": "taller",
    "categoria_segura": true,
-   "descripcion_corta": "En 6 lugares: Centro Comunal Zonal 10, Club La Virgen, Centro Juvenil Salesiano, Biblioteca Villa Colón, Club Huracán de Paso de la Arena, Centro Cultural del Parque Villa García. Promover el envejecimiento saludable y activo desde una perspectiva integral, desarrollando la formación y el interés…",
+   "descripcion_corta": "En 5 lugares: Club La Virgen, Centro Juvenil Salesiano, Biblioteca Villa Colón, Club Huracán de Paso de la Arena, Centro Cultural del Parque Villa García. Promover el envejecimiento saludable y activo desde una perspectiva integral, desarrollando la formación y el interés por la música (murga…",
    "lugar": {
     "nombre": "Varios barrios de Montevideo",
     "direccion": null,
@@ -67,13 +67,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-09T16:00:00-03:00",
-     "fin": "2026-12-09T18:00:00-03:00",
-     "sin_hora": false,
-     "sala": "Centro Comunal Zonal 10",
-     "agotada": false
-    },
     {
      "inicio": "2026-12-10T16:00:00-03:00",
      "fin": "2026-12-10T18:00:00-03:00",
@@ -1279,6 +1272,50 @@
    "entradas": [],
    "beneficios": [],
    "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/Museo%20Fernando%20Garc%C3%ADa.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Museos en la Noche",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "1113",
+   "url": "https://eventos.montevideo.gub.uy/evento/museos-en-la-noche/museo-del-jardin",
+   "titulo": "Museo del Jardín",
+   "categoria": "tour",
+   "categoria_segura": true,
+   "descripcion_corta": "Abierto de 19:00 a 21:00. Jardín Botánico (Av. 19 de Abril 1181).",
+   "lugar": {
+    "nombre": "Jardín Botánico",
+    "direccion": "Av. 19 de Abril 1181",
+    "lat": -34.861277,
+    "lon": -56.198477,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-11T19:00:00-03:00",
+     "fin": "2026-12-11T21:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/jard%C3%ADn%20bot%C3%A1nico.jpg",
    "productor": "Intendencia de Montevideo",
    "region": "montevideo",
    "enlaces": [],
