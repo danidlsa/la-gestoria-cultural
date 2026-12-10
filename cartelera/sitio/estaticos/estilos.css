@@ -472,6 +472,13 @@ select {
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
 }
 .esp-desc.abierta { -webkit-line-clamp: unset; display: block; }
+.esp-desc-fuente { margin-left: 4px; white-space: nowrap; font-weight: 600; }
+.esp-desc-mas {
+  margin-top: 2px; padding: 2px 0; border: none; background: none; cursor: pointer;
+  font: inherit; font-size: 0.82rem; font-weight: 700; color: var(--cobalto-texto); text-decoration: underline; text-underline-offset: 3px;
+}
+.esp-desc-mas[hidden] { display: none; }
+.esp-desc-mas:hover { color: var(--coral); }
 .esp-acciones { display: flex; gap: 6px; align-items: center; }
 .esp-acciones .agregar-plan { margin-left: 0; white-space: nowrap; }
 

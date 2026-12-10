@@ -22,7 +22,6 @@ from cartelera.caminatas import caminatas
 from cartelera.donde_pasa import cargar as donde_pasa
 from cartelera.donde_pasa import donde as donde_del_evento
 from cartelera.donde_pasa import reglas_aire_libre
-from cartelera.extraer import recortar
 from cartelera.geo import VARIOS_BARRIOS
 from cartelera.scrapers import ferias_navidenas, programas_especiales
 from cartelera.scrapers.base import MONTEVIDEO
@@ -315,8 +314,9 @@ def ferias_para_el_navegador(especial: dict | None, configuradas: list[dict]) ->
         # Las Ferias de Economía Social y Solidaria de la Intendencia: su propia sección, antes de "otras".
         "ess": [e["id"] for e in especial["eventos"] if e["id"] in ess],
         "otras": [e["id"] for e in especial["eventos"] if e["id"] not in usados and e["id"] not in ess],
-        # Lo que acompaña al nombre en la grilla ("Presenta LBR"), y el comienzo de la descripción de las otras.
-        "descripciones": {e["id"]: recortar(e["descripcion_corta"], 140) for e in especial["eventos"]
+        # Lo que acompaña al nombre en la grilla ("Presenta LBR"), y la descripción de las otras (en dos líneas, con
+        # "Ver más" para leerla entera).
+        "descripciones": {e["id"]: e["descripcion_corta"] for e in especial["eventos"]
                           if e.get("descripcion_corta") and e["id"] not in {f["base"] for f in ferias}},
     }
 
@@ -554,7 +554,7 @@ def pagina_de_especial(especial: dict, lugares: dict[str, dict], ferias: dict | 
             "lugar": lugar.get("nombre", ""), "direccion": lugar.get("direccion"), "barrio": lugar.get("barrio"),
             "hora": None if funcion.get("sin_hora") else funcion["inicio"][11:16],
             "dia": funcion["inicio"][:10], "precio": precio_texto(evento.get("precio")),
-            "descripcion": recortar(evento.get("descripcion_corta") or "", 200),
+            "descripcion": evento.get("descripcion_corta") or "",
         }
 
     grupos = []

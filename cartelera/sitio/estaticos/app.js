@@ -882,9 +882,50 @@
             lugarDe(a).direccion && lugarDe(a).direccion !== lugarDe(a).nombre ? ` · ${lugarDe(a).direccion}` : "") : null,
           comoLlegarAca ? el("a", { class: "esp-como-llegar", href: comoLlegar(lugarDe(a)), target: "_blank", rel: "noopener" }, "Cómo llegar ↗") : null,
           ...(comoLlegarAca ? instagramDe(lugarDe(a)) : [])),
-        a.desc ? el("p", { class: "esp-desc", tabindex: "0", title: "Tocá para leer todo" }, a.desc) : null),
+        a.desc ? descripcionLarga(a.desc, evento.url) : null),
       botonesActividad(a));
   }
+
+  // Una descripción se ve en dos líneas. Si no entra, abajo aparece "Ver más", que la despliega entera (y "Ver
+  // menos" la vuelve a plegar); también se abre tocando el texto. El botón aparece solo cuando hay algo escondido:
+  // lo decide el ResizeObserver al medir, que también se entera cuando cambia el ancho o se despliega un bloque
+  // que estaba plegado. Si la fuente la recortó (termina en "…"), lleva el enlace al original para seguir leyendo.
+  const medirDescripcion = (p) => {
+    const boton = p.nextElementSibling;
+    if (boton && !p.classList.contains("abierta")) boton.hidden = p.scrollHeight <= p.clientHeight + 1;
+  };
+  const observadorDescripciones = "ResizeObserver" in window
+    ? new ResizeObserver((entradas) => entradas.forEach((e) => medirDescripcion(e.target))) : null;
+
+  function descripcionLarga(texto, url) {
+    const recortada = texto.endsWith("…") && url;
+    const p = el("p", { class: "esp-desc" }, texto,
+      recortada ? el("a", { class: "esp-desc-fuente", href: url, target: "_blank", rel: "noopener" }, "Seguir leyendo ↗") : null);
+    // Sin ResizeObserver (navegadores muy viejos) no se puede medir: el botón se ve siempre que el texto es largo.
+    const boton = el("button", { type: "button", class: "esp-desc-mas", "aria-expanded": "false" }, "Ver más");
+    boton.hidden = observadorDescripciones ? true : texto.length < 100;
+    observadorDescripciones?.observe(p);
+    return el("div", { class: "esp-desc-caja" }, p, boton);
+  }
+
+  function alternarDescripcion(caja) {
+    const p = caja.querySelector(".esp-desc");
+    const boton = caja.querySelector(".esp-desc-mas");
+    const abierta = p.classList.toggle("abierta");
+    if (!boton) return;
+    boton.textContent = abierta ? "Ver menos" : "Ver más";
+    boton.setAttribute("aria-expanded", String(abierta));
+    if (!abierta) medirDescripcion(p);
+  }
+
+  document.addEventListener("click", (e) => {
+    const caja = e.target.closest(".esp-desc-caja");
+    if (!caja || e.target.closest("a")) return;
+    // Tocar el texto lo abre solo si había algo escondido; el botón, siempre.
+    const enBoton = e.target.closest(".esp-desc-mas");
+    if (!enBoton && caja.querySelector(".esp-desc-mas")?.hidden) return;
+    alternarDescripcion(caja);
+  });
 
   const ordenNoche = (a, b) => horaNoche(funcionDe(a)[0]) - horaNoche(funcionDe(b)[0])
     || nombreLugar(a.evento).localeCompare(nombreLugar(b.evento), "es");
@@ -1557,7 +1598,7 @@
       el("span", { class: "esp-hora" }, `${DIAS[diaSemana(inicio.slice(0, 10))]} ${numero}`, el("small", {}, hhmm(inicio))),
       el("div", { class: "esp-cuerpo" },
         el("p", { class: "esp-titulo" }, el("a", { href: evento.url, target: "_blank", rel: "noopener" }, evento.titulo)),
-        desc ? el("p", { class: "esp-meta" }, desc) : null),
+        desc ? descripcionLarga(desc, evento.url) : null),
       el("div", { class: "esp-acciones" }, invitar, plan));
   }
 
@@ -1700,11 +1741,7 @@
       const programa = e.target.closest("[data-programa-especial]");
       const jornada = programa && jornadas.find((j) => j.id === programa.dataset.programaEspecial);
       if (!jornada) return;
-      const desc = e.target.closest(".esp-desc");
-      if (desc) {
-        desc.classList.toggle("abierta");
-        return;
-      }
+      if (e.target.closest(".esp-desc-caja")) return; // la abre el listener de las descripciones (más arriba)
       const v = vistaDe(jornada.id);
       const panelSe = e.target.closest("[data-esp-abrir-filtros], [data-esp-cerrar-filtros]");
       if (panelSe) {
@@ -1789,10 +1826,6 @@
       else if (enfocar) programa.querySelector(enfocar)?.focus({ preventScroll: true });
     });
     seccionEspeciales.addEventListener("keydown", (e) => {
-      if ((e.key === "Enter" || e.key === " ") && e.target.matches(".esp-desc")) {
-        e.preventDefault();
-        e.target.classList.toggle("abierta");
-      }
       if (e.key === "Escape") {
         cerrarFicha();
         const programa = e.target.closest("[data-programa-especial]");
