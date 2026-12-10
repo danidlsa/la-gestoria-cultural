@@ -36,6 +36,10 @@
   // La dirección pública del sitio (la "canonical" de la página), para los mensajes que se comparten.
   const URL_SITIO = document.querySelector('link[rel="canonical"]')?.href || `${location.origin}${location.pathname}`;
   const plano = (texto) => (texto || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  // El buscador mira palabra por palabra: "museo blanes" encuentra "Museo Juan Manuel Blanes".
+  // Tienen que estar todas, en cualquier orden, sin importar tildes, mayúsculas ni signos.
+  const palabrasDe = (texto) => plano(texto).split(/[^a-z0-9]+/).filter(Boolean);
+  const tieneTodas = (textoPlano, palabras) => palabras.every((p) => textoPlano.includes(p));
   const plural = (n, palabra) => `${n} ${palabra}${n === 1 ? "" : "s"}`;
   const mayuscula = (texto) => texto.charAt(0).toUpperCase() + texto.slice(1);
 
@@ -295,7 +299,7 @@
     if (estado.programa && !evento.promos.includes(estado.programa)) return false;
     if (estado.sala && evento.lugar !== estado.sala) return false;
     if (estado.ciclo && evento.ciclo !== estado.ciclo) return false;
-    if (estado.texto && !evento.textoPlano.includes(plano(estado.texto))) return false;
+    if (estado.texto && !tieneTodas(evento.textoPlano, palabrasDe(estado.texto))) return false;
     if (s === "plan") return evento.dias.some((d) => d.startsWith(estado.planMes));
     if (!ignorarFecha) {
       const dias = diasDelPeriodo();
@@ -781,11 +785,11 @@
   const conFiltros = (v) => Boolean(v.barrios.length || v.tipos.length || v.texto.trim());
 
   function filtrarJornada(jornada, v) {
-    const texto = plano(v.texto.trim());
+    const palabras = palabrasDe(v.texto);
     return jornada.actividades.filter((a) => {
       if (v.barrios.length && !v.barrios.includes(barrioDe(a))) return false;
       if (v.tipos.length && !v.tipos.includes(a.evento.categoria)) return false;
-      if (texto && !plano(`${a.evento.titulo} ${a.desc} ${nombreLugar(a.evento)} ${barrioDe(a)}`).includes(texto)) return false;
+      if (palabras.length && !tieneTodas(plano(`${a.evento.titulo} ${a.desc} ${nombreLugar(a.evento)} ${barrioDe(a)}`), palabras)) return false;
       return true;
     });
   }
