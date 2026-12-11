@@ -1,8 +1,8 @@
 {
  "fuente": "portal_im",
- "corrida": "2026-12-10T11:00:15.334341-03:00",
+ "corrida": "2026-12-11T11:00:15.428724-03:00",
  "ok": true,
- "cantidad": 30,
+ "cantidad": 38,
  "errores": [],
  "eventos": [
   {
@@ -51,55 +51,159 @@
   },
   {
    "fuente": "portal_im",
-   "id_externo": "134",
+   "id_externo": "134-428",
    "url": "https://eventos.montevideo.gub.uy/evento/envejecimiento-activo/talleres-de-musica-canto-colectivo",
    "titulo": "Talleres de música: canto colectivo",
    "categoria": "taller",
    "categoria_segura": true,
-   "descripcion_corta": "En 5 lugares: Club La Virgen, Centro Juvenil Salesiano, Biblioteca Villa Colón, Club Huracán de Paso de la Arena, Centro Cultural del Parque Villa García. Promover el envejecimiento saludable y activo desde una perspectiva integral, desarrollando la formación y el interés por la música (murga…",
+   "descripcion_corta": "Promover el envejecimiento saludable y activo desde una perspectiva integral, desarrollando la formación y el interés por la música (murga, canto colectivo, movimiento libre, tango, candombe y percusión). Promoviendo el sentido integrador en todas las actividades, generando espacios de…",
    "lugar": {
-    "nombre": "Varios barrios de Montevideo",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
+    "nombre": "Centro Juvenil Salesiano",
+    "direccion": "Bv. José Batlle y Ordóñez 6182",
+    "lat": -34.830528,
+    "lon": -56.214691,
     "barrio": null,
     "alternativas": [],
     "instagram": null
    },
    "funciones": [
     {
-     "inicio": "2026-12-10T16:00:00-03:00",
-     "fin": "2026-12-10T18:00:00-03:00",
-     "sin_hora": false,
-     "sala": "Club La Virgen",
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-11T10:00:00-03:00",
      "fin": "2026-12-11T12:00:00-03:00",
      "sin_hora": false,
-     "sala": "Centro Juvenil Salesiano",
+     "sala": null,
      "agotada": false
-    },
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2025-12/20241114dicimouysm5458.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Envejecimiento activo",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "134-921",
+   "url": "https://eventos.montevideo.gub.uy/evento/envejecimiento-activo/talleres-de-musica-canto-colectivo",
+   "titulo": "Talleres de música: canto colectivo",
+   "categoria": "taller",
+   "categoria_segura": true,
+   "descripcion_corta": "Promover el envejecimiento saludable y activo desde una perspectiva integral, desarrollando la formación y el interés por la música (murga, canto colectivo, movimiento libre, tango, candombe y percusión). Promoviendo el sentido integrador en todas las actividades, generando espacios de…",
+   "lugar": {
+    "nombre": "Biblioteca Villa Colón",
+    "direccion": "Av. Lezica 6231 esquina Niña",
+    "lat": -34.799587798349,
+    "lon": -56.244499988948,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
     {
      "inicio": "2026-12-11T13:30:00-03:00",
      "fin": "2026-12-11T15:30:00-03:00",
      "sin_hora": false,
-     "sala": "Biblioteca Villa Colón",
+     "sala": null,
      "agotada": false
-    },
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2025-12/20241114dicimouysm5458.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Envejecimiento activo",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "134-918",
+   "url": "https://eventos.montevideo.gub.uy/evento/envejecimiento-activo/talleres-de-musica-canto-colectivo",
+   "titulo": "Talleres de música: canto colectivo",
+   "categoria": "taller",
+   "categoria_segura": true,
+   "descripcion_corta": "Promover el envejecimiento saludable y activo desde una perspectiva integral, desarrollando la formación y el interés por la música (murga, canto colectivo, movimiento libre, tango, candombe y percusión). Promoviendo el sentido integrador en todas las actividades, generando espacios de…",
+   "lugar": {
+    "nombre": "Club Huracán de Paso de la Arena",
+    "direccion": "Av. Luis Batlle Berres 6567",
+    "lat": -34.836779551379,
+    "lon": -56.271388717565,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
     {
      "inicio": "2026-12-11T15:30:00-03:00",
      "fin": "2026-12-11T17:30:00-03:00",
      "sin_hora": false,
-     "sala": "Club Huracán de Paso de la Arena",
+     "sala": null,
      "agotada": false
-    },
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2025-12/20241114dicimouysm5458.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Envejecimiento activo",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "134-926",
+   "url": "https://eventos.montevideo.gub.uy/evento/envejecimiento-activo/talleres-de-musica-canto-colectivo",
+   "titulo": "Talleres de música: canto colectivo",
+   "categoria": "taller",
+   "categoria_segura": true,
+   "descripcion_corta": "Promover el envejecimiento saludable y activo desde una perspectiva integral, desarrollando la formación y el interés por la música (murga, canto colectivo, movimiento libre, tango, candombe y percusión). Promoviendo el sentido integrador en todas las actividades, generando espacios de…",
+   "lugar": {
+    "nombre": "Centro Cultural del Parque Villa García",
+    "direccion": "Daniel García Acevedo esquina Selene",
+    "lat": -34.781615589515,
+    "lon": -56.052180096775,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
     {
      "inicio": "2026-12-11T16:00:00-03:00",
      "fin": "2026-12-11T18:00:00-03:00",
      "sin_hora": false,
-     "sala": "Centro Cultural del Parque Villa García",
+     "sala": null,
      "agotada": false
     }
    ],
@@ -160,6 +264,272 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": "Envejecimiento activo",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "487",
+   "url": "https://eventos.montevideo.gub.uy/evento/sabados-en-ciudad-vieja/musica-en-vivo-con-carlos-trelles",
+   "titulo": "Música en vivo con Carlos Trelles",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Presentación en vivo de Carlos Trelles. Entrada gratuita. Lugar : Espacio Bilu (Pérez Castellano 1408)",
+   "lugar": {
+    "nombre": "Espacio Bilu",
+    "direccion": "Pérez Castellano 1408",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [
+     "Ciudad Vieja"
+    ],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-19T18:00:00-03:00",
+     "fin": "2026-12-19T22:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-04/musicachillhouse.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Sábados en Ciudad Vieja",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "545",
+   "url": "https://eventos.montevideo.gub.uy/evento/sabados-en-ciudad-vieja/lanzamiento-de-la-pista-de-patin-de-rodala",
+   "titulo": "Lanzamiento de la pista de patín de RODALA",
+   "categoria": "otros",
+   "categoria_segura": false,
+   "descripcion_corta": "Inauguración de una pista de patín techada en un antiguo taller mecánico de Ciudad Vieja. Habrá pista abierta durante toda la tarde, con DJ Helen Acci en el Musimóvil. En el escenario de Sarandí y Pérez Castellano se presentarán Los Bosques (15:20 h), Amour (16:20 h) e Irrintzi (17:20 h). También…",
+   "lugar": {
+    "nombre": "Rodala",
+    "direccion": "Sarandí 263",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [
+     "Ciudad Vieja"
+    ],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-19T14:00:00-03:00",
+     "fin": "2026-12-19T21:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-03/pistadeskate.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Sábados en Ciudad Vieja",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "568",
+   "url": "https://eventos.montevideo.gub.uy/evento/sabados-en-ciudad-vieja/paseo-de-las-artes-en-plaza-zabala",
+   "titulo": "Paseo de las Artes en Plaza Zabala",
+   "categoria": "exposicion",
+   "categoria_segura": true,
+   "descripcion_corta": "Atelier a cielo abierto con artistas invitados pintando en vivo y exposición de obras. Plaza Zabala",
+   "lugar": {
+    "nombre": "Plaza Zabala",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [
+     "Ciudad Vieja"
+    ],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-19T12:00:00-03:00",
+     "fin": "2026-12-19T16:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-04/intervencionart%C3%ADstica.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Sábados en Ciudad Vieja",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "796",
+   "url": "https://eventos.montevideo.gub.uy/evento/sabados-en-ciudad-vieja/feria-de-artesanos-del-bajo",
+   "titulo": "Feria de artesanos del Bajo",
+   "categoria": "feria",
+   "categoria_segura": true,
+   "descripcion_corta": "Feria de artesanos residentes de Ciudad Vieja.",
+   "lugar": {
+    "nombre": "Plaza Matríz",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [
+     "Ciudad Vieja"
+    ],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-19T11:00:00-03:00",
+     "fin": "2026-12-19T19:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-07/feria_artesanias.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Sábados en Ciudad Vieja",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "813",
+   "url": "https://eventos.montevideo.gub.uy/evento/sabados-en-ciudad-vieja/espectaculo-de-cierre-de-ano-chau-2026",
+   "titulo": "Espectáculo de cierre de año \"Chau 2026\"",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Espectáculo de cierre de año con músicos en vivo. Habrá hip-hop, música popular uruguaya, rock, murga, DJ y pop. Lugar: Plaza Zabala",
+   "lugar": {
+    "nombre": "Plaza Zabala",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [
+     "Ciudad Vieja"
+    ],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-19T12:00:00-03:00",
+     "fin": "2026-12-19T16:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-11/s%C3%A1bados%20en%20ciudad%20vieja_musica.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Sábados en Ciudad Vieja",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "875",
+   "url": "https://eventos.montevideo.gub.uy/evento/sabados-en-ciudad-vieja/musica-de-los-80-90-y-electronica",
+   "titulo": "Música de los 80, 90 y electrónica",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "DJ en vivo con música de los 80, 90 y electrónica. Lugar: Catarte, Bacacay 1339 esq. Sarandí.",
+   "lugar": {
+    "nombre": "Catarte",
+    "direccion": "Bacacay 1339 esq. Sarandí",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [
+     "Ciudad Vieja"
+    ],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-19T12:00:00-03:00",
+     "fin": "2026-12-19T19:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-06/pexels-gigxels-7918711%20dj.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Sábados en Ciudad Vieja",
    "etiquetas": [],
    "muestra": false,
    "hasta": null,
@@ -440,57 +810,6 @@
   },
   {
    "fuente": "portal_im",
-   "id_externo": "1084",
-   "url": "https://eventos.montevideo.gub.uy/evento/villa-dolores-en-diciembre/certi-abierto-en-villa-dolores",
-   "titulo": "CeRTI abierto en Villa Dolores",
-   "categoria": "otros",
-   "categoria_segura": false,
-   "descripcion_corta": "CeRTI abierto propone experiencias tecnológicas para jugar y explorar con distintos sentidos y partes del cuerpo. Horario: 15:00 a 16:30 Lugar: Plaza de Juegos. Actividad gratuita y abierta a todo público.",
-   "lugar": {
-    "nombre": "Parque Villa Dolores",
-    "direccion": "Avenida Gral. Rivera 3245",
-    "lat": -34.902578,
-    "lon": -56.144804,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-10T15:00:00-03:00",
-     "fin": "2026-12-10T16:30:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-17T15:00:00-03:00",
-     "fin": "2026-12-17T16:30:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [],
-   "beneficios": [],
-   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/20251025dicimouyjmr0544.jpg",
-   "productor": "Intendencia de Montevideo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Villa Dolores en Diciembre",
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "portal_im",
    "id_externo": "1085",
    "url": "https://eventos.montevideo.gub.uy/evento/villa-dolores-en-diciembre/museos-en-la-noche-en-villa-dolores",
    "titulo": "Museos en la Noche en Villa Dolores",
@@ -568,6 +887,50 @@
    "entradas": [],
    "beneficios": [],
    "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/20220917dicimouyap0238.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Villa Dolores en Diciembre",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "1087",
+   "url": "https://eventos.montevideo.gub.uy/evento/villa-dolores-en-diciembre/certi-abierto-en-villa-dolores-0",
+   "titulo": "CeRTI abierto en Villa Dolores",
+   "categoria": "otros",
+   "categoria_segura": false,
+   "descripcion_corta": "CeRTI abierto propone experiencias tecnológicas para jugar y explorar con distintos sentidos y partes del cuerpo. Horario: 15:00 a 16:30 Lugar: Plaza de Juegos. Actividad gratuita y abierta a todo público.",
+   "lugar": {
+    "nombre": "Parque Villa Dolores",
+    "direccion": "Avenida Gral. Rivera 3245",
+    "lat": -34.902578,
+    "lon": -56.144804,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-17T15:00:00-03:00",
+     "fin": "2026-12-17T16:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/20230901dicimouyem0093.jpg",
    "productor": "Intendencia de Montevideo",
    "region": "montevideo",
    "enlaces": [],
@@ -1320,45 +1683,6 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": "Museos en la Noche",
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "portal_im",
-   "id_externo": "476-2026-12-19",
-   "url": "https://eventos.montevideo.gub.uy/sabadosenciudadvieja",
-   "titulo": "Sábados en Ciudad Vieja",
-   "categoria": "otros",
-   "categoria_segura": false,
-   "descripcion_corta": "¡Disfrutá de actividades culturales, gastronómicas y artísticas! Sábados en Ciudad Vieja es un ciclo que se realiza el tercer sábado de cada mes buscando promover la apropiación del espacio público; estimular la circulación de residentes y visitantes; y favorecer la actividad comercial y cultural…",
-   "lugar": {
-    "nombre": "Ciudad Vieja",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-19T10:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [],
-   "beneficios": [],
-   "imagen_url": null,
-   "productor": "Intendencia de Montevideo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Sábados en Ciudad Vieja",
    "etiquetas": [],
    "muestra": false,
    "hasta": null,
