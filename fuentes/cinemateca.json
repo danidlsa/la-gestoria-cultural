@@ -1,8 +1,8 @@
 {
  "fuente": "cinemateca",
- "corrida": "2026-12-10T18:26:26.888950-03:00",
+ "corrida": "2026-12-11T01:36:19.985685-03:00",
  "ok": true,
- "cantidad": 17,
+ "cantidad": 15,
  "errores": [],
  "eventos": [
   {
@@ -23,13 +23,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-10T16:50:00-03:00",
-     "fin": "2026-12-10T19:44:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-11T16:50:00-03:00",
      "fin": "2026-12-11T19:44:00-03:00",
@@ -138,13 +131,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-10T17:10:00-03:00",
-     "fin": "2026-12-10T19:31:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-11T17:10:00-03:00",
      "fin": "2026-12-11T19:31:00-03:00",
@@ -261,13 +247,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-10T19:45:00-03:00",
-     "fin": "2026-12-10T21:14:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-11T19:45:00-03:00",
      "fin": "2026-12-11T21:14:00-03:00",
      "sin_hora": false,
@@ -382,13 +361,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-10T20:05:00-03:00",
-     "fin": "2026-12-10T21:47:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-11T20:05:00-03:00",
      "fin": "2026-12-11T21:47:00-03:00",
@@ -505,13 +477,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-10T21:35:00-03:00",
-     "fin": "2026-12-10T23:30:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-11T21:35:00-03:00",
      "fin": "2026-12-11T23:30:00-03:00",
      "sin_hora": false,
@@ -626,13 +591,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-10T21:45:00-03:00",
-     "fin": "2026-12-10T23:15:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-11T21:45:00-03:00",
      "fin": "2026-12-11T23:15:00-03:00",
@@ -749,13 +707,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-10T22:05:00-03:00",
-     "fin": "2026-12-10T23:35:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-11T22:05:00-03:00",
      "fin": "2026-12-11T23:35:00-03:00",
      "sin_hora": false,
@@ -840,166 +791,6 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "cinemateca",
-   "id_externo": "9728",
-   "url": "https://cinemateca.org.uy/peliculas/9728",
-   "titulo": "Picnic",
-   "categoria": "cine",
-   "categoria_segura": true,
-   "descripcion_corta": "De Joshua Logan. Cansado de vagar, Hal Carter (Holden) llega como a un pequeño pueblo, donde pronto hace amigos y encuentra a un viejo compañero de escuela (Robertson) quien ahora es un próspero empleado en la trilladora de su padre y además pretende a la chica más linda del pueblo, (Novak). En un…",
-   "lugar": {
-    "nombre": "Cinemateca",
-    "direccion": "Bartolomé Mitre 1236",
-    "lat": -34.908515,
-    "lon": -56.2008552,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-10T17:05:00-03:00",
-     "fin": "2026-12-10T18:54:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 480.0,
-    "hasta": 480.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cinemateca.org.uy/peliculas/9728",
-     "via": "cinemateca"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socios Cinemateca",
-     "tipo": "Precio de socio",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "BROU",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Udelar",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Antel",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    }
-   ],
-   "imagen_url": "https://s2.ppllstatics.com/elcorreo/www/multimedia/202105/08/media/cortadas/picnic-2-kWcC-U140303247774UJH-1248x770@RC.jpg",
-   "productor": "Cinemateca Uruguaya",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Los socios programan X",
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "cinemateca",
-   "id_externo": "9723",
-   "url": "https://cinemateca.org.uy/peliculas/9723",
-   "titulo": "Gloria",
-   "categoria": "cine",
-   "categoria_segura": true,
-   "descripcion_corta": "De Sebastián Lelio. Gloria tiene 58 años y está sola en la vida. Para compensar el vacío, llena sus días de actividades y por las noches busca el amor en el mundo de las fiestas para solteros adultos, donde solo consigue perderse en una serie de aventuras sin sentido. Esta frágil felicidad en la…",
-   "lugar": {
-    "nombre": "Cinemateca",
-    "direccion": "Bartolomé Mitre 1236",
-    "lat": -34.908515,
-    "lon": -56.2008552,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-10T19:15:00-03:00",
-     "fin": "2026-12-10T21:04:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 480.0,
-    "hasta": 480.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cinemateca.org.uy/peliculas/9723",
-     "via": "cinemateca"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socios Cinemateca",
-     "tipo": "Precio de socio",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "BROU",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Udelar",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Antel",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    }
-   ],
-   "imagen_url": "https://i0.wp.com/www.micropsiacine.com/wp-content/uploads/2015/08/Gloria-de-Sebasti%C3%A1n-Lelio.jpg",
-   "productor": "Cinemateca Uruguaya",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Spotlight Chile. Foco: Sebastián Lelio",
    "etiquetas": [],
    "muestra": false,
    "hasta": null,

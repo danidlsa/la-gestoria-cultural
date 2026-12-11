@@ -1,62 +1,10 @@
 {
  "fuente": "corchea",
- "corrida": "2026-12-05T00:06:59.587187-03:00",
+ "corrida": "2026-12-11T01:42:38.170649-03:00",
  "ok": true,
- "cantidad": 11,
+ "cantidad": 10,
  "errores": [],
  "eventos": [
-  {
-   "fuente": "corchea",
-   "id_externo": "25392",
-   "url": "https://corchea.uy/05-12-el-catering-y-rostro/",
-   "titulo": "El Catering y Rostro",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "El Catering está buscando en estos momentos el camino para establecer a la banda en el mercado y expandir su circuito de fechas, donde la presencia digital, el rodaje nacional y la proyección internacional se alimentan entre sí de forma orgánica.",
-   "lugar": {
-    "nombre": "Sala Corchea",
-    "direccion": "Soriano 1243",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-05T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 590.0,
-    "hasta": 590.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://entradasfans.com/El-Catering-y-Rostro-en-Sala-Corchea/",
-     "via": "entradasfans"
-    },
-    {
-     "url": "https://corchea.uy/05-12-el-catering-y-rostro/",
-     "via": "corchea"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null
-  },
   {
    "fuente": "corchea",
    "id_externo": "25434",
@@ -107,7 +55,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "corchea",
@@ -159,7 +108,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "corchea",
@@ -211,7 +161,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "corchea",
@@ -263,7 +214,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "corchea",
@@ -310,7 +262,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "corchea",
@@ -362,7 +315,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "corchea",
@@ -414,7 +368,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "corchea",
@@ -466,7 +421,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "corchea",
@@ -518,7 +474,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   },
   {
    "fuente": "corchea",
@@ -570,7 +527,8 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
-   "hasta": null
+   "hasta": null,
+   "suspendido": false
   }
  ]
 }
