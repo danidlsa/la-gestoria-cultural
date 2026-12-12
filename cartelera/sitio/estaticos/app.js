@@ -727,8 +727,22 @@
   for (const jornada of jornadas) for (const a of jornada.actividades) jornadaDe.set(a.id, jornada);
   // Si el especial ya terminó (no le queda ninguna actividad por delante) y la página todavía no se regeneró, se
   // vuelve sola a la de siempre: sin su pestaña, con "Mapa" en la barra del celular y "Festivales" en "Más".
+  // Si hay ferias navideñas (diciembre), son ellas las que vuelven a la barra en lugar del especial, como cuando la
+  // página se genera sin otro especial cerca (ver pestana_de_la_barra en generar.py).
   if (!jornadas.length && document.getElementById("especiales")) {
-    if (document.querySelector('.pestana-especial[data-seccion="especiales"]')) document.getElementById("pestanas").classList.remove("con-especial");
+    const enBarra = document.querySelector('.pestana-especial[data-seccion="especiales"]');
+    const botonFerias = document.querySelector('.boton-ferias[data-seccion="ferias"]');
+    if (enBarra && datos.ferias && botonFerias) {
+      enBarra.dataset.seccion = "ferias";
+      enBarra.hidden = false;
+      enBarra.innerHTML = '<svg class="icono-seccion" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v1.5"/><path d="M6.5 16.5V11a5.5 5.5 0 0 1 11 0v5.5l1.8 2H4.7z"/><path d="M10 21a2.2 2.2 0 0 0 4 0"/></svg>';
+      enBarra.append("Ferias", el("span", { class: "solo-lectores" }, ` (${botonFerias.textContent.trim()})`));
+      // En "Más", las ferias quedan primeras (y escondidas en el celular, porque ya están en la barra).
+      botonFerias.classList.add("en-barra");
+      botonFerias.parentElement.querySelector(".mas-mapa")?.after(botonFerias);
+    } else if (enBarra) {
+      document.getElementById("pestanas").classList.remove("con-especial");
+    }
     for (const boton of document.querySelectorAll('.boton-especial[data-seccion="especiales"], .pestana-especial[data-seccion="especiales"]')) boton.hidden = true;
     if (!datos.ferias) for (const boton of document.querySelectorAll('[data-seccion="festivales"][hidden]')) boton.hidden = false;
   }
