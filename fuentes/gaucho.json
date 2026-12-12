@@ -1,8 +1,8 @@
 {
  "fuente": "gaucho",
- "corrida": "2026-12-11T01:39:00.144871-03:00",
+ "corrida": "2026-12-12T01:28:30.176644-03:00",
  "ok": true,
- "cantidad": 7,
+ "cantidad": 8,
  "errores": [],
  "eventos": [
   {
@@ -44,6 +44,52 @@
    "region": "montevideo",
    "enlaces": [
     "https://www.antelarena.com.uy/events/detail/babasonicos-2027"
+   ],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "gaucho",
+   "id_externo": "2027-04-25-quevedo",
+   "url": "https://www.gaucho.com.uy/shows.php",
+   "titulo": "Quevedo",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "Antel Arena",
+    "direccion": "Av. Dámaso A. Larrañaga 4001",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-04-25T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.antelarena.com.uy/events/detail/quevedo-2027",
+     "via": "antel_arena"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://www.gaucho.com.uy/images/banners/2027/2027-04-25-quevedo.jpg",
+   "productor": "Gaucho",
+   "region": "montevideo",
+   "enlaces": [
+    "https://www.antelarena.com.uy/events/detail/quevedo-2027"
    ],
    "ciclo": null,
    "etiquetas": [],

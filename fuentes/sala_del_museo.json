@@ -1,56 +1,10 @@
 {
  "fuente": "sala_del_museo",
- "corrida": "2026-12-11T01:38:46.985090-03:00",
+ "corrida": "2026-12-12T01:28:16.907098-03:00",
  "ok": true,
- "cantidad": 10,
+ "cantidad": 9,
  "errores": [],
  "eventos": [
-  {
-   "fuente": "sala_del_museo",
-   "id_externo": "justa-do-it-el-festi-de-la-justa-2",
-   "url": "https://www.saladelmuseo.com.uy/shows/item/justa-do-it-el-festi-de-la-justa-2.html",
-   "titulo": "JUSTA DO IT",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "JUSTA DO IT ✨ ft. EL FESTI DE LAS FLORES Nos juntamos para festejar como se merece. Chau PDA, hola SALA DEL MUSEO 🍻 📅 11 de Diciembre | 23:59h 🎶 DJ BEVE + DJ John Perdomo 🎤 LUANA + Americo Young 🔥 Nos vemos en la pista 💜 Apto para mayores de 18 años",
-   "lugar": {
-    "nombre": "Sala del Museo",
-    "direccion": "Rambla 25 de Agosto esq. Maciel",
-    "lat": -34.905789,
-    "lon": -56.212222,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-11T23:59:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://redtickets.uy/evento/JUSTA-DO-IT-ft-El-Festi-de-las-Flores/35013/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://www.saladelmuseo.com.uy/media/zoo/images/2_cuadrada_5_19ae973529a1eb57e94c6d72cac9179f.png",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [
-    "https://redtickets.uy/evento/JUSTA-DO-IT-ft-El-Festi-de-las-Flores/35013/"
-   ],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
   {
    "fuente": "sala_del_museo",
    "id_externo": "tussiwarriors",
@@ -191,52 +145,6 @@
   },
   {
    "fuente": "sala_del_museo",
-   "id_externo": "sotano-fest-6",
-   "url": "https://www.saladelmuseo.com.uy/shows/item/sotano-fest-6.html",
-   "titulo": "SOTANO FEST",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": null,
-   "lugar": {
-    "nombre": "Sala del Museo",
-    "direccion": "Rambla 25 de Agosto esq. Maciel",
-    "lat": -34.905789,
-    "lon": -56.212222,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-18T23:59:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://redtickets.uy/evento/SOTANO-FEST--18-de-Diciembre/34611/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [
-    "https://redtickets.uy/evento/SOTANO-FEST--18-de-Diciembre/34611/"
-   ],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "sala_del_museo",
    "id_externo": "trotsky-vengaran-13",
    "url": "https://www.saladelmuseo.com.uy/shows/item/trotsky-vengaran-13.html",
    "titulo": "TROTSKY VENGARAN",
@@ -274,6 +182,52 @@
    "region": "montevideo",
    "enlaces": [
     "https://redtickets.uy/evento/TROTSKY-VENGARAN/34786/"
+   ],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "sala_del_museo",
+   "id_externo": "sotano-fest-6",
+   "url": "https://www.saladelmuseo.com.uy/shows/item/sotano-fest-6.html",
+   "titulo": "SOTANO FEST",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "Sala del Museo",
+    "direccion": "Rambla 25 de Agosto esq. Maciel",
+    "lat": -34.905789,
+    "lon": -56.212222,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-18T23:59:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://redtickets.uy/evento/SOTANO-FEST--18-de-Diciembre/34611/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [
+    "https://redtickets.uy/evento/SOTANO-FEST--18-de-Diciembre/34611/"
    ],
    "ciclo": null,
    "etiquetas": [],
