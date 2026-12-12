@@ -1,8 +1,8 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-12T01:32:29.288689-03:00",
+ "corrida": "2026-12-12T11:01:06.192181-03:00",
  "ok": true,
- "cantidad": 43,
+ "cantidad": 44,
  "errores": [],
  "eventos": [
   {
@@ -562,11 +562,11 @@
   {
    "fuente": "instagram_bares",
    "id_externo": "guarida_uy-20261212",
-   "url": "https://www.instagram.com/p/DgzyCtrx2Ie/",
+   "url": "https://www.instagram.com/p/Dgdfl6JGHVK/",
    "titulo": "Guarida, Casa de Libros: Se viene una nueva Previa navideña",
-   "categoria": "otros",
+   "categoria": "fiesta",
    "categoria_segura": false,
-   "descripcion_corta": "Mañana es la Previa Navideña Tendremos descuentos escalonados, agenda cultural y cantina. De 18:00 a 00:00 te esperamos en casa.",
+   "descripcion_corta": "¡Se viene una nueva Previa navideña ! El sábado 12/12 te esperamos de 18:00 a 00:00 para ayudarte a resolver todos tus regalos para estas fiestas, mientras disfrutás de una agenda cultural de participación libre y gratuita y las delicias de nuestra cantina. Transformá el momento tedioso de recorrer…",
    "lugar": {
     "nombre": "Guarida, Casa de Libros",
     "direccion": "Héctor Miranda 2410",
@@ -585,10 +585,15 @@
      "agotada": false
     }
    ],
-   "precio": null,
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
    "entradas": [
     {
-     "url": "https://www.instagram.com/p/DgzyCtrx2Ie/",
+     "url": "https://www.instagram.com/p/Dgdfl6JGHVK/",
      "via": "instagram"
     }
    ],
@@ -1310,6 +1315,55 @@
    "etiquetas": [
     "bar"
    ],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
+   "id_externo": "jardinbotanicodemontevideo-20261218",
+   "url": "https://www.instagram.com/p/Dg0wGDgnaL_/",
+   "titulo": "Jardín Botánico: Los invitamos a la presentación del libro \"Guía de Helechos y Licofitas\" de Carlos…",
+   "categoria": "exposicion",
+   "categoria_segura": false,
+   "descripcion_corta": "Viernes 18 de diciembre. Los invitamos a la presentación del libro \"Guía de Helechos y Licofitas\" de Carlos Antonio Brussa. Dicha presentación estará a cargo del propio autor y será en el salón de la Casona del Museo del Jardín Botánico. La entrada será libre y gratuita. Aforo limitado por el…",
+   "lugar": {
+    "nombre": "Jardín Botánico",
+    "direccion": "Av. 19 de Abril 1181",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": "jardinbotanicodemontevideo"
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-18T17:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/Dg0wGDgnaL_/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/6999a5cc7b22.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
    "muestra": false,
    "hasta": null,
    "suspendido": false
