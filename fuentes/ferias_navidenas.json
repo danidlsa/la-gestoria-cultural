@@ -1,9 +1,11 @@
 {
  "fuente": "ferias_navidenas",
- "corrida": "2026-12-12T11:03:10.019898-03:00",
+ "corrida": "2026-12-13T00:15:32.581749-03:00",
  "ok": true,
- "cantidad": 31,
- "errores": [],
+ "cantidad": 28,
+ "errores": [
+  "ideas: no se pudo leer la grilla (RuntimeError: @ideasmasferia: (#4) Application request limit reached)"
+ ],
  "eventos": [
   {
    "fuente": "ferias_navidenas",
@@ -23,13 +25,6 @@
     "instagram": "ideasmasferia"
    },
    "funciones": [
-    {
-     "inicio": "2026-12-12T19:00:00-03:00",
-     "fin": "2026-12-13T00:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-13T19:00:00-03:00",
      "fin": "2026-12-14T00:00:00-03:00",
@@ -133,57 +128,6 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": "Ferias navideñas 2026",
-   "etiquetas": [
-    "feria-navidena"
-   ],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "ferias_navidenas",
-   "id_externo": "ideas-20261212-vicky-ripa",
-   "url": "https://www.instagram.com/p/DgFp0Ogm-mN/",
-   "titulo": "Vicky Ripa",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": null,
-   "lugar": {
-    "nombre": "Plaza Florencio Sánchez",
-    "direccion": "21 de Setiembre y Gonzalo Ramírez",
-    "lat": -34.9112717,
-    "lon": -56.165584,
-    "barrio": "Parque Rodó",
-    "alternativas": [],
-    "instagram": "ideasmasferia"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-12T20:45:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": null,
-    "hasta": null,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DgFp0Ogm-mN/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Feria Ideas+ 2026",
    "etiquetas": [
     "feria-navidena"
    ],
@@ -873,13 +817,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-12T18:00:00-03:00",
-     "fin": "2026-12-13T00:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-13T18:00:00-03:00",
      "fin": "2026-12-14T00:00:00-03:00",
      "sin_hora": false,
@@ -1091,13 +1028,6 @@
     "instagram": "ferianocturnaparquerodo"
    },
    "funciones": [
-    {
-     "inicio": "2026-12-12T18:00:00-03:00",
-     "fin": "2026-12-13T00:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-13T18:00:00-03:00",
      "fin": "2026-12-14T00:00:00-03:00",
@@ -1311,13 +1241,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-12T18:00:00-03:00",
-     "fin": "2026-12-13T00:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-13T18:00:00-03:00",
      "fin": "2026-12-14T00:00:00-03:00",
      "sin_hora": false,
@@ -1529,13 +1452,6 @@
     "instagram": "a.v.v.z.o.e"
    },
    "funciones": [
-    {
-     "inicio": "2026-12-12T18:00:00-03:00",
-     "fin": "2026-12-13T00:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-13T18:00:00-03:00",
      "fin": "2026-12-14T00:00:00-03:00",
@@ -1749,13 +1665,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-12T16:00:00-03:00",
-     "fin": "2026-12-12T20:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-19T16:00:00-03:00",
      "fin": "2026-12-19T20:00:00-03:00",
      "sin_hora": false,
@@ -1913,57 +1822,6 @@
   },
   {
    "fuente": "ferias_navidenas",
-   "id_externo": "ess-feria-mercadito-del-cerro-20261212",
-   "url": "https://lagestoriacultural.uy/ferias",
-   "titulo": "Feria Mercadito del Cerro",
-   "categoria": "feria",
-   "categoria_segura": true,
-   "descripcion_corta": "Organiza Colectivo Arte Cerrense.",
-   "lugar": {
-    "nombre": "Mercadito del Cerro",
-    "direccion": "Grecia y Prusia",
-    "lat": -34.8868,
-    "lon": -56.2505,
-    "barrio": "Cerro",
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-12T10:00:00-03:00",
-     "fin": "2026-12-12T15:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": null,
-    "hasta": null,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://lagestoriacultural.uy/ferias",
-     "via": "ferias_navidenas"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Ferias de Economía Social y Solidaria 2026",
-   "etiquetas": [
-    "feria-navidena"
-   ],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "ferias_navidenas",
    "id_externo": "ess-feria-mercadito-del-cerro-edicion-noctur-20261223",
    "url": "https://lagestoriacultural.uy/ferias",
    "titulo": "Feria Mercadito del Cerro, edición nocturna",
@@ -2032,13 +1890,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-12T13:00:00-03:00",
-     "fin": "2026-12-12T19:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-19T13:00:00-03:00",
      "fin": "2026-12-19T19:00:00-03:00",
      "sin_hora": false,
@@ -2048,57 +1899,6 @@
     {
      "inicio": "2026-12-20T13:00:00-03:00",
      "fin": "2026-12-20T19:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": null,
-    "hasta": null,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://lagestoriacultural.uy/ferias",
-     "via": "ferias_navidenas"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Ferias de Economía Social y Solidaria 2026",
-   "etiquetas": [
-    "feria-navidena"
-   ],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "ferias_navidenas",
-   "id_externo": "ess-feria-parque-batlle-20261212",
-   "url": "https://lagestoriacultural.uy/ferias",
-   "titulo": "Feria Parque Batlle",
-   "categoria": "feria",
-   "categoria_segura": true,
-   "descripcion_corta": "Organiza Colectivo Entre Manos.",
-   "lugar": {
-    "nombre": "Parque Batlle",
-    "direccion": "Av. Dr. Lorenzo Merola 11600",
-    "lat": -34.894,
-    "lon": -56.1576,
-    "barrio": "Parque Batlle",
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-12T10:00:00-03:00",
-     "fin": "2026-12-12T18:00:00-03:00",
      "sin_hora": false,
      "sala": null,
      "agotada": false
@@ -2147,13 +1947,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-12T13:00:00-03:00",
-     "fin": "2026-12-12T20:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-19T13:00:00-03:00",
      "fin": "2026-12-19T20:00:00-03:00",

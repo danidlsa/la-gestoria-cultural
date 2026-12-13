@@ -1,9 +1,11 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-12T11:01:06.192181-03:00",
+ "corrida": "2026-12-13T00:13:23.666740-03:00",
  "ok": true,
- "cantidad": 44,
- "errores": [],
+ "cantidad": 37,
+ "errores": [
+  "Meta cortó por límite de pedidos: 5 cuentas sin leer (van primero la próxima vez)"
+ ],
  "eventos": [
   {
    "fuente": "instagram_bares",
@@ -176,148 +178,6 @@
   },
   {
    "fuente": "instagram_bares",
-   "id_externo": "andromedabarcoop-20261212",
-   "url": "https://www.instagram.com/p/Dfs_s4wiZIl/",
-   "titulo": "ANDRÓMEDA Bar Cooperativo: Volvimos a juntarnos, porque la autogestión y el cooperativismo se celebra y porque…",
-   "categoria": "fiesta",
-   "categoria_segura": false,
-   "descripcion_corta": "Volvimos a juntarnos, porque la autogestión y el cooperativismo se celebra y porque queremos cerrar el año juntes El 14.11 (mañana) largamos la primer tanda de entradas a $400! Guardate el 12.12! kumbiaracha na7a.ok lu_telis Dj Ositx Dj Abrupto Pedí tus entradas por el 099973295 (finisterre) o por…",
-   "lugar": {
-    "nombre": "Sala Rincón",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-12T00:00:00-03:00",
-     "fin": null,
-     "sin_hora": true,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 400.0,
-    "hasta": 400.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/Dfs_s4wiZIl/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/1872b308c76e.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "ideasmasferia-20261212",
-   "url": "https://www.instagram.com/p/DgtO5yBGvnl/",
-   "titulo": "Vicky Ripa se presenta en vivo en el escenario de Ideas+",
-   "categoria": "feria",
-   "categoria_segura": true,
-   "descripcion_corta": "Sábado 12 Vicky Ripa Vicky Ripa se presenta en vivo en el escenario de Ideas+. vickyripa",
-   "lugar": {
-    "nombre": "Feria Ideas+",
-    "direccion": "21 de Setiembre y Gonzalo Ramírez",
-    "lat": -34.9112717,
-    "lon": -56.165584,
-    "barrio": "Parque Rodó",
-    "alternativas": [],
-    "instagram": "ideasmasferia"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-12T00:00:00-03:00",
-     "fin": null,
-     "sin_hora": true,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DgtO5yBGvnl/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/a8a6a414e647.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "orugalibros-20261212",
-   "url": "https://www.instagram.com/p/DgydivlFku0/",
-   "titulo": "Oruga Libros: Lecturas en el Parque Rodó",
-   "categoria": "infantil",
-   "categoria_segura": false,
-   "descripcion_corta": "Lecturas en el Parque Rodó Los sábados a las 19:15 leemos en voz alta y los domingos a las 19:15 las historias llegan en Kamishibai. Además, vamos a llevar ejemplares de Gigantes, el diario de la diaria para niñas, niños y adolescentes. Van a poder hojearlos y leerlos ahí mismo. Y si les da…",
-   "lugar": {
-    "nombre": "Parque Rodó frente al Castillito",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-12T19:15:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DgydivlFku0/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/87b52c932891.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": true
-  },
-  {
-   "fuente": "instagram_bares",
    "id_externo": "diomedes_libros-20261212",
    "url": "https://www.instagram.com/p/DgsWpZcBL-u/",
    "titulo": "Diomedes Libros: SIGUEN LAS FERIAS TEMÁTICAS DE DIOMEDES",
@@ -334,13 +194,6 @@
     "instagram": "diomedes_libros"
    },
    "funciones": [
-    {
-     "inicio": "2026-12-12T10:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-13T10:00:00-03:00",
      "fin": null,
@@ -391,13 +244,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-12T11:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-13T11:00:00-03:00",
      "fin": null,
      "sin_hora": false,
@@ -419,237 +265,6 @@
    "enlaces": [],
    "ciclo": null,
    "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "el.mingus-20261212",
-   "url": "https://www.instagram.com/p/Dgi1gwJlbpp/",
-   "titulo": "𝐄𝐥 𝐌𝐢𝐧𝐠𝐮𝐬: Piano Bar",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Sábado 12 de diciembre (al mediodía): Piano Bar",
-   "lugar": {
-    "nombre": "𝐄𝐥 𝐌𝐢𝐧𝐠𝐮𝐬",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-12T12:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/Dgi1gwJlbpp/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/99717cb26fc1.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [
-    "bar"
-   ],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "ccemontevideo-20261212",
-   "url": "https://www.instagram.com/p/DggJXvxmNYX/",
-   "titulo": "Centro Cultural de España: Un mundo aplanado: por una gestión del cuidado",
-   "categoria": "otros",
-   "categoria_segura": false,
-   "descripcion_corta": "Un mundo aplanado: por una gestión del cuidado ¿Cómo construir espacios de trabajo en cultura más saludables, humanos y atentos al bienestar colectivo? Este sábado 12 de diciembre, Suyai Otaño y Horacio Occhi proponen un encuentro para explorar prácticas artísticas que ponen el cuidado y el…",
-   "lugar": {
-    "nombre": "Centro Cultural de España",
-    "direccion": "Rincón 629",
-    "lat": null,
-    "lon": null,
-    "barrio": "Ciudad Vieja",
-    "alternativas": [],
-    "instagram": "ccemontevideo"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-12T14:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DggJXvxmNYX/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/c6e9073ac849.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "elhormiguerobar-20261212",
-   "url": "https://www.instagram.com/p/DgtRRRoONso/",
-   "titulo": "El Hormiguero / Bar Cooperativo: 12 dic / ANSINA / candombe y lucha",
-   "categoria": "carnaval",
-   "categoria_segura": false,
-   "descripcion_corta": "prepará tus caderas que nos vemos el sábado en la calle candombesintapujos x elhormiguerobar x cefic_covireus x lapafic tocan angeperezj la.catedralverdadera ladiasporacandombe dj.cascara nos vemos desde las 18h",
-   "lugar": {
-    "nombre": "El Hormiguero / Bar Cooperativo",
-    "direccion": "San Salvador y Minas",
-    "lat": -34.911546,
-    "lon": -56.179175,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": "elhormiguerobar"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-12T19:15:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DgtRRRoONso/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/6a9a1d55e3cd.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [
-    "bar"
-   ],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "guarida_uy-20261212",
-   "url": "https://www.instagram.com/p/Dgdfl6JGHVK/",
-   "titulo": "Guarida, Casa de Libros: Se viene una nueva Previa navideña",
-   "categoria": "fiesta",
-   "categoria_segura": false,
-   "descripcion_corta": "¡Se viene una nueva Previa navideña ! El sábado 12/12 te esperamos de 18:00 a 00:00 para ayudarte a resolver todos tus regalos para estas fiestas, mientras disfrutás de una agenda cultural de participación libre y gratuita y las delicias de nuestra cantina. Transformá el momento tedioso de recorrer…",
-   "lugar": {
-    "nombre": "Guarida, Casa de Libros",
-    "direccion": "Héctor Miranda 2410",
-    "lat": null,
-    "lon": null,
-    "barrio": "Punta Carretas",
-    "alternativas": [],
-    "instagram": "guarida_uy"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-12T18:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/Dgdfl6JGHVK/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/d26a317b815b.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "montevideobeercompany-20261212",
-   "url": "https://www.instagram.com/reel/DggB6d5hLTZ/",
-   "titulo": "MBC: Julieta Rada",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "El sábado 12/12, Julieta Rada se encarga de ponerle ritmo a la noche Música en vivo, buena compañía y unos cuantos motivos para brindar en MBC Ombú Entradas disponibles en RedTickets, con 15% OFF con Santander Nos vemos ahí!",
-   "lugar": {
-    "nombre": "MBC Ombú",
-    "direccion": "Bv. España 2614",
-    "lat": -34.913063,
-    "lon": -56.157456,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-12T18:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/reel/DggB6d5hLTZ/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [
-    "bar"
-   ],
    "muestra": false,
    "hasta": null,
    "suspendido": false
@@ -1023,6 +638,57 @@
    ],
    "beneficios": [],
    "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/1440b04355e5.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [
+    "bar"
+   ],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
+   "id_externo": "barlarondacafe-20261216",
+   "url": "https://www.instagram.com/p/Dg1hhOTtlXP/",
+   "titulo": "La Ronda: Noches De Ensayos Abiertos · Laura Gutman y Santiago Peralta",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Este miércoles en Noches De Ensayos Abiertos Laura Gutman y Santiago Peralta Laura Gutman y Santiago Peralta llevan más de 30 años haciendo música y compartiendo proyectos con distintos artistas de la escena nacional. Laura, música y compositora, formó parte de Buenos Muchachos y Exilio Psíquico…",
+   "lugar": {
+    "nombre": "La Ronda",
+    "direccion": "Ciudadela 1182",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": "barlarondacafe"
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-16T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/Dg1hhOTtlXP/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/96d570de487f.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
