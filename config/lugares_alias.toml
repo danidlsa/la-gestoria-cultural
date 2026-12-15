@@ -128,6 +128,10 @@ alias = ["VOU"]
 id = "emile-club"
 nombre = "Emile Club"
 alias = ["EMILE CLUB", "Emile", "Mercedes 1820"]
+# Mientrada pone solo "Emile", sin dirección, y el buscador no lo encuentra por nombre (15/12/2026).
+direccion = "Mercedes 1820"
+lat = -34.9007006
+lon = -56.177957
 
 # Noche de las Librerías 2026: su dirección es una esquina y OpenStreetMap no la encuentra. Ubicación tomada de
 # su ficha en Google Maps (7/11/2026). El mapa de la Intendencia dice "Buceo", pero queda en Bolívar.
@@ -453,3 +457,32 @@ direccion = "Colón y Cerrito"
 barrio = "Ciudad Vieja"
 lat = -34.9055
 lon = -56.2104
+
+# Revisión de los eventos sin ubicación (15/12/2026): salas que ya conocíamos, pero con otro nombre.
+# Redtickets a veces pone la esquina en lugar del nombre del anfiteatro.
+[[lugar]]
+id = "anfiteatro-canario-luna"
+nombre = "Anfiteatro Canario Luna"
+alias = ["Anfiteatro Washington \"Canario\" Luna", "Avenida Dámaso Antonio Larrañaga & Pres. Ingeniero José Serrato"]
+direccion = "Av. Dámaso Antonio Larrañaga y Pres. Ing. José Serrato"
+lat = -34.86184
+lon = -56.151879
+
+# Redtickets dice "WTC (Sala Auditorio)"; Tickantel, "Auditorio World Trade Center".
+[[lugar]]
+id = "wtc-sala-auditorio"
+nombre = "WTC (Sala Auditorio)"
+alias = ["Auditorio World Trade Center", "Auditorio WTC"]
+direccion = "Dr. Luis Bonavita 1294"
+lat = -34.902821
+lon = -56.134717
+
+# Mientrada la nombra sin dirección y el buscador no la encuentra. Dirección y ubicación de cuando salió con
+# dirección (lugares.json, noviembre de 2026).
+[[lugar]]
+id = "sala-mandragora"
+nombre = "Sala Mandrágora"
+alias = ["Teatro MANDRÁGORA Escuela de Artes", "Teatro Mandrágora"]
+direccion = "Dr. Javier Barrios Amorín 1312"
+lat = -34.906059
+lon = -56.184418

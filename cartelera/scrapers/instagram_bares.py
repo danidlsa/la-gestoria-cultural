@@ -1057,7 +1057,9 @@ def evento_de(b: dict, ahora: datetime) -> EventoCrudo | None:
         if "titulo" in correccion:
             b["titulo_aprobado"] = None
         if "inicio" in correccion:
-            b["funciones"] = [{"inicio": correccion["inicio"], "sin_hora": bool(correccion.get("sin_hora"))}]
+            # Uno o varios días: una feria "desde el lunes 14 al viernes 18" que el post da como período.
+            inicios = correccion["inicio"] if isinstance(correccion["inicio"], list) else [correccion["inicio"]]
+            b["funciones"] = [{"inicio": i, "sin_hora": bool(correccion.get("sin_hora"))} for i in inicios]
     funciones = _funciones(b)
     if b.get("muestra"):
         funciones = _con_la_muestra(funciones, b, ahora)
