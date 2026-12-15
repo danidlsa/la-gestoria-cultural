@@ -1,8 +1,8 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-15T15:34:04.193956-03:00",
+ "corrida": "2026-12-15T19:34:01.487139-03:00",
  "ok": true,
- "cantidad": 56,
+ "cantidad": 57,
  "errores": [
   "https://tickantel.com.uy/ng/espectaculo/40022081/quevedo: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-Quevedo?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
  ],
@@ -2890,6 +2890,50 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021501/GRILLA-MELENDI.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022063",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022063/taller-encuentra-tu-ikigai-con-francesc-miralle",
+   "titulo": "Taller \"Encuentra tu Ikigai\", con Francesc Miralle",
+   "categoria": "taller",
+   "categoria_segura": false,
+   "descripcion_corta": "Francesc Miralles, coautor de \"Ikigai\", el libro traducido a más de 70 idiomas, llega por primera vez a Uruguay. En este taller guía en persona un espacio para pasar de la idea a la experiencia y explorar tu propio para qué. En el taller vas a: Reconocer tus talentos y lo que te mueve. Explorar los…",
+   "lugar": {
+    "nombre": "Auditorio World Trade Center",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-04-28T09:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022063/taller-encuentra-tu-ikigai-con-francesc-miralle",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022063/IKIGAI-B-ANTEL_2.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],

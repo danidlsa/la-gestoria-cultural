@@ -1,8 +1,8 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-15T15:42:46.190769-03:00",
+ "corrida": "2026-12-15T19:43:20.284753-03:00",
  "ok": true,
- "cantidad": 44,
+ "cantidad": 45,
  "errores": [],
  "eventos": [
   {
@@ -253,19 +253,19 @@
   {
    "fuente": "instagram_bares",
    "id_externo": "ideasmasferia-20261215",
-   "url": "https://www.instagram.com/p/Dg8C4QGJU-U/",
+   "url": "https://www.instagram.com/p/Dg-2nMPCcqG/",
    "titulo": "Ideas+: Natacha Ortega presenta Fiesta en el jardín, una invitación poética a cantar, bailar y…",
    "categoria": "feria",
    "categoria_segura": true,
-   "descripcion_corta": "Martes 15: Natacha Ortega presenta Fiesta en el jardín, una invitación poética a cantar, bailar y celebrar los jardines reales e imaginarios. Edita Santillana. natacha_ortega_oliveras",
+   "descripcion_corta": "\" Música en vivo en Ideas+ | Del 14 al 20 de diciembre Siete noches para encontrarnos en el Parque Rodó, con música en vivo y una propuesta para compartir en familia el miércoles. Lunes 14 Sylvia Meyer y su exotic dancer syviameyernyc Martes 15 Romeo Taddei romeotaddei Miércoles 16 No te preocupes…",
    "lugar": {
-    "nombre": "Feria Ideas+",
-    "direccion": "21 de Setiembre y Gonzalo Ramírez",
-    "lat": -34.9112717,
-    "lon": -56.165584,
-    "barrio": "Parque Rodó",
+    "nombre": "Plaza Florencio Sánchez",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
     "alternativas": [],
-    "instagram": "ideasmasferia"
+    "instagram": null
    },
    "funciones": [
     {
@@ -274,12 +274,52 @@
      "sin_hora": true,
      "sala": null,
      "agotada": false
+    },
+    {
+     "inicio": "2026-12-16T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-17T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-18T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-19T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-20T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
     }
    ],
-   "precio": null,
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
    "entradas": [
     {
-     "url": "https://www.instagram.com/p/Dg8C4QGJU-U/",
+     "url": "https://www.instagram.com/p/Dg-2nMPCcqG/",
      "via": "instagram"
     }
    ],
@@ -1051,6 +1091,52 @@
   },
   {
    "fuente": "instagram_bares",
+   "id_externo": "andromedabarcoop-20261218",
+   "url": "https://www.instagram.com/p/Dg-EPL2ioQJ/",
+   "titulo": "ANDRÓMEDA Bar Cooperativo: Este viernes noche de jazz, funk y bossa!",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Éste viernes 18! La noche es de jazz, funk y bossa Nos acompañan surjam.music desde las 21! Entrada al sobre Y como siempre cosas ricas y beberajes para acompañar vení a la esquina más linda!",
+   "lugar": {
+    "nombre": "ANDRÓMEDA Bar Cooperativo",
+    "direccion": "Durazno y Convención",
+    "lat": -34.910982,
+    "lon": -56.196493,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": "andromedabarcoop"
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-18T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/Dg-EPL2ioQJ/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/ccef5650f0d2.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [
+    "bar"
+   ],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
    "id_externo": "festivaldelsolsticio-20261219",
    "url": "https://www.instagram.com/reel/Df5O5jnvtoy/",
    "titulo": "Festival del Solsticio",
@@ -1369,11 +1455,11 @@
   {
    "fuente": "instagram_bares",
    "id_externo": "municipiofmvd-20261219",
-   "url": "https://www.instagram.com/reel/Dg-bxIED0WI/",
+   "url": "https://www.instagram.com/reel/Dg-_2O8iYBc/",
    "titulo": "Municipio F: Solsticio",
    "categoria": "danza",
    "categoria_segura": false,
-   "descripcion_corta": "El sábado 19 de diciembre te esperamos para celebrar juntos la llegada del verano con música, danza y mucha energía en el barrio. En el escenario: Banda del Ejército El Ombú Ballet Folclórico Lucía Pereyra Mica Serrón lacatalinaok ¡Y el cierre con Mota! Entrada libre",
+   "descripcion_corta": "El sábado 19 de diciembre te esperamos para celebrar juntos la llegada del verano con música, danza y mucha energía en el barrio. En el escenario: Banda del Ejército El Ombú Ballet Folclórico Lucía Pereyra Mica Serrón Agarrate Catalina ¡Y el cierre con Mota! Entrada libre",
    "lugar": {
     "nombre": "Plaza de Deportes N.º 5",
     "direccion": "Av. 8 de Octubre y 20 de Febrero",
@@ -1400,7 +1486,7 @@
    },
    "entradas": [
     {
-     "url": "https://www.instagram.com/reel/Dg-bxIED0WI/",
+     "url": "https://www.instagram.com/reel/Dg-_2O8iYBc/",
      "via": "instagram"
     }
    ],

@@ -1,8 +1,8 @@
 {
  "fuente": "galpon",
- "corrida": "2026-12-15T15:38:11.306308-03:00",
+ "corrida": "2026-12-15T19:38:34.104857-03:00",
  "ok": true,
- "cantidad": 6,
+ "cantidad": 7,
  "errores": [],
  "eventos": [
   {
@@ -65,6 +65,136 @@
    "region": "montevideo",
    "enlaces": [
     "https://redtickets.uy/evento/INESTABLE--de-SUTOTTOS-Sala-Campodonico/35117/"
+   ],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "galpon",
+   "id_externo": "tom-en-la-granja",
+   "url": "https://www.teatroelgalpon.org.uy/espectaculos/tom-en-la-granja/",
+   "titulo": "Tom en la granja",
+   "categoria": "teatro",
+   "categoria_segura": false,
+   "descripcion_corta": "Premio Florencio Mejor actriz de reparto: Alicia Alfonso. Premio Florencio Mejor actor de reparto: Cristian Amacoria. Un thriller dramático que, desde una atmósfera opresiva, se adentra en las violencias ocultas de los vínculos familiares.",
+   "lugar": {
+    "nombre": "Teatro El Galpón",
+    "direccion": "Av. 18 de Julio 1618",
+    "lat": -34.90403,
+    "lon": -56.181082,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-16T20:30:00-03:00",
+     "fin": "2027-01-16T22:00:00-03:00",
+     "sin_hora": false,
+     "sala": "Sala Cero",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-17T19:00:00-03:00",
+     "fin": "2027-01-17T20:30:00-03:00",
+     "sin_hora": false,
+     "sala": "Sala Cero",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-23T20:30:00-03:00",
+     "fin": "2027-01-23T22:00:00-03:00",
+     "sin_hora": false,
+     "sala": "Sala Cero",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-24T19:00:00-03:00",
+     "fin": "2027-01-24T20:30:00-03:00",
+     "sin_hora": false,
+     "sala": "Sala Cero",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-06T20:30:00-03:00",
+     "fin": "2027-02-06T22:00:00-03:00",
+     "sin_hora": false,
+     "sala": "Sala Cero",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-07T19:00:00-03:00",
+     "fin": "2027-02-07T20:30:00-03:00",
+     "sin_hora": false,
+     "sala": "Sala Cero",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-13T20:30:00-03:00",
+     "fin": "2027-02-13T22:00:00-03:00",
+     "sin_hora": false,
+     "sala": "Sala Cero",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-14T19:00:00-03:00",
+     "fin": "2027-02-14T20:30:00-03:00",
+     "sin_hora": false,
+     "sala": "Sala Cero",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-20T20:30:00-03:00",
+     "fin": "2027-02-20T22:00:00-03:00",
+     "sin_hora": false,
+     "sala": "Sala Cero",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-21T19:00:00-03:00",
+     "fin": "2027-02-21T20:30:00-03:00",
+     "sin_hora": false,
+     "sala": "Sala Cero",
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 650.0,
+    "hasta": 650.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://redtickets.uy/evento/TOM-EN-LA-GRANJA-Sala-Cero/35636/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Socio Espectacular",
+     "tipo": "Socio El Galpón y Espectacular libre",
+     "url": "https://www.teatroelgalpon.org.uy/espectaculos/tom-en-la-granja/"
+    },
+    {
+     "programa": "la diaria",
+     "tipo": "2x1",
+     "url": "https://www.teatroelgalpon.org.uy/espectaculos/tom-en-la-granja/"
+    },
+    {
+     "programa": "BROU",
+     "tipo": "2x1",
+     "url": "https://www.teatroelgalpon.org.uy/espectaculos/tom-en-la-granja/"
+    }
+   ],
+   "imagen_url": "https://www.teatroelgalpon.org.uy/wp-content/uploads/2026/09/TOM-EN-LA-GRANJA-con-horario-1200X628.jpg",
+   "productor": "Producción de Teatro El Galpón",
+   "region": "montevideo",
+   "enlaces": [
+    "https://redtickets.uy/evento/TOM-EN-LA-GRANJA-Sala-Cero/35636/"
    ],
    "ciclo": null,
    "etiquetas": [],

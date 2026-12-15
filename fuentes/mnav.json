@@ -1,8 +1,8 @@
 {
  "fuente": "mnav",
- "corrida": "2026-12-15T15:39:42.849301-03:00",
+ "corrida": "2026-12-15T19:40:12.300693-03:00",
  "ok": true,
- "cantidad": 30,
+ "cantidad": 31,
  "errores": [],
  "eventos": [
   {
@@ -2909,6 +2909,94 @@
   },
   {
    "fuente": "mnav",
+   "id_externo": "mediacioneslinda",
+   "url": "https://mnav.gub.uy/cms.php?id=mediacioneslinda",
+   "titulo": "Mediación de la exposición de \"Linda Kohen: el misterio\"",
+   "categoria": "charla",
+   "categoria_segura": false,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "Museo Nacional de Artes Visuales",
+    "direccion": "Tomás Giribaldi 2283, Parque Rodó",
+    "lat": -34.91384,
+    "lon": -56.16497,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-16T16:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://mnav.gub.uy/cms.php?id=mediacioneslinda",
+     "via": "mnav"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://mnav.gub.uy/img.php?p=mediacioneslinda",
+   "productor": "Museo Nacional de Artes Visuales",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "mnav",
+   "id_externo": "mediacioneslinda",
+   "url": "https://mnav.gub.uy/cms.php?id=mediacioneslinda",
+   "titulo": "Mediación de la exposición de \"Linda Kohen: el misterio\"",
+   "categoria": "charla",
+   "categoria_segura": false,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "Museo Nacional de Artes Visuales",
+    "direccion": "Tomás Giribaldi 2283, Parque Rodó",
+    "lat": -34.91384,
+    "lon": -56.16497,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-19T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://mnav.gub.uy/cms.php?id=mediacioneslinda",
+     "via": "mnav"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://mnav.gub.uy/img.php?p=mediacioneslinda",
+   "productor": "Museo Nacional de Artes Visuales",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "mnav",
    "id_externo": "ciclodecine2027",
    "url": "https://mnav.gub.uy/cms.php?id=ciclodecine2027",
    "titulo": "Ese soplo - Ciclo de Cine Fronteras de la Imagen",
@@ -3807,50 +3895,6 @@
    "funciones": [
     {
      "inicio": "2027-11-26T18:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://mnav.gub.uy/cms.php?id=ciclodecine2027",
-     "via": "mnav"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://mnav.gub.uy/img.php?p=ciclodecine2027",
-   "productor": "Museo Nacional de Artes Visuales",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "mnav",
-   "id_externo": "ciclodecine2027",
-   "url": "https://mnav.gub.uy/cms.php?id=ciclodecine2027",
-   "titulo": "El apóstata Ciclo de Cine Fronteras de la Imagen",
-   "categoria": "cine",
-   "categoria_segura": false,
-   "descripcion_corta": null,
-   "lugar": {
-    "nombre": "Museo Nacional de Artes Visuales",
-    "direccion": "Tomás Giribaldi 2283, Parque Rodó",
-    "lat": -34.91384,
-    "lon": -56.16497,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-12-17T18:00:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
