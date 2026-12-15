@@ -1210,8 +1210,13 @@
     const panel = el("div", { class: "esp-mapa-panel", "aria-live": "polite" });
     const hay = new Set(estados.values());
     const colores = new Map(ids.map((id) => [id, coloresDe(porLugar.get(id))]));
-    const leyendaRecorrido = el("span", { class: "esp-mapa-leyenda-item", hidden: "" },
+    // La leyenda también sirve para resaltar: se toca un tipo (o "En tu recorrido") y el resto del mapa se apaga.
+    // Otro toque, o tocar el mismo, lo saca.
+    const botonLeyenda = (clave, ...hijos) => el("button", { type: "button", class: "esp-mapa-leyenda-item",
+      "data-resaltar": clave, "aria-pressed": String(v.resaltar === clave), title: "Resaltar en el mapa" }, ...hijos);
+    const leyendaRecorrido = botonLeyenda("recorrido",
       el("span", { class: "estrella-leyenda", "aria-hidden": "true" }, "★"), "En tu recorrido");
+    leyendaRecorrido.hidden = true;
     // La leyenda: un color por tipo de los que hay, con el nombre que tiene en "Por tipo" ("Exposiciones y charlas").
     const nombreTipo = (tipo) => jornada.nombresTipo?.[tipo] || datos.categorias[tipo] || tipo;
     const tiposPorColor = new Map();
@@ -1222,7 +1227,7 @@
       tiposPorColor.get(color).add(color === "otro" ? "Otros" : nombreTipo(a.evento.categoria));
     }
     const leyenda = el("div", { class: "esp-mapa-leyenda" },
-      ...ORDEN_COLORES.filter((c) => tiposPorColor.has(c)).map((c) => el("span", { class: "esp-mapa-leyenda-item" },
+      ...ORDEN_COLORES.filter((c) => tiposPorColor.has(c)).map((c) => botonLeyenda(c,
         el("span", { class: `punto-leyenda color-${c}` }), [...tiposPorColor.get(c)].join(" · "))),
       leyendaRecorrido,
       ...(hay.has("ahora") ? [el("span", { class: "esp-mapa-leyenda-item" }, el("span", { class: "punto-leyenda ahora" }), "Pasa algo ahora")] : []),
@@ -1314,11 +1319,32 @@
     }
     if (m.yo) m.yo.addTo(m.mapa);
     // Lo que está en Mi recorrido se marca con una estrella, en el mapa y en la lista (se actualiza al sumar o sacar).
+    let conRecorrido = new Set();
+    const resaltar = () => {
+      if (v.resaltar === "recorrido" && !conRecorrido.size) v.resaltar = null;
+      if (v.resaltar && v.resaltar !== "recorrido" && !tiposPorColor.has(v.resaltar)) v.resaltar = null;
+      const destacado = (id) => !v.resaltar || (v.resaltar === "recorrido" ? conRecorrido.has(id) : colores.get(id).includes(v.resaltar));
+      for (const [id, marcador] of m.marcadores) {
+        marcador.getElement()?.classList.toggle("apagado", !destacado(id));
+        if (destacado(id) && v.resaltar) marcador.setZIndexOffset(500); else marcador.setZIndexOffset(0);
+      }
+      for (const b of listaLugares.querySelectorAll("[data-mapa-lugar]")) b.classList.toggle("apagado", !destacado(b.dataset.mapaLugar));
+      for (const b of leyenda.querySelectorAll("[data-resaltar]")) b.setAttribute("aria-pressed", String(v.resaltar === b.dataset.resaltar));
+      leyenda.classList.toggle("resaltando", Boolean(v.resaltar));
+    };
+    leyenda.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-resaltar]");
+      if (!b) return;
+      v.resaltar = v.resaltar === b.dataset.resaltar ? null : b.dataset.resaltar;
+      resaltar();
+      if (v.resaltar) contarUso("mapa-resaltar", jornada);
+    });
     m.marcarRecorrido = () => {
-      const con = new Set(ids.filter((id) => porLugar.get(id).some(enRecorrido)));
-      for (const [id, marcador] of m.marcadores) marcador.getElement()?.classList.toggle("en-recorrido", con.has(id));
-      for (const b of listaLugares.querySelectorAll("[data-mapa-lugar]")) b.classList.toggle("en-recorrido", con.has(b.dataset.mapaLugar));
-      leyendaRecorrido.hidden = !con.size;
+      conRecorrido = new Set(ids.filter((id) => porLugar.get(id).some(enRecorrido)));
+      for (const [id, marcador] of m.marcadores) marcador.getElement()?.classList.toggle("en-recorrido", conRecorrido.has(id));
+      for (const b of listaLugares.querySelectorAll("[data-mapa-lugar]")) b.classList.toggle("en-recorrido", conRecorrido.has(b.dataset.mapaLugar));
+      leyendaRecorrido.hidden = !conRecorrido.size;
+      resaltar();
     };
     m.marcarRecorrido();
     elegir(v.lugarMapa || null);
