@@ -671,6 +671,14 @@ select {
 .esp-mapa-leyenda { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin: 0 0 10px; font-size: 0.85rem; color: var(--texto-suave); }
 .esp-mapa-leyenda-item { display: inline-flex; align-items: center; gap: 6px; }
 .esp-mapa-leyenda-item[hidden] { display: none; }
+/* Los de la leyenda son botones: tocar uno resalta ese tipo (o lo de tu recorrido) y apaga el resto. */
+button.esp-mapa-leyenda-item { padding: 3px 9px 3px 6px; border: 2px solid transparent; border-radius: 999px; background: none; font: inherit; color: inherit; cursor: pointer; }
+button.esp-mapa-leyenda-item:hover { border-color: color-mix(in srgb, var(--borde) 35%, transparent); }
+button.esp-mapa-leyenda-item[aria-pressed="true"] { border-color: var(--borde); background: var(--superficie); color: var(--texto); font-weight: 700; }
+.esp-mapa-leyenda.resaltando button.esp-mapa-leyenda-item[aria-pressed="false"] { opacity: 0.55; }
+.punto-programa.apagado { opacity: 0.3; filter: grayscale(0.8); transition: opacity 0.2s, filter 0.2s; }
+.punto-programa { transition: opacity 0.2s, filter 0.2s; }
+.esp-mapa-lugar.apagado { opacity: 0.45; }
 .punto-leyenda { display: inline-block; width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--tinta); }
 .punto-leyenda.ahora { background: var(--superficie); box-shadow: 0 0 0 2px var(--coral); }
 .punto-leyenda.termino { background: #C9CCD3; border-style: dashed; opacity: 0.6; }
