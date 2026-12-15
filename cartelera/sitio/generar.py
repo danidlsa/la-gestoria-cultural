@@ -198,6 +198,8 @@ def especiales_para_el_navegador(armados: list[dict], lugares: dict[str, dict], 
             "vista": a.get("vista", "lugares"), "filtros": a.get("filtros", True),
             # Otro nombre para algún tipo, solo en este especial: `{ teatro = "Artes escénicas" }`.
             "nombresTipo": a.get("nombres_tipo", {}),
+            # De día (arranca antes de las 17, como Sábados en Ciudad Vieja): "Durante todo el día", no "toda la noche".
+            **({"deDia": True} if a.get("horario") and a["horario"][0] < "17:00" else {}),
             "actividades": [{"id": e["id"], "desc": e.get("descripcion_corta") or "",
                              **({"zona": zonas[e["id"]]} if e["id"] in zonas else {})} for e in a["eventos"]],
             # Para "Mi recorrido": metros y minutos a pie entre cada par de lugares, por la calle.
@@ -206,6 +208,8 @@ def especiales_para_el_navegador(armados: list[dict], lugares: dict[str, dict], 
             **({"zonas": a["zonas"]} if a.get("zonas") else {}),
             **({"tema": a["tema"]} if a.get("tema") else {}),
             **({"mapaZonas": a["mapa_zonas"]} if a.get("mapa_zonas") else {}),
+            # `mapa_programa = true`: el programa arranca en un mapa de los lugares (para quien lo mira mientras recorre).
+            **({"mapaPrograma": True} if a.get("mapa_programa") else {}),
         })
     return resultado
 
@@ -661,13 +665,15 @@ def generar() -> Path:
     entorno.filters["periodo_muestra"] = periodo_muestra
     entorno.filters["promos_ordenadas"] = promos_ordenadas
 
+    ahora = datetime.now(MONTEVIDEO)
+    if especiales.activo():
+        especiales.corregir_categorias(eventos, ciclos, ahora.date())
     por_categoria = Counter(e["categoria"] for e in eventos)
     por_lugar = Counter(e["lugar_id"] for e in eventos)
     promos = Counter(b["programa"] for e in eventos for b in e.get("beneficios", []))
     datos = datos_para_el_navegador(eventos, lugares, ciclos)
     # Un especial que ya terminó (la Noche de las Librerías, el sábado a la 1) deja de mostrarse en la primera
     # corrida después: la pestaña desaparece y vuelven "Mapa" y "Festivales". El navegador hace lo mismo antes, solo.
-    ahora = datetime.now(MONTEVIDEO)
     lista_especiales = [
         e for e in (especiales_para_la_pagina(eventos, ciclos, lugares, ahora.date()) if especiales.activo() else [])
         if not (fin := especiales.termina({**e, "hasta": e["fecha_cargada"], "estimada": False, "a_confirmar": False}

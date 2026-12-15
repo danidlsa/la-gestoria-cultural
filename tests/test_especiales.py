@@ -101,3 +101,29 @@ def test_un_ciclo_de_todos_los_meses():
     assert especiales.proxima_edicion(ciudad_vieja, date(2026, 11, 21))["desde"] == date(2026, 11, 21)  # es hoy
     assert especiales.proxima_edicion(ciudad_vieja, date(2026, 11, 22))["desde"] == date(2026, 12, 19)
     assert especiales.proxima_edicion(ciudad_vieja, date(2026, 12, 20))["desde"] == date(2027, 1, 16)
+
+
+CIUDAD_VIEJA = {
+    "id": "sabados-en-ciudad-vieja", "nombre": "Sábados en Ciudad Vieja", "descripcion": "", "cuando": "el tercer sábado",
+    "sitio": "https://example.org/", "regla": "cada_mes", "dia": "sabado", "ordinal": 3, "desde": date(2026, 12, 19),
+    "palabras": ["sabados en ciudad vieja"],
+}
+
+
+def test_en_descripcion_tambien_cuenta_lo_que_lo_nombra_en_el_texto():
+    caminatour = {**evento("Caminatour", "2026-12-19T14:00:00-03:00"),
+                  "descripcion_corta": "En el marco de Sábados en Ciudad Vieja, te invitamos a recorrer el casco histórico."}
+    ventana = (date(2026, 12, 19), date(2026, 12, 19))
+    assert especiales.actividades(CIUDAD_VIEJA, ventana, [caminatour], {}) == []  # sin la opción, solo título y ciclo
+    assert especiales.actividades({**CIUDAD_VIEJA, "en_descripcion": True}, ventana, [caminatour], {}) == [caminatour]
+
+
+def test_corregir_categorias_de_un_especial():
+    catalina = {**evento("Agarrate Catalina y bandas en vivo en El Bajo", "2026-12-19T19:00:00-03:00", ciclo="c1"),
+                "categoria": "teatro", "subcategoria": "murga"}
+    otra = {**evento("Agarrate Catalina en el Teatro de Verano", "2026-12-19T21:00:00-03:00"), "categoria": "teatro"}
+    ciclos = [{"id": "c1", "titulo": "Sábados en Ciudad Vieja"}]
+    especial = {**CIUDAD_VIEJA, "categorias": {"agarrate catalina": "musica"}}
+    especiales.corregir_categorias([catalina, otra], ciclos, date(2026, 12, 15), [especial])
+    assert (catalina["categoria"], catalina["subcategoria"]) == ("musica", None)
+    assert otra["categoria"] == "teatro"  # no es del especial: no se toca
