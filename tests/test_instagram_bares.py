@@ -1036,3 +1036,66 @@ def test_se_suspende_en_caso_de_lluvia_no_es_una_suspension():
     assert not ig.anuncia_suspension("Se suspende si llueve")
     assert ig.anuncia_suspension("Se suspende por la alerta meteorológica")
     assert ig.anuncia_suspension("Hoy se suspende por lluvia")
+
+
+# --- Casos reales que hubo que corregir a mano (diciembre de 2026) ---------------------------------------------------
+
+def test_el_titulo_no_es_un_pedazo_de_horario():
+    # "Sábado 19 de diciembre de 9 a 18 h": sin la fecha y la hora queda "de 9 a", que no es un nombre.
+    texto = ("Sábado 19 de diciembre de 9 a 18 h\n\nLos esperamos para la última feria de plantas del año en el Jardín "
+             "Botánico.\n\nEntrada libre y gratuita.")
+    assert ig.titulo_de(texto, "Jardín Botánico") == "Los esperamos para la última feria de plantas del año en el Jardín Botánico"
+    texto = ("Este viernes 18 de diciembre, a partir de las 18 horas, las y los esperamos para compartir una jornada.\n\n"
+             "Cierre de talleres de audiovisual, candombe, coro y murga.")
+    assert ig.titulo_de(texto, "x") == "Cierre de talleres de audiovisual, candombe, coro y murga"
+    assert ig.titulo_de("🕔 Desde las 17 h\nSolsticio en el F", "x") == "Solsticio en el F"
+    assert ig.titulo_de("📅 Viernes 18 de diciembre\n⏰ 20:00\nPiazzolla por los barrios", "x") == "Piazzolla por los barrios"
+    texto = ("📣 Información importante sobre horarios del Espacio Modelo\n\n🗓️ Jueves 24 y 31 de diciembre: abierto de 9 a 15 h")
+    assert ig.titulo_de(texto.split("\n\n")[1], "x") == "En x"
+
+
+def test_el_titulo_con_entrada_libre_al_final():
+    texto = ("La filarmonicademontevideo  presenta el espectáculo Piazzolla por los barrios con entrada libre 🎻\n\n"
+             "📅 Viernes 18 de diciembre\n⏰ 20:00")
+    assert ig.titulo_de(texto, "x") == "La filarmonicademontevideo presenta el espectáculo Piazzolla por los barrios"
+
+
+def test_el_titulo_que_sigue_en_el_renglon_de_abajo():
+    # El renglón termina en "para" y sigue abajo, después de la cuenta mencionada sin @.
+    texto = "Taller gratuito para\n\nferianocturnaparquerodo\n\nniños en La Nocturna!\n\nEste Martes 15 de dic. a las 18:00 hs"
+    assert ig.titulo_de(texto, "x") == "Taller gratuito para niños en La Nocturna"
+
+
+def test_una_direccion_no_es_el_nombre_de_la_funcion():
+    assert ig.titulo_del_bloque(["📍 17 de diciembre | 20 h", "Espacio Quitapenas, Paysandú 847 – Montevideo"]) is None
+    assert ig.titulo_del_bloque(["Jueves 17: ECOS"]) == "ECOS"
+
+
+def test_el_nombre_del_bar_en_letras_de_adorno():
+    cuenta = {"usuario": "el.mingus"}
+    post = {"caption": "Martes 15 de diciembre: Martes de Jazz", "permalink": "https://www.instagram.com/p/x/",
+            "timestamp": "2026-12-14T15:00:00+0000"}
+    ahora = datetime(2026, 12, 14, 13, 0, tzinfo=MVD)
+    [b] = ig.borradores_del_post(post, cuenta, {"name": "𝐄𝐥 𝐌𝐢𝐧𝐠𝐮𝐬"}, ahora)
+    assert b["titulo"] == "El Mingus: Martes de Jazz"
+    assert b["lugar"] == "El Mingus"
+
+
+def test_la_hora_dicha_de_otras_formas():
+    publicado = datetime(2026, 12, 14, 10, 0, tzinfo=MVD)
+    texto = "Encuentro de Ajedrez\n\n📌 Domingo 20 de diciembre a la hora 10 en Plaza 6"
+    assert funciones(texto, publicado, publicado) == ["20/12 10:00"]
+    # La hora está en la presentación y las fechas abajo, en una lista.
+    texto = ("Lecturas en el Parque Rodó\n\nLos sábados a las 19:15 leemos en voz alta y los domingos a las 19:15 las "
+             "historias llegan en Kamishibai.\n\n📍 Parque Rodó\n-Sábados 19 de diciembre\n-Domingos 20 de diciembre")
+    assert funciones(texto, publicado, publicado) == ["19/12 19:15", "20/12 19:15"]
+
+
+def test_una_gira_en_dos_lugares_sigue_siendo_dos_borradores():
+    texto = ("¡En diciembre llega el 2do programa del Festival!\n\n📍 17 de diciembre | 20 h\nEspacio Quitapenas, Paysandú 847 – "
+             "Montevideo\n\n📍 18 de diciembre | 20 h\nCasa Lorca, Roosevelt 758 – Minas")
+    post = {"caption": texto, "permalink": "https://www.instagram.com/p/y/", "timestamp": "2026-12-10T15:00:00+0000"}
+    ahora = datetime(2026, 12, 10, 13, 0, tzinfo=MVD)
+    borradores = ig.borradores_del_post(post, {"usuario": "horizontes.sonoro", "nombre": "Horizontes Sonoros"}, {}, ahora)
+    assert [b["id"] for b in borradores] == ["horizontes.sonoro-20261217", "horizontes.sonoro-20261218"]
+    assert borradores[0]["titulo"] == "Horizontes Sonoros: En diciembre llega el 2do programa del Festival"
