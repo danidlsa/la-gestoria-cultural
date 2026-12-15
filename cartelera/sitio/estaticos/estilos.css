@@ -661,10 +661,16 @@ select {
 .punto-programa.ahora span { box-shadow: 0 0 0 3px #fff, 0 0 0 6px #F06C4F; animation: late 1.6s ease-in-out infinite; }
 .punto-programa.termino span { opacity: 0.45; border-style: dashed; box-shadow: none; }
 .punto-programa.elegido span { transform: scale(1.3); box-shadow: 0 0 0 4px #fff, 2px 2px 0 6px #18264A; opacity: 1; }
+/* Lo que está en Mi recorrido: una estrella coral arriba del punto y al lado del nombre en la lista. */
+.punto-programa .estrella { display: none; position: absolute; top: -9px; right: -9px; width: 18px; height: 18px; place-items: center; border-radius: 50%; background: #F06C4F; color: #18264A; border: 2px solid #18264A; font: 800 11px/1 sans-serif; pointer-events: none; }
+.punto-programa.en-recorrido .estrella { display: grid; }
+.esp-mapa-lugar.en-recorrido::after { content: "★"; margin-left: auto; color: var(--coral-texto); font-size: 1.1rem; }
+.estrella-leyenda { color: var(--coral-texto); font-size: 1.05rem; line-height: 1; }
 @keyframes late { 50% { box-shadow: 0 0 0 3px #fff, 0 0 0 9px rgba(240, 108, 79, 0.35); } }
 @media (prefers-reduced-motion: reduce) { .punto-programa.ahora span { animation: none; } }
 .esp-mapa-leyenda { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin: 0 0 10px; font-size: 0.85rem; color: var(--texto-suave); }
 .esp-mapa-leyenda-item { display: inline-flex; align-items: center; gap: 6px; }
+.esp-mapa-leyenda-item[hidden] { display: none; }
 .punto-leyenda { display: inline-block; width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--tinta); }
 .punto-leyenda.ahora { background: var(--superficie); box-shadow: 0 0 0 2px var(--coral); }
 .punto-leyenda.termino { background: #C9CCD3; border-style: dashed; opacity: 0.6; }

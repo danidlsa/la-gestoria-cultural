@@ -1210,6 +1210,8 @@
     const panel = el("div", { class: "esp-mapa-panel", "aria-live": "polite" });
     const hay = new Set(estados.values());
     const colores = new Map(ids.map((id) => [id, coloresDe(porLugar.get(id))]));
+    const leyendaRecorrido = el("span", { class: "esp-mapa-leyenda-item", hidden: "" },
+      el("span", { class: "estrella-leyenda", "aria-hidden": "true" }, "★"), "En tu recorrido");
     // La leyenda: un color por tipo de los que hay, con el nombre que tiene en "Por tipo" ("Exposiciones y charlas").
     const nombreTipo = (tipo) => jornada.nombresTipo?.[tipo] || datos.categorias[tipo] || tipo;
     const tiposPorColor = new Map();
@@ -1222,6 +1224,7 @@
     const leyenda = el("div", { class: "esp-mapa-leyenda" },
       ...ORDEN_COLORES.filter((c) => tiposPorColor.has(c)).map((c) => el("span", { class: "esp-mapa-leyenda-item" },
         el("span", { class: `punto-leyenda color-${c}` }), [...tiposPorColor.get(c)].join(" · "))),
+      leyendaRecorrido,
       ...(hay.has("ahora") ? [el("span", { class: "esp-mapa-leyenda-item" }, el("span", { class: "punto-leyenda ahora" }), "Pasa algo ahora")] : []),
       ...(hay.has("termino") ? [el("span", { class: "esp-mapa-leyenda-item" }, el("span", { class: "punto-leyenda termino" }), "Ya terminó")] : []));
     const botonUbicacion = "geolocation" in navigator
@@ -1290,7 +1293,7 @@
       const lado = Math.min(22 + 8 * (cantidad - 1), 46);
       const rotulo = cantidad > 1 ? `${lugar.nombre} · ${cantidad} actividades` : lugar.nombre;
       const marcador = L.marker([lugar.lat, lugar.lon], {
-        icon: L.divIcon({ className: `punto-programa ${estados.get(id)}`.trim(), html: `<span>${colores.get(id).map((c) => `<i class="color-${c}"></i>`).join("")}</span>`, iconSize: [lado, lado], iconAnchor: [lado / 2, lado / 2] }),
+        icon: L.divIcon({ className: `punto-programa ${estados.get(id)}`.trim(), html: `<span>${colores.get(id).map((c) => `<i class="color-${c}"></i>`).join("")}</span><b class="estrella" aria-hidden="true">★</b>`, iconSize: [lado, lado], iconAnchor: [lado / 2, lado / 2] }),
         title: rotulo, alt: rotulo, keyboard: true,
       }).bindTooltip(rotulo, { direction: "top", offset: [0, -lado / 2] }).addTo(m.capa);
       marcador.on("click", () => elegir(id));
@@ -1310,6 +1313,14 @@
       m.observador.observe(m.nodo);
     }
     if (m.yo) m.yo.addTo(m.mapa);
+    // Lo que está en Mi recorrido se marca con una estrella, en el mapa y en la lista (se actualiza al sumar o sacar).
+    m.marcarRecorrido = () => {
+      const con = new Set(ids.filter((id) => porLugar.get(id).some(enRecorrido)));
+      for (const [id, marcador] of m.marcadores) marcador.getElement()?.classList.toggle("en-recorrido", con.has(id));
+      for (const b of listaLugares.querySelectorAll("[data-mapa-lugar]")) b.classList.toggle("en-recorrido", con.has(b.dataset.mapaLugar));
+      leyendaRecorrido.hidden = !con.size;
+    };
+    m.marcarRecorrido();
     elegir(v.lugarMapa || null);
   }
 
@@ -1958,6 +1969,7 @@
           const botonMio = programa.querySelector(".esp-mio");
           if (botonMio) botonMio.textContent = textoMio(elegidas);
           if (v.modo === "mio") dibujarResultadosJornada(jornada, programa);
+          mapasPrograma.get(jornada.id)?.marcarRecorrido?.();
           barraRecorrido(jornada, programa);
         }, 0);
         return;
