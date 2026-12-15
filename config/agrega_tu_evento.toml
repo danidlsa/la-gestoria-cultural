@@ -9,3 +9,9 @@ formulario = "https://tally.so/r/zEN7OZ"
 
 # El CSV de la pestaña pública (Archivo → Compartir → Publicar en la web → esa pestaña → CSV).
 csv = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTe36z4GVBkyFk5BuBzI1FuG7n5WwgXCxSTULxebNNA8IFvmSYp8vg8sxokIRwTrUoaPwtBGMHmDF5b/pub?gid=373903645&single=true&output=csv"
+
+# Eventos cancelados por su organizador: salen con la etiqueta "Suspendido" en vez de desaparecer. Va el id del evento
+# (el nombre de su afiche, p. ej. lagestoriacultural.uy/afiches/b26238609f0b.jpg) o su link de entradas.
+suspendidos = [
+    "b26238609f0b",  # Vinilo Inmersivo, Viti Bar, 18/12: lo canceló Claudio (comentario del formulario, 15/12/2026)
+]

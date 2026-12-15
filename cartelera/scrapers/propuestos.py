@@ -214,6 +214,9 @@ def scrapear(cliente: Cliente, ahora: datetime) -> tuple[list[EventoCrudo], list
     direccion_csv = configuracion().get("csv", "").strip()
     if not direccion_csv:
         return [], []  # el formulario todavía no está armado
+    # Eventos que el organizador avisó que se cancelaron: siguen en la cartelera con la etiqueta "Suspendido" (para
+    # quien ya lo tenía anotado), igual que los de los bares. Se nombran por id (el nombre del afiche) o por link.
+    suspendidos = {str(x).strip() for x in configuracion().get("suspendidos", [])}
     eventos, errores = [], []
     for datos in filas(cliente.texto(direccion_csv)):
         try:
@@ -222,6 +225,7 @@ def scrapear(cliente: Cliente, ahora: datetime) -> tuple[list[EventoCrudo], list
             errores.append(f"{datos.get('titulo')}: {type(error).__name__}: {error}")
             continue
         if armado:
+            armado.suspendido = armado.id_externo in suspendidos or armado.url in suspendidos
             if datos.get("afiche"):
                 problema = poner_afiche(cliente, armado, datos["afiche"])
                 if problema:
