@@ -34,7 +34,8 @@
 # borrador (en el aviso de GitHub, al final de cada renglón: <!-- ig:usuario-AAAAMMDD -->) y lo que cambia (o
 # descartar = true, para que no salga: lo que no es en Montevideo, por ejemplo): lugar, y si
 # el buscador no lo encuentra, lat y lon (también se puede poner direccion, barrio o bar = false), titulo (manda sobre
-# el aprobado en el aviso) e inicio ("2026-11-28T19:00:00-03:00", si el post confunde el día). Vale solo para esa
+# el aprobado en el aviso) e inicio ("2026-11-28T19:00:00-03:00", si el post confunde el día; una lista de esos, si
+# son varios días, como una feria de lunes a viernes). Vale solo para esa
 # fecha; las demás de la cuenta siguen igual. Están al final de este archivo.
 
 # [[bar]]
@@ -976,3 +977,22 @@ notas = "el 📍 marca la fecha y el lugar va abajo; la función del 18 es en Ca
 id = "barlarondacafe-20261209"
 suspendido = true
 notas = "Noches de ensayos abiertos con Víctor Hugo Andrade: se suspende hasta nuevo aviso por la alerta meteorológica (post nuevo con el afiche \"SUSPENDIDO!\"; el bar sigue abierto)"
+
+# Revisión de los eventos sin ubicación (15/12/2026): cuentas de municipios (itinerantes) con el lugar en el texto.
+[[correccion]]
+id = "municipiofmvd-20261214"
+lugar = "Plaza Huelga General"
+direccion = "Intercambiador Belloni"
+barrio = "Flor de Maroñas"
+lat = -34.8556
+lon = -56.1326
+inicio = ["2026-12-14T16:00:00-03:00", "2026-12-15T16:00:00-03:00", "2026-12-16T16:00:00-03:00",
+          "2026-12-17T16:00:00-03:00", "2026-12-18T16:00:00-03:00"]
+notas = "Feria de emprendimientos, de lunes 14 a viernes 18, de 16 a 20, en la Plaza Huelga General (ubicación de cuando ya salió, en noviembre). El post lo da como período y solo se leían el 14 y el 18"
+
+[[correccion]]
+id = "municipio_a-20261220"
+lugar = "Plaza 6"
+direccion = "Carlos María Ramírez y Agustín Muñoz"
+inicio = "2026-12-20T10:00:00-03:00"
+notas = "Encuentro de ajedrez: \"a la hora 10 en Plaza 6 (Carlos María Ramírez esq Agustín Muñoz)\". Sin coordenadas: si el buscador no encuentra la esquina, sigue en el aviso de sin ubicación"

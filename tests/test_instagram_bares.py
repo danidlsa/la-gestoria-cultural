@@ -650,6 +650,23 @@ def test_una_correccion_a_mano_cambia_el_titulo_y_el_dia(tmp_path, monkeypatch):
     assert (evento.titulo, evento.lugar.nombre, evento.lugar.direccion) == ("Charco: Pianobar", "Charco", "Maldonado 1477")
 
 
+def test_una_correccion_a_mano_con_varios_dias(tmp_path, monkeypatch):
+    # "Desde el lunes 14 al viernes 18": el post da un período y se leen solo las puntas; a mano van todos los días.
+    monkeypatch.setattr(ig, "CONFIG", tmp_path / "bares.toml")
+    dias = [f"2026-11-{d}T16:00:00-03:00" for d in (23, 24, 25, 26, 27)]
+    (tmp_path / "bares.toml").write_text(
+        '[[bar]]\nusuario = "municipiofmvd"\nitinerante = true\nbar = false\n\n'
+        '[[correccion]]\nid = "municipiofmvd-20261123"\nlugar = "Plaza Huelga General"\nlat = -34.8556\nlon = -56.1326\n'
+        f'inicio = {dias!r}\n'.replace("'", '"'), encoding="utf-8")
+    cuenta = {"usuario": "municipiofmvd", "itinerante": True, "bar": False}
+    (b,) = ig.borradores_del_post(_post(1, "Feria de emprendimientos: desde el lunes 23 al viernes 27 de noviembre, "
+                                           "de 16 a 20 horas.", "2026-11-18"), cuenta, {}, AHORA)
+    assert b["id"] == "municipiofmvd-20261123"
+    evento = ig.evento_de({**b, "aprobado": True}, AHORA)
+    assert [f.inicio.isoformat() for f in evento.funciones] == dias
+    assert (evento.lugar.nombre, evento.lugar.lat) == ("Plaza Huelga General", -34.8556)
+
+
 def test_dos_eventos_el_mismo_dia_en_lugares_distintos_no_se_juntan():
     cuenta = {"usuario": "cultus_uy", "nombre": "Casa Cultus", "direccion": "Piedras 604", "bar": False}
     ahora = datetime(2026, 11, 19, 9, 0, tzinfo=MVD)

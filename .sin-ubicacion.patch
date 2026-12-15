@@ -1,0 +1,244 @@
+diff --git a/cartelera/scrapers/instagram_bares.py b/cartelera/scrapers/instagram_bares.py
+index d589cb5..bbc97ce 100644
+--- a/cartelera/scrapers/instagram_bares.py
++++ b/cartelera/scrapers/instagram_bares.py
+@@ -1057,7 +1057,9 @@ def evento_de(b: dict, ahora: datetime) -> EventoCrudo | None:
+         if "titulo" in correccion:
+             b["titulo_aprobado"] = None
+         if "inicio" in correccion:
+-            b["funciones"] = [{"inicio": correccion["inicio"], "sin_hora": bool(correccion.get("sin_hora"))}]
++            # Uno o varios días: una feria "desde el lunes 14 al viernes 18" que el post da como período.
++            inicios = correccion["inicio"] if isinstance(correccion["inicio"], list) else [correccion["inicio"]]
++            b["funciones"] = [{"inicio": i, "sin_hora": bool(correccion.get("sin_hora"))} for i in inicios]
+     funciones = _funciones(b)
+     if b.get("muestra"):
+         funciones = _con_la_muestra(funciones, b, ahora)
+diff --git a/config/donde_pasa.toml b/config/donde_pasa.toml
+index c632587..b186177 100644
+--- a/config/donde_pasa.toml
++++ b/config/donde_pasa.toml
+@@ -20,6 +20,7 @@ lugares = [
+     "abalos-casa-de-cervezas",
+     "aguacate-bar",
+     "alto-cafe",
++    "alvarez-bar",
+     "anastasia",
+     "andromeda-bar-cooperativo",
+     "bar-andorra",
+@@ -29,6 +30,7 @@ lugares = [
+     "bluzz-bar",
+     "brecha-bar-y-cafe",
+     "cafe-brasilero",
++    "catarte",
+     "club-de-anita",
+     "cold-music-bar",
+     "cordon-beer",
+@@ -98,12 +100,14 @@ lugares = [
+     "casa-cultus",
+     "casona-maua",
+     "cedel-carrasco",
++    "centro-cultural-alba-roballo",
+     "centro-cultural-artesano",
+     "centro-cultural-club-fraternidad",
+     "centro-cultural-de-espana",
+     "centro-cultural-del-d",
+     "centro-cultural-del-oeste-casona-abayuba",
+     "centro-cultural-h-bosch",
++    "centro-cultural-la-experimental",
+     "centro-cultural-las-duranas",
+     "centro-cultural-terminal-goes",
+     "centro-cultural-utu-dr-pedro-figari",
+@@ -125,6 +129,7 @@ lugares = [
+     "espacio-quitapenas",
+     "fundacion-gonzalo-rodriguez",
+     "fundacion-mario-benedetti",
++    "gatiferia-americana",
+     "germina",
+     "impulsus",
+     "inju",
+@@ -148,6 +153,7 @@ lugares = [
+     "arteatro",
+     "asociacion-civil-joventango",
+     "asociacion-de-estudiantes-y-profesionales-catolicos-aepc",
++    "auditorio-de-facultad-de-artes",
+     "auditorio-vaz-ferreira",
+     "botanica-sala",
+     "casona-de-vilardebo",
+@@ -165,6 +171,7 @@ lugares = [
+     "espacio-zorilla",
+     "espacio-zorrilla",
+     "estudio-la-ratonera",
++    "instituto-nacional-de-artes-escenicas",
+     "joventango",
+     "la-gringa-teatro",
+     "la-incorrecta",
+@@ -260,6 +267,7 @@ lugares = [
+     "velodromo-municipal",
+     "velodromo-municipal-de-montevideo",
+     "world-trade-center-montevideo-tower-2",
++    "wtc-sala-auditorio",
+ ]
+ 
+ [aire_libre]
+@@ -277,6 +285,7 @@ lugares = [
+     "ciudad-vieja",
+     "espacio-para-las-infancias-de-ideas",
+     "estacionamiento-del-estadio-charrua",
++    "feria-ideas",
+     "feria-nocturna-del-buceo",
+     "feria-nocturna-parque-batlle",
+     "feria-nocturna-parque-rodo",
+@@ -305,6 +314,7 @@ lugares = [
+     "plaza-conaprole",
+     "plaza-de-deportes-n-o-5",
+     "plaza-de-la-bandera",
++    "plaza-de-la-diversidad",
+     "plaza-de-las-pioneras",
+     "plaza-de-los-treinta-y-tres",
+     "plaza-florencio-sanchez",
+@@ -370,6 +380,7 @@ lugares = [
+     "canelones-1963",
+     "canelones-2150",
+     "carmelo-1478",
++    "casa-natal-de-artigas",
+     "castillo-idiarte-borda",
+     "castillo-pittamiglio",
+     "ceibos-club",
+@@ -406,6 +417,7 @@ lugares = [
+     "gran-logia-femenina-del-uruguay",
+     "guarida-casa-de-libros",
+     "horizontes-sonoros",
++    "hum-3727",
+     "idea-libreria",
+     "iglesia-san-francisco-de-asis",
+     "indoor-karting",
+@@ -461,6 +473,7 @@ lugares = [
+     "museo-de-la-movilidad-y-las-identidades",
+     "museo-de-los-trabajadores-de-la-industria-frigorifica",
+     "museo-del-futbol",
++    "museo-el-juguetero",
+     "museo-figari",
+     "museo-figari-juan-c-gomez-1427",
+     "museo-gurvich",
+@@ -497,6 +510,7 @@ lugares = [
+     "pocho-kids",
+     "pocitos-dance-danzas-arabes-al-sharq-expat-belly-dance-santiago-vazquez-1147",
+     "pocitos-libros",
++    "puerta-de-ingreso-al-palacio-salvo",
+     "puro-verso",
+     "quinta-de-mendilaharsu",
+     "rambla-gandhi-633",
+diff --git a/config/instagram_bares.toml b/config/instagram_bares.toml
+index 9e1dcb3..dbd2d9a 100644
+--- a/config/instagram_bares.toml
++++ b/config/instagram_bares.toml
+@@ -34,7 +34,8 @@
+ # borrador (en el aviso de GitHub, al final de cada renglón: <!-- ig:usuario-AAAAMMDD -->) y lo que cambia (o
+ # descartar = true, para que no salga: lo que no es en Montevideo, por ejemplo): lugar, y si
+ # el buscador no lo encuentra, lat y lon (también se puede poner direccion, barrio o bar = false), titulo (manda sobre
+-# el aprobado en el aviso) e inicio ("2026-11-28T19:00:00-03:00", si el post confunde el día). Vale solo para esa
++# el aprobado en el aviso) e inicio ("2026-11-28T19:00:00-03:00", si el post confunde el día; una lista de esos, si
++# son varios días, como una feria de lunes a viernes). Vale solo para esa
+ # fecha; las demás de la cuenta siguen igual. Están al final de este archivo.
+ 
+ # [[bar]]
+@@ -976,3 +977,23 @@ notas = "el 📍 marca la fecha y el lugar va abajo; la función del 18 es en Ca
+ id = "barlarondacafe-20261209"
+ suspendido = true
+ notas = "Noches de ensayos abiertos con Víctor Hugo Andrade: se suspende hasta nuevo aviso por la alerta meteorológica (post nuevo con el afiche \"SUSPENDIDO!\"; el bar sigue abierto)"
++
++# Revisión de los eventos sin ubicación (15/12/2026): cuentas de municipios (itinerantes) con el lugar en el texto.
++[[correccion]]
++id = "municipiofmvd-20261214"
++lugar = "Plaza Huelga General"
++direccion = "Intercambiador Belloni"
++barrio = "Flor de Maroñas"
++lat = -34.8556
++lon = -56.1326
++inicio = ["2026-12-14T16:00:00-03:00", "2026-12-15T16:00:00-03:00", "2026-12-16T16:00:00-03:00",
++          "2026-12-17T16:00:00-03:00", "2026-12-18T16:00:00-03:00"]
++notas = "Feria de emprendimientos, de lunes 14 a viernes 18, de 16 a 20, en la Plaza Huelga General (ubicación de cuando ya salió, en noviembre). El post lo da como período y solo se leían el 14 y el 18"
++
++[[correccion]]
++id = "municipio_a-20261220"
++lugar = "Plaza 6"
++direccion = "Carlos María Ramírez y Agustín Muñoz"
++inicio = "2026-12-20T10:00:00-03:00"
++notas = "Encuentro de ajedrez: \"a la hora 10 en Plaza 6 (Carlos María Ramírez esq Agustín Muñoz)\". Sin coordenadas: si el buscador no encuentra la esquina, sigue en el aviso de sin ubicación"
++
+diff --git a/config/lugares_alias.toml b/config/lugares_alias.toml
+index daf6052..6c559f2 100644
+--- a/config/lugares_alias.toml
++++ b/config/lugares_alias.toml
+@@ -128,6 +128,10 @@ alias = ["VOU"]
+ id = "emile-club"
+ nombre = "Emile Club"
+ alias = ["EMILE CLUB", "Emile", "Mercedes 1820"]
++# Mientrada pone solo "Emile", sin dirección, y el buscador no lo encuentra por nombre (15/12/2026).
++direccion = "Mercedes 1820"
++lat = -34.9007006
++lon = -56.177957
+ 
+ # Noche de las Librerías 2026: su dirección es una esquina y OpenStreetMap no la encuentra. Ubicación tomada de
+ # su ficha en Google Maps (7/11/2026). El mapa de la Intendencia dice "Buceo", pero queda en Bolívar.
+@@ -453,3 +457,32 @@ direccion = "Colón y Cerrito"
+ barrio = "Ciudad Vieja"
+ lat = -34.9055
+ lon = -56.2104
++
++# Revisión de los eventos sin ubicación (15/12/2026): salas que ya conocíamos, pero con otro nombre.
++# Redtickets a veces pone la esquina en lugar del nombre del anfiteatro.
++[[lugar]]
++id = "anfiteatro-canario-luna"
++nombre = "Anfiteatro Canario Luna"
++alias = ["Anfiteatro Washington \"Canario\" Luna", "Avenida Dámaso Antonio Larrañaga & Pres. Ingeniero José Serrato"]
++direccion = "Av. Dámaso Antonio Larrañaga y Pres. Ing. José Serrato"
++lat = -34.86184
++lon = -56.151879
++
++# Redtickets dice "WTC (Sala Auditorio)"; Tickantel, "Auditorio World Trade Center".
++[[lugar]]
++id = "wtc-sala-auditorio"
++nombre = "WTC (Sala Auditorio)"
++alias = ["Auditorio World Trade Center", "Auditorio WTC"]
++direccion = "Dr. Luis Bonavita 1294"
++lat = -34.902821
++lon = -56.134717
++
++# Mientrada la nombra sin dirección y el buscador no la encuentra. Dirección y ubicación de cuando salió con
++# dirección (lugares.json, noviembre de 2026).
++[[lugar]]
++id = "sala-mandragora"
++nombre = "Sala Mandrágora"
++alias = ["Teatro MANDRÁGORA Escuela de Artes", "Teatro Mandrágora"]
++direccion = "Dr. Javier Barrios Amorín 1312"
++lat = -34.906059
++lon = -56.184418
+diff --git a/tests/test_instagram_bares.py b/tests/test_instagram_bares.py
+index 6d22b0e..07d845d 100644
+--- a/tests/test_instagram_bares.py
++++ b/tests/test_instagram_bares.py
+@@ -650,6 +650,23 @@ def test_una_correccion_a_mano_cambia_el_titulo_y_el_dia(tmp_path, monkeypatch):
+     assert (evento.titulo, evento.lugar.nombre, evento.lugar.direccion) == ("Charco: Pianobar", "Charco", "Maldonado 1477")
+ 
+ 
++def test_una_correccion_a_mano_con_varios_dias(tmp_path, monkeypatch):
++    # "Desde el lunes 14 al viernes 18": el post da un período y se leen solo las puntas; a mano van todos los días.
++    monkeypatch.setattr(ig, "CONFIG", tmp_path / "bares.toml")
++    dias = [f"2026-11-{d}T16:00:00-03:00" for d in (23, 24, 25, 26, 27)]
++    (tmp_path / "bares.toml").write_text(
++        '[[bar]]\nusuario = "municipiofmvd"\nitinerante = true\nbar = false\n\n'
++        '[[correccion]]\nid = "municipiofmvd-20261123"\nlugar = "Plaza Huelga General"\nlat = -34.8556\nlon = -56.1326\n'
++        f'inicio = {dias!r}\n'.replace("'", '"'), encoding="utf-8")
++    cuenta = {"usuario": "municipiofmvd", "itinerante": True, "bar": False}
++    (b,) = ig.borradores_del_post(_post(1, "Feria de emprendimientos: desde el lunes 23 al viernes 27 de noviembre, "
++                                           "de 16 a 20 horas.", "2026-11-18"), cuenta, {}, AHORA)
++    assert b["id"] == "municipiofmvd-20261123"
++    evento = ig.evento_de({**b, "aprobado": True}, AHORA)
++    assert [f.inicio.isoformat() for f in evento.funciones] == dias
++    assert (evento.lugar.nombre, evento.lugar.lat) == ("Plaza Huelga General", -34.8556)
++
++
+ def test_dos_eventos_el_mismo_dia_en_lugares_distintos_no_se_juntan():
+     cuenta = {"usuario": "cultus_uy", "nombre": "Casa Cultus", "direccion": "Piedras 604", "bar": False}
+     ahora = datetime(2026, 11, 19, 9, 0, tzinfo=MVD)
