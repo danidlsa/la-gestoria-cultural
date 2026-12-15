@@ -35,7 +35,7 @@ import httpx
 from PIL import Image, ImageOps
 from rapidfuzz import fuzz
 
-from cartelera import grillas
+from cartelera import grillas, lector_ia
 from cartelera.categorias import clasificar
 from cartelera.extraer import precio_de, recortar
 from cartelera.geo import sin_tildes
@@ -106,7 +106,7 @@ _DIA_SOLO = re.compile(rf"\b{_DIA}\b(?!\s+\d)")
 _HOY = re.compile(r"\b(hoy|esta\s+noche)\b")
 _MANANA = re.compile(r"(?<!la )\bmanana\b")  # "mañana", pero no "a la mañana"
 _HORA = re.compile(
-    r"\b(?:a|desde|de)\s+las\s+(\d{1,2})(?:[:.](\d{2}))?\b"  # "a las 21", "desde las 20.30"
+    r"\b(?:(?:a|desde|de)\s+las|a\s+la\s+hora)\s+(\d{1,2})(?:[:.](\d{2}))?\b"  # "a las 21", "desde las 20.30", "a la hora 10"
     r"|\b(\d{1,2})[:.](\d{2})\s*(?:h|hs|hrs|horas)\b"  # "20.30 hs"
     r"|\b(\d{1,2}):(\d{2})\b"  # "21:30"
     # "17-22h", "18.30 a 20.30 h": la primera. No el mes de una fecha ni un día: "29/11 - 15hs" y "Jueves 26 - 20hs"
@@ -306,11 +306,21 @@ def _por_venir(funciones: list[tuple[datetime, bool]], ahora: datetime) -> bool:
     return any(f.date() >= ahora.date() if sin_hora else f >= ahora - timedelta(hours=3) for f, sin_hora in funciones)
 
 
+def hora_unica(texto: str, lista: list[dict]) -> time | None:
+    """La hora de todo el post, si es una sola: la de los bloques o, si ninguno la dice, la de la presentación.
+
+    "Los sábados a las 19:15 leemos en voz alta…" y abajo "-Sábados 12 y 19 de diciembre": las fechas, a las 19:15.
+    """
+    todas = {h for b in lista for h in [hora_principal(" ".join(b["planos"]))] if h}
+    if not todas:
+        todas = {h for r in sin_tildes(texto or "").splitlines() for h in [hora_principal(r)] if h}
+    return next(iter(todas)) if len(todas) == 1 else None
+
+
 def leer_funciones(texto: str, publicado: datetime, ahora: datetime, con_hora: bool = True) -> list[datetime]:
     """Las funciones que anuncia un post (las que tienen hora; con `con_hora=False`, también las de hora a confirmar)."""
     lista = bloques(texto, publicado)
-    todas = {h for b in lista for h in [hora_principal(" ".join(b["planos"]))] if h}
-    unica = next(iter(todas)) if len(todas) == 1 else None
+    unica = hora_unica(texto, lista)
     return sorted({inicio for b in lista for inicio, sin_hora in _funciones_del_bloque(b, unica, publicado, ahora)
                    if not (con_hora and sin_hora)})
 
@@ -403,6 +413,17 @@ def cierre_de_muestra(texto: str, inauguracion: date) -> date | None:
     return _con_mes(int(encontrado.group(2)), mes, None, inauguracion)
 
 
+# Lo que queda de un renglón de horario después de sacarle la fecha y la hora ("de 9 a", "Desde las", "20:00",
+# "abierto de 9 a"): no es el nombre de nada.
+_SOLO_HORARIO = re.compile(r"^(?:\W|\d|\b(?:de|del|desde|a|al|las|los|partir|hasta|y|horas?|hs?|hrs|abiert[oa]s?|"
+                           r"horarios?|habitual|en|el)\b)*$", re.I)
+# Un renglón que termina en "para", "de", "con"…: el nombre sigue en el renglón de abajo ("Taller gratuito para" /
+# "niños en La Nocturna!").
+_SIGUE_ABAJO = re.compile(r"\b(?:para|de|del|con|en|y|a|al|por|el|la|los|las|sobre)$", re.I)
+# "… Piazzolla por los barrios con entrada libre": la entrada va aparte; lo de antes es el nombre.
+_ENTRADA_AL_FINAL = re.compile(r"\s*(?:,\s*)?(?:con\s+)?entrada\s+(?:libre|gratis|gratuita)\b.*$", re.I)
+
+
 def _limpiar(renglon: str) -> str:
     return re.sub(r"\s+", " ", _ADORNOS.sub(" ", renglon)).strip(" -–—:.,!¡")
 
@@ -414,7 +435,15 @@ def titulo_de(texto: str, cuenta: str) -> str:
     Gaspari" (de "Este miércoles en Noches De Ensayos Abiertos" y "Lali Gaspari").
     """
     renglones = [_limpiar(r) for r in (texto or "").splitlines()]
-    renglones = [r for r in renglones if len(re.sub(r"\W", "", r)) >= 4]
+    # Las cuentas mencionadas sin @ ("ferianocturnaparquerodo") no son renglones del texto.
+    renglones = [r for r in renglones if len(re.sub(r"\W", "", r)) >= 4 and not re.fullmatch(r"[a-z0-9._]{4,}", r)]
+    unidos: list[str] = []
+    for r in renglones:
+        if unidos and _SIGUE_ABAJO.search(unidos[-1]) and not _es_fecha(r):
+            unidos[-1] = f"{unidos[-1]} {r}"
+        else:
+            unidos.append(r)
+    renglones = unidos
     prefijo = None
     for i, limpio in enumerate(renglones):
         encabezado = _ENCABEZADO.match(limpio)
@@ -423,6 +452,9 @@ def titulo_de(texto: str, cuenta: str) -> str:
             limpio = limpio[encabezado.end():].strip(" -–—:.,!¡")
             if len(re.sub(r"\W", "", limpio)) < 4:
                 continue
+        recortado = _ENTRADA_AL_FINAL.sub("", limpio).strip(" -–—:.,")
+        if recortado != limpio and len(re.sub(r"\W", "", recortado)) >= 12:
+            limpio = recortado
         if _PROPAGANDA.search(limpio) or re.fullmatch(r"[a-z0-9._]{4,}", limpio):
             continue
         sin_principio = _FECHA_AL_PRINCIPIO.sub("", limpio)
@@ -430,7 +462,7 @@ def titulo_de(texto: str, cuenta: str) -> str:
         sin_fecha = re.sub(r"\s+(?:este|esta|el|la|del|de|en|por)$", "", sin_fecha, flags=re.I)  # "…por eso este 24 de dic"
         # La hora también va aparte: "SPAGUETTI WESTERN 22 hs" es "SPAGUETTI WESTERN".
         sin_fecha = re.sub(r"\s*[-–·,/|]?\s*\b\d{1,2}(?:[:.]\d{2})?\s*(?:h|hs|hrs|horas)\b.*$", "", sin_fecha, flags=re.I).strip(" -–—:.,")
-        if len(re.sub(r"\W", "", sin_fecha)) < 4:
+        if len(re.sub(r"\W", "", sin_fecha)) < 4 or _SOLO_HORARIO.match(sin_fecha):
             continue
         if sin_principio != limpio and i + 1 < len(renglones):
             abajo = renglones[i + 1]
@@ -595,6 +627,10 @@ _SIN_NOMBRE = re.compile(r"a confirmar|cerrado|^\W*$", re.I)
 _DATOS_PRACTICOS = re.compile(r"entradas|venta|reserv|cubierto|precio|\$|whatsapp|tel[eé]fono", re.I)
 
 
+# "Espacio Quitapenas, Paysandú 847": un lugar con su dirección (nombre, calle y número), no el nombre de la función.
+_DIRECCION = re.compile(r",\s*[A-ZÁÉÍÓÚÑ][\wáéíóúñ.]*(?:\s+[\wáéíóúñ.]+){0,3}\s+\d{2,5}\b")
+
+
 def titulo_del_bloque(originales: list[str]) -> str | None:
     """El nombre de lo que pasa ese día: lo que sigue a "Jueves 12:" o, si no hay nada, el renglón de abajo."""
     # "📌 Jue. 19.11 · 18:30 — Leila Guerriero conversa…": el nombre es lo que sigue a la raya, no a los dos puntos de la hora.
@@ -604,7 +640,7 @@ def titulo_del_bloque(originales: list[str]) -> str | None:
     candidatos = ([primero[1]] if len(primero) > 1 else []) + originales[1:2]
     for candidato in candidatos:
         # Ni el lugar (📍) ni la venta de entradas o el precio son el nombre de lo que pasa ese día.
-        if "📍" in candidato or _DATOS_PRACTICOS.search(candidato):
+        if "📍" in candidato or _DATOS_PRACTICOS.search(candidato) or _DIRECCION.search(candidato):
             continue
         limpio = re.sub(r"\s+", " ", _ADORNOS.sub(" ", candidato)).strip()
         # "Jueves 26 - 20hs: Misterios del Salvo": la hora del principio no es parte del nombre.
@@ -713,7 +749,7 @@ def _un_borrador(cuenta: dict, perfil: dict, post: dict, publicado: datetime, fu
     muestra = es_inauguracion_de_muestra(texto)
     hasta = cierre_de_muestra(texto, _dia(lista[0][0])) if muestra else None
     imagen = post.get("media_url") if post.get("media_type") in ("IMAGE", "CAROUSEL_ALBUM") else None
-    del_bar = cuenta.get("nombre") or perfil.get("name") or cuenta["usuario"]
+    del_bar = letras_comunes(cuenta.get("nombre") or perfil.get("name") or cuenta["usuario"])
     nombre, direccion = lugar_del_texto(texto)
     # Solo una dirección, y no es la del lugar ("📍 Maciel 1384" en la cuenta de un cineclub del Cerro): la función es
     # en otro lado, que se nombra por esa dirección.
@@ -875,12 +911,15 @@ def _borradores_del_texto(post: dict, cuenta: dict, perfil: dict, ahora: datetim
     if ahora - publicado > ANTIGUEDAD_MAXIMA or _CONVOCATORIA.search(sin_tildes(texto[:300])):
         return []
     lista = bloques(texto, publicado)
-    todas = {h for b in lista for h in [hora_principal(" ".join(b["planos"]))] if h}
-    unica = next(iter(todas)) if len(todas) == 1 else None
-    del_bar = cuenta.get("nombre") or perfil.get("name") or cuenta["usuario"]
+    unica = hora_unica(texto, lista)
+    del_bar = letras_comunes(cuenta.get("nombre") or perfil.get("name") or cuenta["usuario"])
     # Una agenda: varios días, cada uno con su nombre ("Jueves 12: SPAGUETTI WESTERN", "Viernes 13: PROYECTO OLDIES").
     dias = {f for b in lista for f, _ in b["fechas"]}
-    titulos = [titulo_del_bloque(b["originales"]) for b in lista]
+    # Un bloque que solo dice dónde ("📍 17 de diciembre | 20 h" y abajo "Espacio Quitapenas, Paysandú 847") es una
+    # función de lo que anuncia todo el post, en ese lugar: lleva el título del post.
+    general = titulo_de(texto, del_bar)
+    titulos = [titulo_del_bloque(b["originales"]) or (general if _DIRECCION.search(" ".join(b["originales"][:2])) else None)
+               for b in lista]
     # Las funciones se cuentan desde el post, no desde hoy: así el borrador conserva su identificador (el de su primer
     # día) aunque ese día ya haya pasado. Las que ya pasaron no se publican (ver evento_de).
     if len(dias) >= 2 and sum(1 for t in titulos if t) >= 2:
@@ -1092,6 +1131,29 @@ def _donde(lugar: LugarCrudo, catalogo) -> str:
 AGREGAR_DIRECCION = "AGREGAR DIRECCIÓN"
 
 
+def lectura_de_la_ia(ia: dict | None, funciones: list[Funcion]) -> str:
+    """EN PRUEBA: lo que leyó la IA para este borrador, en un renglón del aviso, con ⚠️ si no coincide con las reglas
+    en el día o la hora. Solo se muestra: lo que sale en el sitio sigue siendo lo de las reglas."""
+    if not ia:
+        return ""
+    if not ia.get("es_evento"):
+        return f"  GG ⚠️ no es un evento: {ia.get('motivo') or 'sin motivo'}\n"
+    if ia.get("sin_ese_dia"):
+        dias = ", ".join(f"{date.fromisoformat(d):%d/%m}" for d in ia.get("dias") or [] if re.fullmatch(r"\d{4}-\d\d-\d\d", d or ""))
+        return f"  GG ⚠️ no encuentra este día en el post (lee: {dias or 'ningún día'})\n"
+    dia = funciones[0].inicio.date().isoformat() if funciones else None
+    hora_ia = next((f.get("hora") for f in ia.get("funciones") or [] if f.get("dia") == dia), None)
+    hora_reglas = None if not funciones or funciones[0].sin_hora else f"{funciones[0].inicio:%H:%M}"
+    partes = [f"**{(ia.get('titulo') or '').replace('*', '')}**", hora_ia or "sin hora"]
+    if ia.get("lugar"):
+        partes.append(ia["lugar"] + (f", {ia['direccion']}" if ia.get("direccion") else ""))
+    if ia.get("categoria"):
+        partes.append(ia["categoria"])
+    aviso = " · ⚠️ otra hora" if (hora_ia or None) != hora_reglas else ""
+    # "**…**" en este renglón no se confunde con el título: leer_casillas toma el del renglón de la casilla.
+    return f"  GG: {' · '.join(partes)}{aviso}\n"
+
+
 def direcciones_del_aviso(cuerpos: list[str]) -> dict[str, str]:
     """Las direcciones escritas en los avisos en lugar de «AGREGAR DIRECCIÓN», por borrador: {"bar-20261121": "…"}."""
     resultado: dict[str, str] = {}
@@ -1131,6 +1193,7 @@ def renglon_del_borrador(b: dict, ahora: datetime | None = None, catalogo=None) 
             f"  🗓️ {_cuando_muestra(funciones, hasta) if muestra else ' · '.join(_cuando(f) for f in funciones)}\n"
             f"  {_donde(lugar, catalogo)}\n"
             + ("  🖼️ la fecha sale del afiche, leído con OCR: revisala\n" if b.get("fecha_del_afiche") else "")
+            + lectura_de_la_ia(b.get("ia"), funciones)
             + f"  🔗 {post}\n"
             + f"  ✏️ [corregir]({link_para_corregir(b, ahora)})\n"
             f"  > {extracto}\n")
@@ -1314,6 +1377,8 @@ def scrapear(cliente, ahora: datetime) -> tuple[list[EventoCrudo], list[str]]:
         estado: dict[str, str] = {}
         leidos: list[dict] = []
         ocr_antes, ocr_ahora = cargar_ocr(), {}
+        # EN PRUEBA: una segunda lectura con IA que solo se muestra en el aviso (ver cartelera/lector_ia.py).
+        lector = lector_ia.Lector(imagenes)
         try:
             estado_anterior = json.loads(ESTADO.read_text(encoding="utf-8"))
         except (OSError, ValueError):
@@ -1361,6 +1426,10 @@ def scrapear(cliente, ahora: datetime) -> tuple[list[EventoCrudo], list[str]]:
                 except (KeyError, ValueError) as error:
                     errores.append(f"{usuario}: post raro ({type(error).__name__})")
                     continue
+                if nuevos and (lectura := lector.leer(post, cuenta, letras_comunes(cuenta.get("nombre") or perfil.get("name")
+                                                                                  or usuario))):
+                    for nuevo in nuevos:
+                        nuevo["ia"] = lector_ia.para_el_borrador(lectura, nuevo["funciones"][0]["inicio"][:10])
                 for nuevo in nuevos:
                     sumar(esta_corrida, nuevo)
                 publicado = datetime.fromisoformat(post["timestamp"].replace("+0000", "+00:00"))
@@ -1399,6 +1468,7 @@ def scrapear(cliente, ahora: datetime) -> tuple[list[EventoCrudo], list[str]]:
         ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=1), encoding="utf-8")
         # Solo lo de los posts que se leyeron ahora: lo de posts que ya no están se olvida.
         OCR_LEIDOS.write_text(json.dumps(ocr_ahora, ensure_ascii=False, indent=1), encoding="utf-8")
+        lector.cerrar()
         sin_leer = [f"@{u}" for u, e in estado.items() if e.startswith("no se pudo")]
         if cortado:
             errores.append(f"Meta cortó por límite de pedidos: {por_el_limite} cuentas sin leer (van primero la próxima vez)")
