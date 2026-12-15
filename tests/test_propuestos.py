@@ -98,6 +98,22 @@ def test_scrapear_avisa_lo_aprobado_que_esta_incompleto(monkeypatch, ahora):
     assert errores == ["Sin link: falta la sala, el link o una fecha que se entienda"]  # lo pasado no es un error
 
 
+def test_cancelado_por_el_organizador_sale_suspendido(monkeypatch, tmp_path, ahora):
+    class Cliente:
+        def texto(self, url):
+            return CSV
+
+    monkeypatch.setattr(propuestos, "DIR_AFICHES", tmp_path)
+    jazz = propuestos.armar_evento(propuestos.filas(CSV)[0], ahora)
+    monkeypatch.setattr(propuestos, "configuracion", lambda: {
+        "csv": "https://x.uy/pub?output=csv",
+        "suspendidos": [jazz.id_externo, "https://redtickets.uy/evento/TALLER/34000/"],
+    })
+    eventos, _ = propuestos.scrapear(Cliente(), ahora)
+    suspendidos = {e.titulo: e.suspendido for e in eventos}
+    assert suspendidos == {"Noche de jazz en el patio": True, "Taller de grabado": True, "Show en el interior": False}
+
+
 def test_pagina_del_formulario():
     assert formulario_para_agregar({"formulario": ""}) is None
     assert formulario_para_agregar({"formulario": "https://ejemplo.com/form"}) is None
