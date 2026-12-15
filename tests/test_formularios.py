@@ -1,5 +1,6 @@
 import json
 from datetime import datetime
+from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 from zoneinfo import ZoneInfo
 
@@ -217,3 +218,79 @@ def test_la_cuenta_sale_de_la_pagina_del_post(repo, monkeypatch):
     pagina = "<html>Iniciá sesión</html>"
     with pytest.raises(ValueError, match="cuenta"):
         f.sumar(12, cuerpo_de_formulario(f.CAMPOS_SUMAR, {"link": "https://www.instagram.com/p/XyZ_1/"}), AHORA)
+
+
+EMBED = ('<div class="Header"><a class="UsernameLink"><span class="UsernameText">espacio.x</span></a></div>'
+         '<img class="EmbeddedMediaImage" alt="Publicación" src="https://cdn.example/afiche.jpg?a=1&amp;b=2">'
+         '<div class="Caption"><a class="CaptionUsername" href="https://www.instagram.com/espacio.x/">espacio.x</a>'
+         '<br><br>Muestra de fin de año<br>Sábado 12 de diciembre, 19 h &amp; brindis <a href="/otra/">@otra</a></div>'
+         '<div class="Footer">Agrega un comentario...</div>')
+
+
+def test_la_pagina_para_insertar_trae_cuenta_texto_y_afiche(repo, monkeypatch):
+    pedidos = []
+
+    def responder(pedido: httpx.Request) -> httpx.Response:
+        pedidos.append(str(pedido.url))
+        if pedido.url.path.endswith("/embed/captioned/"):
+            return httpx.Response(200, text=EMBED)
+        return httpx.Response(200, text="<html>Iniciá sesión</html>")
+    monkeypatch.setattr(ig, "TRANSPORTE", httpx.MockTransport(responder))
+    assert f.pagina_del_post("XyZ_1") == {"usuario": "espacio.x", "imagen": "https://cdn.example/afiche.jpg?a=1&b=2",
+                                          "texto": "Muestra de fin de año\nSábado 12 de diciembre, 19 h & brindis @otra"}
+    assert pedidos == ["https://www.instagram.com/p/XyZ_1/embed/captioned/"]  # con la cuenta ya alcanza
+
+
+def test_sumar_de_una_cuenta_personal_sin_escribir_nada(repo, monkeypatch):
+    """Ni la cuenta ni el día: la cuenta y el texto salen de la página para insertar, y el post se lee con las reglas."""
+    monkeypatch.setenv("INSTAGRAM_TOKEN", "clave")
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+
+    def responder(pedido: httpx.Request) -> httpx.Response:
+        if pedido.url.host == "www.instagram.com":
+            return httpx.Response(200, text=EMBED if pedido.url.path.endswith("/embed/captioned/") else "")
+        if pedido.url.path.endswith("/me"):
+            return httpx.Response(200, json={"instagram_business_account": {"id": "999"}})
+        return httpx.Response(200, json={"error": {"message": "Invalid user id", "code": 110}})
+    monkeypatch.setattr(ig, "TRANSPORTE", httpx.MockTransport(responder))
+    _, comentario = f.sumar(14, cuerpo_de_formulario(f.CAMPOS_SUMAR, {"link": "https://www.instagram.com/p/XyZ_1/?igsh=x"}), AHORA)
+    assert "Listo" in comentario and "GG" not in comentario
+    ((id_, suelto),) = ig.cargar_sueltos().items()
+    assert id_ == "espacio.x-20261212" and suelto["funciones"][0]["inicio"] == "2026-12-12T19:00:00-03:00"
+
+
+def test_sumar_con_gg(repo, monkeypatch):
+    """Con la clave, el post lo lee GG: el título, los días y el lugar que dice el afiche, aunque el texto no los traiga."""
+    monkeypatch.setenv("GEMINI_API_KEY", "clave")
+    monkeypatch.setenv("GEMINI_MODELO", "gemini-x-flash-lite")
+    monkeypatch.setattr(f.lector_ia, "LEIDOS", ia_json := Path("ia.json"))
+    lectura = {"es_evento": True, "actividades": [
+        {"titulo": "Hiedra se mueve", "funciones": [{"dia": "2026-12-08", "hora": "19:30"}, {"dia": "2026-12-09", "hora": None}],
+         "lugar": "Espacio Hiedra", "direccion": "Juan Ramón Gómez 3171", "categoria": "exposicion"},
+        {"titulo": "Algo que ya pasó", "funciones": [{"dia": "2026-11-20", "hora": "20:00"}], "categoria": "teatro"}]}
+    pedidos = []
+
+    def responder(pedido: httpx.Request) -> httpx.Response:
+        pedidos.append(pedido)
+        if pedido.url.host == "generativelanguage.googleapis.com":
+            return httpx.Response(200, json={"candidates": [{"content": {"parts": [{"text": json.dumps(lectura)}]}}]})
+        if pedido.url.host == "cdn.example":
+            return httpx.Response(200, content=b"jpg", headers={"content-type": "image/jpeg"})
+        if pedido.url.path.endswith("/me"):
+            return httpx.Response(200, json={"instagram_business_account": {"id": "999"}})
+        post = {**POST, "caption": "Se viene 🌿 Les esperamos", "media_type": "IMAGE", "media_url": "https://cdn.example/a.jpg"}
+        return httpx.Response(200, json={"business_discovery": {"name": "Colectivo", "media": {"data": [post]}}})
+    monkeypatch.setenv("INSTAGRAM_TOKEN", "clave")
+    monkeypatch.setattr(ig, "TRANSPORTE", httpx.MockTransport(responder))
+    _, comentario = f.sumar(15, cuerpo_de_formulario(f.CAMPOS_SUMAR, {"link": "https://www.instagram.com/p/XyZ_1/",
+                                                                             "cuenta": "colectivo"}), AHORA.replace(day=7))
+    assert "(lo leyó GG)" in comentario and "IA" not in comentario
+    ((id_, suelto),) = ig.cargar_sueltos().items()
+    assert id_ == "colectivo-20261208" and len(suelto["funciones"]) == 2
+    evento = ig.evento_de(suelto, AHORA.replace(day=7))
+    assert evento.lugar.nombre == "Espacio Hiedra" and evento.lugar.direccion == "Juan Ramón Gómez 3171"
+    assert evento.categoria == "exposicion" and "Hiedra se mueve" in evento.titulo
+    assert not ia_json.exists()  # lo leído no se guarda: ia.json es de la corrida grande
+    # El afiche fue con el pedido a GG.
+    gg = next(p for p in pedidos if p.url.host == "generativelanguage.googleapis.com")
+    assert "inline_data" in gg.content.decode()
