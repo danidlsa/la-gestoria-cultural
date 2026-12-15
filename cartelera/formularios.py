@@ -5,8 +5,9 @@ apenas se mandan:
   ya completado con lo que va a salir en el sitio (título, día, hora, lugar, dirección, categoría). Se cambia solo lo que
   está mal; lo distinto se guarda en `datos/instagram/correcciones.json` (manda sobre las `[[correccion]]` del toml), el
   renglón del aviso se actualiza y queda tildado, y el formulario se cierra solo.
-- **Sumar un post de Instagram.** Un post suelto de una cuenta que no vale la pena leer todos los días: con el link y la
-  cuenta, se lee con la misma API y las mismas reglas (y OCR del afiche) que las cuentas de la lista. El borrador queda en
+- **Sumar un post de Instagram.** Un post suelto de una cuenta que no vale la pena leer todos los días: alcanza con el
+  link (la cuenta sale de la página pública del post). Lo lee GG (texto y afiche) y, si no hay GG, las mismas reglas (y
+  OCR del afiche) que las cuentas de la lista; una cuenta personal, que la API no lee, desde la página. El borrador queda en
   `datos/instagram/sueltos.json`, ya aprobado: el renglón (tildado) se agrega al mismo formulario, que pasa a contar
   como un aviso más (se puede destildar o corregir ahí).
 
@@ -14,6 +15,7 @@ Solo se procesan los formularios de la dueña del repo (lo controla el workflow)
 actualización siguiente.
 """
 
+import html
 import json
 import logging
 import os
@@ -26,6 +28,7 @@ from urllib.parse import quote, urlencode
 
 import httpx
 
+from cartelera import lector_ia
 from cartelera.geo import sin_tildes
 from cartelera.http import USER_AGENT
 from cartelera.modelo import Categoria
@@ -325,34 +328,62 @@ def corregir(numero: int, cuerpo: str, ahora: datetime) -> str:
 _CODIGO = re.compile(r"instagram\.com/(?:([\w.]+)/)?(?:p|reel|reels|tv)/([\w-]+)")
 
 
-def usuario_de(cuenta: str, link: str) -> str | None:
-    """La cuenta escrita ("@bar", "bar", "instagram.com/bar") o, si no, la del link (algunos la traen)."""
+def usuario_de(cuenta: str, link: str, pagina: dict | None = None) -> str | None:
+    """La cuenta escrita ("@bar", "bar", "instagram.com/bar"), la del link (algunos la traen) o la de la página."""
     if cuenta := cuenta.strip():
         cuenta = re.sub(r"^(https?://)?(www\.)?instagram\.com/", "", cuenta).strip("@/ ").split("/")[0].split("?")[0]
         return cuenta.lower() or None
     if (m := _CODIGO.search(link)) and m.group(1):
         return m.group(1).lower()
-    return cuenta_desde_la_pagina(link)
+    if pagina is None:
+        pagina = pagina_del_post(m.group(2)) if m else {}
+    return pagina.get("usuario")
 
 
 # La página pública del post dice de quién es: <meta property="og:url" content="https://www.instagram.com/bar/p/…/">.
 _DE_LA_PAGINA = re.compile(r'og:url"\s+content="https://www\.instagram\.com/([\w.]+)/(?:p|reel|tv)/')
-# Desde un celu o una compu Instagram la muestra sin pedir sesión; desde servidores, a veces no (ahí se avisa).
+# La versión "para insertar en otra página" (/embed/captioned/) trae además el texto y el afiche. Es la que Instagram
+# muestra sin pedir sesión, porque está hecha para que otros sitios la muestren (15/12/2026: desde GitHub Actions, la
+# página común del post pedía iniciar sesión y la cuenta llegaba vacía).
+_EMBED_USUARIO = re.compile(r'class="UsernameText"[^>]*>([\w.]+)<')
+_EMBED_TEXTO = re.compile(r'class="Caption">\s*<a class="CaptionUsername"[^>]*>[^<]*</a>(.*?)</div>', re.DOTALL)
+_EMBED_IMAGEN = re.compile(r'<img class="EmbeddedMediaImage"[^>]*?src="([^"]+)"')
+# Desde un celu o una compu Instagram la muestra sin pedir sesión; desde servidores, a veces no.
 NAVEGADOR = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) "
              "Version/18.0 Safari/605.1.15")
 
 
+def _texto_del_html(html_: str) -> str:
+    html_ = re.sub(r"<br\s*/?>", "\n", html_)
+    return html.unescape(re.sub(r"<[^>]+>", "", html_)).strip()
+
+
+def pagina_del_post(codigo: str) -> dict[str, str]:
+    """De quién es el post y, si se puede, su texto y su afiche (usuario, texto, imagen), de las páginas públicas."""
+    datos: dict[str, str] = {}
+    with httpx.Client(timeout=20, headers={"User-Agent": NAVEGADOR, "Accept-Language": "es"}, follow_redirects=True,
+                      transport=ig.TRANSPORTE) as http:
+        for direccion in (f"https://www.instagram.com/p/{codigo}/embed/captioned/", f"https://www.instagram.com/p/{codigo}/"):
+            try:
+                pagina = http.get(direccion).text
+            except httpx.HTTPError as error:
+                log.warning("formularios: no se pudo abrir %s (%s)", direccion, error)
+                continue
+            if m := _EMBED_USUARIO.search(pagina) or _DE_LA_PAGINA.search(pagina):
+                datos.setdefault("usuario", m.group(1).lower())
+            if (m := _EMBED_TEXTO.search(pagina)) and (texto := _texto_del_html(m.group(1))):
+                datos.setdefault("texto", texto)
+            if m := _EMBED_IMAGEN.search(pagina):
+                datos.setdefault("imagen", html.unescape(m.group(1)))
+            if "usuario" in datos:
+                break
+    if not datos:
+        log.warning("formularios: Instagram no mostró el post %s", codigo)
+    return datos
+
+
 def cuenta_desde_la_pagina(link: str) -> str | None:
-    if not (m := _CODIGO.search(link)):
-        return None
-    try:
-        with httpx.Client(timeout=20, headers={"User-Agent": NAVEGADOR, "Accept-Language": "es"}, follow_redirects=True,
-                          transport=ig.TRANSPORTE) as http:
-            html = http.get(f"https://www.instagram.com/p/{m.group(2)}/").text
-    except httpx.HTTPError as error:
-        log.warning("formularios: no se pudo abrir la página del post (%s)", error)
-        return None
-    return encontrada.group(1).lower() if (encontrada := _DE_LA_PAGINA.search(html)) else None
+    return pagina_del_post(m.group(2)).get("usuario") if (m := _CODIGO.search(link)) else None
 
 
 def leer_post(usuario: str, codigo: str) -> tuple[dict, dict] | None:
@@ -384,36 +415,97 @@ def _cuenta(usuario: str) -> dict:
     return {"usuario": usuario, "ocr": True, "bar": False}
 
 
+# Las categorías de GG que en la cartelera se llaman distinto.
+_CATEGORIA_DE_GG = {"infancias": "infantil"}
+
+
+def leer_con_gg(post: dict, cuenta: dict, perfil: dict, ahora: datetime) -> list[tuple[dict, dict]]:
+    """Los borradores del post según GG (Google Gemini, ver cartelera/lector_ia.py), cada uno con lo que GG leyó de
+    lugar, dirección y categoría (va como una corrección). Vacío si no hay clave, si GG no lo pudo leer o si dice que no
+    es un evento: ahí siguen las reglas. Lo leído no se guarda en datos/instagram/ia.json (eso es de la corrida grande)."""
+    if not lector_ia.clave():
+        return []
+    with httpx.Client(timeout=30, headers={"User-Agent": USER_AGENT}, follow_redirects=True,
+                      transport=ig.TRANSPORTE) as imagenes:
+        lector = lector_ia.Lector(imagenes, transport=ig.TRANSPORTE)
+        try:
+            del_bar = ig.letras_comunes(cuenta.get("nombre") or perfil.get("name") or cuenta["usuario"])
+            lectura = lector.leer(post, cuenta, del_bar)
+        finally:
+            if lector.http:
+                lector.http.close()
+    if not lectura or not lectura.get("es_evento"):
+        return []
+    publicado = datetime.fromisoformat(post["timestamp"].replace("+0000", "+00:00"))
+    texto = post.get("caption") or ""
+    leidos: dict[str, tuple[dict, dict]] = {}
+    for actividad in lectura.get("actividades") or []:
+        funciones = []
+        for funcion in actividad.get("funciones") or []:
+            try:
+                dia = date.fromisoformat(funcion.get("dia") or "")
+                hora = leer_hora(funcion.get("hora") or "")
+            except ValueError:
+                continue
+            funciones.append((_inicio(dia, hora), hora is None))
+        if not funciones or not (titulo := (actividad.get("titulo") or "").strip()):
+            continue
+        b = ig._un_borrador(cuenta, perfil, post, publicado, funciones, titulo, texto or titulo)
+        if not ig.vigente(b, ahora) or b["id"] in leidos:  # ya pasó, u otra actividad del mismo día (va la primera)
+            continue
+        categoria = _CATEGORIA_DE_GG.get(actividad.get("categoria") or "", actividad.get("categoria") or "")
+        extra = {"lugar": actividad.get("lugar") or "", "direccion": actividad.get("direccion") or "",
+                 "categoria": categoria if categoria in CATEGORIAS else ""}
+        leidos[b["id"]] = (b, extra)
+    return list(leidos.values())
+
+
 def sumar(numero: int, cuerpo: str, ahora: datetime) -> tuple[str, str]:
-    """Procesa un formulario "Sumar un post". Devuelve (renglones para el cuerpo, comentario); ValueError si no se puede."""
+    """Procesa un formulario "Sumar un post". Devuelve (renglones para el cuerpo, comentario); ValueError si no se puede.
+
+    El post se lee por la API de Meta si la cuenta es profesional; si no (o si no está entre los últimos), de la página
+    pública del post. Primero lo lee GG (texto y afiche); si no hay GG o no encuentra nada, las reglas (con OCR)."""
     campos = leer_formulario(cuerpo, CAMPOS_SUMAR)
     link = campos["link"].strip()
     if not (m := _CODIGO.search(link)):
         raise ValueError(f"no reconozco el link «{link}» (tiene que ser de un post: instagram.com/p/…)")
     codigo, link = m.group(2), f"https://www.instagram.com/p/{m.group(2)}/"
-    if not (usuario := usuario_de(campos["cuenta"], campos["link"])):
+    pagina = None if campos["cuenta"].strip() or m.group(1) else pagina_del_post(codigo)
+    if not (usuario := usuario_de(campos["cuenta"], campos["link"], pagina)):
         raise ValueError("no pude averiguar de qué cuenta es el post (Instagram no me mostró la página). Escribí la "
                          "cuenta en el formulario.")
     cuenta = _cuenta(usuario)
     a_mano = {k: campos[k] for k in ("titulo", "dia", "hora", "lugar", "direccion", "categoria")}
     try:
         leido = leer_post(usuario, codigo)
-    except ValueError:
-        if not a_mano["dia"]:
-            raise
-        leido = None
-    borradores: list[dict] = []
+        no_se_pudo = None
+    except ValueError as error:  # una cuenta personal: la API no la lee
+        leido, no_se_pudo = None, error
     if leido:
         post, perfil = leido
-        if ig.necesita_ocr(post, cuenta, ahora):
-            with httpx.Client(timeout=30, headers={"User-Agent": USER_AGENT}, follow_redirects=True,
-                              transport=ig.TRANSPORTE) as imagenes:
-                if (afiche := ig.leer_afiche(imagenes, post, {})) is not None:
-                    post = {**post, "texto_del_afiche": afiche}
-        borradores = ig.borradores_del_post(post, cuenta, perfil, ahora)
     else:
-        post = {"permalink": link, "caption": "", "timestamp": ahora.isoformat()}
+        if pagina is None:
+            pagina = pagina_del_post(codigo)
+        if not pagina.get("texto") and not pagina.get("imagen") and not a_mano["dia"]:
+            raise no_se_pudo or ValueError("no encontré el post entre los últimos de la cuenta, ni Instagram me mostró "
+                                           "la página. Completá el día (y la hora) en el formulario.")
+        post = {"permalink": link, "caption": (pagina or {}).get("texto", ""), "timestamp": ahora.isoformat()}
+        if (pagina or {}).get("imagen"):
+            post |= {"media_type": "IMAGE", "media_url": pagina["imagen"]}
         perfil = {}
+    extras: dict[str, dict] = {}
+    borradores: list[dict] = []
+    leyo_gg = False
+    if post.get("caption") or post.get("media_url"):
+        if de_gg := leer_con_gg(post, cuenta, perfil, ahora):
+            borradores, extras, leyo_gg = [b for b, _ in de_gg], {b["id"]: e for b, e in de_gg}, True
+        else:
+            if ig.necesita_ocr(post, cuenta, ahora):
+                with httpx.Client(timeout=30, headers={"User-Agent": USER_AGENT}, follow_redirects=True,
+                                  transport=ig.TRANSPORTE) as imagenes:
+                    if (afiche := ig.leer_afiche(imagenes, post, {})) is not None:
+                        post = {**post, "texto_del_afiche": afiche}
+            borradores = ig.borradores_del_post(post, cuenta, perfil, ahora)
     if not borradores:
         if not a_mano["dia"]:
             raise ValueError("leí el post pero no encuentro la fecha (o ya pasó). Completá el día (y la hora) en el "
@@ -434,16 +526,22 @@ def sumar(numero: int, cuerpo: str, ahora: datetime) -> tuple[str, str]:
         b["suelto"] = True
         sueltos[b["id"]] = b
     ig.guardar_sueltos(sueltos)
-    # Lo que se completó a mano manda sobre lo que salió del post (como una corrección).
-    if any(a_mano.values()):
-        for b in borradores:
-            campos_b = {**valores_actuales(b, ahora), **{k: v for k, v in a_mano.items() if v}, "descartar": ""}
+    # Lo que leyó GG (lugar, dirección, categoría) y lo que se completó a mano mandan sobre las reglas, como una
+    # corrección; lo escrito a mano, sobre todo.
+    for b in borradores:
+        pedido = {k: v for k, v in extras.get(b["id"], {}).items() if v}
+        if a_mano["lugar"]:  # otro lugar a mano: la dirección de GG era la del lugar que leyó GG
+            pedido.pop("direccion", None)
+        pedido |= {k: v for k, v in a_mano.items() if v}
+        if pedido:
+            campos_b = {**valores_actuales(b, ahora), **pedido, "descartar": ""}
             if cambios := cambios_pedidos(campos_b, b, ahora):
                 guardar_correccion(b["id"], cambios)
     renglones = "\n".join(renglon(b, ahora, True) for b in borradores)
     cuantos = "un evento" if len(borradores) == 1 else f"{len(borradores)} eventos"
-    comentario = (f"Listo ✅ Sumé {cuantos}, ya aprobado{'s' if len(borradores) > 1 else ''}: quedó arriba, en el cuerpo "
-                  f"de este issue. Si algo está mal, tocá ✏️ corregir; si no va, sacale el tilde.\n\n{CUANDO_SALE}")
+    comentario = (f"Listo ✅ Sumé {cuantos}, ya aprobado{'s' if len(borradores) > 1 else ''}"
+                  f"{' (lo leyó GG)' if leyo_gg else ''}: quedó arriba, en el cuerpo de este issue. Si algo está mal, "
+                  f"tocá ✏️ corregir; si no va, sacale el tilde.\n\n{CUANDO_SALE}")
     return renglones, comentario
 
 

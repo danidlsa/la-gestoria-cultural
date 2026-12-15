@@ -52,6 +52,9 @@ jobs:
       - name: Procesar el formulario
         env:
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          # GG lee el texto y el afiche de un post suelto (cartelera/lector_ia.py). Sin el secreto, van las reglas.
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODELO: ${{ vars.GEMINI_MODELO }}
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: uv run python -m cartelera formulario "$GITHUB_EVENT_PATH"
