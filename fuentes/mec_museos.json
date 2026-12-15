@@ -1,8 +1,8 @@
 {
  "fuente": "mec_museos",
- "corrida": "2026-12-14T10:06:07.158389-03:00",
+ "corrida": "2026-12-15T05:54:37.597667-03:00",
  "ok": true,
- "cantidad": 1,
+ "cantidad": 3,
  "errores": [],
  "eventos": [
   {
@@ -35,6 +35,94 @@
    "entradas": [
     {
      "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/calendario-actividades/presentacion-revista-cuenca-diaria",
+     "via": "mec_museos"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": "Ministerio de Educación y Cultura",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "mec_museos",
+   "id_externo": "ceremonia-entrega-premios-2026-camara-uruguaya-del-libro",
+   "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/calendario-actividades/ceremonia-entrega-premios-2026-camara-uruguaya-del-libro",
+   "titulo": "Ceremonia de entrega de premios 2026 de la Cámara Uruguaya del Libro",
+   "categoria": "otros",
+   "categoria_segura": false,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "Museo de Artes Decorativas – Palacio Taranco",
+    "direccion": "Circunvalación Durango entre 1 de Mayo y Solís",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-15T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/calendario-actividades/ceremonia-entrega-premios-2026-camara-uruguaya-del-libro",
+     "via": "mec_museos"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": "Ministerio de Educación y Cultura",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "mec_museos",
+   "id_externo": "visita-mediada-casa-museo-zorrilla-2",
+   "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/calendario-actividades/visita-mediada-casa-museo-zorrilla-2",
+   "titulo": "Visita mediada por la Casa Museo Zorrilla",
+   "categoria": "tour",
+   "categoria_segura": false,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "Museo Zorrilla",
+    "direccion": "José Luis Zorrilla de San Martín 96, Montevideo",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-16T15:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/calendario-actividades/visita-mediada-casa-museo-zorrilla-2",
      "via": "mec_museos"
     }
    ],

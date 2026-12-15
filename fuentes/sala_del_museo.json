@@ -1,8 +1,8 @@
 {
  "fuente": "sala_del_museo",
- "corrida": "2026-12-14T10:05:04.924134-03:00",
+ "corrida": "2026-12-15T05:53:34.397765-03:00",
  "ok": true,
- "cantidad": 7,
+ "cantidad": 8,
  "errores": [],
  "eventos": [
   {
@@ -53,52 +53,6 @@
   },
   {
    "fuente": "sala_del_museo",
-   "id_externo": "sotano-fest-6",
-   "url": "https://www.saladelmuseo.com.uy/shows/item/sotano-fest-6.html",
-   "titulo": "SOTANO FEST",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": null,
-   "lugar": {
-    "nombre": "Sala del Museo",
-    "direccion": "Rambla 25 de Agosto esq. Maciel",
-    "lat": -34.905789,
-    "lon": -56.212222,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-18T23:59:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://redtickets.uy/evento/SOTANO-FEST--18-de-Diciembre/34611/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [
-    "https://redtickets.uy/evento/SOTANO-FEST--18-de-Diciembre/34611/"
-   ],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "sala_del_museo",
    "id_externo": "trotsky-vengaran-13",
    "url": "https://www.saladelmuseo.com.uy/shows/item/trotsky-vengaran-13.html",
    "titulo": "TROTSKY VENGARAN",
@@ -136,6 +90,52 @@
    "region": "montevideo",
    "enlaces": [
     "https://redtickets.uy/evento/TROTSKY-VENGARAN/34786/"
+   ],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "sala_del_museo",
+   "id_externo": "sotano-fest-6",
+   "url": "https://www.saladelmuseo.com.uy/shows/item/sotano-fest-6.html",
+   "titulo": "SOTANO FEST",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "Sala del Museo",
+    "direccion": "Rambla 25 de Agosto esq. Maciel",
+    "lat": -34.905789,
+    "lon": -56.212222,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-18T23:59:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://redtickets.uy/evento/SOTANO-FEST--18-de-Diciembre/34611/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [
+    "https://redtickets.uy/evento/SOTANO-FEST--18-de-Diciembre/34611/"
    ],
    "ciclo": null,
    "etiquetas": [],
@@ -321,6 +321,50 @@
    "enlaces": [
     "https://redtickets.uy/evento/EL-FESTI-DE-LOS-FESTIS--26-DE-DICIEMBRE/35210/"
    ],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "sala_del_museo",
+   "id_externo": "robleis",
+   "url": "https://www.saladelmuseo.com.uy/shows/item/robleis.html",
+   "titulo": "ROBLEIS",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Robleis vuelve a Uruguay en el marco de su gira mundial 2027 Apto para todo público",
+   "lugar": {
+    "nombre": "Sala del Museo",
+    "direccion": "Rambla 25 de Agosto esq. Maciel",
+    "lat": -34.905789,
+    "lon": -56.212222,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-04-17T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.saladelmuseo.com.uy/shows/item/robleis.html",
+     "via": "sala_del_museo"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://www.saladelmuseo.com.uy/media/zoo/images/1080x1080_UR_083cb5084438a1cef7d4428410440b40.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,

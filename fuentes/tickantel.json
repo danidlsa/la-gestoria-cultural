@@ -1,59 +1,10 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-14T10:00:39.454410-03:00",
+ "corrida": "2026-12-15T05:44:47.856160-03:00",
  "ok": true,
- "cantidad": 51,
+ "cantidad": 56,
  "errores": [],
  "eventos": [
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021842",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021842/deriva-edicion-fernando-cabrera",
-   "titulo": "DERIVA - Edición Fernando Cabrera",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Deriva es un proyecto coral escénico del TUMP, que cada año se propone abordar el repertorio de un artista de la música popular uruguaya. En 2026, el artista elegido es Fernando Cabrera. El espectáculo reúne el trabajo realizado durante el año sobre parte de su repertorio, sumando una mirada…",
-   "lugar": {
-    "nombre": "Auditorio Adela Reta",
-    "direccion": null,
-    "lat": -34.90428,
-    "lon": -56.19871,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-14T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    }
-   ],
-   "precio": {
-    "desde": 450.0,
-    "hasta": 450.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021842/deriva-edicion-fernando-cabrera",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021842/Banner.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
   {
    "fuente": "tickantel",
    "id_externo": "40021489",
@@ -77,7 +28,7 @@
      "fin": null,
      "sin_hora": false,
      "sala": null,
-     "agotada": false
+     "agotada": true
     }
    ],
    "precio": {
@@ -408,50 +359,6 @@
   },
   {
    "fuente": "tickantel",
-   "id_externo": "40021867",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021867/gala-35-anos-ballet-al",
-   "titulo": "Gala 35 años Ballet AL",
-   "categoria": "danza",
-   "categoria_segura": false,
-   "descripcion_corta": "Un recorrido por grandes variaciones del repertorio clásico y contemporáneo, con obras de El Cascanueces, Who Cares?, La Esmeralda y otras piezas emblemáticas, acompañadas por la música de compositores como George Gershwin, Piotr Ilich Tchaikovsky y Astor Piazzolla entre otros. Edad máxima…",
-   "lugar": {
-    "nombre": "Auditorio Nelly Goitiño",
-    "direccion": null,
-    "lat": -34.90642,
-    "lon": -56.19628,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-17T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021867/gala-35-anos-ballet-al",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021867/Banner.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "tickantel",
    "id_externo": "40021687",
    "url": "https://tickantel.com.uy/ng/espectaculo/40021687/tmc-el-contrabajo-desde-bach-a-la-actualidad",
    "titulo": "TMC: El contrabajo desde Bach a la actualidad",
@@ -490,6 +397,50 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021687/Dic,_17_-_ADAPTACIONES_DIEGO_ZECHARIES_Tickantel.png",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40021867",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40021867/gala-35-anos-ballet-al",
+   "titulo": "Gala 35 años Ballet AL",
+   "categoria": "danza",
+   "categoria_segura": false,
+   "descripcion_corta": "Un recorrido por grandes variaciones del repertorio clásico y contemporáneo, con obras de El Cascanueces, Who Cares?, La Esmeralda y otras piezas emblemáticas, acompañadas por la música de compositores como George Gershwin, Piotr Ilich Tchaikovsky y Astor Piazzolla entre otros. Edad máxima…",
+   "lugar": {
+    "nombre": "Auditorio Nelly Goitiño",
+    "direccion": null,
+    "lat": -34.90642,
+    "lon": -56.19628,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-17T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40021867/gala-35-anos-ballet-al",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021867/Banner.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -1609,6 +1560,146 @@
   },
   {
    "fuente": "tickantel",
+   "id_externo": "40022095",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022095/universo-troche",
+   "titulo": "Universo Troche",
+   "categoria": "teatro",
+   "categoria_segura": false,
+   "descripcion_corta": "Universo Troche es un espectáculo multidisciplinario que indaga en el universo creativo del dibujante uruguayo Gervasio Troche. Una oportunidad para que el público se acerque a su proceso creativo en un entorno escénico inmersivo, donde el dibujo se expande y se transforma en cuerpo, poesía y…",
+   "lugar": {
+    "nombre": "Teatro Solís",
+    "direccion": null,
+    "lat": -34.90786,
+    "lon": -56.20101,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-28T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-29T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-30T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-31T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 455.0,
+    "hasta": 455.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022095/universo-troche",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022095/UniversoTrocheTickantel1.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022087",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022087/extreme-indoor-writing-experience",
+   "titulo": "Extreme Indoor Writing Experience",
+   "categoria": "teatro",
+   "categoria_segura": false,
+   "descripcion_corta": "Extreme Indoor Writing Experience –Maximum Creativity Formula– combina sátira, escritura creativa y entrenamiento físico. A medio camino entre una clase de gimnasio al estilo CrossFit o Spartan Race, la cultura masculina bro y el laboratorio literario, la experiencia busca problematizar la obsesión…",
+   "lugar": {
+    "nombre": "Teatro Solís",
+    "direccion": null,
+    "lat": -34.90786,
+    "lon": -56.20101,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-04T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-05T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-06T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-07T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 455.0,
+    "hasta": 455.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022087/extreme-indoor-writing-experience",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022087/ExtremeTickantel1.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
    "id_externo": "40022024",
    "url": "https://tickantel.com.uy/ng/espectaculo/40022024/icaro-dance-with-me",
    "titulo": "Ícaro, dance with me",
@@ -1933,6 +2024,120 @@
   },
   {
    "fuente": "tickantel",
+   "id_externo": "40022062",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022062/mala-persona",
+   "titulo": "Mala Persona",
+   "categoria": "teatro",
+   "categoria_segura": false,
+   "descripcion_corta": "Ángel es un ladrón profesional que intenta cambiar de vida con ayuda de su psicóloga. Pero dejar atrás el mundo del crimen resulta más complicado de lo que esperaba.",
+   "lugar": {
+    "nombre": "Teatro Solís",
+    "direccion": null,
+    "lat": -34.90786,
+    "lon": -56.20101,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-11T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-12T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-13T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-14T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 455.0,
+    "hasta": 455.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022062/mala-persona",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022062/MalaPersonaTickantel1.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022041",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022041/as-centenarias",
+   "titulo": "As Centenárias",
+   "categoria": "humor",
+   "categoria_segura": false,
+   "descripcion_corta": "Socorro y Zaninha, plañideras centenarias del Sertão do Cariri, región mística del interior del Nordeste brasileño, dedicaron sus vidas al oficio de llorar a los muertos y conducir los rituales de despedida. La obra sigue la amistad entre ambas en dos planos, pasado y presente: unidas por un…",
+   "lugar": {
+    "nombre": "Teatro Solís",
+    "direccion": null,
+    "lat": -34.90786,
+    "lon": -56.20101,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-14T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022041/as-centenarias",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022041/CentenariasTickantel.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
    "id_externo": "40021788",
    "url": "https://tickantel.com.uy/ng/espectaculo/40021788/la-filarmonica-beethoven-2027-testamento",
    "titulo": "La Filarmónica Beethoven 2027: Testamento",
@@ -2021,6 +2226,76 @@
   },
   {
    "fuente": "tickantel",
+   "id_externo": "40022065",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022065/tierra-santa",
+   "titulo": "Tierra Santa",
+   "categoria": "teatro",
+   "categoria_segura": false,
+   "descripcion_corta": "Una hermana y un hermano luchan por sostener el campo que su familia habita desde hace generaciones. En plena crisis del mercado lanero, las ovejas ya no alcanzan para vivir y la tierra que alguna vez dio sustento amenaza con convertirse en su condena. ¿Cuánto es posible sacrificar para defender el…",
+   "lugar": {
+    "nombre": "Teatro Solís",
+    "direccion": null,
+    "lat": -34.90786,
+    "lon": -56.20101,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-18T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-19T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-20T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-21T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 650.0,
+    "hasta": 650.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022065/tierra-santa",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022065/TierraSantaTickantel1.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
    "id_externo": "40021115",
    "url": "https://tickantel.com.uy/ng/espectaculo/40021115/reik",
    "titulo": "Reik",
@@ -2054,6 +2329,76 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021115/GRILLA_WEB_TICKANTEL.png",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022079",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022079/paramo",
+   "titulo": "Páramo",
+   "categoria": "teatro",
+   "categoria_segura": false,
+   "descripcion_corta": "Dramaturgia: Gerónimo Pizzanelli Actuación: Franco Rilla Dirección: María Dodera Páramo es una adaptación contemporánea del mito de Edipo. Nuestro Edipo se enfrentará a la peste de las redes sociales e intentará sacar a su amada empresa Tebas S.A de sucumbir ante la enfermedad mediática. Víctima de…",
+   "lugar": {
+    "nombre": "Teatro Solís",
+    "direccion": null,
+    "lat": -34.90786,
+    "lon": -56.20101,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-25T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-26T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-27T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-28T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 455.0,
+    "hasta": 455.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022079/paramo",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022079/ParamoTickantel1.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],

@@ -1,8 +1,8 @@
 {
  "fuente": "solis",
- "corrida": "2026-12-14T10:04:19.840956-03:00",
+ "corrida": "2026-12-15T05:52:47.808777-03:00",
  "ok": true,
- "cantidad": 16,
+ "cantidad": 17,
  "errores": [],
  "eventos": [
   {
@@ -581,6 +581,52 @@
    "region": "montevideo",
    "enlaces": [
     "https://tickantel.com.uy/ng/espectaculo/alta-demanda/40021894/yerai-cortes"
+   ],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "solis",
+   "id_externo": "3077",
+   "url": "https://www.teatrosolis.org.uy/PROGRAMACION/Beethoven-2027-Bonaparte-uc3077",
+   "titulo": "Beethoven 2027: Bonaparte",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "Teatro Solís",
+    "direccion": "Buenos Aires s/n esq. Bartolomé Mitre",
+    "lat": -34.90786,
+    "lon": -56.20101,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-18T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala Principal",
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40021787/la-filarmonica-beethoven-2027-bonaparte",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://www.teatrosolis.org.uy/imgnoticias/202610/W756_H530/7013.png",
+   "productor": "Teatro Solís",
+   "region": "montevideo",
+   "enlaces": [
+    "https://tickantel.com.uy/ng/espectaculo/40021787/la-filarmonica-beethoven-2027-bonaparte"
    ],
    "ciclo": null,
    "etiquetas": [],
