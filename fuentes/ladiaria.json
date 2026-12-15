@@ -1,10 +1,212 @@
 {
  "fuente": "ladiaria",
- "corrida": "2026-12-15T05:53:50.695948-03:00",
+ "corrida": "2026-12-15T15:39:03.691017-03:00",
  "ok": true,
- "cantidad": 7,
+ "cantidad": 10,
  "errores": [],
  "eventos": [
+  {
+   "fuente": "ladiaria",
+   "id_externo": "18461",
+   "url": "https://beneficios.ladiaria.com.uy/ismael-serrano-30-anos/",
+   "titulo": "Ismael Serrano 30 años",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Ismael Serrano vuelve a Uruguay con “Ese cuento tan bonito”, una gira que celebra sus 30 años sobre los escenarios. Acompañado de su banda, el cantautor español recorrerá los grandes clásicos que se han convertido en la banda sonora de varias generaciones y adelantará canciones de su próximo disco…",
+   "lugar": {
+    "nombre": "Auditorio Adela Reta",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-06-06T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 840.0,
+    "hasta": 840.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.tickantel.com.uy/inicio/registrarse",
+     "via": "tickantel"
+    },
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022036/ismael-serrano-30-anos",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "la diaria",
+     "tipo": "2x1",
+     "url": "https://beneficios.ladiaria.com.uy/ismael-serrano-30-anos/"
+    }
+   ],
+   "imagen_url": null,
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [
+    "https://www.tickantel.com.uy/inicio/registrarse",
+    "https://tickantel.com.uy/ng/espectaculo/40022036/ismael-serrano-30-anos"
+   ],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "ladiaria",
+   "id_externo": "18458",
+   "url": "https://beneficios.ladiaria.com.uy/la-casa-de-bernarda-alba-2/",
+   "titulo": "La Casa de Bernarda Alba",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Tras la muerte de su segundo esposo, Bernarda Alba impone a sus cinco hijas ocho años de luto y encierro. Entre las paredes de esa casa, el deseo, los celos y los secretos desafían una autoridad que pretende controlarlo todo. La llegada de Pepe el Romano a la vida de las hermanas desata un…",
+   "lugar": {
+    "nombre": "Sala Principal Teatro Solís",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-20T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-21T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-27T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-28T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 600.0,
+    "hasta": 600.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.tickantel.com.uy/inicio/registrarse",
+     "via": "tickantel"
+    },
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40021971/la-casa-de-bernarda-alba",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "la diaria",
+     "tipo": "2x1",
+     "url": "https://beneficios.ladiaria.com.uy/la-casa-de-bernarda-alba-2/"
+    }
+   ],
+   "imagen_url": null,
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [
+    "https://www.tickantel.com.uy/inicio/registrarse",
+    "https://tickantel.com.uy/ng/espectaculo/40021971/la-casa-de-bernarda-alba"
+   ],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "ladiaria",
+   "id_externo": "18451",
+   "url": "https://beneficios.ladiaria.com.uy/ilan-amores/",
+   "titulo": "Ilan Amores",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Ilan Amores es el trovador contemporáneo que se adueñó de la cumbia y la llenó de poesía, historias y una identidad magnética y disruptiva. El músico argentino es multiinstrumentista y compositor, y fusiona cumbia, rock, punk, electrónica y ritmos alternativos para construir un lenguaje propio que…",
+   "lugar": {
+    "nombre": "Sala Rondeau",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-20T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 660.0,
+    "hasta": 660.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://redtickets.uy/evento/ILAN-AMORES--SALA-RONDEAU/34608/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "la diaria",
+     "tipo": "2x1",
+     "url": "https://beneficios.ladiaria.com.uy/ilan-amores/"
+    }
+   ],
+   "imagen_url": null,
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [
+    "https://redtickets.uy/evento/ILAN-AMORES--SALA-RONDEAU/34608/"
+   ],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
   {
    "fuente": "ladiaria",
    "id_externo": "18432",

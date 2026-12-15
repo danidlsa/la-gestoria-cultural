@@ -1,8 +1,8 @@
 {
  "fuente": "cartelera_mvd",
- "corrida": "2026-12-15T05:52:32.463639-03:00",
+ "corrida": "2026-12-15T15:37:38.709162-03:00",
  "ok": true,
- "cantidad": 13,
+ "cantidad": 14,
  "errores": [],
  "eventos": [
   {
@@ -717,6 +717,82 @@
    "beneficios": [],
    "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42093.jpg",
    "productor": "Jimena Romero - Álvaro Sevrini",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "cartelera_mvd",
+   "id_externo": "28072",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?28072",
+   "titulo": "Zombi Manifiesto",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Dos jo´venes descubren que los soldados enterrados en el Panteo´n Militar del cementerio local cobran vida convertidos en zombis cuando alguien recita fragmentos del Manifiesto Comunista. Asi´, despiertan y secuestran a un teniente del Eje´rcito Nacional para encerrarlo en un so´tano y obligarlo a…",
+   "lugar": {
+    "nombre": "El Galpón - Sala César Campodónico",
+    "direccion": "Av. 18 de Julio 1618",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-23T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-24T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-30T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-31T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 450.0,
+    "hasta": 900.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?28072",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Socio Espectacular",
+     "tipo": "Beneficios con Socio Espectacular y El Galpón",
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?28072"
+    }
+   ],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42525.jpg",
+   "productor": "Santiago Sanguinetti",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,

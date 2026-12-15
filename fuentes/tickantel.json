@@ -1,9 +1,11 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-15T05:44:47.856160-03:00",
+ "corrida": "2026-12-15T15:34:04.193956-03:00",
  "ok": true,
  "cantidad": 56,
- "errores": [],
+ "errores": [
+  "https://tickantel.com.uy/ng/espectaculo/40022081/quevedo: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-Quevedo?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+ ],
  "eventos": [
   {
    "fuente": "tickantel",
@@ -77,7 +79,7 @@
      "fin": null,
      "sin_hora": false,
      "sala": null,
-     "agotada": false
+     "agotada": true
     },
     {
      "inicio": "2026-12-16T20:00:00-03:00",
@@ -91,7 +93,7 @@
      "fin": null,
      "sin_hora": false,
      "sala": null,
-     "agotada": false
+     "agotada": true
     },
     {
      "inicio": "2026-12-18T20:00:00-03:00",
