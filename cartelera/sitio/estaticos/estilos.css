@@ -641,6 +641,45 @@ select {
 .esp-alerta { color: var(--coral-texto); }
 .esp-alerta::before { content: "⚠ "; }
 .esp-mapa-recorrido { height: min(60vh, 460px); }
+/* El programa en un mapa (Sábados en Ciudad Vieja): un punto por lugar con cuántas actividades tiene. */
+.esp-mapa-programa { height: min(58vh, 480px); margin: 8px 0 10px; }
+.esp-mapa-arriba { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; justify-content: space-between; }
+.esp-mapa-sub { margin: 0; color: var(--texto-suave); font-weight: 600; }
+.esp-donde-estoy { margin: 0; }
+/* Los colores por tipo del mapa del programa (en el punto, en la lista y en la leyenda). Un lugar con dos tipos,
+   partido en dos. */
+.color-cobalto { background: #3256A8; }
+.color-mostaza { background: #E4A94A; }
+.color-coral { background: #F06C4F; }
+.color-verde { background: #3E9B6B; }
+.color-rosa { background: #E77FB3; }
+.color-violeta { background: #7D5BC6; }
+.color-otro { background: #F4E9D5; }
+.punto-programa span { display: flex; box-sizing: border-box; width: 100%; height: 100%; overflow: hidden; border-radius: 50%; border: 2px solid #18264A; box-shadow: 2px 2px 0 #18264A; transition: transform 0.15s; }
+.punto-programa span i, .esp-mapa-cuantas i { flex: 1; }
+/* El día del especial: lo que está pasando late; lo que ya terminó queda apagado (sin perder su color). */
+.punto-programa.ahora span { box-shadow: 0 0 0 3px #fff, 0 0 0 6px #F06C4F; animation: late 1.6s ease-in-out infinite; }
+.punto-programa.termino span { opacity: 0.45; border-style: dashed; box-shadow: none; }
+.punto-programa.elegido span { transform: scale(1.3); box-shadow: 0 0 0 4px #fff, 2px 2px 0 6px #18264A; opacity: 1; }
+@keyframes late { 50% { box-shadow: 0 0 0 3px #fff, 0 0 0 9px rgba(240, 108, 79, 0.35); } }
+@media (prefers-reduced-motion: reduce) { .punto-programa.ahora span { animation: none; } }
+.esp-mapa-leyenda { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin: 0 0 10px; font-size: 0.85rem; color: var(--texto-suave); }
+.esp-mapa-leyenda-item { display: inline-flex; align-items: center; gap: 6px; }
+.punto-leyenda { display: inline-block; width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--tinta); }
+.punto-leyenda.ahora { background: var(--superficie); box-shadow: 0 0 0 2px var(--coral); }
+.punto-leyenda.termino { background: #C9CCD3; border-style: dashed; opacity: 0.6; }
+.esp-mapa-panel:empty { display: none; }
+.esp-mapa-panel { margin-bottom: 18px; scroll-margin-bottom: 90px; }
+.esp-mapa-cerrar { margin-top: 8px; }
+.esp-mapa-titulo-lista { margin: 12px 0 8px; font: 800 1.05rem var(--display); }
+.esp-mapa-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.esp-mapa-lugar { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; padding: 8px 12px; font: 700 0.95rem var(--sans); color: var(--texto); background: var(--superficie); border: 2px solid var(--borde); border-radius: var(--radio); cursor: pointer; }
+.esp-mapa-lugar small { font-weight: 700; color: var(--coral-texto); }
+.esp-mapa-lugar[aria-pressed="true"] { background: color-mix(in srgb, var(--mostaza) 30%, var(--superficie)); }
+.esp-mapa-lugar.termino { color: var(--texto-suave); }
+.esp-mapa-cuantas { flex: none; display: flex; overflow: hidden; width: 16px; height: 16px; border-radius: 50%; border: 2px solid var(--tinta); }
+.esp-mapa-lugar.ahora .esp-mapa-cuantas { box-shadow: 0 0 0 2px var(--superficie), 0 0 0 4px var(--coral); }
+.esp-mapa-lugar.termino .esp-mapa-cuantas { opacity: 0.45; border-style: dashed; }
 .parada-mapa span { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: #F06C4F; color: #18264A; border: 2px solid #18264A; font: 800 0.95rem "Bricolage Grotesque", sans-serif; }
 .esp-recorrido-vacio { background: var(--superficie); border: 2px dashed var(--coral); border-radius: var(--radio); padding: 18px 20px; }
 .esp-recorrido-vacio ol { margin: 8px 0 0; padding-left: 1.3em; display: grid; gap: 6px; }

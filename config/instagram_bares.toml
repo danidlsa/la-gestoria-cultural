@@ -472,6 +472,7 @@ direccion = "Sarandí 675"
 barrio = "Ciudad Vieja"
 bar = false
 notas = "librería y café"
+ocr = true  # 15/12/2026: pide Daniela, la fecha a veces está solo en el afiche
 
 [[bar]]
 usuario = "miradoruy"
@@ -797,6 +798,35 @@ itinerante = true
 bar = false
 ocr = true
 notas = "ciclo por el tricentenario de Montevideo: actividades en distintos lugares (sale del 📍); varias grillas son placas (6/12/2026: tours que terminan en Charco)"
+
+# Sumada el 15/12/2026: turismo de la Intendencia. Anuncia por acá los Caminatours de Sábados en Ciudad Vieja, que no
+# están en el portal de eventos. El texto a veces trae otra fecha que el afiche ("Sábado 19 de noviembre" en el post del
+# Caminatour del 19/12): revisar el día del borrador antes de aprobarlo.
+[[bar]]
+usuario = "descubri_montevideo"
+nombre = "Descubrí Montevideo"
+itinerante = true
+categoria = "tour"
+bar = false
+notas = "recorridos y actividades de turismo de la IM: salen de un punto de encuentro distinto cada vez"
+
+# Sumadas el 15/12/2026.
+[[bar]]
+usuario = "historias.indomitas.ok"
+nombre = "Historias Indómitas"
+itinerante = true
+por_defecto = "tour"  # caminatours por Montevideo; también cursos y salidas didácticas (esos los dice el post)
+bar = false
+notas = "historiadoras: caminatours que salen cada vez de un punto de encuentro distinto"
+
+[[bar]]
+usuario = "facultaddeartes_udelar"
+nombre = "Facultad de Artes (Udelar)"
+alias = ["Facultad de Artes", "Auditorio de la Facultad de Artes", "Auditorio de Facultad de Artes"]
+direccion = "18 de Julio 1772"
+barrio = "Cordón"
+bar = false
+notas = "publica también llamados, cursos y avisos (no son eventos); lo que es en otra sede lo dice el 📍"
 
 # --- Correcciones a mano ---------------------------------------------------------------------------------------------
 [[correccion]]

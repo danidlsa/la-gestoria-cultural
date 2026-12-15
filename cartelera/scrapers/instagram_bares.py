@@ -163,8 +163,14 @@ def fechas_explicitas(texto: str, publicado: date) -> list[tuple[date, bool]]:
     for numeros, mes in _LISTA_MES.findall(texto):
         for numero in re.findall(r"\d{1,2}", numeros):
             fechas.append((_con_mes(int(numero), MESES[mes], None, publicado), True))
-    for dia, mes, anio in _FECHA_MES.findall(texto):
-        fechas.append((_con_mes(int(dia), MESES[mes], int(anio) if anio else None, publicado), True))
+    for m in _FECHA_MES.finditer(texto):
+        dia, mes, anio = m.groups()
+        fecha = _con_mes(int(dia), MESES[mes], int(anio) if anio else None, publicado)
+        # "Sábado 19 de noviembre" en un post del 15 de diciembre (el afiche dice diciembre): si la fecha no cae en el
+        # día de la semana que la nombra, el mes está mal; queda la que sale del día ("sábado 19": el próximo).
+        if fecha and (nombrado := _DIA_ANTES.search(texto[:m.start()])) and fecha.weekday() != DIAS[nombrado.group(1)]:
+            continue
+        fechas.append((fecha, True))
     for dia, mes, anio in _FECHA_BARRA.findall(texto):
         if 1 <= int(mes) <= 12:
             fechas.append((_con_mes(int(dia), int(mes), int(anio) if anio else None, publicado), True))
@@ -212,6 +218,21 @@ def horas(texto: str) -> list[time]:
         if minutos < 60 and (hora >= 9 and hora <= 23 or hora <= 3):
             resultado.append(time(hora, minutos))
     return resultado
+
+
+# Dos horarios para lo mismo ("Dos turnos: 14 y 17 h", "a las 18 y a las 20 h"): una función en cada uno. Con la "h"
+# al final, para no tomar dos días ("12 y 13 de noviembre").
+_TURNOS = re.compile(r"(?<![/.\d])\b(\d{1,2})(?:[:.](\d{2}))?\s*(?:h|hs|hrs)?\s*y\s*(?:a\s+las\s+)?(\d{1,2})(?:[:.](\d{2}))?\s*(?:h|hs|hrs|horas)\b")
+
+
+def turnos(texto: str) -> list[time]:
+    """Las horas de los turnos de un texto ("14 y 17 h" -> 14:00 y 17:00); vacío si no hay."""
+    resultado = []
+    for h1, m1, h2, m2 in _TURNOS.findall(texto):
+        for hora, minutos in ((int(h1), int(m1 or 0)), (int(h2), int(m2 or 0))):
+            if 9 <= hora <= 23 and minutos < 60 and time(hora, minutos) not in resultado:
+                resultado.append(time(hora, minutos))
+    return resultado if len(resultado) >= 2 else []
 
 
 _SHOW = re.compile(r"(show|comienza|empieza|arranca|inicio|tocan?|sale)\D{0,12}$")
@@ -264,18 +285,20 @@ def bloques(texto: str, publicado: datetime) -> list[dict]:
 
 def _funciones_del_bloque(bloque: dict, unica: time | None, publicado: datetime, desde: datetime) -> list[tuple[datetime, bool]]:
     """Las funciones de un bloque desde `desde` (la hora actual o, para armar el borrador, la del post)."""
-    hora = hora_principal(" ".join(bloque["planos"])) or unica
+    plano = " ".join(bloque["planos"])
+    horas_del_bloque = turnos(plano) or [hora_principal(plano) or unica]
     resultado = []
     for fecha, numerada in bloque["fechas"]:
-        if hora is None:
+        if horas_del_bloque == [None]:
             # Sin hora, solo con el día escrito con número ("jueves 12", "29 de noviembre"), no con "hoy" o "el viernes".
             if numerada and desde.date() <= fecha <= (publicado + HORIZONTE).date():
                 resultado.append((datetime.combine(fecha, time(0, 0), tzinfo=desde.tzinfo), True))
             continue
-        # "Sábado 14, 00:30" es la madrugada del domingo.
-        inicio = datetime.combine(fecha + timedelta(days=1 if hora.hour < 6 else 0), hora, tzinfo=desde.tzinfo)
-        if desde - timedelta(hours=3) <= inicio <= publicado + HORIZONTE:
-            resultado.append((inicio, False))
+        for hora in horas_del_bloque:
+            # "Sábado 14, 00:30" es la madrugada del domingo.
+            inicio = datetime.combine(fecha + timedelta(days=1 if hora.hour < 6 else 0), hora, tzinfo=desde.tzinfo)
+            if desde - timedelta(hours=3) <= inicio <= publicado + HORIZONTE:
+                resultado.append((inicio, False))
     return resultado
 
 
@@ -329,6 +352,8 @@ _CIERRE = re.compile(rf"\bhasta\s+el\s+(?:{_DIA}\s+)?(\d{{1,2}})\s*(?:(?:de\s+|/
 _SUSPENDE = re.compile(r"\b(se\s+suspende|suspendid[oa]s?|suspendemos|se\s+cancela|cancelad[oa]s?|cancelamos)\b")
 _SI_LLUEVE = re.compile(r"(en\s+caso\s+de|si\s+(llueve|hay|el\s+tiempo)|de\s+llover|ante\s+(lluvia|mal\s+tiempo)"
                         r"|por\s+lluvia\s+se\s+pasa|condiciones?\s+climaticas?\s+desfavorables?)[^.!\n]{0,40}$")
+# Y dicho al revés: "Se suspende en caso de lluvia", "se suspende si llueve".
+_SI_LLUEVE_DESPUES = re.compile(r"\s*(?:en\s+caso\s+de|si\s+(?:llueve|hay\s+lluvia)|de\s+llover)")  # "se suspende por lluvia" sí es una suspensión
 # Un aviso de suspensión sin fecha suspende lo que la cuenta tenía en los días siguientes al aviso.
 DIAS_DEL_AVISO = 3
 
@@ -336,7 +361,8 @@ DIAS_DEL_AVISO = 3
 def anuncia_suspension(texto: str) -> bool:
     """Si el texto dice que el evento se suspende o se cancela (y no "en caso de lluvia se suspende")."""
     plano = sin_tildes(letras_comunes(texto or "").lower())
-    return any(not _SI_LLUEVE.search(plano[:m.start()]) for m in _SUSPENDE.finditer(plano))
+    return any(not _SI_LLUEVE.search(plano[:m.start()]) and not _SI_LLUEVE_DESPUES.match(plano[m.end():])
+               for m in _SUSPENDE.finditer(plano))
 
 
 def marcar_suspendidos(borradores: dict[str, dict], avisos: list[dict]) -> None:
@@ -437,11 +463,13 @@ def precio_del_texto(texto: str):
     return precio_de(" - ".join(montos)) if montos else None
 
 
+_DIA_ANTES = re.compile(rf"\b{_DIA}\s*,?\s*$")
 # El lugar: con 📍, o con 📌 o 🏛️ ("🏛️Auditorio Vaz Ferreira"). Lo que sigue en el mismo renglón: un 🏛️ al final del
 # título no dice dónde.
 _PIN = re.compile(r"(📍|📌|🏛\ufe0f?)[ \t]*([^\n]+)")
 # "📍 Desde la Plaza Gomensoro (sobre Benito Blanco)": el lugar es "Plaza Gomensoro".
-_DESDE = re.compile(r"^(?:desde|saliendo\s+de)\s+(?:(?:la|el)\s+)?", re.I)
+# "📌 Nos encontramos en la Explanada del Teatro Solís": la "Explanada del Teatro Solís".
+_DESDE = re.compile(r"^(?:desde|saliendo\s+de|nos\s+(?:encontramos|vemos|juntamos)\s+en)\s+(?:(?:la|el)\s+)?", re.I)
 _NO_ES_LUGAR = re.compile(r"modalidad|virtual|online|zoom|a confirmar|por definir|\blink\b", re.I)
 
 
@@ -669,12 +697,17 @@ def _un_borrador(cuenta: dict, perfil: dict, post: dict, publicado: datetime, fu
                  titulo: str, extracto: str) -> dict:
     texto = post.get("caption") or ""
     # Una función por día: si el texto da dos horas para el mismo día ("a las 20" y más abajo "19:00 h"), la primera;
-    # y si un día aparece con y sin hora, con hora.
-    por_dia: dict[date, tuple[datetime, bool]] = {}
+    # y si un día aparece con y sin hora, con hora. Salvo los turnos ("Dos turnos: 14 y 17 h"): uno por hora.
+    de_turno = set(turnos(sin_tildes(texto)))
+    por_dia: dict[tuple, tuple[datetime, bool]] = {}
     for inicio, sin_hora in funciones:  # en el orden del texto
-        dia = _dia(inicio)
-        if dia not in por_dia or (por_dia[dia][1] and not sin_hora):
-            por_dia[dia] = (inicio, sin_hora)
+        clave = (_dia(inicio), inicio.time()) if not sin_hora and inicio.time() in de_turno else (_dia(inicio),)
+        if clave not in por_dia or (por_dia[clave][1] and not sin_hora):
+            por_dia[clave] = (inicio, sin_hora)
+    # Un día con turnos no conserva además la función sin hora de ese día.
+    for clave in [c for c in por_dia if len(c) == 1 and por_dia[c][1]]:
+        if any(len(otra) == 2 and otra[0] == clave[0] for otra in por_dia):
+            del por_dia[clave]
     lista = sorted(por_dia.values())
     # La inauguración de una muestra: la muestra sigue abierta después (ver evento_de).
     muestra = es_inauguracion_de_muestra(texto)
@@ -880,12 +913,19 @@ def juntar(previo: dict, nuevo: dict) -> dict:
     junto["muestra"] = bool(base.get("muestra") or otro.get("muestra"))
     junto["hasta"] = base.get("hasta") or otro.get("hasta")
     # Los días de los dos (un post con el ciclo del mes y otro con un martes); para cada día, con hora si alguno la da.
-    por_dia: dict[date, dict] = {}
-    for f in base["funciones"] + otro["funciones"]:
-        dia = _dia(datetime.fromisoformat(f["inicio"]))
-        if dia not in por_dia or (por_dia[dia]["sin_hora"] and not f["sin_hora"]):
-            por_dia[dia] = f
-    junto["funciones"] = [por_dia[d] for d in sorted(por_dia)]
+    # Si un post da turnos ("14 y 17 h"), quedan todos los de ese día.
+    def del_dia(b: dict) -> dict[date, list[dict]]:
+        dias: dict[date, list[dict]] = {}
+        for f in b["funciones"]:
+            dias.setdefault(_dia(datetime.fromisoformat(f["inicio"])), []).append(f)
+        return dias
+    de_base, de_otro = del_dia(base), del_dia(otro)
+    funciones = []
+    for dia in sorted(de_base.keys() | de_otro.keys()):
+        candidatas = de_base.get(dia, []) + de_otro.get(dia, [])
+        con_hora = [f for f in de_base.get(dia, []) if not f["sin_hora"]] or [f for f in de_otro.get(dia, []) if not f["sin_hora"]]
+        funciones += con_hora or candidatas[:1]
+    junto["funciones"] = funciones
     return junto
 
 

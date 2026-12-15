@@ -103,16 +103,33 @@ def proxima_edicion(especial: dict, hoy: date) -> dict:
 def actividades(especial: dict, ventana: tuple[date, date], eventos: list[dict], ciclos: dict[str, str]) -> list[dict]:
     """Los eventos que nombran al especial y tienen alguna función dentro de sus fechas."""
     patrones = [re.compile(p) for p in especial.get("palabras", [])]
+    # Con `en_descripcion`, también lo que lo nombra en la descripción ("En el marco de Sábados en Ciudad Vieja").
+    descripcion = (lambda e: e.get("descripcion_corta") or "") if especial.get("en_descripcion") else (lambda e: "")
     encontrados = []
     for evento in eventos:
         ciclo = ciclos.get(evento.get("ciclo_id") or "", "") or evento.get("ciclo_nombre") or ""
-        texto = sin_tildes(f"{evento['titulo']} {ciclo}").lower()
+        texto = sin_tildes(f"{evento['titulo']} {ciclo} {descripcion(evento)}").lower()
         if not any(p.search(texto) for p in patrones):
             continue
         dias = [date.fromisoformat(f["inicio"][:10]) for f in evento["funciones"]]
         if any(ventana[0] <= d <= ventana[1] for d in dias):
             encontrados.append(evento)
     return sorted(encontrados, key=lambda e: e["funciones"][0]["inicio"])
+
+
+def corregir_categorias(eventos: list[dict], ciclos: list[dict], hoy: date, especiales: list[dict] | None = None) -> None:
+    """Lo que la fuente clasifica mal en un especial (`categorias` en su config: un pedazo del título y el tipo
+    correcto) se corrige en el evento mismo, así sale bien en la agenda y en la pestaña del especial."""
+    titulos_ciclos = {c["id"]: c["titulo"] for c in ciclos}
+    for especial in elegidos() if especiales is None else especiales:
+        arreglos = especial.get("categorias")
+        if not arreglos:
+            continue
+        for evento in actividades(especial, proxima_edicion(especial, hoy)["ventana"], eventos, titulos_ciclos):
+            titulo = sin_tildes(evento["titulo"]).lower()
+            for pedazo, categoria in arreglos.items():
+                if pedazo in titulo:
+                    evento["categoria"], evento["subcategoria"] = categoria, None
 
 
 DEL_PROGRAMA = "programas_especiales"
@@ -210,6 +227,7 @@ def armar(eventos: list[dict], ciclos: list[dict], hoy: date, especiales: list[d
             "nombres_tipo": especial.get("nombres_tipo", {}),
             "programa": especial.get("programa"), "zonas": especial.get("zonas", []),
             "tema": especial.get("tema"), "mapa_zonas": especial.get("mapa_zonas"),
+            "mapa_programa": especial.get("mapa_programa", False),
             "desde": desde, "hasta": hasta, "estimada": estimada, "a_confirmar": a_confirmar,
             "en_curso": desde <= hoy <= hasta,
             "dias_para": (desde - hoy).days,

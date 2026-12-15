@@ -1,6 +1,6 @@
 import io
 import json
-from datetime import date, datetime
+from datetime import date, datetime, time
 from zoneinfo import ZoneInfo
 
 import httpx
@@ -990,3 +990,49 @@ def test_una_correccion_que_suspende(tmp_path, monkeypatch):
                                          '[[correccion]]\nid = "elbar-20261112"\nsuspendido = true\n', encoding="utf-8")
     (b,) = ig.borradores_del_post(_post(1, "Jueves 12 de noviembre a las 21: show de jazz"), ig.cuentas()[0], {}, AHORA)
     assert not b["suspendido"] and ig.evento_de(b, AHORA).suspendido
+
+
+# El post del Caminatour de @descubri_montevideo (15/12/2026): el texto dice "Sábado 19 de noviembre" (el afiche,
+# diciembre), dos turnos y el punto de encuentro con 📌.
+CAMINATOUR = """✨ ¡En este sábado 19/12, no te podés perder el último caminatour del año!
+
+En el marco de Sábados en Ciudad Vieja, te invitamos a recorrer y redescubrir el casco histórico de una manera diferente.
+
+📅 Sábado 19 de noviembre
+⏰ Dos turnos: 14 y 17 h
+😎 Sin costo: por orden de llegada hasta completar aforo
+
+📌 Nos encontramos en la Explanada del Teatro Solís
+
+🌧️Se suspende en caso de lluvia."""
+
+
+def test_caminatour_con_turnos_y_el_mes_equivocado():
+    ahora = datetime(2026, 12, 15, 19, 0, tzinfo=MVD)
+    cuenta = {"usuario": "descubri_montevideo", "nombre": "Descubrí Montevideo", "itinerante": True, "categoria": "tour", "bar": False}
+    (b,) = ig.borradores_del_post(_post(1, CAMINATOUR, "2026-12-15"), cuenta, {}, ahora)
+    assert [f["inicio"] for f in b["funciones"]] == ["2026-12-19T14:00:00-03:00", "2026-12-19T17:00:00-03:00"]
+    assert b["lugar"] == "Explanada del Teatro Solís" and not b["suspendido"]
+
+
+def test_turnos():
+    assert ig.turnos("dos turnos: 14 y 17 h") == [time(14), time(17)]
+    assert ig.turnos("a las 18 y a las 20.30 hs") == [time(18), time(20, 30)]
+    assert ig.turnos("12 y 13 de noviembre") == []  # dos días, no dos horas
+    assert ig.turnos("a las 21 h") == []
+
+
+def test_un_turno_mas_en_otro_post_no_borra_los_turnos():
+    previo = {"publicado": "2026-12-10T10:00:00-03:00", "titulo": "Caminatour", "posts": ["a"], "imagen": None,
+              "funciones": [{"inicio": "2026-12-19T14:00:00-03:00", "sin_hora": False},
+                            {"inicio": "2026-12-19T17:00:00-03:00", "sin_hora": False}]}
+    nuevo = {**previo, "publicado": "2026-12-15T10:00:00-03:00", "posts": ["b"],
+             "funciones": [{"inicio": "2026-12-19T00:00:00-03:00", "sin_hora": True}]}
+    assert [f["inicio"][11:16] for f in ig.juntar(previo, nuevo)["funciones"]] == ["14:00", "17:00"]
+
+
+def test_se_suspende_en_caso_de_lluvia_no_es_una_suspension():
+    assert not ig.anuncia_suspension("🌧️Se suspende en caso de lluvia.")
+    assert not ig.anuncia_suspension("Se suspende si llueve")
+    assert ig.anuncia_suspension("Se suspende por la alerta meteorológica")
+    assert ig.anuncia_suspension("Hoy se suspende por lluvia")

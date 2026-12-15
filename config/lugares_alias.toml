@@ -414,3 +414,42 @@ alias = ["Museo de Azulejo", "Museo del Azulejo de Montevideo"]
 direccion = "Yí 1444"
 lat = -34.90406
 lon = -56.18918
+
+# Sábados en Ciudad Vieja (19/12/2026): la cartelera de la Intendencia trae estos lugares sin dirección o con una que
+# OpenStreetMap no encuentra ("…1404 esq"), y quedaban como "Ciudad Vieja" a secas. Puntos de OpenStreetMap (15/12/2026).
+[[lugar]]
+id = "museo-el-juguetero"
+nombre = "Museo El Juguetero"
+alias = ["El Juguetero", "Museo del Juguete El Juguetero"]
+direccion = "25 de Mayo 230"
+barrio = "Ciudad Vieja"
+lat = -34.9076923
+lon = -56.2111148
+
+[[lugar]]
+id = "alvarez-bar"
+nombre = "Álvarez Bar"
+alias = ["Alvarez Bar", "Bar Álvarez"]
+direccion = "Pérez Castellano 1404 esq. Washington"
+barrio = "Ciudad Vieja"
+lat = -34.9081553
+lon = -56.2102107
+
+[[lugar]]
+id = "plaza-de-la-diversidad"
+nombre = "Plaza de la Diversidad"
+alias = ["Plaza de la Diversidad Sexual"]
+direccion = "Sarandí y Bartolomé Mitre"
+barrio = "Ciudad Vieja"
+lat = -34.9061682
+lon = -56.2017518
+
+# Es la esquina donde nació Artigas (hay una placa), no un museo abierto. Punto aproximado: Colón casi Cerrito.
+[[lugar]]
+id = "casa-natal-de-artigas"
+nombre = "Casa Natal de Artigas"
+alias = ["Casa natal de José Artigas"]
+direccion = "Colón y Cerrito"
+barrio = "Ciudad Vieja"
+lat = -34.9055
+lon = -56.2104

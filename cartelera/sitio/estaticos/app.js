@@ -792,7 +792,9 @@
   const vistasEspeciales = new Map(); // id del especial -> filtros y modo elegidos
   function vistaDe(id) {
     if (!vistasEspeciales.has(id)) {
-      vistasEspeciales.set(id, { modo: "lugares", barrios: [], tipos: [], texto: "", plegadas: new Set(), panelAbierto: false });
+      // Con `mapa_programa` (Sábados en Ciudad Vieja), arranca en el mapa: muchos lo miran mientras recorren.
+      const modo = jornadas.find((j) => j.id === id)?.mapaPrograma ? "mapa" : "lugares";
+      vistasEspeciales.set(id, { modo, barrios: [], tipos: [], texto: "", plegadas: new Set(), panelAbierto: false });
     }
     return vistasEspeciales.get(id);
   }
@@ -833,7 +835,8 @@
     const enMio = v.modo === "mio";
     const modos = el("div", { class: "esp-arriba" },
       el("div", { class: "esp-modos", role: "group", "aria-label": "Cómo ver el programa" },
-        ...[["lugares", jornada.vista === "tipo" ? "Por tipo" : `Por ${singular(jornada.lugares)}`], ["hora", "Por hora"]]
+        ...[...(jornada.mapaPrograma ? [["mapa", "Mapa"]] : []),
+          ["lugares", jornada.vista === "tipo" ? "Por tipo" : `Por ${singular(jornada.lugares)}`], ["hora", "Por hora"]]
           .map(([modo, texto]) => chip(texto, v.modo === modo, { "data-esp-modo": modo }))),
       chip(textoMio(elegidas), enMio, { "data-esp-modo": "mio", class: `esp-chip esp-mio${enMio ? " activo" : ""}` }));
     // En "Mi recorrido" no hay filtros: es tu lista. Tampoco en un especial chico (`filtros = false`).
@@ -1144,7 +1147,7 @@
       porHora.get(hora).push(a);
     }
     const bloques = [...porHora].map(([hora, actividades]) => [String(hora), `${String(hora % 24).padStart(2, "0")}:00`, actividades]);
-    if (largas.length) bloques.push(["larga", "Durante toda la noche", largas]);
+    if (largas.length) bloques.push(["larga", jornada.deDia ? "Durante todo el día" : "Durante toda la noche", largas]);
     return el("div", { class: "esp-por-hora" }, ...bloques.map(([clave, titulo, actividades], i) => {
       const bloque = el("details", { class: `esp-bloque acento-${clave === "larga" ? "larga" : ACENTOS[i % ACENTOS.length]}`, "data-esp-bloque": clave },
         el("summary", {}, el("span", { class: "esp-bloque-hora" }, titulo), el("small", {}, cuantas(actividades.length))),
@@ -1152,6 +1155,162 @@
       bloque.open = !v.plegadas.has(clave);
       return bloque;
     }));
+  }
+
+  // El programa en un mapa (`mapa_programa`, Sábados en Ciudad Vieja): un punto por lugar con cuántas actividades
+  // tiene. Se toca uno (o su nombre en la lista de abajo, que es lo mismo para quien no usa el mapa) y aparece su
+  // tarjeta con lo que hay ahí. El día del especial, los puntos dicen si ahí está pasando algo ahora o si ya terminó
+  // (es un dato, no una sugerencia). "Dónde estoy" pide la ubicación solo si se toca, y no sale del celular.
+  const mapasPrograma = new Map();
+  // Sin hora de fin, se cuenta una hora.
+  const finDe = ([inicio, , fin]) => (fin ? new Date(fin) : new Date(new Date(inicio).getTime() + 3600e3));
+  function estadoAhora(actividades) {
+    const ahora = new Date();
+    const enCurso = actividades.some((a) => new Date(funcionDe(a)[0]) <= ahora && ahora < finDe(funcionDe(a)));
+    if (enCurso) return "ahora";
+    return actividades.every((a) => finDe(funcionDe(a)) <= ahora) ? "termino" : "";
+  }
+  // Cada punto lleva el color del tipo de lo que pasa ahí (los mismos que la grilla: música cobalto, exposiciones
+  // mostaza, infantil coral…); un lugar con dos tipos sale partido en dos. Abajo del mapa, la leyenda.
+  const COLOR_TIPO = {
+    musica: "cobalto", festival: "cobalto", exposicion: "mostaza", charla: "mostaza", infantil: "coral", taller: "coral",
+    tour: "verde", feria: "rosa", teatro: "violeta", danza: "violeta", humor: "violeta", cine: "violeta",
+  };
+  const ORDEN_COLORES = ["cobalto", "mostaza", "coral", "verde", "rosa", "violeta", "otro"];
+  const colorDeTipo = (tipo) => COLOR_TIPO[tipo] || "otro";
+  // Los colores de un lugar, del tipo con más actividades al de menos (sin repetir).
+  function coloresDe(actividades) {
+    const cuenta = new Map();
+    for (const a of actividades) cuenta.set(colorDeTipo(a.evento.categoria), (cuenta.get(colorDeTipo(a.evento.categoria)) || 0) + 1);
+    return [...cuenta].sort((x, y) => y[1] - x[1] || ORDEN_COLORES.indexOf(x[0]) - ORDEN_COLORES.indexOf(y[0])).map(([c]) => c);
+  }
+  function tarjetaLugarMapa(lugarId, actividades) {
+    const lugar = datos.lugares[lugarId] || {};
+    return el("article", { class: "esp-lugar esp-lugar-mapa", id: `esp-mapa-lugar-${lugarId}` },
+      el("header", {},
+        el("h5", {}, lugar.nombre || ""),
+        el("p", { class: "esp-dir" }, lugar.direccion && lugar.direccion !== lugar.nombre ? `${lugar.direccion} · ` : "",
+          el("a", { href: comoLlegar(lugar), target: "_blank", rel: "noopener" }, "Cómo llegar ↗"), ...instagramDe(lugar))),
+      el("ol", { class: "esp-actividades" }, ...actividades.map((a) => filaActividad(a, { conLugar: false }))));
+  }
+  async function vistaMapaPrograma(jornada, lista, resultados) {
+    const v = vistaDe(jornada.id);
+    const porLugar = new Map(agruparPorLugar(lista).filter(([id]) => datos.lugares[id]?.lat != null));
+    if (v.lugarMapa && !porLugar.has(v.lugarMapa)) v.lugarMapa = null;
+    const nombre = (id) => datos.lugares[id]?.nombre || "";
+    const ids = [...porLugar.keys()].sort((x, y) => nombre(x).localeCompare(nombre(y), "es"));
+    const esElDia = lista.some((a) => funcionDe(a)[0].slice(0, 10) === new Date().toLocaleDateString("sv", { timeZone: "America/Montevideo" }));
+    const estados = new Map(ids.map((id) => [id, esElDia ? estadoAhora(porLugar.get(id)) : ""]));
+
+    let m = mapasPrograma.get(jornada.id);
+    if (!m) {
+      m = { nodo: el("div", { class: "mapa esp-mapa esp-mapa-programa" }), marcadores: new Map() };
+      mapasPrograma.set(jornada.id, m);
+    }
+    const panel = el("div", { class: "esp-mapa-panel", "aria-live": "polite" });
+    const hay = new Set(estados.values());
+    const colores = new Map(ids.map((id) => [id, coloresDe(porLugar.get(id))]));
+    // La leyenda: un color por tipo de los que hay, con el nombre que tiene en "Por tipo" ("Exposiciones y charlas").
+    const nombreTipo = (tipo) => jornada.nombresTipo?.[tipo] || datos.categorias[tipo] || tipo;
+    const tiposPorColor = new Map();
+    for (const a of lista) {
+      if (!porLugar.has(a.evento.lugar)) continue;
+      const color = colorDeTipo(a.evento.categoria);
+      if (!tiposPorColor.has(color)) tiposPorColor.set(color, new Set());
+      tiposPorColor.get(color).add(color === "otro" ? "Otros" : nombreTipo(a.evento.categoria));
+    }
+    const leyenda = el("div", { class: "esp-mapa-leyenda" },
+      ...ORDEN_COLORES.filter((c) => tiposPorColor.has(c)).map((c) => el("span", { class: "esp-mapa-leyenda-item" },
+        el("span", { class: `punto-leyenda color-${c}` }), [...tiposPorColor.get(c)].join(" · "))),
+      ...(hay.has("ahora") ? [el("span", { class: "esp-mapa-leyenda-item" }, el("span", { class: "punto-leyenda ahora" }), "Pasa algo ahora")] : []),
+      ...(hay.has("termino") ? [el("span", { class: "esp-mapa-leyenda-item" }, el("span", { class: "punto-leyenda termino" }), "Ya terminó")] : []));
+    const botonUbicacion = "geolocation" in navigator
+      ? el("button", { type: "button", class: "boton-recorrido secundario esp-donde-estoy" }, "📍 Dónde estoy") : null;
+    const listaLugares = el("ul", { class: "esp-mapa-lista" }, ...ids.map((id) => el("li", {},
+      el("button", { type: "button", class: `esp-mapa-lugar ${estados.get(id)}`.trim(), "data-mapa-lugar": id,
+        "aria-pressed": String(v.lugarMapa === id) },
+        el("span", { class: "esp-mapa-cuantas", "aria-hidden": "true" }, ...colores.get(id).map((c) => el("i", { class: `color-${c}` }))), nombre(id),
+        porLugar.get(id).length > 1 ? el("small", {}, ` · ${porLugar.get(id).length} actividades`) : null,
+        estados.get(id) === "ahora" ? el("small", {}, " · ahora") : null))));
+    resultados.replaceChildren(el("div", { class: "esp-mapa-arriba" }, el("p", { class: "esp-mapa-sub" }, "Tocá un punto para ver qué hay ahí."), botonUbicacion),
+      m.nodo, leyenda, panel, el("h4", { class: "esp-mapa-titulo-lista" }, `Los ${cuantosLugares(ids.length, jornada.lugares)}`), listaLugares);
+
+    function elegir(id, { mover = false } = {}) {
+      v.lugarMapa = id;
+      for (const [otro, marcador] of m.marcadores) marcador.getElement()?.classList.toggle("elegido", otro === id);
+      for (const b of listaLugares.querySelectorAll("[data-mapa-lugar]")) b.setAttribute("aria-pressed", String(b.dataset.mapaLugar === id));
+      panel.replaceChildren(...(id ? [tarjetaLugarMapa(id, porLugar.get(id)),
+        el("button", { type: "button", class: "esp-enlace esp-mapa-cerrar" }, "Cerrar")] : []));
+      if (id && mover) {
+        const lugar = datos.lugares[id];
+        m.mapa?.panTo([lugar.lat, lugar.lon]);
+        m.nodo.scrollIntoView({ behavior: suave(), block: "start" });
+      } else if (id) {
+        panel.scrollIntoView({ behavior: suave(), block: "nearest" });
+      }
+      if (id) contarUso("mapa-lugar", jornada);
+    }
+    listaLugares.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-mapa-lugar]");
+      if (b) elegir(b.dataset.mapaLugar, { mover: true });
+    });
+    panel.addEventListener("click", (e) => { if (e.target.closest(".esp-mapa-cerrar")) elegir(null); });
+    botonUbicacion?.addEventListener("click", () => {
+      botonUbicacion.textContent = "📍 Buscando…";
+      navigator.geolocation.getCurrentPosition((pos) => {
+        botonUbicacion.textContent = "📍 Dónde estoy";
+        const punto = [pos.coords.latitude, pos.coords.longitude];
+        if (m.yo) m.yo.setLatLng(punto);
+        else m.yo = L.circleMarker(punto, { radius: 9, color: "#fff", weight: 3, fillColor: "#2F7BF6", fillOpacity: 1, className: "yo-mapa" })
+          .bindTooltip("Estás acá", { direction: "top", offset: [0, -8] }).addTo(m.mapa);
+        m.mapa.panTo(punto);
+        contarUso("mapa-donde-estoy", jornada);
+      }, () => { botonUbicacion.textContent = "📍 No se pudo saber dónde estás"; }, { enableHighAccuracy: true, timeout: 10000, maximumAge: 30000 });
+    });
+
+    await cargarLeaflet();
+    if (!m.mapa) {
+      m.mapa = L.map(m.nodo, { wheelPxPerZoomLevel: 90, dragging: !TACTIL }).setView([-34.907, -56.205], 16);
+      if (TACTIL) activarDosDedos(m.nodo);
+      else activarZoomConRueda(m.nodo);
+      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+      }).addTo(m.mapa);
+      m.capa = L.layerGroup().addTo(m.mapa);
+      m.primera = true;
+    }
+    m.mapa.invalidateSize();
+    m.capa.clearLayers();
+    m.marcadores.clear();
+    for (const id of ids) {
+      const lugar = datos.lugares[id];
+      const cantidad = porLugar.get(id).length;
+      // El tamaño del punto dice cuántas actividades hay ahí: más grande, más cosas (con tope, para no tapar el mapa).
+      // Lo fija Leaflet en el ícono (por JS, que la CSP deja) y el círculo lo llena.
+      const lado = Math.min(22 + 8 * (cantidad - 1), 46);
+      const rotulo = cantidad > 1 ? `${lugar.nombre} · ${cantidad} actividades` : lugar.nombre;
+      const marcador = L.marker([lugar.lat, lugar.lon], {
+        icon: L.divIcon({ className: `punto-programa ${estados.get(id)}`.trim(), html: `<span>${colores.get(id).map((c) => `<i class="color-${c}"></i>`).join("")}</span>`, iconSize: [lado, lado], iconAnchor: [lado / 2, lado / 2] }),
+        title: rotulo, alt: rotulo, keyboard: true,
+      }).bindTooltip(rotulo, { direction: "top", offset: [0, -lado / 2] }).addTo(m.capa);
+      marcador.on("click", () => elegir(id));
+      m.marcadores.set(id, marcador);
+    }
+    // Encuadrar todos los puntos la primera vez, cuando el mapa ya tiene tamaño (si la pestaña todavía no se veía,
+    // mide 0 y el encuadre sale corrido): se espera a que lo tenga.
+    const encuadrar = () => {
+      if (!m.primera || !ids.length || !m.nodo.clientHeight) return false;
+      m.mapa.invalidateSize();
+      m.mapa.fitBounds(ids.map((id) => [datos.lugares[id].lat, datos.lugares[id].lon]), { padding: [24, 24], maxZoom: 17 });
+      m.primera = false;
+      return true;
+    };
+    if (!encuadrar() && m.primera && "ResizeObserver" in window && !m.observador) {
+      m.observador = new ResizeObserver(() => { if (encuadrar()) { m.observador.disconnect(); m.observador = null; } });
+      m.observador.observe(m.nodo);
+    }
+    if (m.yo) m.yo.addTo(m.mapa);
+    elegir(v.lugarMapa || null);
   }
 
   // El mapa de Mi recorrido: uno por especial, que se arma una vez y se vuelve a usar (Leaflet no se lleva bien con
@@ -1462,7 +1621,9 @@
         el("button", { type: "button", class: "esp-borrar", "data-esp-borrar": "" }, "Borrar filtros")));
       return;
     }
-    if (v.modo === "hora") {
+    if (v.modo === "mapa") {
+      vistaMapaPrograma(jornada, lista, resultados);
+    } else if (v.modo === "hora") {
       resultados.replaceChildren(vistaPorHora(jornada, lista));
     } else if (jornada.vista === "tipo") {
       resultados.replaceChildren(vistaPorTipo(jornada, lista));
