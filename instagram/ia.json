@@ -1,47 +1,57 @@
 {
- "18215260123364949": {
+ "17992382511093619": {
   "es_evento": true,
   "actividades": [
    {
-    "titulo": "Buitres - Canción de Navidad",
+    "titulo": "El zapato aventurero",
     "funciones": [
      {
       "dia": "2026-12-19",
-      "hora": "21:00"
+      "hora": "16:00"
      }
     ],
-    "categoria": "musica",
-    "lugar": "La Trastienda MVD y Montevideo Music Box (or La Trastienda Montevideo), La Trastienda Montevideo o similar... wait, the flyer says La Trastienda Montevideo. Let's use La Trastienda Montevideo."
-   },
-   {
-    "titulo": "Buitres - Canción de Navidad",
-    "funciones": [
-     {
-      "dia": "2026-12-19",
-      "hora": "21:00"
-     }
-    ],
-    "categoria": "musica",
-    "direccion": "Daniel Fernández Crespo 1763",
-    "lugar": "La Trastienda Montevideo"
+    "categoria": "infancias",
+    "direccion": "Constituyente 2022",
+    "lugar": "Oruga Libros"
    }
   ],
+  "motivo": null,
   "modelo": "gemini-flash-lite-latest"
  },
- "18018762128993179": {
+ "18009657707793325": {
   "es_evento": true,
   "actividades": [
    {
-    "titulo": "Fonoplatea abierta de «Todo con cuerda»",
+    "titulo": "Lecturas en voz alta",
     "funciones": [
      {
+      "dia": "2026-12-12",
+      "hora": "19:15"
+     },
+     {
       "dia": "2026-12-19",
-      "hora": "10:00"
+      "hora": "19:15"
      }
     ],
-    "categoria": "musica",
-    "direccion": "Avda. 18 de Julio 1772",
-    "lugar": "Auditorio de la Facultad de Artes"
+    "categoria": "infancias",
+    "direccion": "Parque Rodó frente al Castillito",
+    "lugar": "Parque Rodó"
+   },
+   {
+    "titulo": "Historias en Kamishibai",
+    "funciones": [
+     {
+      "dia": "2026-12-13",
+      "hora": "19:15"
+     },
+     {
+      "dia": "2026-12-20",
+      "hora": "19:15"
+     }
+    ],
+    "categoria": "infancias",
+    "direccion": "Parque Rodó frente al Castillito",
+    "lugar": "Parque Rodó"
    }
   ],
   "motivo": null,
@@ -1015,10 +1025,51 @@
   "motivo": null,
   "modelo": "gemini-flash-lite-latest"
  },
- "17959565868030111": {
-  "es_evento": false,
-  "actividades": [],
-  "motivo": "El post presenta a un miembro del jurado y anuncia un evento en el exterior (Paysandú), fuera del ámbito local de Montevideo.",
+ "18113336489564981": {
+  "es_evento": true,
+  "actividades": [
+   {
+    "titulo": "Visitas guiadas",
+    "funciones": [
+     {
+      "dia": "2026-12-19",
+      "hora": "15:30"
+     },
+     {
+      "dia": "2026-12-26",
+      "hora": "15:30"
+     },
+     {
+      "dia": "2027-01-07",
+      "hora": "12:00"
+     },
+     {
+      "dia": "2027-01-07",
+      "hora": "17:00"
+     },
+     {
+      "dia": "2027-01-14",
+      "hora": "12:00"
+     },
+     {
+      "dia": "2027-01-14",
+      "hora": "17:00"
+     },
+     {
+      "dia": "2027-01-21",
+      "hora": "12:00"
+     },
+     {
+      "dia": "2027-01-21",
+      "hora": "17:00"
+     }
+    ],
+    "categoria": "tour",
+    "direccion": "Av. 18 de Julio 1012",
+    "lugar": "Sala Zitarrosa"
+   }
+  ],
+  "motivo": null,
   "modelo": "gemini-flash-lite-latest"
  },
  "17892017025690345": {
@@ -1138,6 +1189,12 @@
    }
   ],
   "motivo": null,
+  "modelo": "gemini-flash-lite-latest"
+ },
+ "17999238698848411": {
+  "es_evento": false,
+  "actividades": [],
+  "motivo": "El post anuncia la entrega de contenedores intradomiciliarios, lo cual es un trámite o servicio y no un evento cultural.",
   "modelo": "gemini-flash-lite-latest"
  },
  "17878110555601774": {

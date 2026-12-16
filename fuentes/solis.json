@@ -1,10 +1,56 @@
 {
  "fuente": "solis",
- "corrida": "2026-12-16T10:46:19.931235-03:00",
+ "corrida": "2026-12-16T13:54:37.390818-03:00",
  "ok": true,
- "cantidad": 17,
+ "cantidad": 18,
  "errores": [],
  "eventos": [
+  {
+   "fuente": "solis",
+   "id_externo": "3107",
+   "url": "https://www.teatrosolis.org.uy/PROGRAMACION/Ceremonia-uc3107",
+   "titulo": "Ceremonia",
+   "categoria": "charla",
+   "categoria_segura": true,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "Teatro Solís",
+    "direccion": "Buenos Aires s/n esq. Bartolomé Mitre",
+    "lat": -34.90786,
+    "lon": -56.20101,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-20T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": "Sala Principal",
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://ace2026.somospulse.com/register",
+     "via": "solis"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://www.teatrosolis.org.uy/imgnoticias/202612/W756_H530/7121.png",
+   "productor": "Teatro Solís",
+   "region": "montevideo",
+   "enlaces": [
+    "https://ace2026.somospulse.com/register"
+   ],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
   {
    "fuente": "solis",
    "id_externo": "3103",
@@ -244,12 +290,19 @@
     }
    ],
    "precio": null,
-   "entradas": [],
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022043/las-adoro",
+     "via": "tickantel"
+    }
+   ],
    "beneficios": [],
    "imagen_url": "https://www.teatrosolis.org.uy/imgnoticias/202611/W756_H530/7079.png",
    "productor": "Teatro Solís",
    "region": "montevideo",
-   "enlaces": [],
+   "enlaces": [
+    "https://tickantel.com.uy/ng/espectaculo/40022043/las-adoro"
+   ],
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
@@ -283,12 +336,19 @@
     }
    ],
    "precio": null,
-   "entradas": [],
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022046/saraos-uranistas",
+     "via": "tickantel"
+    }
+   ],
    "beneficios": [],
    "imagen_url": "https://www.teatrosolis.org.uy/imgnoticias/202611/W756_H530/7078.jpg",
    "productor": "Teatro Solís",
    "region": "montevideo",
-   "enlaces": [],
+   "enlaces": [
+    "https://tickantel.com.uy/ng/espectaculo/40022046/saraos-uranistas"
+   ],
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,

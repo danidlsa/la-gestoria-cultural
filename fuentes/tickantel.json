@@ -1,8 +1,8 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-16T10:42:16.441111-03:00",
+ "corrida": "2026-12-16T13:50:30.149818-03:00",
  "ok": true,
- "cantidad": 55,
+ "cantidad": 59,
  "errores": [
   "https://tickantel.com.uy/ng/espectaculo/40022081/quevedo: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-Quevedo?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
  ],
@@ -114,7 +114,7 @@
      "fin": null,
      "sin_hora": false,
      "sala": null,
-     "agotada": false
+     "agotada": true
     }
    ],
    "precio": null,
@@ -1457,6 +1457,62 @@
   },
   {
    "fuente": "tickantel",
+   "id_externo": "40022099",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022099/el-eternoglorioso-y-mas-pequeno-circo-del-mundo",
+   "titulo": "El eterno,glorioso y más pequeño circo del mundo",
+   "categoria": "teatro",
+   "categoria_segura": false,
+   "descripcion_corta": "Dirección: Virginia Caputi y Beatriz Sayad | Dramaturgia: Verónica San Vicente, Beatriz Sayad y Agustina Pezzani (colaboración: Gastón Borges) Historias de circo, historias de vida, la vida en el circo. El circo es un círculo donde pasan cosas… Augusta, Blanca y Stella, conocidas como las bisnietas…",
+   "lugar": {
+    "nombre": "Sala Verdi",
+    "direccion": null,
+    "lat": -34.90821430964771,
+    "lon": -56.196500823734254,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-05T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-06T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022099/el-eternoglorioso-y-mas-pequeno-circo-del-mundo",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022099/banner.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
    "id_externo": "40022074",
    "url": "https://tickantel.com.uy/ng/espectaculo/40022074/magnone-ibarburu-en-familia-2",
    "titulo": "MAGNONE IBARBURU  En familia 2",
@@ -2217,12 +2273,7 @@
      "agotada": false
     }
    ],
-   "precio": {
-    "desde": 650.0,
-    "hasta": 650.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
+   "precio": null,
    "entradas": [
     {
      "url": "https://tickantel.com.uy/ng/espectaculo/40022065/tierra-santa",
@@ -2275,6 +2326,50 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021115/GRILLA_WEB_TICKANTEL.png",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022043",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022043/las-adoro",
+   "titulo": "Las adoro",
+   "categoria": "humor",
+   "categoria_segura": false,
+   "descripcion_corta": "Una historia de memoria, humor y emoción. La nueva temporada de teatro argentino del Teatro Solís recibe a Las Adoro, una obra de Juanse Rausch que reúne sobre el escenario a dos actrices hermanas, protagonistas de una vida dedicada al teatro. José y Herminia Adoro son hermanos y actrices. Después…",
+   "lugar": {
+    "nombre": "Teatro Solís",
+    "direccion": null,
+    "lat": -34.90786,
+    "lon": -56.20101,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-25T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022043/las-adoro",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022043/LasAdoroTickantel1.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -2345,6 +2440,50 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022079/ParamoTickantel1.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022046",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022046/saraos-uranistas",
+   "titulo": "Saraos Uranistas",
+   "categoria": "humor",
+   "categoria_segura": false,
+   "descripcion_corta": "El espectáculo creado por Juanse Rausch vuelve al Teatro Solís con una propuesta que combina teatro, música, humor y fantasía para recuperar las historias de quienes desafiaron las normas y los límites de su época. Saraos Uranistas: el esperado regreso de una celebración disidente al Teatro Solís…",
+   "lugar": {
+    "nombre": "Teatro Solís",
+    "direccion": null,
+    "lat": -34.90786,
+    "lon": -56.20101,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-26T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022046/saraos-uranistas",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022046/SaraosTickantel1.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -2834,6 +2973,50 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021501/GRILLA-MELENDI.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40021894",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40021894/yerai-cortes",
+   "titulo": "Yerai Cortés",
+   "categoria": "danza",
+   "categoria_segura": false,
+   "descripcion_corta": "YERAI CORTÉS LLEGA POR PRIMERA VEZ A URUGUAY UNA DE LAS FIGURAS MÁS DESTACADAS DE LA NUEVA GENERACIÓN DEL FLAMENCO. El guitarrista español llega a Montevideo para presentar en vivo el universo de “POPULAR”, su segundo álbum, en el marco de su primera gira por Sudamérica. Yerai Cortés se presentará…",
+   "lugar": {
+    "nombre": "Teatro Solís",
+    "direccion": null,
+    "lat": -34.90786,
+    "lon": -56.20101,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-04-21T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40021894/yerai-cortes",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021894/BANNER-YERAI.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
