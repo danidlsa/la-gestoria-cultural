@@ -668,6 +668,7 @@ def generar() -> Path:
     ahora = datetime.now(MONTEVIDEO)
     if especiales.activo():
         especiales.corregir_categorias(eventos, ciclos, ahora.date())
+        eventos = especiales.sin_repetir_del_mapa(eventos, ciclos, lugares, ahora.date())
     por_categoria = Counter(e["categoria"] for e in eventos)
     por_lugar = Counter(e["lugar_id"] for e in eventos)
     promos = Counter(b["programa"] for e in eventos for b in e.get("beneficios", []))

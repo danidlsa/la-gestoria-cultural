@@ -23,6 +23,8 @@ mostrar = ["museos-en-la-noche", "noche-de-los-cafes-y-bares-notables", "sabados
 # fuentes que traen actividades del especial en uno de sus lugares no se suman (el programa ya las tiene).
 # `mapa_programa = true` suma la vista "Mapa" (segunda, después de "Por tipo"): un punto por lugar, se toca y abajo aparece lo que hay ahí.
 # `tema = "noche"` le pone a la pestaña los colores de noche.
+# Con `mapa` y `mapa_suma = true`, el mapa suma lo que no trae otra fuente: un punto que ya vino del portal (mismo lugar
+# o a pocos metros, el mismo día y a la misma hora) no se repite (ver especiales.sin_repetir_del_mapa).
 # `en_descripcion = true` busca las `palabras` también en la descripción del evento, no solo en el título y el ciclo
 # (un post que dice "En el marco de Sábados en Ciudad Vieja"). Solo donde el nombre no aparece en otros eventos por casualidad.
 # La pestaña "Especiales" muestra cada uno con su próxima fecha y, cuando aparece el programa en las fuentes,
@@ -293,6 +295,10 @@ barrio = "Ciudad Vieja"  # el barrio de los lugares que no lo tienen cargado
 vista = "tipo"  # todo queda a pocas cuadras: el programa por tipo de evento, no por lugar
 mapa_programa = true  # y suma un mapa de los lugares, para quien lo mira mientras recorre el barrio
 en_descripcion = true  # lo que dice "En el marco de Sábados en Ciudad Vieja" en el texto (los Caminatours de @descubri_montevideo)
+# El mapa de Google de la página oficial (Google My Maps, fuente "mapas_especiales"): tiene más que el portal (el
+# escenario de Sarandí y Pérez Castellano, los museos, la milonga…). Suma lo que falta: lo que ya vino del portal no se repite.
+mapa = "1m7xsMYL39htu_ZGVf7ENYyiMmH2clMc"
+mapa_suma = true
 filtros = false  # y sin filtros (ni buscador)
 # El portal de la IM pone en "Artes escénicas" el teatro, la danza y hasta las milongas: el bloque se llama así.
 # Y en "Exposiciones" van también las charlas y presentaciones de libros.

@@ -486,3 +486,35 @@ alias = ["Teatro MANDRÁGORA Escuela de Artes", "Teatro Mandrágora"]
 direccion = "Dr. Javier Barrios Amorín 1312"
 lat = -34.906059
 lon = -56.184418
+
+# Las casas del Museo Histórico Nacional en Ciudad Vieja: con un nombre tan largo en común ("Casa X del Museo Histórico
+# Nacional"), por parecido se juntaban en una sola. El mapa de Sábados en Ciudad Vieja las nombra así.
+[[lugar]]
+id = "museo-romantico"
+nombre = "Museo Romántico (Casa Montero)"
+alias = ["Museo Romántico", "Casa Montero", "Casa Montero del Museo Histórico Nacional"]
+direccion = "25 de Mayo 428"
+barrio = "Ciudad Vieja"
+solo_por_nombre = true
+
+[[lugar]]
+id = "casa-rivera"
+nombre = "Casa Rivera (Museo Histórico Nacional)"
+alias = ["Casa Rivera", "Casa Rivera del Museo Histórico Nacional"]
+direccion = "Rincón 437"
+barrio = "Ciudad Vieja"
+solo_por_nombre = true
+
+[[lugar]]
+id = "casa-lavalleja"
+nombre = "Casa Lavalleja (Museo Histórico Nacional)"
+alias = ["Casa Lavalleja", "Casa Lavalleja del Museo Histórico Nacional"]
+direccion = "Zabala 1469"
+barrio = "Ciudad Vieja"
+solo_por_nombre = true
+
+[[lugar]]
+id = "rodala"
+nombre = "Rodala"
+alias = ["Rodala – Pista de patín y bar ciclista", "Rodala - Pista de patín y bar ciclista", "Rodala Pista de patín"]
+barrio = "Ciudad Vieja"

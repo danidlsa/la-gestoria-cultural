@@ -8,6 +8,7 @@ fecha y todavía no hay programa.
 import calendar
 import json
 import logging
+import math
 import re
 import subprocess
 import tomllib
@@ -15,6 +16,7 @@ from datetime import date, datetime, time, timedelta
 from pathlib import Path
 
 from dateutil.easter import easter
+from rapidfuzz import fuzz
 
 from cartelera.geo import sin_tildes
 from cartelera.scrapers.base import MONTEVIDEO
@@ -130,6 +132,66 @@ def corregir_categorias(eventos: list[dict], ciclos: list[dict], hoy: date, espe
             for pedazo, categoria in arreglos.items():
                 if pedazo in titulo:
                     evento["categoria"], evento["subcategoria"] = categoria, None
+
+
+DEL_MAPA = "mapas_especiales"
+# Qué tan cerca (en metros) y qué tan cerca en la hora tiene que estar algo de otra fuente para ser lo mismo que un punto
+# del mapa: el mapa ubica cada punto a mano, y el portal en la dirección geocodificada.
+CERCA_M = 50
+CERCA_MIN = 30
+
+
+def _metros(a: tuple[float, float], b: tuple[float, float]) -> float:
+    dy = (a[0] - b[0]) * 111_320
+    dx = (a[1] - b[1]) * 111_320 * math.cos(math.radians(a[0]))
+    return math.hypot(dx, dy)
+
+
+# Palabras que dicen qué es pero no cuál: "Música en vivo con Carlos Trelles" y "Música en vivo y muestra de productos"
+# no son lo mismo.
+_GENERICAS = re.compile(r"\b(?:musica|en vivo|presentacion(?:es)?|espectaculo|actividad(?:es)?|de|del|la|las|el|los|en|y|e|con|"
+                        r"para|por|a|al|un|una)\b")
+
+
+def _propio(titulo: str) -> str:
+    return re.sub(r"\s+", " ", _GENERICAS.sub(" ", sin_tildes(titulo).lower()[:60])).strip()
+
+
+def sin_repetir_del_mapa(eventos: list[dict], ciclos: list[dict], lugares: dict[str, dict], hoy: date,
+                         especiales: list[dict] | None = None) -> list[dict]:
+    """Con `mapa_suma = true`, el mapa de Google del especial suma lo que no está en otras fuentes: un punto del mapa
+    que ya vino del portal (en el mismo lugar o a pocos metros, el mismo día, a la misma hora o con un título parecido)
+    se deja, y queda el del portal, que trae su página y su descripción."""
+    titulos_ciclos = {c["id"]: c["titulo"] for c in ciclos}
+    sobran: set[str] = set()
+    del_mapa = lambda e: all(f["fuente"] == DEL_MAPA for f in e.get("fuentes", [])) and bool(e.get("fuentes"))  # noqa: E731
+
+    def donde(e: dict) -> tuple[float, float] | None:
+        lugar = lugares.get(e["lugar_id"]) or {}
+        return (lugar["lat"], lugar["lon"]) if lugar.get("lat") is not None else None
+
+    for especial in elegidos() if especiales is None else especiales:
+        if not (especial.get("mapa") and especial.get("mapa_suma")):
+            continue
+        todos = actividades(especial, proxima_edicion(especial, hoy)["ventana"], eventos, titulos_ciclos)
+        otros = [e for e in todos if not del_mapa(e)]
+        for e in (e for e in todos if del_mapa(e)):
+            aca, inicio = donde(e), datetime.fromisoformat(e["funciones"][0]["inicio"])
+            for otro in otros:
+                alla, suyo = donde(otro), datetime.fromisoformat(otro["funciones"][0]["inicio"])
+                if suyo.date() != inicio.date():
+                    continue
+                cerca = e["lugar_id"] == otro["lugar_id"] or (aca and alla and _metros(aca, alla) <= CERCA_M)
+                misma_hora = abs((suyo - inicio).total_seconds()) <= CERCA_MIN * 60
+                a, b = _propio(e["titulo"]), _propio(otro["titulo"])
+                # Cerca, alcanza con la hora o con que se parezcan los títulos (los Caminatours que el mapa da sin hora
+                # y Instagram con sus salidas); lejos (el mapa y el portal ubican distinto la misma esquina), hace falta
+                # la hora y que compartan el nombre ("Agarrate Catalina").
+                parecido = bool(a and b) and (fuzz.partial_ratio(a, b) >= 85 or fuzz.token_set_ratio(a, b) >= 60)
+                if (cerca or misma_hora) and parecido or cerca and misma_hora:
+                    sobran.add(e["id"])
+                    break
+    return [e for e in eventos if e["id"] not in sobran]
 
 
 DEL_PROGRAMA = "programas_especiales"

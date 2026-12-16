@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Sábados en Ciudad Vieja</name>
+    <description>Sábados en Ciudad Vieja es un ciclo que se realiza el tercer sábado de cada mes buscando promover la apropiación del espacio público; estimular la circulación de residentes y visitantes; y favorecer la actividad comercial y cultural en el barrio.</description>
+    <Style id="icon-1664-9C27B0-normal">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1664-9C27B0-highlight">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1664-9C27B0">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1664-9C27B0-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1664-9C27B0-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>Actividades del sábado 19 de diciembre</name>
+      <Placemark>
+        <name>Montevideo Indoor Coffee Shop</name>
+        <address>Pérez Castellano 1545, Montevideo, Uruguay</address>
+        <description><![CDATA[Dirección: Pérez Castellano 1545, Montevideo, Uruguay<br>Actividad: Roda de samba. Horario: de 11:00 a 20:00 h.]]></description>
+        <styleUrl>#icon-1664-9C27B0</styleUrl>
+        <ExtendedData>
+          <Data name="Dirección">
+            <value>Pérez Castellano 1545, Montevideo, Uruguay</value>
+          </Data>
+          <Data name="Actividad">
+            <value>Roda de samba. Horario: de 11:00 a 20:00 h.</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+<Placemark>
+        <name>Local MORA</name>
+        <address>Colón 1407, Montevideo, Uruguay</address>
+        <description><![CDATA[Dirección: Colón 1407, Montevideo, Uruguay<br>Actividad: El local permanecerá abierto de 10:00 a 15:00 h.]]></description>
+        <styleUrl>#icon-1664-9C27B0</styleUrl>
+        <ExtendedData>
+          <Data name="Dirección">
+            <value>Colón 1407, Montevideo, Uruguay</value>
+          </Data>
+          <Data name="Actividad">
+            <value>El local permanecerá abierto de 10:00 a 15:00 h.</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+<Placemark>
+        <name>Casa Montero del Museo Histórico Nacional</name>
+        <address>25 de Mayo 428, Montevideo, Uruguay</address>
+        <description><![CDATA[Dirección: 25 de Mayo 428, Montevideo, Uruguay<br>Actividad: Recorrido por las salas y el patio del museo. Abierto de 12:00 a 18:00 h.]]></description>
+        <styleUrl>#icon-1664-9C27B0</styleUrl>
+        <ExtendedData>
+          <Data name="Dirección">
+            <value>25 de Mayo 428, Montevideo, Uruguay</value>
+          </Data>
+          <Data name="Actividad">
+            <value>Recorrido por las salas y el patio del museo. Abierto de 12:00 a 18:00 h.</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+<Placemark>
+        <name>Intendencia de Montevideo – Escenario IM</name>
+        <address>Sarandí esq. Pérez Castellano, Montevideo, Uruguay</address>
+        <description><![CDATA[Dirección: Sarandí esq. Pérez Castellano, Montevideo, Uruguay<br>Actividad: Escenario IM. Actividades desde las 18:00 h.]]></description>
+        <styleUrl>#icon-1664-9C27B0</styleUrl>
+        <ExtendedData>
+          <Data name="Dirección">
+            <value>Sarandí esq. Pérez Castellano, Montevideo, Uruguay</value>
+          </Data>
+          <Data name="Actividad">
+            <value>Escenario IM. Actividades desde las 18:00 h.</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+<Placemark>
+        <name>Rodala – Pista de patín y bar ciclista</name>
+        <address>Sarandí 263 esq. Pérez Castellano, Montevideo, Uruguay</address>
+        <description><![CDATA[Dirección: Sarandí 263 esq. Pérez Castellano, Montevideo, Uruguay<br>Actividad: Lanzamiento de la pista de patín techada, instalada en un antiguo taller mecánico de Ciudad Vieja. Pista abierta durante la tarde, con DJ Helen Acci en el Musimóvil. En el escenario de Sarandí y Pérez Castellano se presentarán Los Bosques (15:20 h), Amour (16:20 h) e Irrintzi (17:20 h). En la pista habrá bike polo, hockey y demostraciones de patín. También se realizará una feria colaborativa de partes de bicicleta para intercambiar o vender, habrá arcades y BiciParking vigilado. Al finalizar los espectáculos en la vía pública, DJ Diego Criado cerrará la jornada con Roller Dance en la pista. ¡Traé tus rollers! Entrada libre. Horario: de 14:00 a 21:00 h.]]></description>
+        <styleUrl>#icon-1664-9C27B0</styleUrl>
+        <ExtendedData>
+          <Data name="Dirección">
+            <value>Sarandí 263 esq. Pérez Castellano, Montevideo, Uruguay</value>
+          </Data>
+          <Data name="Actividad">
+            <value>Lanzamiento de la pista de patín techada, instalada en un antiguo taller mecánico de Ciudad Vieja. Pista abierta durante la tarde, con DJ Helen Acci en el Musimóvil. En el escenario de Sarandí y Pérez Castellano se presentarán Los Bosques (15:20 h), Amour (16:20 h) e Irrintzi (17:20 h). En la pista habrá bike polo, hockey y demostraciones de patín. También se realizará una feria colaborativa de partes de bicicleta para intercambiar o vender, habrá arcades y BiciParking vigilado. Al finalizar los espectáculos en la vía pública, DJ Diego Criado cerrará la jornada con Roller Dance en la pista. ¡Traé tus rollers! Entrada libre. Horario: de 14:00 a 21:00 h.</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+<Placemark>
+        <name><![CDATA[Kerop Café & Tattoo]]></name>
+        <address>Pérez Castellano 1495, Montevideo, Uruguay</address>
+        <description><![CDATA[Dirección: Pérez Castellano 1495, Montevideo, Uruguay<br>Actividad: Promoción 2x1 en flash tattoos y rueda de la fortuna con las compras. DJ de 15:00 a 20:00 h. Horario: de 12:00 a 20:00 h.]]></description>
+        <styleUrl>#icon-1664-9C27B0</styleUrl>
+        <ExtendedData>
+          <Data name="Dirección">
+            <value>Pérez Castellano 1495, Montevideo, Uruguay</value>
+          </Data>
+          <Data name="Actividad">
+            <value>Promoción 2x1 en flash tattoos y rueda de la fortuna con las compras. DJ de 15:00 a 20:00 h. Horario: de 12:00 a 20:00 h.</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+<Placemark>
+        <name>División Turismo – Desarrollo Económico</name>
+        <address>Explanada del Teatro Solís, Buenos Aires s/n esq. Bartolomé Mitre, Montevideo, Uruguay</address>
+        <description><![CDATA[Dirección: Explanada del Teatro Solís, Buenos Aires s/n esq. Bartolomé Mitre, Montevideo, Uruguay<br>Actividad: Caminatour temático Patrimonios inmateriales y legado cultural de Montevideo. Recorrido a pie por Ciudad Vieja que presenta los circuitos Latido Afro, Mirada Benedetti, Me divierte estar viva y Montevideo de barrios y versos. Salidas por orden de llegada, sin inscripción previa. Cupo: 60 personas. Duración aproximada: 90 minutos. Se suspende en caso de lluvia. Atención: el texto de origen indica salidas a las 14:00 y 17:00 h, mientras que el campo de horario indica 11:00 y 15:00 h; confirmar los horarios antes de publicar.]]></description>
+        <styleUrl>#icon-1664-9C27B0</styleUrl>
+        <ExtendedData>
+          <Data name="Dirección">
+            <value>Explanada del Teatro Solís, Buenos Aires s/n esq. Bartolomé Mitre, Montevideo, Uruguay</value>
+          </Data>
+          <Data name="Actividad">
+            <value>Caminatour temático Patrimonios inmateriales y legado cultural de Montevideo. Recorrido a pie por Ciudad Vieja que presenta los circuitos Latido Afro, Mirada Benedetti, Me divierte estar viva y Montevideo de barrios y versos. Salidas por orden de llegada, sin inscripción previa. Cupo: 60 personas. Duración aproximada: 90 minutos. Se suspende en caso de lluvia. Atención: el texto de origen indica salidas a las 14:00 y 17:00 h, mientras que el campo de horario indica 11:00 y 15:00 h; confirmar los horarios antes de publicar.</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+<Placemark>
+        <name>NIDO en Movimiento</name>
+        <address>Juan Carlos Gómez 1420, Montevideo, Uruguay</address>
+        <description><![CDATA[Dirección: Juan Carlos Gómez 1420, Montevideo, Uruguay<br>Actividad: Desfile protagonizado por emprendedoras de NIDO, con la participación de más de 60 emprendimientos de moda, diseño local y producción artesanal. La propuesta combina indumentaria, accesorios, artesanías y objetos de autor, y busca acercar al público a las historias de quienes están detrás de cada proyecto. Las emprendedoras serán protagonistas de la pasarela, acompañadas por Eunice Castro. Una iniciativa para visibilizar el talento nacional, fortalecer la autonomía económica de las mujeres y promover la compra de productos artesanales con identidad y valor social. El horario específico del desfile no está indicado en el texto recibido.]]></description>
+        <styleUrl>#icon-1664-9C27B0</styleUrl>
+        <ExtendedData>
+          <Data name="Dirección">
+            <value>Juan Carlos Gómez 1420, Montevideo, Uruguay</value>
+          </Data>
+          <Data name="Actividad">
+            <value>Desfile protagonizado por emprendedoras de NIDO, con la participación de más de 60 emprendimientos de moda, diseño local y producción artesanal. La propuesta combina indumentaria, accesorios, artesanías y objetos de autor, y busca acercar al público a las historias de quienes están detrás de cada proyecto. Las emprendedoras serán protagonistas de la pasarela, acompañadas por Eunice Castro. Una iniciativa para visibilizar el talento nacional, fortalecer la autonomía económica de las mujeres y promover la compra de productos artesanales con identidad y valor social. El horario específico del desfile no está indicado en el texto recibido.</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+<Placemark>
+        <name>Casa Natal de Artigas</name>
+        <address>Colón 1550</address>
+        <description><![CDATA[Dirección: Colón 1550<br>Actividad: Presentación del libro "Independencia o unión. La formación del Uruguay". <br><br>Modera: Ana Frega. <br><br>Actividad a cargo del Centro Artiguista Oriental y Regional (CAOR) ]]></description>
+        <styleUrl>#icon-1664-9C27B0</styleUrl>
+        <ExtendedData>
+          <Data name="Dirección">
+            <value>Colón 1550</value>
+          </Data>
+          <Data name="Actividad">
+            <value><![CDATA[Presentación del libro "Independencia o unión. La formación del Uruguay". 
+
+Modera: Ana Frega. 
+
+Actividad a cargo del Centro Artiguista Oriental y Regional (CAOR) ]]></value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+<Placemark>
+        <name>Programas Esquinas de la Cultura – IM</name>
+        <address>25 de Mayo 428</address>
+        <description><![CDATA[Dirección: 25 de Mayo 428<br>Actividad: 15:00 a 17:00 h: Milonga esquinera a cargo de TDJ Esteban Cortez, en coordinación con el programa Esquinas de la Cultura de la Intendencia, en el Museo Romántico.]]></description>
+        <styleUrl>#icon-1664-9C27B0</styleUrl>
+        <ExtendedData>
+          <Data name="Dirección">
+            <value>25 de Mayo 428</value>
+          </Data>
+          <Data name="Actividad">
+            <value>15:00 a 17:00 h: Milonga esquinera a cargo de TDJ Esteban Cortez, en coordinación con el programa Esquinas de la Cultura de la Intendencia, en el Museo Romántico.</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+<Placemark>
+        <name>Intendencia de Montevideo / Municipio B</name>
+        <address>Sarandí y Pérez Castellano</address>
+        <description><![CDATA[Dirección: Sarandí y Pérez Castellano<br>Actividad: Desde las 18:00 h: Presentaciones musicales de DOSTRESCINCO (18:00 a 19:00 h) y Cuatro Pesos de Propina (19:00 a 20:00 h).]]></description>
+        <styleUrl>#icon-1664-9C27B0</styleUrl>
+        <ExtendedData>
+          <Data name="Dirección">
+            <value>Sarandí y Pérez Castellano</value>
+          </Data>
+          <Data name="Actividad">
+            <value>Desde las 18:00 h: Presentaciones musicales de DOSTRESCINCO (18:00 a 19:00 h) y Cuatro Pesos de Propina (19:00 a 20:00 h).</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
