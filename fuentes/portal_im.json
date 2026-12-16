@@ -1,8 +1,8 @@
 {
  "fuente": "portal_im",
- "corrida": "2026-12-15T11:00:13.295704-03:00",
+ "corrida": "2026-12-16T11:23:45.546763-03:00",
  "ok": true,
- "cantidad": 51,
+ "cantidad": 53,
  "errores": [],
  "eventos": [
   {
@@ -819,50 +819,6 @@
   },
   {
    "fuente": "portal_im",
-   "id_externo": "900-66",
-   "url": "https://eventos.montevideo.gub.uy/evento/montevideo-de-las-artes-2027/como-llorar-en-una-casa-llena-de-ninos",
-   "titulo": "Cómo llorar en una casa llena de niños",
-   "categoria": "teatro",
-   "categoria_segura": false,
-   "descripcion_corta": "Una obra sobre la maternidad, los cuidados, el deseo, la identidad, la ira, el amor y la soledad. Con humor, danza y una mirada feroz sobre las dificultades de maternar y conciliar en un país que cada vez quiere tener menos hijos. Equipo artístico y técnico: Dirección: Valeria De Souza Montaje…",
-   "lugar": {
-    "nombre": "Centro Cultural Artesano",
-    "direccion": "Bv. Aparicio Saravía 4697",
-    "lat": -34.825201,
-    "lon": -56.204054,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-15T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [],
-   "beneficios": [],
-   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-08/Co%CC%81mo%20llorar_foto%20difusio%CC%81n%201%20-%20Gabriela%20Rossello%20Caics.jpg",
-   "productor": "Intendencia de Montevideo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Montevideo de las Artes 2027",
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "portal_im",
    "id_externo": "900-64",
    "url": "https://eventos.montevideo.gub.uy/evento/montevideo-de-las-artes-2027/como-llorar-en-una-casa-llena-de-ninos",
    "titulo": "Cómo llorar en una casa llena de niños",
@@ -1215,6 +1171,52 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": "Montevideo de las Artes 2027",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "935",
+   "url": "https://eventos.montevideo.gub.uy/evento/sabados-en-ciudad-vieja/desfile-de-la-comparsa-lonjas-de-ciudad-vieja",
+   "titulo": "Desfile de la Comparsa Lonjas de Ciudad Vieja",
+   "categoria": "teatro",
+   "categoria_segura": false,
+   "descripcion_corta": "Desfile de la Comparsa Lonjas de Ciudad Vieja. Lugar: Desde Plaza Zabala a las 18:00.",
+   "lugar": {
+    "nombre": "Plaza Zabala",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [
+     "Ciudad Vieja"
+    ],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-19T15:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-04/20241123DICIMOUYVC0030.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Sábados en Ciudad Vieja",
    "etiquetas": [],
    "muestra": false,
    "hasta": null,
@@ -2687,6 +2689,98 @@
    "entradas": [],
    "beneficios": [],
    "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-07/dsc4395_0.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Sábados en Ciudad Vieja",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "1124",
+   "url": "https://eventos.montevideo.gub.uy/evento/sabados-en-ciudad-vieja/cuatro-pesos-de-propina-y-dostrescinco-en-vivo",
+   "titulo": "Cuatro pesos de propina y DOSTRESCINCO en vivo",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Dostrescinco en vivo. Escenario en Sarandí y Pérez Castellano de 18:00 a 19:00.",
+   "lugar": {
+    "nombre": "Escenario en Sarandí y Pérez Castellano",
+    "direccion": "Escenario en Sarandí y Pérez Castellano",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [
+     "Ciudad Vieja"
+    ],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-19T18:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/dostrescinco.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Sábados en Ciudad Vieja",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "1125",
+   "url": "https://eventos.montevideo.gub.uy/evento/sabados-en-ciudad-vieja/milonga-esquinera-en-el-museo-romantico",
+   "titulo": "Milonga Esquinera en el museo Romántico",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Milonga esquinera a cargo de TDJ Esteban Cortez en coordinación con el programa Esquinas de la Cultura, en Casa Montero - Museo Romántico. De 15:00 a 17:00 Lugar: Museo Romántico (25 de Mayo 428)",
+   "lugar": {
+    "nombre": "Museo Romántico",
+    "direccion": "25 de Mayo 428",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [
+     "Ciudad Vieja"
+    ],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-19T15:00:00-03:00",
+     "fin": "2026-12-19T17:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-03/showdemilonga.jpg",
    "productor": "Intendencia de Montevideo",
    "region": "montevideo",
    "enlaces": [],
