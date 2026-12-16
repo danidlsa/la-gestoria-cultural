@@ -792,8 +792,8 @@
   const vistasEspeciales = new Map(); // id del especial -> filtros y modo elegidos
   function vistaDe(id) {
     if (!vistasEspeciales.has(id)) {
-      // Con `mapa_programa` (Sábados en Ciudad Vieja), arranca en el mapa: muchos lo miran mientras recorren.
-      const modo = jornadas.find((j) => j.id === id)?.mapaPrograma ? "mapa" : "lugares";
+      // Arranca en la primera vista ("Por tipo" o "Por lugar"); el mapa (`mapa_programa`) va segundo.
+      const modo = "lugares";
       vistasEspeciales.set(id, { modo, barrios: [], tipos: [], texto: "", plegadas: new Set(), panelAbierto: false });
     }
     return vistasEspeciales.get(id);
@@ -835,8 +835,8 @@
     const enMio = v.modo === "mio";
     const modos = el("div", { class: "esp-arriba" },
       el("div", { class: "esp-modos", role: "group", "aria-label": "Cómo ver el programa" },
-        ...[...(jornada.mapaPrograma ? [["mapa", "Mapa"]] : []),
-          ["lugares", jornada.vista === "tipo" ? "Por tipo" : `Por ${singular(jornada.lugares)}`], ["hora", "Por hora"]]
+        ...[["lugares", jornada.vista === "tipo" ? "Por tipo" : `Por ${singular(jornada.lugares)}`],
+          ...(jornada.mapaPrograma ? [["mapa", "Mapa"]] : []), ["hora", "Por hora"]]
           .map(([modo, texto]) => chip(texto, v.modo === modo, { "data-esp-modo": modo }))),
       chip(textoMio(elegidas), enMio, { "data-esp-modo": "mio", class: `esp-chip esp-mio${enMio ? " activo" : ""}` }));
     // En "Mi recorrido" no hay filtros: es tu lista. Tampoco en un especial chico (`filtros = false`).
@@ -883,7 +883,9 @@
     return el("div", { class: "esp-acciones" }, botonCompartir, botonPlan);
   }
 
-  function filaActividad(a, { conLugar, comoLlegarAca = false, conTipo = true }) {
+  // Con `alMapa` (un especial con mapa del programa), "Ver en el mapa" lleva al lugar en nuestro mapa en vez de a
+  // Google Maps (el "Cómo llegar" sigue en la tarjeta del lugar, en el mapa).
+  function filaActividad(a, { conLugar, comoLlegarAca = false, conTipo = true, alMapa = false }) {
     const [inicio, , fin] = funcionDe(a);
     const evento = a.evento;
     return el("li", { class: `esp-act cat-${evento.categoria}${enRecorrido(a) ? " en-plan" : ""}` },
@@ -897,7 +899,9 @@
           // Sin vista por lugar (un especial "por tipo"): el lugar, su dirección y cómo llegar, ahí mismo.
           comoLlegarAca ? el("span", { class: "esp-lugar-chico" }, el("strong", {}, lugarDe(a).nombre || ""),
             lugarDe(a).direccion && lugarDe(a).direccion !== lugarDe(a).nombre ? ` · ${lugarDe(a).direccion}` : "") : null,
-          comoLlegarAca ? el("a", { class: "esp-como-llegar", href: comoLlegar(lugarDe(a)), target: "_blank", rel: "noopener" }, "Cómo llegar ↗") : null,
+          comoLlegarAca && alMapa && lugarDe(a).lat != null
+            ? el("button", { type: "button", class: "esp-como-llegar esp-enlace", "data-esp-ver-en-mapa": evento.lugar }, "Ver en el mapa")
+            : comoLlegarAca ? el("a", { class: "esp-como-llegar", href: comoLlegar(lugarDe(a)), target: "_blank", rel: "noopener" }, "Cómo llegar ↗") : null,
           ...(comoLlegarAca ? instagramDe(lugarDe(a)) : [])),
         a.desc ? descripcionLarga(a.desc, evento.url) : null),
       botonesActividad(a));
@@ -1001,7 +1005,7 @@
         const bloque = el("details", { class: `esp-barrio cat-${tipo}`, "data-esp-bloque": `tipo:${tipo}` },
           el("summary", {}, el("span", { class: "esp-barrio-nombre" }, nombre(tipo)), el("small", {}, cuantas(actividades.length))),
           el("article", { class: "esp-lugar" },
-            el("ol", { class: "esp-actividades" }, ...actividades.map((a) => filaActividad(a, { conLugar: true, comoLlegarAca: true, conTipo: false })))));
+            el("ol", { class: "esp-actividades" }, ...actividades.map((a) => filaActividad(a, { conLugar: true, comoLlegarAca: true, conTipo: false, alMapa: jornada.mapaPrograma })))));
         bloque.open = !v.plegadas.has(`tipo:${tipo}`);
         return bloque;
       }));
@@ -1151,7 +1155,7 @@
     return el("div", { class: "esp-por-hora" }, ...bloques.map(([clave, titulo, actividades], i) => {
       const bloque = el("details", { class: `esp-bloque acento-${clave === "larga" ? "larga" : ACENTOS[i % ACENTOS.length]}`, "data-esp-bloque": clave },
         el("summary", {}, el("span", { class: "esp-bloque-hora" }, titulo), el("small", {}, cuantas(actividades.length))),
-        el("ol", { class: "esp-actividades" }, ...actividades.map((a) => filaActividad(a, { conLugar: true, comoLlegarAca: jornada.vista === "tipo" }))));
+        el("ol", { class: "esp-actividades" }, ...actividades.map((a) => filaActividad(a, { conLugar: true, comoLlegarAca: jornada.vista === "tipo", alMapa: jornada.mapaPrograma }))));
       bloque.open = !v.plegadas.has(clave);
       return bloque;
     }));
@@ -1347,7 +1351,9 @@
       resaltar();
     };
     m.marcarRecorrido();
-    elegir(v.lugarMapa || null);
+    // Desde "Ver en el mapa" (Por tipo, Por hora): el mapa centrado en ese lugar, con su tarjeta abierta.
+    elegir(v.lugarMapa || null, { mover: Boolean(v.moverAlLugar) });
+    v.moverAlLugar = false;
   }
 
   // El mapa de Mi recorrido: uno por especial, que se arma una vez y se vuelve a usar (Leaflet no se lleva bien con
@@ -2032,6 +2038,10 @@
       else if ("espBorrar" in d) Object.assign(v, { barrios: [], tipos: [], texto: "" });
       else if (d.espForma) { v.formaCelu = d.espForma; enfocar = `[data-esp-forma="${d.espForma}"]`; contarUso(`celu-${d.espForma}`, jornada); }
       else if (d.espLugar) { irALugar(jornada, programa, d.espLugar); return; }
+      else if (d.espVerEnMapa) {
+        Object.assign(v, { modo: "mapa", lugarMapa: d.espVerEnMapa, moverAlLugar: true });
+        contarUso("ver-en-mapa", jornada);
+      }
       else return;
       const desdeLaBarra = Boolean(boton.closest(".esp-barra-recorrido"));
       dibujarJornada(jornada, programa);
