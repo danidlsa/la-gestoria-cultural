@@ -996,3 +996,14 @@ lugar = "Plaza 6"
 direccion = "Carlos María Ramírez y Agustín Muñoz"
 inicio = "2026-12-20T10:00:00-03:00"
 notas = "Encuentro de ajedrez: \"a la hora 10 en Plaza 6 (Carlos María Ramírez esq Agustín Muñoz)\". Sin coordenadas: si el buscador no encuentra la esquina, sigue en el aviso de sin ubicación"
+
+# Revisión del aviso de eventos sin ubicación (16/12/2026). El lector ya separa el guion pegado a la dirección, pero
+# Meta cortó por límite antes de volver a leer la cuenta: esto lo saca ya, sin esperar esa lectura.
+[[correccion]]
+id = "facultaddeartes_udelar-20261219"
+lugar = "Auditorio de facultad de artes"
+direccion = "18 de Julio 1772"
+barrio = "Cordón"
+lat = -34.9028328
+lon = -56.1779016
+notas = "📍 «Auditorio de la Facultad de Artes -Avda. 18 de Julio 1772-»: el guion pegado juntaba nombre y dirección"
