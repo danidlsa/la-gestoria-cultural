@@ -1,6 +1,6 @@
 {
  "fuente": "cinemateca",
- "corrida": "2026-12-15T20:19:08.801005-03:00",
+ "corrida": "2026-12-16T02:10:44.486165-03:00",
  "ok": true,
  "cantidad": 18,
  "errores": [],
@@ -219,13 +219,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-15T19:45:00-03:00",
-     "fin": "2026-12-15T21:14:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-16T19:45:00-03:00",
      "fin": "2026-12-16T21:14:00-03:00",
      "sin_hora": false,
@@ -306,13 +299,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-15T20:05:00-03:00",
-     "fin": "2026-12-15T21:47:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-16T20:05:00-03:00",
      "fin": "2026-12-16T21:47:00-03:00",
      "sin_hora": false,
@@ -376,93 +362,6 @@
   },
   {
    "fuente": "cinemateca",
-   "id_externo": "9732",
-   "url": "https://cinemateca.org.uy/peliculas/9732",
-   "titulo": "Dos pianos",
-   "categoria": "cine",
-   "categoria_segura": true,
-   "descripcion_corta": "De Arnaud Desplechin. Mathias Vogler (François Civil) es un pianista que regresa a Francia después de muchos años de ausencia. Su antigua mentora, Elena (Charlotte Rampling), quiere que vuelva a tocar con ella en una serie de conciertos en Lyon, pero su regreso se ve alterado cuando encuentra a un…",
-   "lugar": {
-    "nombre": "Cinemateca",
-    "direccion": "Bartolomé Mitre 1236",
-    "lat": -34.908515,
-    "lon": -56.2008552,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-15T21:35:00-03:00",
-     "fin": "2026-12-15T23:30:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-16T21:35:00-03:00",
-     "fin": "2026-12-16T23:30:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 480.0,
-    "hasta": 480.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cinemateca.org.uy/peliculas/9732",
-     "via": "cinemateca"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socios Cinemateca",
-     "tipo": "Precio de socio",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "BROU",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Udelar",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Antel",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    }
-   ],
-   "imagen_url": "https://cinemateca.org.uy/web/image/kc_cinema.film/40930/image_still_binary",
-   "productor": "Cinemateca Uruguaya",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "cinemateca",
    "id_externo": "9150",
    "url": "https://cinemateca.org.uy/peliculas/9150",
    "titulo": "The Channeling",
@@ -479,13 +378,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-15T21:40:00-03:00",
-     "fin": "2026-12-15T23:10:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-16T21:30:00-03:00",
      "fin": "2026-12-16T23:00:00-03:00",
@@ -550,6 +442,86 @@
   },
   {
    "fuente": "cinemateca",
+   "id_externo": "9732",
+   "url": "https://cinemateca.org.uy/peliculas/9732",
+   "titulo": "Dos pianos",
+   "categoria": "cine",
+   "categoria_segura": true,
+   "descripcion_corta": "De Arnaud Desplechin. Mathias Vogler (François Civil) es un pianista que regresa a Francia después de muchos años de ausencia. Su antigua mentora, Elena (Charlotte Rampling), quiere que vuelva a tocar con ella en una serie de conciertos en Lyon, pero su regreso se ve alterado cuando encuentra a un…",
+   "lugar": {
+    "nombre": "Cinemateca",
+    "direccion": "Bartolomé Mitre 1236",
+    "lat": -34.908515,
+    "lon": -56.2008552,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-16T21:35:00-03:00",
+     "fin": "2026-12-16T23:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 480.0,
+    "hasta": 480.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cinemateca.org.uy/peliculas/9732",
+     "via": "cinemateca"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Socios Cinemateca",
+     "tipo": "Precio de socio",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Socio Espectacular",
+     "tipo": "Socio Espectacular",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "BROU",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Udelar",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "la diaria",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Antel",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    }
+   ],
+   "imagen_url": "https://cinemateca.org.uy/web/image/kc_cinema.film/40930/image_still_binary",
+   "productor": "Cinemateca Uruguaya",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "cinemateca",
    "id_externo": "9714",
    "url": "https://cinemateca.org.uy/peliculas/9714",
    "titulo": "La mujer del río",
@@ -566,13 +538,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-15T22:05:00-03:00",
-     "fin": "2026-12-15T23:35:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-16T22:05:00-03:00",
      "fin": "2026-12-16T23:35:00-03:00",
@@ -611,6 +576,13 @@
     {
      "inicio": "2026-12-21T16:50:00-03:00",
      "fin": "2026-12-21T18:20:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-22T17:10:00-03:00",
+     "fin": "2026-12-22T18:40:00-03:00",
      "sin_hora": false,
      "sala": null,
      "agotada": false
@@ -665,86 +637,6 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "cinemateca",
-   "id_externo": "665",
-   "url": "https://cinemateca.org.uy/peliculas/665",
-   "titulo": "¡Adiós a Lenin!",
-   "categoria": "cine",
-   "categoria_segura": true,
-   "descripcion_corta": "De Wolfgang Becker. Berlín, octubre de 1989. Unos días antes de la caída del Muro, la madre de Alex, una mujer orgullosa de sus ideas comunistas, entra en coma. Cuando despierta ocho meses después, su hijo hará lo posible y lo imposible para que no se entere de que está viviendo en una Alemania…",
-   "lugar": {
-    "nombre": "Cinemateca",
-    "direccion": "Bartolomé Mitre 1236",
-    "lat": -34.908515,
-    "lon": -56.2008552,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-15T19:20:00-03:00",
-     "fin": "2026-12-15T21:18:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 480.0,
-    "hasta": 480.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cinemateca.org.uy/peliculas/665",
-     "via": "cinemateca"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socios Cinemateca",
-     "tipo": "Precio de socio",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "BROU",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Udelar",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Antel",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    }
-   ],
-   "imagen_url": "https://kc-media-prod.s3.us-east-1.amazonaws.com/cinemateca/media/films/good-bye-lenin-good-bye-lenin-10-09-2003-116-g.jpg",
-   "productor": "Cinemateca Uruguaya",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Los socios programan X",
    "etiquetas": [],
    "muestra": false,
    "hasta": null,
@@ -1545,6 +1437,86 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": "Peña sin cadenas",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "cinemateca",
+   "id_externo": "9743",
+   "url": "https://cinemateca.org.uy/peliculas/9743",
+   "titulo": "La bola negra",
+   "categoria": "cine",
+   "categoria_segura": true,
+   "descripcion_corta": "De Javier Calvo, Javier Ambrossi. El título refiere a una obra inacabada de Federico García Lorca, y la película construye a partir de ahí una historia que conecta distintas épocas de la sociedad española, abordando cuestiones como la homosexualidad, la represión, la memoria histórica, el deseo, la…",
+   "lugar": {
+    "nombre": "Cinemateca",
+    "direccion": "Bartolomé Mitre 1236",
+    "lat": -34.908515,
+    "lon": -56.2008552,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-22T19:15:00-03:00",
+     "fin": "2026-12-22T21:54:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 480.0,
+    "hasta": 480.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cinemateca.org.uy/peliculas/9743",
+     "via": "cinemateca"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Socios Cinemateca",
+     "tipo": "Precio de socio",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Socio Espectacular",
+     "tipo": "Socio Espectacular",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "BROU",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Udelar",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "la diaria",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Antel",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    }
+   ],
+   "imagen_url": "https://ladiaria.com.uy/media/photologue/photos/cache/CUL_La_bola_negra_web_1200w.webp",
+   "productor": "Cinemateca Uruguaya",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Día del socio y la socia de Cinemateca 2026",
    "etiquetas": [],
    "muestra": false,
    "hasta": null,

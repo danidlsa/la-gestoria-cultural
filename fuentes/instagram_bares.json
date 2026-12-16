@@ -1,10 +1,11 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-15T20:25:15.567624-03:00",
+ "corrida": "2026-12-16T02:16:43.114778-03:00",
  "ok": true,
- "cantidad": 45,
+ "cantidad": 44,
  "errores": [
-  "Meta cortó por límite de pedidos: 111 cuentas sin leer (van primero la próxima vez)"
+  "@idealibreria: ReadTimeout",
+  "Meta cortó por límite de pedidos: 10 cuentas sin leer (van primero la próxima vez)"
  ],
  "eventos": [
   {
@@ -171,15 +172,29 @@
    "categoria_segura": false,
    "descripcion_corta": "FERIA DE EMPRENDIMIENTOS . . . Desde el lunes 14 al viernes 18 de diciembre, de 16 a 20 horas, te esperamos en la Plaza Huelga General para disfrutar de una feria con propuestas de distintos rubros, elaboradas por vecinas y vecinos del Otra oportunidad para recorrer, conocer y apoyar el trabajo de…",
    "lugar": {
-    "nombre": "Municipio F",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
-    "barrio": null,
+    "nombre": "Plaza Huelga General",
+    "direccion": "Intercambiador Belloni",
+    "lat": -34.8556,
+    "lon": -56.1326,
+    "barrio": "Flor de Maroñas",
     "alternativas": [],
     "instagram": null
    },
    "funciones": [
+    {
+     "inicio": "2026-12-16T16:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-17T16:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
     {
      "inicio": "2026-12-18T16:00:00-03:00",
      "fin": null,
@@ -208,52 +223,6 @@
   },
   {
    "fuente": "instagram_bares",
-   "id_externo": "el.mingus-20261215",
-   "url": "https://www.instagram.com/p/Dg7dSAxkZAh/",
-   "titulo": "𝐄𝐥 𝐌𝐢𝐧𝐠𝐮𝐬: Martes de Jazz",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Martes 15 de diciembre: Martes de Jazz (todos los martes)",
-   "lugar": {
-    "nombre": "𝐄𝐥 𝐌𝐢𝐧𝐠𝐮𝐬",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-15T00:00:00-03:00",
-     "fin": null,
-     "sin_hora": true,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/Dg7dSAxkZAh/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/fd108bc80bb8.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [
-    "bar"
-   ],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
    "id_externo": "ideasmasferia-20261215",
    "url": "https://www.instagram.com/p/Dg-2nMPCcqG/",
    "titulo": "Ideas+: Natacha Ortega presenta Fiesta en el jardín, una invitación poética a cantar, bailar y…",
@@ -270,13 +239,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-15T00:00:00-03:00",
-     "fin": null,
-     "sin_hora": true,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-16T00:00:00-03:00",
      "fin": null,
@@ -338,55 +300,6 @@
   },
   {
    "fuente": "instagram_bares",
-   "id_externo": "ferianocturnaparquerodo-20261215",
-   "url": "https://www.instagram.com/reel/Dg7_ImkInPj/",
-   "titulo": "Feria Nocturna Parque Rodó: Taller gratuito para niños/as",
-   "categoria": "feria",
-   "categoria_segura": true,
-   "descripcion_corta": "Taller gratuito para ferianocturnaparquerodo niños en La Nocturna! Este Martes 15 de dic. a las 18:00 hs En este taller de construcción con tierra, cada niño va a armar su propia creación ¡Una actividad creativa, distinta y súper entretenida! ¡Cupos muy limitados! Reservas exclusivamente por…",
-   "lugar": {
-    "nombre": "Feria Nocturna Parque Rodó",
-    "direccion": "Av. Sarmiento y Julio Herrera y Reissig",
-    "lat": null,
-    "lon": null,
-    "barrio": "Parque Rodó",
-    "alternativas": [],
-    "instagram": "ferianocturnaparquerodo"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-15T18:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/reel/Dg7_ImkInPj/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
    "id_externo": "el.mingus-20261216",
    "url": "https://www.instagram.com/p/Dg7dSAxkZAh/",
    "titulo": "𝐄𝐥 𝐌𝐢𝐧𝐠𝐮𝐬: Once Upon a Jazz",
@@ -394,7 +307,7 @@
    "categoria_segura": false,
    "descripcion_corta": "Miércoles 16 de Diciembre: Once Upon a Jazz",
    "lugar": {
-    "nombre": "𝐄𝐥 𝐌𝐢𝐧𝐠𝐮𝐬",
+    "nombre": "El Mingus",
     "direccion": null,
     "lat": null,
     "lon": null,
@@ -632,7 +545,7 @@
    "categoria_segura": false,
    "descripcion_corta": "Jueves 17 de diciembre: Músicas de la casa",
    "lugar": {
-    "nombre": "𝐄𝐥 𝐌𝐢𝐧𝐠𝐮𝐬",
+    "nombre": "El Mingus",
     "direccion": null,
     "lat": null,
     "lon": null,
@@ -1373,7 +1286,7 @@
    "categoria_segura": false,
    "descripcion_corta": "Sábado 19 de diciembre (al mediodía): Piano Bar",
    "lugar": {
-    "nombre": "𝐄𝐥 𝐌𝐢𝐧𝐠𝐮𝐬",
+    "nombre": "El Mingus",
     "direccion": null,
     "lat": null,
     "lon": null,
@@ -1457,7 +1370,7 @@
   {
    "fuente": "instagram_bares",
    "id_externo": "municipiofmvd-20261219",
-   "url": "https://www.instagram.com/reel/Dg-_2O8iYBc/",
+   "url": "https://www.instagram.com/reel/Dg_L5SBADtd/",
    "titulo": "Municipio F: Solsticio",
    "categoria": "danza",
    "categoria_segura": false,
@@ -1488,7 +1401,7 @@
    },
    "entradas": [
     {
-     "url": "https://www.instagram.com/reel/Dg-_2O8iYBc/",
+     "url": "https://www.instagram.com/reel/Dg_L5SBADtd/",
      "via": "instagram"
     }
    ],
@@ -1561,7 +1474,7 @@
    "categoria_segura": false,
    "descripcion_corta": "Domingo 20 de diciembre: Jazz Standards Reservá tu mesa via Whatsapp al 093 651 305. Te esperamos! últimas fechas del añoooo!",
    "lugar": {
-    "nombre": "𝐄𝐥 𝐌𝐢𝐧𝐠𝐮𝐬",
+    "nombre": "El Mingus",
     "direccion": null,
     "lat": null,
     "lon": null,
@@ -1743,8 +1656,8 @@
    "categoria_segura": false,
    "descripcion_corta": "Encuentro de Ajedrez en el oeste Domingo 20 de diciembre a la hora 10 en Plaza 6 (Carlos María Ramírez esq Agustín Muñoz) Organiza : Comisión de Deporte del Municipio A junto a ajedrez_progreso y fortalezajedrez",
    "lugar": {
-    "nombre": "Municipio A",
-    "direccion": null,
+    "nombre": "Plaza 6",
+    "direccion": "Carlos María Ramírez y Agustín Muñoz",
     "lat": null,
     "lon": null,
     "barrio": null,
@@ -2140,6 +2053,50 @@
    "etiquetas": [
     "bar"
    ],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
+   "id_externo": "casaaamado-20261218",
+   "url": "https://www.instagram.com/p/Dg8nr9KFkx_/",
+   "titulo": "Casa Amado en Estudio a la Calle Cafe",
+   "categoria": "otros",
+   "categoria_segura": true,
+   "descripcion_corta": "Los invitamos a Casa; Este viernes 18.12 vamos a estar en ealc_cafe de 18:00 a 21:30 para tomarnos unos vermucitos y compartir. Nos van a acompañar clara.abstract y jdmarote pintando en vivo, junto a sblanco.uy que va a estar pinchando para meterle musiquita a la noche. Nos vemos en casa ;)",
+   "lugar": {
+    "nombre": "Estudio a la Calle Cafe",
+    "direccion": "Mario Cassinoni 1256",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-18T18:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/Dg8nr9KFkx_/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/bf0b67fd90e4.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
    "muestra": false,
    "hasta": null,
    "suspendido": false

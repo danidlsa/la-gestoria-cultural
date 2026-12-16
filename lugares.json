@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-15T20:25:19.961493-03:00",
- "cantidad": 161,
+ "generado": "2026-12-16T02:21:35.700659-03:00",
+ "cantidad": 164,
  "lugares": [
   {
    "id": "25-de-mayo-263",
@@ -39,9 +39,10 @@
    "id": "anfiteatro-canario-luna",
    "nombre": "Anfiteatro Canario Luna",
    "alias": [
-    "Anfiteatro Washington \"Canario\" Luna"
+    "Anfiteatro Washington \"Canario\" Luna",
+    "Avenida Dámaso Antonio Larrañaga & Pres. Ingeniero José Serrato"
    ],
-   "direccion": "Av. Dámaso A. Larrañaga &, 12000 Montevi",
+   "direccion": "Av. Dámaso Antonio Larrañaga y Pres. Ing. José Serrato",
    "lat": -34.86184,
    "lon": -56.151879,
    "barrio": null,
@@ -203,17 +204,6 @@
    "direccion": "Juan Carlos Gómez 1362",
    "lat": -34.90653,
    "lon": -56.20278,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "canelones-2150",
-   "nombre": "Canelones 2150",
-   "alias": [],
-   "direccion": "Canelones 2150",
-   "lat": -34.9071895,
-   "lon": -56.168825,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -510,12 +500,38 @@
    "instagram": "elhormiguerobar"
   },
   {
+   "id": "el-mingus",
+   "nombre": "El Mingus",
+   "alias": [],
+   "direccion": null,
+   "lat": -34.9111743,
+   "lon": -56.1725935,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
    "id": "el-tropy",
    "nombre": "El Tropy",
    "alias": [],
    "direccion": "Av Gral Rondeau 2477, 11800 Montevideo,",
    "lat": -34.884626,
    "lon": -56.193819,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "emile-club",
+   "nombre": "Emile Club",
+   "alias": [
+    "EMILE CLUB",
+    "Emile",
+    "Mercedes 1820"
+   ],
+   "direccion": "Mercedes 1820",
+   "lat": -34.9007006,
+   "lon": -56.177957,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -623,6 +639,17 @@
    "direccion": "Av. Dr. Américo Ricaldoni",
    "lat": -34.8946,
    "lon": -56.1528,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "estudio-a-la-calle-cafe",
+   "nombre": "Estudio a la Calle Cafe",
+   "alias": [],
+   "direccion": "Mario Cassinoni 1256",
+   "lat": -34.8960358,
+   "lon": -56.1659223,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -842,12 +869,12 @@
    "instagram": null
   },
   {
-   "id": "latu",
-   "nombre": "LATU",
+   "id": "latu-laboratorio-tecnologico-del-uruguay",
+   "nombre": "LATU - Laboratorio Tecnológico del Uruguay",
    "alias": [
-    "LATU - Laboratorio Tecnológico del Uruguay"
+    "LATU"
    ],
-   "direccion": "Carrasco, Montevideo",
+   "direccion": "Laboratorio Tecnológico del Uruguay - Carrasco, Montevideo",
    "lat": -34.87943,
    "lon": -56.07673,
    "barrio": null,
@@ -1102,17 +1129,6 @@
    "instagram": null
   },
   {
-   "id": "museo-de-artes-decorativas-palacio-taranco",
-   "nombre": "Museo de Artes Decorativas – Palacio Taranco",
-   "alias": [],
-   "direccion": "Circunvalación Durango entre 1 de Mayo y Solís",
-   "lat": -34.90692,
-   "lon": -56.20831,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
    "id": "oruga-libros",
    "nombre": "Oruga Libros",
    "alias": [],
@@ -1190,6 +1206,17 @@
    "instagram": null
   },
   {
+   "id": "plaza-6",
+   "nombre": "Plaza 6",
+   "alias": [],
+   "direccion": "Carlos María Ramírez y Agustín Muñoz",
+   "lat": -34.8637065,
+   "lon": -56.2331402,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
    "id": "plaza-antel-arena",
    "nombre": "Plaza Antel Arena",
    "alias": [],
@@ -1221,6 +1248,17 @@
    "barrio": "Parque Rodó",
    "ciudad": "Montevideo",
    "instagram": "ideasmasferia"
+  },
+  {
+   "id": "plaza-huelga-general",
+   "nombre": "Plaza Huelga General",
+   "alias": [],
+   "direccion": "Intercambiador Belloni",
+   "lat": -34.8556,
+   "lon": -56.1326,
+   "barrio": "Flor de Maroñas",
+   "ciudad": "Montevideo",
+   "instagram": null
   },
   {
    "id": "plaza-independencia-846",
@@ -1507,6 +1545,20 @@
    "direccion": "Av. 8 de Octubre 4849",
    "lat": -34.855863,
    "lon": -56.132473,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "sala-mandragora",
+   "nombre": "Sala Mandrágora",
+   "alias": [
+    "Teatro MANDRÁGORA Escuela de Artes",
+    "Teatro Mandrágora"
+   ],
+   "direccion": "Dr. Javier Barrios Amorín 1312",
+   "lat": -34.906059,
+   "lon": -56.184418,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -1852,7 +1904,10 @@
   {
    "id": "wtc-sala-auditorio",
    "nombre": "WTC (Sala Auditorio)",
-   "alias": [],
+   "alias": [
+    "Auditorio World Trade Center",
+    "Auditorio WTC"
+   ],
    "direccion": "Dr. Luis Bonavita 1294",
    "lat": -34.902821,
    "lon": -56.134717,
@@ -1882,17 +1937,6 @@
    "lat": -34.9081553,
    "lon": -56.2102107,
    "barrio": "Ciudad Vieja",
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "el-mingus",
-   "nombre": "𝐄𝐥 𝐌𝐢𝐧𝐠𝐮𝐬",
-   "alias": [],
-   "direccion": null,
-   "lat": -34.9058916,
-   "lon": -56.1913095,
-   "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
   }
