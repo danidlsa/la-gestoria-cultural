@@ -1,8 +1,8 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-16T14:19:03.549336-03:00",
+ "corrida": "2026-12-16T14:49:22.108907-03:00",
  "ok": true,
- "cantidad": 59,
+ "cantidad": 60,
  "errores": [
   "https://tickantel.com.uy/ng/espectaculo/40022081/quevedo: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-Quevedo?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
  ],
@@ -2014,7 +2014,7 @@
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021789/700x390_banner_web_generico_TS.png",
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021789/BANNER_TICKANTEL_OFM_VANGUARDIA.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -2172,7 +2172,7 @@
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021788/700x390_banner_web_generico_TS.png",
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021788/BANNER_TICKANTEL_OFM_TESTAMENTO.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -2216,7 +2216,7 @@
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021787/700x390_banner_web_generico_TS.png",
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021787/BANNER_TICKANTEL_OFM_BONAPARTE.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -2484,6 +2484,71 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022046/SaraosTickantel1.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022082",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022082/opera-otello",
+   "titulo": "Ópera - Otello",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Una de las grandes obras maestras de Giuseppe Verdi llega al Auditorio Nacional Adela Reta en una destacada producción internacional del Teatro Colón de Buenos Aires y el Auditorio de Tenerife, presentada en coproducción por el Sodre y Lírica del Sur. Con dirección escénica del italiano Fabio…",
+   "lugar": {
+    "nombre": "Auditorio Adela Reta",
+    "direccion": null,
+    "lat": -34.90428,
+    "lon": -56.19871,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-03-07T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-09T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-11T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-13T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022082/opera-otello",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022082/OTELLO-BANNER_(1).png",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],

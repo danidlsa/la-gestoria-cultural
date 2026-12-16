@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-16T14:28:27.342997-03:00",
- "cantidad": 168,
+ "generado": "2026-12-16T14:58:44.300658-03:00",
+ "cantidad": 181,
  "lugares": [
   {
    "id": "25-de-mayo-263",
@@ -67,6 +67,17 @@
    "direccion": "Canelones 1136",
    "lat": -34.9088299,
    "lon": -56.1914431,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "artesanos-del-bajo",
+   "nombre": "Artesanos del Bajo",
+   "alias": [],
+   "direccion": "Plaza Constitución (Plaza Matriz)",
+   "lat": -34.9066847,
+   "lon": -56.203452299999995,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -220,6 +231,20 @@
    "instagram": null
   },
   {
+   "id": "casa-lavalleja",
+   "nombre": "Casa Lavalleja (Museo Histórico Nacional)",
+   "alias": [
+    "Casa Lavalleja",
+    "Casa Lavalleja del Museo Histórico Nacional"
+   ],
+   "direccion": "Zabala 1469",
+   "lat": -34.906307,
+   "lon": -56.2080329,
+   "barrio": "Ciudad Vieja",
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
    "id": "casa-natal-de-artigas",
    "nombre": "Casa Natal de Artigas",
    "alias": [
@@ -228,6 +253,20 @@
    "direccion": "Colón y Cerrito",
    "lat": -34.9055,
    "lon": -56.2104,
+   "barrio": "Ciudad Vieja",
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "casa-rivera",
+   "nombre": "Casa Rivera (Museo Histórico Nacional)",
+   "alias": [
+    "Casa Rivera",
+    "Casa Rivera del Museo Histórico Nacional"
+   ],
+   "direccion": "Rincón 437",
+   "lat": -34.9069833,
+   "lon": -56.2066434,
    "barrio": "Ciudad Vieja",
    "ciudad": "Montevideo",
    "instagram": null
@@ -248,8 +287,8 @@
    "nombre": "Catarte",
    "alias": [],
    "direccion": "Bacacay 1339 esq. Sarandí",
-   "lat": -34.9067462,
-   "lon": -56.2015536,
+   "lat": -34.9067479,
+   "lon": -56.201546199999996,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -407,7 +446,7 @@
    "direccion": "Maldonado 1477",
    "lat": -34.9090027,
    "lon": -56.1835608,
-   "barrio": "Palermo",
+   "barrio": null,
    "ciudad": "Montevideo",
    "instagram": "clubculturalcharco"
   },
@@ -456,6 +495,30 @@
    "instagram": null
   },
   {
+   "id": "cripta-senor-de-la-paciencia",
+   "nombre": "Cripta Señor de la Paciencia",
+   "alias": [],
+   "direccion": "Cerrito 351",
+   "lat": -34.905530299999995,
+   "lon": -56.2086001,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "el-bajo-casona-maua",
+   "nombre": "El Bajo Casona Mauá",
+   "alias": [
+    "El Bajo – Punto Cero"
+   ],
+   "direccion": "Juan Carlos Gómez 1530",
+   "lat": -34.9038866,
+   "lon": -56.204256099999995,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
    "id": "el-barzon",
    "nombre": "El Barzón",
    "alias": [],
@@ -484,6 +547,17 @@
    "direccion": "25 de mayo 591",
    "lat": -34.9052103,
    "lon": -56.2038507,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "el-copacabana-cafeteria-restaurante",
+   "nombre": "El Copacabana Cafetería-Restaurante",
+   "alias": [],
+   "direccion": "Sarandí 454",
+   "lat": -34.907876699999996,
+   "lon": -56.2057728,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -548,6 +622,17 @@
    "instagram": null
   },
   {
+   "id": "entre-masas-tannat",
+   "nombre": "Entre masas & tannat",
+   "alias": [],
+   "direccion": "Pérez Castellano 1400",
+   "lat": -34.9083271,
+   "lon": -56.2099913,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
    "id": "escuela-nacional-de-declamacion-esnade",
    "nombre": "Escuela Nacional de Declamación - ESNADE",
    "alias": [
@@ -566,8 +651,8 @@
    "nombre": "Espacio Bilu",
    "alias": [],
    "direccion": "Pérez Castellano 1408",
-   "lat": -34.9080699,
-   "lon": -56.2102505,
+   "lat": -34.9080679,
+   "lon": -56.210172299999996,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -617,14 +702,12 @@
    "instagram": null
   },
   {
-   "id": "espacio-de-arte-contemporaneo-eac",
-   "nombre": "Espacio de Arte Contemporáneo (EAC)",
-   "alias": [
-    "Espacio de Arte Contemporáneo"
-   ],
+   "id": "espacio-de-arte-contemporaneo",
+   "nombre": "Espacio de Arte Contemporáneo",
+   "alias": [],
    "direccion": "Arenal Grande 1930",
-   "lat": -34.89463,
-   "lon": -56.18077,
+   "lat": -34.89454,
+   "lon": -56.180969,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -661,6 +744,17 @@
    "direccion": "Mario Cassinoni 1256",
    "lat": -34.8960358,
    "lon": -56.1659223,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "explanada-del-teatro-solis",
+   "nombre": "Explanada del Teatro Solís",
+   "alias": [],
+   "direccion": "Explanada del Teatro Solís, Buenos Aires s/n esq. Bartolomé Mitre",
+   "lat": -34.9076336,
+   "lon": -56.2011228,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -1060,6 +1154,17 @@
    "instagram": null
   },
   {
+   "id": "montevideo-indoor-coffee-shop",
+   "nombre": "Montevideo Indoor Coffee Shop",
+   "alias": [],
+   "direccion": "Pérez Castellano 1545",
+   "lat": -34.906155399999996,
+   "lon": -56.2112681,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
    "id": "montevideo-music-box",
    "nombre": "Montevideo Music Box",
    "alias": [
@@ -1068,6 +1173,17 @@
    "direccion": "Av. Dámaso A. Larrañaga 3195, 11600 Mont",
    "lat": -34.880615,
    "lon": -56.15275,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "museo-cabildo-im",
+   "nombre": "Museo Cabildo – IM",
+   "alias": [],
+   "direccion": "Juan Carlos Gómez 1362",
+   "lat": -34.9064824,
+   "lon": -56.2024586,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -1117,12 +1233,11 @@
    "alias": [
     "Museo Romántico",
     "Casa Montero",
-    "Casa Montero del Museo Histórico Nacional",
-    "Museo Histórico Nacional – Casa Montero"
+    "Casa Montero del Museo Histórico Nacional"
    ],
    "direccion": "25 de Mayo 428",
-   "lat": -34.90641,
-   "lon": -56.20701,
+   "lat": -34.90651280000001,
+   "lon": -56.2069857,
    "barrio": "Ciudad Vieja",
    "ciudad": "Montevideo",
    "instagram": null
@@ -1162,6 +1277,28 @@
    "direccion": "25 de Mayo 279",
    "lat": -34.90715,
    "lon": -56.21011,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "museo-del-gaucho-y-la-moneda",
+   "nombre": "Museo del Gaucho y la Moneda",
+   "alias": [],
+   "direccion": "Cerrito 351",
+   "lat": -34.905530299999995,
+   "lon": -56.2086001,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "nido-en-movimiento",
+   "nombre": "NIDO en Movimiento",
+   "alias": [],
+   "direccion": "Juan Carlos Gómez 1420",
+   "lat": -34.9057068,
+   "lon": -56.203225499999995,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -1362,9 +1499,9 @@
    "id": "plaza-zabala",
    "nombre": "Plaza Zabala",
    "alias": [],
-   "direccion": null,
-   "lat": -34.9076019,
-   "lon": -56.2081314,
+   "direccion": "Plaza Zabala",
+   "lat": -34.9075951,
+   "lon": -56.208161999999994,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -1518,9 +1655,9 @@
     "Rodala - Pista de patín y bar ciclista",
     "Rodala Pista de patín"
    ],
-   "direccion": "Sarandí 263",
-   "lat": -34.9089804,
-   "lon": -56.2095159,
+   "direccion": "Sarandí 263 esq. Pérez Castellano",
+   "lat": -34.908997,
+   "lon": -56.209586699999996,
    "barrio": "Ciudad Vieja",
    "ciudad": "Montevideo",
    "instagram": null
@@ -1680,9 +1817,20 @@
     "Patio del Museo del Carnaval",
     "Plaza del Museo del Carnaval"
    ],
-   "direccion": "Rbla. 25 de Agosto esq. Maciel",
-   "lat": -34.90571,
-   "lon": -56.21217,
+   "direccion": "Rbla. 25 de Agosto 218 esq. Maciel",
+   "lat": -34.905874,
+   "lon": -56.212285,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "sarandi-y-perez-castellano",
+   "nombre": "Sarandí y Pérez Castellano",
+   "alias": [],
+   "direccion": "Sarandí y Pérez Castellano",
+   "lat": -34.9091504,
+   "lon": -56.2098223,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null

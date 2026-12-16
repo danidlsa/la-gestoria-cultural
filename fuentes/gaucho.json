@@ -1,10 +1,49 @@
 {
  "fuente": "gaucho",
- "corrida": "2026-12-16T14:24:22.311152-03:00",
+ "corrida": "2026-12-16T14:54:45.918124-03:00",
  "ok": true,
- "cantidad": 8,
+ "cantidad": 9,
  "errores": [],
  "eventos": [
+  {
+   "fuente": "gaucho",
+   "id_externo": "2027-05-09-marky-ramone",
+   "url": "https://www.gaucho.com.uy/shows.php",
+   "titulo": "Marky Ramone",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "Sala del Museo",
+    "direccion": "Rbla. 25 de Agosto 218 esq. Maciel",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-05-09T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://www.gaucho.com.uy/images/banners/2027/2027-05-09-marky-ramone.jpg",
+   "productor": "Gaucho",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
   {
    "fuente": "gaucho",
    "id_externo": "2027-05-08-babasonicos",
