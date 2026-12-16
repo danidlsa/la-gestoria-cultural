@@ -439,6 +439,14 @@ def test_una_correccion_que_descarta(tmp_path, monkeypatch):
     assert b["id"] == "fama.tours-20261213" and ig.evento_de(b, AHORA) is None
 
 
+def test_el_lugar_con_la_direccion_pegada_al_guion():
+    # Facultad de Artes, 16/12/2026: el guion va pegado a la dirección y el lugar quedaba como un nombre sin ubicar.
+    texto = "📆 Sábado 19 de diciembre de 2026, de 10 a 15 horas\n📍 Auditorio de la Facultad de Artes -Avda. 18 de Julio 1772-"
+    assert ig.lugar_del_texto(texto) == ("Auditorio de la Facultad de Artes", "Avda. 18 de Julio 1772")
+    # Un guion pegado sin dirección después no corta el nombre.
+    assert ig.lugar_del_texto("📍 Teatro -La Gaviota") == ("Teatro -La Gaviota", None)
+
+
 def test_la_fecha_con_pin_no_es_el_lugar():
     # "📌 El próximo domingo 6 de diciembre…" es el día (La Cretina, 5/12/2026): no hay lugar en el texto.
     assert ig.lugar_del_texto("Mané Pérez presenta\n📌 El próximo domingo 6 de diciembre, a las 20 horas, Mané abre") \
