@@ -1,8 +1,8 @@
 {
  "fuente": "cinemateca",
- "corrida": "2026-12-16T14:52:02.465546-03:00",
+ "corrida": "2026-12-16T17:23:19.644591-03:00",
  "ok": true,
- "cantidad": 20,
+ "cantidad": 22,
  "errores": [],
  "eventos": [
   {
@@ -1814,6 +1814,180 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": "Peña sin cadenas",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "cinemateca",
+   "id_externo": "9744",
+   "url": "https://cinemateca.org.uy/peliculas/9744",
+   "titulo": "Fin de semana de locos",
+   "categoria": "cine",
+   "categoria_segura": true,
+   "descripcion_corta": "De Curtis Hanson. Comedia dramática basada en novela de Michael Chabon sobre la crisis creativa y personal de un profesor durante un festival literario. El hombre se ve envuelto en una serie de enredos con un alumno, entre varias confusiones y la búsqueda de una prenda de Marilyn Monroe. Comedia…",
+   "lugar": {
+    "nombre": "Cinemateca",
+    "direccion": "Bartolomé Mitre 1236",
+    "lat": -34.908515,
+    "lon": -56.2008552,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-21T17:00:00-03:00",
+     "fin": "2026-12-21T18:51:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-21T19:10:00-03:00",
+     "fin": "2026-12-21T21:01:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 480.0,
+    "hasta": 480.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cinemateca.org.uy/peliculas/9744",
+     "via": "cinemateca"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Socios Cinemateca",
+     "tipo": "Precio de socio",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Socio Espectacular",
+     "tipo": "Socio Espectacular",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "BROU",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Udelar",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "la diaria",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Antel",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    }
+   ],
+   "imagen_url": "https://www.rollingstone.com/wp-content/uploads/2018/10/revisiting-hours-wonder-boys.jpg",
+   "productor": "Cinemateca Uruguaya",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Actrices: Frances McDormand",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "cinemateca",
+   "id_externo": "9745",
+   "url": "https://cinemateca.org.uy/peliculas/9745",
+   "titulo": "Mississippi en llamas",
+   "categoria": "cine",
+   "categoria_segura": true,
+   "descripcion_corta": "De Alan Parker. Año 1964, estado de Mississippi sacudido por la segregación racial y la violencia del Ku Klux Klan. Dos agentes del FBI de temperamentos opuestos investigan la desaparición de tres activistas por los derechos humanos. A pesar de que el eje está puesto en el enfrentamiento de sus dos…",
+   "lugar": {
+    "nombre": "Cinemateca",
+    "direccion": "Bartolomé Mitre 1236",
+    "lat": -34.908515,
+    "lon": -56.2008552,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-22T17:00:00-03:00",
+     "fin": "2026-12-22T19:08:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-22T19:25:00-03:00",
+     "fin": "2026-12-22T21:33:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 480.0,
+    "hasta": 480.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cinemateca.org.uy/peliculas/9745",
+     "via": "cinemateca"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Socios Cinemateca",
+     "tipo": "Precio de socio",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Socio Espectacular",
+     "tipo": "Socio Espectacular",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "BROU",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Udelar",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "la diaria",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Antel",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    }
+   ],
+   "imagen_url": "https://cinemateca.org.uy/web/image/kc_cinema.film/40944/image_still_binary",
+   "productor": "Cinemateca Uruguaya",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Actrices: Frances McDormand",
    "etiquetas": [],
    "muestra": false,
    "hasta": null,

@@ -1,8 +1,8 @@
 {
  "fuente": "galpon",
- "corrida": "2026-12-16T14:53:52.077769-03:00",
+ "corrida": "2026-12-16T17:25:19.181903-03:00",
  "ok": true,
- "cantidad": 7,
+ "cantidad": 8,
  "errores": [],
  "eventos": [
   {
@@ -1033,6 +1033,63 @@
    "region": "montevideo",
    "enlaces": [
     "https://redtickets.uy/evento/KINKY-BOOTS-Sala-Campodonico/35477/"
+   ],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "galpon",
+   "id_externo": "la-ponedora-el-ultimo-milagro",
+   "url": "https://www.teatroelgalpon.org.uy/espectaculos/la-ponedora-el-ultimo-milagro/",
+   "titulo": "La ponedora, el último milagro",
+   "categoria": "teatro",
+   "categoria_segura": false,
+   "descripcion_corta": "“El suceso del off (porteño), una pieza sin fisuras ni lugar para el aburrimiento, una destacada comedia.”",
+   "lugar": {
+    "nombre": "Teatro El Galpón",
+    "direccion": "Av. 18 de Julio 1618",
+    "lat": -34.90403,
+    "lon": -56.181082,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-03-19T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala Atahualpa",
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 780.0,
+    "hasta": 780.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://redtickets.uy/evento/LA-PONEDORA-el-ultimo-milagro-Sala-Atahualpa/35640/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Socio Espectacular",
+     "tipo": "Generales $ 780 Socio Espectacular y El Galpón libre con cupo",
+     "url": "https://www.teatroelgalpon.org.uy/espectaculos/la-ponedora-el-ultimo-milagro/"
+    }
+   ],
+   "imagen_url": "https://www.teatroelgalpon.org.uy/wp-content/uploads/2026/12/1200x628-px-2.jpg",
+   "productor": "Teatro El Galpón",
+   "region": "montevideo",
+   "enlaces": [
+    "https://redtickets.uy/evento/LA-PONEDORA-el-ultimo-milagro-Sala-Atahualpa/35640/"
    ],
    "ciclo": null,
    "etiquetas": [],

@@ -1,8 +1,8 @@
 {
  "fuente": "solis",
- "corrida": "2026-12-16T14:53:41.900628-03:00",
+ "corrida": "2026-12-16T17:25:06.109217-03:00",
  "ok": true,
- "cantidad": 18,
+ "cantidad": 17,
  "errores": [],
  "eventos": [
   {
@@ -24,9 +24,9 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-20T00:00:00-03:00",
+     "inicio": "2026-12-20T09:00:00-03:00",
      "fin": null,
-     "sin_hora": true,
+     "sin_hora": false,
      "sala": "Sala Principal",
      "agotada": false
     }
@@ -112,45 +112,6 @@
    "enlaces": [
     "https://tickantel.com.uy/ng/espectaculo/40022095/universo-troche"
    ],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "solis",
-   "id_externo": "3102",
-   "url": "https://www.teatrosolis.org.uy/PROGRAMACION/-a-ira--uc3102",
-   "titulo": "Ça ira",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": null,
-   "lugar": {
-    "nombre": "Teatro Solís",
-    "direccion": "Buenos Aires s/n esq. Bartolomé Mitre",
-    "lat": -34.90786,
-    "lon": -56.20101,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-16T10:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": "Sala Zavala Muniz",
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [],
-   "beneficios": [],
-   "imagen_url": "https://www.teatrosolis.org.uy/imgnoticias/202612/W756_H530/7086.png",
-   "productor": "Teatro Solís",
-   "region": "montevideo",
-   "enlaces": [],
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
@@ -251,12 +212,19 @@
     }
    ],
    "precio": null,
-   "entradas": [],
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022079/paramo",
+     "via": "tickantel"
+    }
+   ],
    "beneficios": [],
    "imagen_url": "https://www.teatrosolis.org.uy/imgnoticias/202611/W756_H530/7081.png",
    "productor": "Teatro Solís",
    "region": "montevideo",
-   "enlaces": [],
+   "enlaces": [
+    "https://tickantel.com.uy/ng/espectaculo/40022079/paramo"
+   ],
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
