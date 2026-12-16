@@ -518,3 +518,13 @@ id = "rodala"
 nombre = "Rodala"
 alias = ["Rodala – Pista de patín y bar ciclista", "Rodala - Pista de patín y bar ciclista", "Rodala Pista de patín"]
 barrio = "Ciudad Vieja"
+
+# "Agregá tu evento" (16/12/2026): la dirección es una esquina y el buscador de esquinas no respondió. Ubicación
+# calculada entre Colonia 1870 y Fernández Crespo 1763 (puede estar corrida unos metros).
+[[lugar]]
+id = "cabra-bar"
+nombre = "Cabra Bar"
+direccion = "Daniel Fernández Crespo y Colonia"
+barrio = "Cordón"
+lat = -34.901066
+lon = -56.176587
