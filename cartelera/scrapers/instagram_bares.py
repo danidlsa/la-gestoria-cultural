@@ -545,7 +545,9 @@ def lugar_del_texto(texto: str) -> tuple[str | None, str | None]:
         return None, None  # "📍 Modalidad presencial o virtual" no dice dónde
     # Hasta el primer emoji: "📍 MBC Ombú ⚠️ Cupos limitados" es solo "MBC Ombú".
     renglon = _DESDE.sub("", re.split(r"[^\w\s,.'\-–&/°ºª()]", encontrado.group(2))[0].strip(" -–,."))
-    partes = [p.strip() for p in re.split(r",|\s[-–]\s", renglon) if p.strip()]
+    # Las partes van separadas por coma o guion; también "Auditorio de la Facultad de Artes -Avda. 18 de Julio 1772-",
+    # con el guion pegado a una dirección (lo que sigue tiene un número).
+    partes = [p.strip() for p in re.split(r",|\s[-–]\s|\s[-–](?=[^\W\d_][^,]*\d)", renglon) if p.strip()]
     if not partes:
         return None, None
     # "📍 CCE (Rincón 629)": el nombre y, entre paréntesis, la dirección.
