@@ -31,3 +31,19 @@ def test_acepta_variaciones_normales(tmp_path, monkeypatch):
     monkeypatch.setattr(base, "DIR_FUENTES", tmp_path)
     assert base.guardar(_resultado(100))
     assert base.guardar(_resultado(80))
+
+
+def test_lo_vencido_de_la_corrida_anterior_no_cuenta(tmp_path, monkeypatch):
+    # Una fuente de jornadas de una vez (mapas_especiales): la Noche de las Librerías trajo 132, ya pasó, y Sábados en
+    # Ciudad Vieja trae 31. No es una caída.
+    from datetime import timedelta
+
+    from cartelera.modelo import Funcion
+    monkeypatch.setattr(base, "DIR_FUENTES", tmp_path)
+    anterior = _resultado(100)
+    hace_un_mes = datetime.now().astimezone() - timedelta(days=30)
+    for e in anterior.eventos:
+        e.funciones = [Funcion(inicio=hace_un_mes)]
+    assert base.guardar(anterior)
+    assert base.guardar(_resultado(20))
+    assert base.cargar("prueba").cantidad == 20
