@@ -1,8 +1,8 @@
 {
  "fuente": "cinemateca",
- "corrida": "2026-12-16T13:53:20.976063-03:00",
+ "corrida": "2026-12-16T14:21:40.605231-03:00",
  "ok": true,
- "cantidad": 18,
+ "cantidad": 20,
  "errores": [],
  "eventos": [
   {
@@ -259,6 +259,48 @@
      "sin_hora": false,
      "sala": null,
      "agotada": false
+    },
+    {
+     "inicio": "2026-12-17T21:50:00-03:00",
+     "fin": "2026-12-17T23:19:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-18T21:50:00-03:00",
+     "fin": "2026-12-18T23:19:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-19T17:50:00-03:00",
+     "fin": "2026-12-19T19:19:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-20T17:50:00-03:00",
+     "fin": "2026-12-20T19:19:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-21T21:45:00-03:00",
+     "fin": "2026-12-21T23:14:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-22T21:20:00-03:00",
+     "fin": "2026-12-22T22:49:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
     }
    ],
    "precio": {
@@ -461,6 +503,20 @@
      "sin_hora": false,
      "sala": null,
      "agotada": false
+    },
+    {
+     "inicio": "2026-12-19T21:55:00-03:00",
+     "fin": "2026-12-19T23:25:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-20T22:20:00-03:00",
+     "fin": "2026-12-20T23:50:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
     }
    ],
    "precio": {
@@ -538,6 +594,48 @@
     {
      "inicio": "2026-12-16T21:35:00-03:00",
      "fin": "2026-12-16T23:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-17T20:45:00-03:00",
+     "fin": "2026-12-17T22:40:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-18T21:10:00-03:00",
+     "fin": "2026-12-18T23:05:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-19T21:15:00-03:00",
+     "fin": "2026-12-19T23:10:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-20T21:55:00-03:00",
+     "fin": "2026-12-20T23:50:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-21T21:20:00-03:00",
+     "fin": "2026-12-21T23:15:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-22T21:50:00-03:00",
+     "fin": "2026-12-22T23:45:00-03:00",
      "sin_hora": false,
      "sala": null,
      "agotada": false
@@ -881,6 +979,121 @@
   },
   {
    "fuente": "cinemateca",
+   "id_externo": "9034",
+   "url": "https://cinemateca.org.uy/peliculas/9034",
+   "titulo": "Caracol blanco",
+   "categoria": "cine",
+   "categoria_segura": true,
+   "descripcion_corta": "De Levin Peter, Elsa Kremser. Masha, una aspirante a modelo con tendencias suicidas, y Misha, un pintor que trabaja en una morgue, son la actriz y el actor no profesionales que aportaron elementos de sus propias vidas para luego interpretarlas en esta ficción que se alzó con el Premio Especial del…",
+   "lugar": {
+    "nombre": "Cinemateca",
+    "direccion": "Bartolomé Mitre 1236",
+    "lat": -34.908515,
+    "lon": -56.2008552,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-17T19:35:00-03:00",
+     "fin": "2026-12-17T21:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-18T19:35:00-03:00",
+     "fin": "2026-12-18T21:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-19T19:40:00-03:00",
+     "fin": "2026-12-19T21:35:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-20T19:40:00-03:00",
+     "fin": "2026-12-20T21:35:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-21T19:30:00-03:00",
+     "fin": "2026-12-21T21:25:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-22T19:05:00-03:00",
+     "fin": "2026-12-22T21:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 480.0,
+    "hasta": 480.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cinemateca.org.uy/peliculas/9034",
+     "via": "cinemateca"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Socios Cinemateca",
+     "tipo": "Precio de socio",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Socio Espectacular",
+     "tipo": "Socio Espectacular",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "BROU",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Udelar",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "la diaria",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Antel",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    }
+   ],
+   "imagen_url": "https://kc-media-prod.s3.us-east-1.amazonaws.com/cinemateca/media/films/CARACOL+BLANCO.jpeg",
+   "productor": "Cinemateca Uruguaya",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "cinemateca",
    "id_externo": "9735",
    "url": "https://cinemateca.org.uy/peliculas/9735",
    "titulo": "Propiedad privada",
@@ -1194,6 +1407,93 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": "Peña Programa: Archivo Infinito",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "cinemateca",
+   "id_externo": "9678",
+   "url": "https://cinemateca.org.uy/peliculas/9678",
+   "titulo": "Caballo salvaje nueve",
+   "categoria": "cine",
+   "categoria_segura": true,
+   "descripcion_corta": "De Martin McDonagh. Poco antes del golpe de Estado chileno de 1973, los agentes de la CIA Chris (John Malkovich) y Lee (Sam Rockwell) son enviados desde Santiago a la Isla de Pascua por su jefe de oficina, MJ (Steve Buscemi). Entre las emblemáticas estatuas de la isla, y mientras los veteranos…",
+   "lugar": {
+    "nombre": "Cinemateca",
+    "direccion": "Bartolomé Mitre 1236",
+    "lat": -34.908515,
+    "lon": -56.2008552,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-19T15:35:00-03:00",
+     "fin": "2026-12-19T17:33:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-20T15:35:00-03:00",
+     "fin": "2026-12-20T17:33:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 480.0,
+    "hasta": 480.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cinemateca.org.uy/peliculas/9678",
+     "via": "cinemateca"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Socios Cinemateca",
+     "tipo": "Precio de socio",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Socio Espectacular",
+     "tipo": "Socio Espectacular",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "BROU",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Udelar",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "la diaria",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Antel",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    }
+   ],
+   "imagen_url": "https://escribiendocine-s3.cdn.net.ar/s3i233/2026/09/escribiendocine/images/02/75/51/2755112_088bccb53f8fd44c7bbf7accded8b9679f0739b33863ac5d391d3cba9dd26650/lg.webp",
+   "productor": "Cinemateca Uruguaya",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
    "etiquetas": [],
    "muestra": false,
    "hasta": null,
