@@ -1,11 +1,9 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-16T18:29:16.954043-03:00",
+ "corrida": "2026-12-16T23:01:44.858188-03:00",
  "ok": true,
  "cantidad": 48,
- "errores": [
-  "Meta cortó por límite de pedidos: 89 cuentas sin leer (van primero la próxima vez)"
- ],
+ "errores": [],
  "eventos": [
   {
    "fuente": "instagram_bares",
@@ -181,13 +179,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-16T16:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-17T16:00:00-03:00",
      "fin": null,
      "sin_hora": false,
@@ -345,15 +336,15 @@
   },
   {
    "fuente": "instagram_bares",
-   "id_externo": "ideasmasferia-20261216",
-   "url": "https://www.instagram.com/p/Dg8C4QGJU-U/",
-   "titulo": "Ideas+: Descubriendo los colores con masa",
-   "categoria": "feria",
-   "categoria_segura": true,
-   "descripcion_corta": "Miércoles 16: Alejandro De Barbieri presenta Lo que cura es el vínculo, un libro que acerca la salud mental a la vida cotidiana y ofrece herramientas para acompañarnos en nuestros vínculos. aledebarbieri",
+   "id_externo": "montevideobeercompany-20261216",
+   "url": "https://www.instagram.com/p/DhA4AhliZj1/",
+   "titulo": "MBC: Buen vinos y un buenos vinilos, que siga girando",
+   "categoria": "otros",
+   "categoria_segura": false,
+   "descripcion_corta": "Estrenamos local y la primera ronda va por nuestra cuenta Este 16/12 en MBC Costa Urbana las primeras 100 cervezas van de regalo y después, 2x1 en Blonde TODA LA NOCHE Nos vemos en Costa Urbana!",
    "lugar": {
-    "nombre": "Espacio para las infancias de Ideas",
-    "direccion": "Parque Rodó",
+    "nombre": "MBC | MONTEVIDEO BEER COMPANY",
+    "direccion": null,
     "lat": null,
     "lon": null,
     "barrio": null,
@@ -362,9 +353,9 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-16T19:30:00-03:00",
+     "inicio": "2026-12-16T00:00:00-03:00",
      "fin": null,
-     "sin_hora": false,
+     "sin_hora": true,
      "sala": null,
      "agotada": false
     }
@@ -372,17 +363,19 @@
    "precio": null,
    "entradas": [
     {
-     "url": "https://www.instagram.com/p/Dg8C4QGJU-U/",
+     "url": "https://www.instagram.com/p/DhA4AhliZj1/",
      "via": "instagram"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/59b5d1175b75.jpg",
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/8186b65e35f3.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
-   "etiquetas": [],
+   "etiquetas": [
+    "bar"
+   ],
    "muestra": false,
    "hasta": null,
    "suspendido": false
@@ -422,103 +415,6 @@
    ],
    "beneficios": [],
    "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/1440b04355e5.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [
-    "bar"
-   ],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "barlarondacafe-20261216",
-   "url": "https://www.instagram.com/p/Dg1hhOTtlXP/",
-   "titulo": "La Ronda: Noches De Ensayos Abiertos · Laura Gutman y Santiago Peralta",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Este miércoles en Noches De Ensayos Abiertos Laura Gutman y Santiago Peralta Laura Gutman y Santiago Peralta llevan más de 30 años haciendo música y compartiendo proyectos con distintos artistas de la escena nacional. Laura, música y compositora, formó parte de Buenos Muchachos y Exilio Psíquico…",
-   "lugar": {
-    "nombre": "La Ronda",
-    "direccion": "Ciudadela 1182",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": "barlarondacafe"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-16T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/Dg1hhOTtlXP/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/96d570de487f.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [
-    "bar"
-   ],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "montevideobeercompany-20261216",
-   "url": "https://www.instagram.com/p/DhA4AhliZj1/",
-   "titulo": "MBC: Buen vinos y un buenos vinilos, que siga girando",
-   "categoria": "otros",
-   "categoria_segura": false,
-   "descripcion_corta": "Estrenamos local y la primera ronda va por nuestra cuenta Este 16/12 en MBC Costa Urbana las primeras 100 cervezas van de regalo y después, 2x1 en Blonde TODA LA NOCHE Nos vemos en Costa Urbana!",
-   "lugar": {
-    "nombre": "MBC | MONTEVIDEO BEER COMPANY",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-16T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DhA4AhliZj1/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/8186b65e35f3.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -1254,6 +1150,260 @@
   },
   {
    "fuente": "instagram_bares",
+   "id_externo": "facultaddeartes_udelar-20261218",
+   "url": "https://www.instagram.com/p/DhBPFlGREJE/",
+   "titulo": "Facultad de Artes (Udelar): Exposición Palmar",
+   "categoria": "exposicion",
+   "categoria_segura": true,
+   "descripcion_corta": "Este viernes 18 de diciembre inauguramos Palmar , una exposición del Área de Plano en el Espacio de la Facultad de Artes que reúne dibujos, pinturas y otras producciones recientes. La muestra propone un recorrido por trabajos desarrollados en el área, poniendo en diálogo distintas formas de abordar…",
+   "lugar": {
+    "nombre": "Sala Facultad de Artes",
+    "direccion": "18 de Julio 1772",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-18T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-19T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-20T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-21T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-22T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-23T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-24T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-25T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-26T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-27T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-28T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-29T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-30T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-31T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-01T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-02T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-03T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-04T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-05T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-06T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-07T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-08T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-09T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-10T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-11T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-12T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-13T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-14T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-15T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-16T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-17T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/DhBPFlGREJE/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/d125af6c08d0.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": true,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
    "id_externo": "andromedabarcoop-20261218",
    "url": "https://www.instagram.com/p/Dg-EPL2ioQJ/",
    "titulo": "ANDRÓMEDA Bar Cooperativo: Este viernes noche de jazz, funk y bossa!",
@@ -1767,7 +1917,7 @@
   {
    "fuente": "instagram_bares",
    "id_externo": "municipiofmvd-20261219",
-   "url": "https://www.instagram.com/reel/Dg_L5SBADtd/",
+   "url": "https://www.instagram.com/p/DhBkv5rwOzu/",
    "titulo": "Municipio F: Solsticio",
    "categoria": "danza",
    "categoria_segura": false,
@@ -1798,7 +1948,7 @@
    },
    "entradas": [
     {
-     "url": "https://www.instagram.com/reel/Dg_L5SBADtd/",
+     "url": "https://www.instagram.com/p/DhBkv5rwOzu/",
      "via": "instagram"
     }
    ],
@@ -2079,6 +2229,50 @@
    ],
    "beneficios": [],
    "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/bb84717c0186.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
+   "id_externo": "subtemvd-20261222",
+   "url": "https://www.instagram.com/p/DhBNH44MCh9/",
+   "titulo": "Centro de Exposiciones Subte: PROGRAMA PÚBLICO \"EPISODIO 3: LA SUBTERADORA\"",
+   "categoria": "exposicion",
+   "categoria_segura": false,
+   "descripcion_corta": "PROGRAMA PÚBLICO \"EPISODIO 3: LA SUBTERADORA\" QUERIDO INTENDENTE Martes 22 de diciembre De 16:00 a 19:00h Plaza Fabini Si pudieras escribirle una carta a Montevideo, ¿qué le dirías? ¿Qué le pedirías? ¿Qué deseos tenés para la ciudad? Este jueves te invitamos a recuperar una vieja tradición de estas…",
+   "lugar": {
+    "nombre": "Plaza Fabini",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-22T16:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/DhBNH44MCh9/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/df96c3b444c9.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],

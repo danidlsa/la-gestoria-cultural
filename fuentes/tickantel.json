@@ -1,196 +1,12 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-16T18:19:46.215150-03:00",
+ "corrida": "2026-12-16T22:48:53.986996-03:00",
  "ok": true,
- "cantidad": 60,
+ "cantidad": 59,
  "errores": [
   "https://tickantel.com.uy/ng/espectaculo/40022081/quevedo: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-Quevedo?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
  ],
  "eventos": [
-  {
-   "fuente": "tickantel",
-   "id_externo": "40022037",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40022037/egreso-area-contemporanea-2026",
-   "titulo": "Egreso Área Contemporánea 2026",
-   "categoria": "otros",
-   "categoria_segura": false,
-   "descripcion_corta": "Egresos Contemporánea 2026 Este espectáculo consta de las diferentes tesis de egreso de los estudiantes de 4to año. Estos proyectos finales sintetiza el proceso vivido y pone en escena el trabajo técnico y artístico desarrollado a lo largo de la carrera.",
-   "lugar": {
-    "nombre": "Auditorio Adela Reta",
-    "direccion": null,
-    "lat": -34.90428,
-    "lon": -56.19871,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-16T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    },
-    {
-     "inicio": "2026-12-17T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40022037/egreso-area-contemporanea-2026",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022037/Banner.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40020133",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40020133/bns-el-cascanueces",
-   "titulo": "BNS - El Cascanueces",
-   "categoria": "danza",
-   "categoria_segura": false,
-   "descripcion_corta": "Vuelve uno de los ballets más queridos por nuestro público, presentando en esta temporada una nueva producción de los Talleres del Auditorio para una creación coreográfica de Rosina Gil. La fantasía de este ballet, que atrae a público de todas las edades, en un estreno absoluto para la compañía…",
-   "lugar": {
-    "nombre": "Auditorio Adela Reta",
-    "direccion": null,
-    "lat": -34.90428,
-    "lon": -56.19871,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-16T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-17T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    },
-    {
-     "inicio": "2026-12-18T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-19T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-20T17:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40020133/bns-el-cascanueces",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020133/Banner_nuevo.png",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40022064",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40022064/necrotours",
-   "titulo": "NecroTours",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "En este evento los visitantes podrán hacer un walking tour en el que descubrirán símbolos ocultos, panteones colosales, obras con mensajes subliminales de un cementerio laico donde se conjugan todas las teologías e incluso pensamientos de culturas lejanas. Entrada $550 16/12: 20:30hs Crímenes y…",
-   "lugar": {
-    "nombre": "Cementerio Central",
-    "direccion": null,
-    "lat": -34.91322,
-    "lon": -56.18744,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-16T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-16T22:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 550.0,
-    "hasta": 550.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40022064/necrotours",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022064/Necro700x390.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
   {
    "fuente": "tickantel",
    "id_externo": "40021983",
@@ -354,6 +170,71 @@
   },
   {
    "fuente": "tickantel",
+   "id_externo": "40020133",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40020133/bns-el-cascanueces",
+   "titulo": "BNS - El Cascanueces",
+   "categoria": "danza",
+   "categoria_segura": false,
+   "descripcion_corta": "Vuelve uno de los ballets más queridos por nuestro público, presentando en esta temporada una nueva producción de los Talleres del Auditorio para una creación coreográfica de Rosina Gil. La fantasía de este ballet, que atrae a público de todas las edades, en un estreno absoluto para la compañía…",
+   "lugar": {
+    "nombre": "Auditorio Adela Reta",
+    "direccion": null,
+    "lat": -34.90428,
+    "lon": -56.19871,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-17T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": true
+    },
+    {
+     "inicio": "2026-12-18T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-19T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-20T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40020133/bns-el-cascanueces",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020133/Banner_nuevo.png",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
    "id_externo": "40021867",
    "url": "https://tickantel.com.uy/ng/espectaculo/40021867/gala-35-anos-ballet-al",
    "titulo": "Gala 35 años Ballet AL",
@@ -387,6 +268,55 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021867/Banner.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022037",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022037/egreso-area-contemporanea-2026",
+   "titulo": "Egreso Área Contemporánea 2026",
+   "categoria": "otros",
+   "categoria_segura": false,
+   "descripcion_corta": "Egresos Contemporánea 2026 Este espectáculo consta de las diferentes tesis de egreso de los estudiantes de 4to año. Estos proyectos finales sintetiza el proceso vivido y pone en escena el trabajo técnico y artístico desarrollado a lo largo de la carrera.",
+   "lugar": {
+    "nombre": "Auditorio Adela Reta",
+    "direccion": null,
+    "lat": -34.90428,
+    "lon": -56.19871,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-17T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": true
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022037/egreso-area-contemporanea-2026",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022037/Banner.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],

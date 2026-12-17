@@ -1,4 +1,192 @@
 {
+ "18279089884306669": {
+  "es_evento": false,
+  "actividades": [],
+  "motivo": "Anuncio de apertura de local y promociones",
+  "modelo": "gemini-flash-lite-latest"
+ },
+ "17981245017175738": {
+  "es_evento": true,
+  "actividades": [
+   {
+    "titulo": "Festejo de Navidad con música en vivo",
+    "funciones": [
+     {
+      "dia": "2026-12-24",
+      "hora": "12:00"
+     }
+    ],
+    "categoria": "fiesta",
+    "direccion": null,
+    "lugar": "MBC Costa Urbana"
+   }
+  ],
+  "motivo": null,
+  "modelo": "gemini-flash-lite-latest"
+ },
+ "17925277239463245": {
+  "es_evento": true,
+  "actividades": [
+   {
+    "titulo": "DAME 5 en vivo",
+    "funciones": [
+     {
+      "dia": "2026-12-17",
+      "hora": null
+     }
+    ],
+    "categoria": "musica",
+    "direccion": null,
+    "lugar": "MBC Punta Carretas"
+   }
+  ],
+  "motivo": null,
+  "modelo": "gemini-flash-lite-latest"
+ },
+ "18089828177336047": {
+  "es_evento": true,
+  "actividades": [
+   {
+    "titulo": "Feria de plantas",
+    "funciones": [
+     {
+      "dia": "2026-12-19",
+      "hora": "09:00"
+     }
+    ],
+    "categoria": "feria",
+    "direccion": "Av. 19 de Abril 1181",
+    "lugar": "Jardín Botánico"
+   }
+  ],
+  "motivo": null,
+  "modelo": "gemini-flash-lite-latest"
+ },
+ "17973460259965110": {
+  "es_evento": true,
+  "actividades": [
+   {
+    "titulo": "Presentación del libro Guía de Helechos y Licofitas",
+    "funciones": [
+     {
+      "dia": "2026-12-18",
+      "hora": "17:30"
+     }
+    ],
+    "categoria": "charla",
+    "direccion": "Av. 19 de Abril 1181",
+    "lugar": "Museo del Jardín Botánico"
+   }
+  ],
+  "motivo": null,
+  "modelo": "gemini-flash-lite-latest"
+ },
+ "18220894228363477": {
+  "es_evento": true,
+  "actividades": [
+   {
+    "titulo": "Cierre de talleres: Muestra de audiovisual",
+    "funciones": [
+     {
+      "dia": "2026-12-18",
+      "hora": "18:00"
+     }
+    ],
+    "categoria": "cine",
+    "direccion": "Gral. Flores y Domingo Aramburú",
+    "lugar": "Centro Cultural Terminal Goes"
+   },
+   {
+    "titulo": "Cierre de talleres en la Plaza: candombe, coro y murga",
+    "funciones": [
+     {
+      "dia": "2026-12-18",
+      "hora": "19:00"
+     }
+    ],
+    "categoria": "musica",
+    "direccion": "Gral. Flores y Domingo Aramburú",
+    "lugar": "Centro Cultural Terminal Goes"
+   }
+  ],
+  "motivo": null,
+  "modelo": "gemini-flash-lite-latest"
+ },
+ "18132720946861311": {
+  "es_evento": true,
+  "actividades": [
+   {
+    "titulo": "Cierre de talleres de Coro, Candombe y Murga",
+    "funciones": [
+     {
+      "dia": "2026-12-18",
+      "hora": null
+     }
+    ],
+    "categoria": "musica",
+    "direccion": "Av. Gral. Flores y Domingo Aramburú",
+    "lugar": "Centro Cultural Terminal Goes"
+   }
+  ],
+  "motivo": null,
+  "modelo": "gemini-flash-lite-latest"
+ },
+ "17998622157115274": {
+  "es_evento": false,
+  "actividades": [],
+  "motivo": "Aviso de cierre por vacaciones",
+  "modelo": "gemini-flash-lite-latest"
+ },
+ "18384086575215645": {
+  "es_evento": false,
+  "actividades": [],
+  "motivo": "Aviso de cierre por mantenimiento",
+  "modelo": "gemini-flash-lite-latest"
+ },
+ "18175345567464954": {
+  "es_evento": true,
+  "actividades": [
+   {
+    "titulo": "Clase especial de cierre de boxeo",
+    "funciones": [
+     {
+      "dia": "2026-12-17",
+      "hora": "19:30"
+     }
+    ],
+    "categoria": "otros",
+    "direccion": "Cádiz 3280",
+    "lugar": "Espacio Modelo"
+   }
+  ],
+  "motivo": null,
+  "modelo": "gemini-flash-lite-latest"
+ },
+ "18073895111685894": {
+  "es_evento": true,
+  "actividades": [
+   {
+    "titulo": "Subteradora: Querido Intendente",
+    "funciones": [
+     {
+      "dia": "2026-12-22",
+      "hora": "16:00"
+     }
+    ],
+    "categoria": "otros",
+    "direccion": "Plaza Fabini",
+    "lugar": "Centro de Exposiciones Subte"
+   }
+  ],
+  "motivo": null,
+  "modelo": "gemini-flash-lite-latest"
+ },
+ "18292409758289468": {
+  "es_evento": false,
+  "actividades": [],
+  "motivo": "El post anuncia los horarios de una feria comercial con múltiples fechas y no un evento puntual con funciones específicas.",
+  "modelo": "gemini-flash-lite-latest"
+ },
  "17975206383187126": {
   "es_evento": true,
   "actividades": [
@@ -51,25 +239,6 @@
     "categoria": "musica",
     "direccion": "Durazno y Convención",
     "lugar": "Bar Andrómeda"
-   }
-  ],
-  "motivo": null,
-  "modelo": "gemini-flash-lite-latest"
- },
- "18004352100031233": {
-  "es_evento": true,
-  "actividades": [
-   {
-    "titulo": "Laura Gutman y Santiago Peralta",
-    "funciones": [
-     {
-      "dia": "2026-12-16",
-      "hora": "20:00"
-     }
-    ],
-    "categoria": "musica",
-    "direccion": "Ciudadela 1182",
-    "lugar": "La Ronda"
    }
   ],
   "motivo": null,

@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-16T18:29:39.680626-03:00",
- "cantidad": 182,
+ "generado": "2026-12-16T23:04:30.030394-03:00",
+ "cantidad": 180,
  "lugares": [
   {
    "id": "25-de-mayo-263",
@@ -137,17 +137,6 @@
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
-  },
-  {
-   "id": "auditorio-de-facultad-de-artes",
-   "nombre": "Auditorio de facultad de artes",
-   "alias": [],
-   "direccion": "18 de Julio 1772",
-   "lat": -34.9028328,
-   "lon": -56.1779016,
-   "barrio": "Cordón",
-   "ciudad": "Montevideo",
-   "instagram": "facultaddeartes_udelar"
   },
   {
    "id": "av-republica-federal-de-alemania",
@@ -316,17 +305,6 @@
    "instagram": null
   },
   {
-   "id": "cementerio-central",
-   "nombre": "Cementerio Central",
-   "alias": [],
-   "direccion": null,
-   "lat": -34.91322,
-   "lon": -56.18744,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
    "id": "centro-cultural-alba-roballo",
    "nombre": "Centro Cultural Alba Roballo",
    "alias": [],
@@ -486,7 +464,9 @@
   {
    "id": "complejo-sala-show",
    "nombre": "Complejo Sala Show",
-   "alias": [],
+   "alias": [
+    "FIESTA EN LA CALLE (Complejo Sala Show)"
+   ],
    "direccion": "Río Branco 1627, 11100 Montevideo",
    "lat": -34.901084,
    "lon": -56.196562,
@@ -1020,17 +1000,6 @@
    "instagram": "lacretinacasa"
   },
   {
-   "id": "la-ronda",
-   "nombre": "La Ronda",
-   "alias": [],
-   "direccion": "Ciudadela 1182",
-   "lat": -34.9096038,
-   "lon": -56.2000503,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": "barlarondacafe"
-  },
-  {
    "id": "lalucha-esta-en-vos",
    "nombre": "Lalucha está en vos",
    "alias": [],
@@ -1268,20 +1237,6 @@
    "instagram": null
   },
   {
-   "id": "museo-zorrilla",
-   "nombre": "Museo Zorrilla",
-   "alias": [
-    "Museo Casa de Zorrilla",
-    "Museo Juan Zorrilla de San Martín"
-   ],
-   "direccion": "José Luis Zorrilla de San Martín 96, Punta Carretas",
-   "lat": -34.92763,
-   "lon": -56.15977,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
    "id": "museo-de-arte-precolombino-e-indigena-mapi",
    "nombre": "Museo de Arte Precolombino e Indígena (MAPI)",
    "alias": [],
@@ -1420,6 +1375,17 @@
    "direccion": "Costa Rica, 11500 Montevideo",
    "lat": -34.8829685003899,
    "lon": -56.05890110793457,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "plaza-fabini",
+   "nombre": "Plaza Fabini",
+   "alias": [],
+   "direccion": null,
+   "lat": -34.9056266,
+   "lon": -56.1942305,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -1727,6 +1693,19 @@
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
+  },
+  {
+   "id": "sala-facultad-de-artes",
+   "nombre": "Sala Facultad de Artes",
+   "alias": [
+    "Auditorio de facultad de artes"
+   ],
+   "direccion": "18 de Julio 1772",
+   "lat": -34.9028328,
+   "lon": -56.1779016,
+   "barrio": "Cordón",
+   "ciudad": "Montevideo",
+   "instagram": "facultaddeartes_udelar"
   },
   {
    "id": "sala-lazaroff",
