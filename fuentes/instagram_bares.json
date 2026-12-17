@@ -1,18 +1,20 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-17T12:26:22.223991-03:00",
+ "corrida": "2026-12-17T14:25:22.317966-03:00",
  "ok": true,
- "cantidad": 49,
- "errores": [],
+ "cantidad": 50,
+ "errores": [
+  "Meta cortó por límite de pedidos: 2 cuentas sin leer (van primero la próxima vez)"
+ ],
  "eventos": [
   {
    "fuente": "instagram_bares",
    "id_externo": "lacretinacasa-20261021",
-   "url": "https://www.instagram.com/p/Dgvk9gAElWy/",
+   "url": "https://www.instagram.com/p/DhDsEw5HhL7/",
    "titulo": "La Cretina: MAMBO",
    "categoria": "humor",
    "categoria_segura": false,
-   "descripcion_corta": "ÚLTIMAS 2 FUNCIONES LUNES 14 y 21 DIC. 20:30H MAMBO De Miguel Morillo Esta obra se adentra con humor corrosivo en la intimidad de la pareja y la humanidad para explorar hasta dónde somos capaces de llegar por lo que amamos. Un retrato contemporáneo, mordaz y profundamente humano donde la venganza…",
+   "descripcion_corta": "ÚLTIMA FUNCION LUNES 21 DIC. 20:30H MAMBO De Miguel Morillo Esta obra se adentra con humor corrosivo en la intimidad de la pareja y la humanidad para explorar hasta dónde somos capaces de llegar por lo que amamos. Un retrato contemporáneo, mordaz y profundamente humano donde la venganza, el dinero…",
    "lugar": {
     "nombre": "La Cretina",
     "direccion": "Soriano 1236",
@@ -34,7 +36,7 @@
    "precio": null,
    "entradas": [
     {
-     "url": "https://www.instagram.com/p/Dgvk9gAElWy/",
+     "url": "https://www.instagram.com/p/DhDsEw5HhL7/",
      "via": "instagram"
     }
    ],
@@ -2745,6 +2747,55 @@
    ],
    "beneficios": [],
    "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/bf0b67fd90e4.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
+   "id_externo": "laventoleracandombe-20261220",
+   "url": "https://www.instagram.com/reel/DhB5iRhBg05/",
+   "titulo": "DesfiLa Ventolera y Los Ticholos",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Este domingo! DesfiLa Ventolera el último del 2026! Y en el Parque Mauá!! ENTRADA GRATUITA A partir de 18h. No se lo pierdan! Producción laventoleracandombe Banda invitada los_ticholos Feria expo.macamba Apoya montevideoim Auspician Pilsen Oficio Taller de Café Tercer Espacio",
+   "lugar": {
+    "nombre": "Parque Mauá",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-20T18:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/reel/DhB5iRhBg05/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
    "productor": null,
    "region": "montevideo",
    "enlaces": [],

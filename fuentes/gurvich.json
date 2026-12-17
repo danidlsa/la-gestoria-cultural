@@ -1,8 +1,8 @@
 {
  "fuente": "gurvich",
- "corrida": "2026-12-17T12:23:11.766236-03:00",
+ "corrida": "2026-12-17T14:22:21.208194-03:00",
  "ok": true,
- "cantidad": 1,
+ "cantidad": 2,
  "errores": [],
  "eventos": [
   {
@@ -467,6 +467,50 @@
    "etiquetas": [],
    "muestra": true,
    "hasta": "2027-06-15",
+   "suspendido": false
+  },
+  {
+   "fuente": "gurvich",
+   "id_externo": "exposicion-en-el-maca-jose-gurvich-100-anos-coleccion-manhard-sasson",
+   "url": "https://museogurvich.org/actividad/exposicion-en-el-maca-jose-gurvich-100-anos-coleccion-manhard-sasson/",
+   "titulo": "Exposición en el MACA | José Gurvich, 100 años: Colección Manhard-Sasson",
+   "categoria": "exposicion",
+   "categoria_segura": false,
+   "descripcion_corta": "Exposición en homenaje a los 100 años del nacimiento de José Gurvich en el Museo de Arte Contemporáneo Atchugarry.",
+   "lugar": {
+    "nombre": "Museo Gurvich",
+    "direccion": "Sarandí 524",
+    "lat": -34.90748,
+    "lon": -56.2043,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-10T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://museogurvich.org/actividad/exposicion-en-el-maca-jose-gurvich-100-anos-coleccion-manhard-sasson/",
+     "via": "gurvich"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://museogurvich.org/wp-content/uploads/2026/12/Diseno-sin-titulo-4-e1796221443651-1.png",
+   "productor": "Museo Gurvich",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
    "suspendido": false
   }
  ]
