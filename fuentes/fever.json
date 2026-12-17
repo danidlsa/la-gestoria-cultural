@@ -1,10 +1,59 @@
 {
  "fuente": "fever",
- "corrida": "2026-12-16T22:57:57.501683-03:00",
+ "corrida": "2026-12-17T12:22:31.237384-03:00",
  "ok": true,
- "cantidad": 15,
+ "cantidad": 16,
  "errores": [],
  "eventos": [
+  {
+   "fuente": "fever",
+   "id_externo": "658964",
+   "url": "https://feverup.com/m/658964",
+   "titulo": "Candlelight: Disney Canciones de Amor",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "⭐ Candlelight: Disney Canciones de Amor es la experiencia de concierto definitiva para los fans de Disney! Sumérgete en el mundo de Disney a través de interpretaciones en vivo de tus canciones de amor favoritas, todas interpretadas al estilo clásico bajo la luz de miles de velas. 🪑 Los asientos se…",
+   "lugar": {
+    "nombre": "Sofitel Montevideo Casino Carrasco and Spa",
+    "direccion": null,
+    "lat": -34.8905846,
+    "lon": -56.0553743,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-03-13T17:30:00-03:00",
+     "fin": "2027-03-14T20:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 1000.0,
+    "hasta": 1000.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://feverup.com/m/658964",
+     "via": "fever"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/7b4eb7c2-6013-11f1-9148-9279ee5ec203.jpg",
+   "productor": "Fever",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
   {
    "fuente": "fever",
    "id_externo": "525129",
@@ -32,8 +81,8 @@
     }
    ],
    "precio": {
-    "desde": 1300.0,
-    "hasta": 1300.0,
+    "desde": 1400.0,
+    "hasta": 1400.0,
     "moneda": "UYU",
     "gratis": false
    },
@@ -81,8 +130,8 @@
     }
    ],
    "precio": {
-    "desde": 1150.0,
-    "hasta": 1150.0,
+    "desde": 1250.0,
+    "hasta": 1250.0,
     "moneda": "UYU",
     "gratis": false
    },
@@ -179,8 +228,8 @@
     }
    ],
    "precio": {
-    "desde": 1450.0,
-    "hasta": 1450.0,
+    "desde": 1550.0,
+    "hasta": 1550.0,
     "moneda": "UYU",
     "gratis": false
    },
@@ -228,8 +277,8 @@
     }
    ],
    "precio": {
-    "desde": 1150.0,
-    "hasta": 1150.0,
+    "desde": 1200.0,
+    "hasta": 1200.0,
     "moneda": "UYU",
     "gratis": false
    },
@@ -326,8 +375,8 @@
     }
    ],
    "precio": {
-    "desde": 900.0,
-    "hasta": 900.0,
+    "desde": 810.0,
+    "hasta": 810.0,
     "moneda": "UYU",
     "gratis": false
    },
@@ -375,8 +424,8 @@
     }
    ],
    "precio": {
-    "desde": 1150.0,
-    "hasta": 1150.0,
+    "desde": 1200.0,
+    "hasta": 1200.0,
     "moneda": "UYU",
     "gratis": false
    },

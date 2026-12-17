@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-16T23:04:30.030394-03:00",
- "cantidad": 180,
+ "generado": "2026-12-17T12:31:09.200250-03:00",
+ "cantidad": 181,
  "lugares": [
   {
    "id": "25-de-mayo-263",
@@ -9,6 +9,17 @@
    "direccion": "25 de Mayo 263, 11000 Montevideo, Depart",
    "lat": -34.907359,
    "lon": -56.210401,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "284-burger-house",
+   "nombre": "284 Burger house",
+   "alias": [],
+   "direccion": "Pérez castellano 1523",
+   "lat": -34.9063986,
+   "lon": -56.2111586,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -183,6 +194,17 @@
    "instagram": null
   },
   {
+   "id": "bodegas-carrau",
+   "nombre": "Bodegas Carrau",
+   "alias": [],
+   "direccion": "Ruta Nal. César Mayo Gutiérrez 2556, 124",
+   "lat": -34.787802,
+   "lon": -56.223939,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
    "id": "bulevar-general-artigas-3946",
    "nombre": "Bulevar General Artigas 3946",
    "alias": [],
@@ -229,6 +251,17 @@
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
+  },
+  {
+   "id": "casa-cultus",
+   "nombre": "Casa Cultus",
+   "alias": [],
+   "direccion": "Piedras 604",
+   "lat": -34.9035588,
+   "lon": -56.2043428,
+   "barrio": "Ciudad Vieja",
+   "ciudad": "Montevideo",
+   "instagram": "cultus_uy"
   },
   {
    "id": "casa-lavalleja",
@@ -333,17 +366,6 @@
    "direccion": "Grecia 3281",
    "lat": -34.89227,
    "lon": -56.247973,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "centro-cultural-h-bosch",
-   "nombre": "Centro Cultural H. Bosch",
-   "alias": [],
-   "direccion": "Av. Gonzalo Ramírez 1824",
-   "lat": -34.9121121,
-   "lon": -56.1753235,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -965,12 +987,12 @@
    "instagram": null
   },
   {
-   "id": "latu",
-   "nombre": "LATU",
+   "id": "latu-laboratorio-tecnologico-del-uruguay",
+   "nombre": "LATU - Laboratorio Tecnológico del Uruguay",
    "alias": [
-    "LATU - Laboratorio Tecnológico del Uruguay"
+    "LATU"
    ],
-   "direccion": "Carrasco, Montevideo",
+   "direccion": "Laboratorio Tecnológico del Uruguay - Carrasco, Montevideo",
    "lat": -34.87943,
    "lon": -56.07673,
    "barrio": null,
@@ -1046,21 +1068,6 @@
    "direccion": "Av. Luis Alberto de Herrera 3420",
    "lat": -34.868292,
    "lon": -56.169249,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "mbc-ombu",
-   "nombre": "MBC Ombú",
-   "alias": [
-    "MBC Ombu",
-    "Montevideo Beer Company Ombú",
-    "MBC | MONTEVIDEO BEER COMPANY"
-   ],
-   "direccion": "Bv. España 2614",
-   "lat": -34.913063,
-   "lon": -56.157456,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -2083,14 +2090,16 @@
   },
   {
    "id": "viti-bar-de-vinos",
-   "nombre": "Viti - Bar de Vinos",
-   "alias": [],
-   "direccion": "Colón 1543, Ciudad Vieja",
-   "lat": -34.9055634,
-   "lon": -56.2103159,
-   "barrio": null,
+   "nombre": "Viti Bar de Vinos",
+   "alias": [
+    "Viti - Bar de Vinos"
+   ],
+   "direccion": "Colón 1543",
+   "lat": -34.9057119,
+   "lon": -56.2103205,
+   "barrio": "Ciudad Vieja",
    "ciudad": "Montevideo",
-   "instagram": null
+   "instagram": "vitibardevinos"
   },
   {
    "id": "wtc-sala-auditorio",

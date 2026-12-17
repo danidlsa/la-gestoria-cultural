@@ -1,10 +1,75 @@
 {
  "fuente": "cartelera_mvd",
- "corrida": "2026-12-16T22:56:27.549031-03:00",
+ "corrida": "2026-12-17T12:20:57.938251-03:00",
  "ok": true,
- "cantidad": 14,
+ "cantidad": 12,
  "errores": [],
  "eventos": [
+  {
+   "fuente": "cartelera_mvd",
+   "id_externo": "35111",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35111",
+   "titulo": "Kinky Boots",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Inspirada en hechos reales y en la película homónima, Kinky Boots cuenta la historia de Charlie Price, quien hereda una fábrica de zapatos al borde de la quiebra. Su encuentro con Lola, una carismática artista drag, lo inspira a crear una audaz línea de botas que podría salvar el negocio. Con…",
+   "lugar": {
+    "nombre": "El Galpón - Sala César Campodónico",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-03-31T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 1595.0,
+    "hasta": 1995.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35111",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "la diaria",
+     "tipo": "Beneficios: Itaú, El País, La Diaria",
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35111"
+    },
+    {
+     "programa": "Club El País",
+     "tipo": "Beneficios: Itaú, El País, La Diaria",
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35111"
+    },
+    {
+     "programa": "Itaú",
+     "tipo": "Beneficios: Itaú, El País, La Diaria",
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35111"
+    }
+   ],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42486.jpg",
+   "productor": "Daniel Infante",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
   {
    "fuente": "cartelera_mvd",
    "id_externo": "30327",
@@ -101,55 +166,6 @@
    "beneficios": [],
    "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42392.jpg",
    "productor": "Richard Dagnino",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "cartelera_mvd",
-   "id_externo": "35023",
-   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35023",
-   "titulo": "El sonido",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "Entre misterios y secretos, tres hermanos intentan sostener lo que queda de la familia luego de la muerte de su madre. La llegada de un enigmático Sueco, con un aparato capaz de recuperar los sonidos del pasado, hace de esta comedia un viaje por los límites entre lo real y lo imaginado.",
-   "lugar": {
-    "nombre": "Centro Cultural H. Bosch",
-    "direccion": "Av. Gonzalo Ramírez 1824",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-16T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 500.0,
-    "hasta": 500.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35023",
-     "via": "cartelera_mvd"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42380.jpg",
-   "productor": "Juan Pablo Moreno",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -410,71 +426,6 @@
   },
   {
    "fuente": "cartelera_mvd",
-   "id_externo": "35111",
-   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35111",
-   "titulo": "Kinky Boots",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "Inspirada en hechos reales y en la película homónima, Kinky Boots cuenta la historia de Charlie Price, quien hereda una fábrica de zapatos al borde de la quiebra. Su encuentro con Lola, una carismática artista drag, lo inspira a crear una audaz línea de botas que podría salvar el negocio. Con…",
-   "lugar": {
-    "nombre": "El Galpón - Sala César Campodónico",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-03-31T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 1595.0,
-    "hasta": 1995.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35111",
-     "via": "cartelera_mvd"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "la diaria",
-     "tipo": "Beneficios: Itaú, El País, La Diaria",
-     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35111"
-    },
-    {
-     "programa": "Club El País",
-     "tipo": "Beneficios: Itaú, El País, La Diaria",
-     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35111"
-    },
-    {
-     "programa": "Itaú",
-     "tipo": "Beneficios: Itaú, El País, La Diaria",
-     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35111"
-    }
-   ],
-   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42486.jpg",
-   "productor": "Daniel Infante",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "cartelera_mvd",
    "id_externo": "35027",
    "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35027",
    "titulo": "La voluntad del patriarca",
@@ -661,55 +612,6 @@
    "beneficios": [],
    "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42461.jpg",
    "productor": "Tom Brynner",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "cartelera_mvd",
-   "id_externo": "34786",
-   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?34786",
-   "titulo": "Plata fácil",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "Plata fácil es un drama que nos invita a preguntarnos hasta dónde somos capaces de llegar cuando la codicia o la necesidad toman el control. La obra cómo clientes y brókers construyen vínculos obsesivos, atravesados por la persuasión, la ironía y el interés. Sin revelar sus sorpresas, los…",
-   "lugar": {
-    "nombre": "Espacio Finisterre",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-16T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 500.0,
-    "hasta": 500.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?34786",
-     "via": "cartelera_mvd"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42093.jpg",
-   "productor": "Jimena Romero - Álvaro Sevrini",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,

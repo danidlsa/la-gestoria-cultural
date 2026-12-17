@@ -1,8 +1,8 @@
 {
  "fuente": "propuestos",
- "corrida": "2026-12-16T23:01:23.435508-03:00",
+ "corrida": "2026-12-17T12:26:00.963485-03:00",
  "ok": true,
- "cantidad": 4,
+ "cantidad": 5,
  "errores": [
   "El Ritual de Gelos: falta la sala, el link o una fecha que se entienda",
   "Despedimos el año en La Cuarenta: falta la sala, el link o una fecha que se entienda"
@@ -185,6 +185,55 @@
    ],
    "beneficios": [],
    "imagen_url": "https://lagestoriacultural.uy/afiches/7b5c824039f5.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "propuestos",
+   "id_externo": "d6a2a892b61b",
+   "url": "https://284.burgerhouse",
+   "titulo": "Murga en la calle",
+   "categoria": "carnaval",
+   "categoria_segura": true,
+   "descripcion_corta": "En el marco de Sábados en Ciudad Vieja: Murga en la calle es un espectáculo de carnaval, que vuelve a los orígenes de la murga, sale desde la calle y en las calles donde justamente salieron las primeras murgas",
+   "lugar": {
+    "nombre": "284 Burger house",
+    "direccion": "Pérez castellano 1523",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-19T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://284.burgerhouse",
+     "via": "propuestos"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
