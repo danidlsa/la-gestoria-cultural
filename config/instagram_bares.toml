@@ -829,6 +829,24 @@ barrio = "Cordón"
 bar = false
 notas = "publica también llamados, cursos y avisos (no son eventos); lo que es en otra sede lo dice el 📍"
 
+# Sumadas el 18/12/2026: las que pasó Daniela. Sin dirección fija a la vista: van como itinerantes (el lugar sale del
+# 📍 o de la cuenta de un lugar de esta lista que nombre el post). Si alguna resulta tener lugar fijo, se le pone acá.
+[[bar]]
+usuario = "lasubiditacandombe"
+nombre = "La Subidita"
+itinerante = true
+bar = false
+por_defecto = "musica"
+notas = "candombe"
+
+[[bar]]
+usuario = "rodasuruguay"
+nombre = "Rodas Uruguay"
+itinerante = true
+bar = false
+por_defecto = "musica"
+notas = "rodas de samba y MPB en distintos lugares (Mercado Ferrando, por ejemplo)"
+
 # --- Correcciones a mano ---------------------------------------------------------------------------------------------
 [[correccion]]
 id = "mambapercusion-20261205"
