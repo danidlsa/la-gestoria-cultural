@@ -35,7 +35,7 @@ import httpx
 from PIL import Image, ImageOps
 from rapidfuzz import fuzz
 
-from cartelera import grillas, lector_ia
+from cartelera import grillas
 from cartelera.categorias import clasificar
 from cartelera.extraer import precio_de, recortar
 from cartelera.geo import sin_tildes
@@ -1135,29 +1135,6 @@ def _donde(lugar: LugarCrudo, catalogo) -> str:
 AGREGAR_DIRECCION = "AGREGAR DIRECCIÓN"
 
 
-def lectura_de_la_ia(ia: dict | None, funciones: list[Funcion]) -> str:
-    """EN PRUEBA: lo que leyó la IA para este borrador, en un renglón del aviso, con ⚠️ si no coincide con las reglas
-    en el día o la hora. Solo se muestra: lo que sale en el sitio sigue siendo lo de las reglas."""
-    if not ia:
-        return ""
-    if not ia.get("es_evento"):
-        return f"  GG ⚠️ no es un evento: {ia.get('motivo') or 'sin motivo'}\n"
-    if ia.get("sin_ese_dia"):
-        dias = ", ".join(f"{date.fromisoformat(d):%d/%m}" for d in ia.get("dias") or [] if re.fullmatch(r"\d{4}-\d\d-\d\d", d or ""))
-        return f"  GG ⚠️ no encuentra este día en el post (lee: {dias or 'ningún día'})\n"
-    dia = funciones[0].inicio.date().isoformat() if funciones else None
-    hora_ia = next((f.get("hora") for f in ia.get("funciones") or [] if f.get("dia") == dia), None)
-    hora_reglas = None if not funciones or funciones[0].sin_hora else f"{funciones[0].inicio:%H:%M}"
-    partes = [f"**{(ia.get('titulo') or '').replace('*', '')}**", hora_ia or "sin hora"]
-    if ia.get("lugar"):
-        partes.append(ia["lugar"] + (f", {ia['direccion']}" if ia.get("direccion") else ""))
-    if ia.get("categoria"):
-        partes.append(ia["categoria"])
-    aviso = " · ⚠️ otra hora" if (hora_ia or None) != hora_reglas else ""
-    # "**…**" en este renglón no se confunde con el título: leer_casillas toma el del renglón de la casilla.
-    return f"  GG: {' · '.join(partes)}{aviso}\n"
-
-
 def direcciones_del_aviso(cuerpos: list[str]) -> dict[str, str]:
     """Las direcciones escritas en los avisos en lugar de «AGREGAR DIRECCIÓN», por borrador: {"bar-20261121": "…"}."""
     resultado: dict[str, str] = {}
@@ -1197,15 +1174,20 @@ def renglon_del_borrador(b: dict, ahora: datetime | None = None, catalogo=None) 
             f"  🗓️ {_cuando_muestra(funciones, hasta) if muestra else ' · '.join(_cuando(f) for f in funciones)}\n"
             f"  {_donde(lugar, catalogo)}\n"
             + ("  🖼️ la fecha sale del afiche, leído con OCR: revisala\n" if b.get("fecha_del_afiche") else "")
-            + lectura_de_la_ia(b.get("ia"), funciones)
             + f"  🔗 {post}\n"
-            + f"  ✏️ [corregir]({link_para_corregir(b, ahora)})\n"
+            + f"{renglon_de_links(b, ahora)}\n"
             f"  > {extracto}\n")
 
 
 def link_para_corregir(b: dict, ahora: datetime) -> str:
     from cartelera.formularios import link_para_corregir as link
     return link(b, ahora)
+
+
+def renglon_de_links(b: dict, ahora: datetime) -> str:
+    """"✏️ corregir · 🔁 releer con GG": los formularios de cada borrador (ver cartelera/formularios.py)."""
+    from cartelera.formularios import renglon_de_links as links
+    return links(b, ahora)
 
 
 def _cuando(funcion: Funcion) -> str:
@@ -1381,8 +1363,6 @@ def scrapear(cliente, ahora: datetime) -> tuple[list[EventoCrudo], list[str]]:
         estado: dict[str, str] = {}
         leidos: list[dict] = []
         ocr_antes, ocr_ahora = cargar_ocr(), {}
-        # EN PRUEBA: una segunda lectura con IA que solo se muestra en el aviso (ver cartelera/lector_ia.py).
-        lector = lector_ia.Lector(imagenes)
         try:
             estado_anterior = json.loads(ESTADO.read_text(encoding="utf-8"))
         except (OSError, ValueError):
@@ -1430,10 +1410,6 @@ def scrapear(cliente, ahora: datetime) -> tuple[list[EventoCrudo], list[str]]:
                 except (KeyError, ValueError) as error:
                     errores.append(f"{usuario}: post raro ({type(error).__name__})")
                     continue
-                if nuevos and (lectura := lector.leer(post, cuenta, letras_comunes(cuenta.get("nombre") or perfil.get("name")
-                                                                                  or usuario))):
-                    for nuevo in nuevos:
-                        nuevo["ia"] = lector_ia.para_el_borrador(lectura, nuevo["funciones"][0]["inicio"][:10])
                 for nuevo in nuevos:
                     sumar(esta_corrida, nuevo)
                 publicado = datetime.fromisoformat(post["timestamp"].replace("+0000", "+00:00"))
@@ -1472,7 +1448,6 @@ def scrapear(cliente, ahora: datetime) -> tuple[list[EventoCrudo], list[str]]:
         ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=1), encoding="utf-8")
         # Solo lo de los posts que se leyeron ahora: lo de posts que ya no están se olvida.
         OCR_LEIDOS.write_text(json.dumps(ocr_ahora, ensure_ascii=False, indent=1), encoding="utf-8")
-        lector.cerrar()
         sin_leer = [f"@{u}" for u, e in estado.items() if e.startswith("no se pudo")]
         if cortado:
             errores.append(f"Meta cortó por límite de pedidos: {por_el_limite} cuentas sin leer (van primero la próxima vez)")

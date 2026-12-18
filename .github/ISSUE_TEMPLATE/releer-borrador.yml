@@ -1,0 +1,18 @@
+# Se abre desde el link "🔁 releer con GG" de cada renglón del aviso de borradores de Instagram. Lo procesa el workflow
+# formularios.yml (cartelera/formularios.py): GG (Google Gemini) vuelve a leer el post (texto y afiche) y lo que lee
+# queda como corrección del borrador. El `label` del campo tiene que coincidir con CAMPOS_RELEER y el `id` es el
+# parámetro del link.
+name: Releer un borrador con GG
+description: Que GG vuelva a leer un post de Instagram que salió con muchos errores (se abre desde 🔁, en el aviso)
+title: "Releer con GG: "
+labels: ["releer-borrador"]
+body:
+  - type: markdown
+    attributes:
+      value: Mandalo tal cual. GG vuelve a leer el post (texto y afiche) y en un ratito el renglón del aviso queda con lo que leyó, ya tildado. Si algo sigue mal, usá ✏️ corregir.
+  - type: input
+    id: id
+    attributes:
+      label: Borrador (no lo cambies)
+    validations:
+      required: true

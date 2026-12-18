@@ -1,6 +1,7 @@
 name: Formularios
 
-# Los formularios del celular (.github/ISSUE_TEMPLATE/): corregir un borrador de Instagram y sumar un post suelto.
+# Los formularios del celular (.github/ISSUE_TEMPLATE/): corregir un borrador de Instagram, releerlo con GG y sumar un
+# post suelto.
 # Se procesan apenas se mandan (o se editan, si hubo un error); lo que cambian queda en la rama datos y sale en el sitio
 # con la actualización siguiente (cartelera.yml). Solo los de la dueña del repo.
 on:
@@ -21,7 +22,9 @@ jobs:
       github.event.issue.user.login == github.repository_owner &&
       !contains(github.event.issue.body, '<!-- procesado -->') &&
       (startsWith(github.event.issue.title, 'Corregir: ') || startsWith(github.event.issue.title, 'Sumar post') ||
-       contains(github.event.issue.labels.*.name, 'corregir-borrador') || contains(github.event.issue.labels.*.name, 'sumar-post'))
+       startsWith(github.event.issue.title, 'Releer con GG: ') ||
+       contains(github.event.issue.labels.*.name, 'corregir-borrador') || contains(github.event.issue.labels.*.name, 'sumar-post') ||
+       contains(github.event.issue.labels.*.name, 'releer-borrador'))
     runs-on: ubuntu-latest
     permissions:
       contents: write  # para guardar en la rama datos
@@ -45,14 +48,15 @@ jobs:
 
       # Para leer la fecha del afiche de un post suelto.
       - name: Instalar tesseract (OCR)
-        if: "!startsWith(github.event.issue.title, 'Corregir: ')"
+        if: "!startsWith(github.event.issue.title, 'Corregir: ') && !startsWith(github.event.issue.title, 'Releer con GG: ')"
         continue-on-error: true
         run: sudo apt-get install -y -q --no-install-recommends tesseract-ocr tesseract-ocr-spa
 
       - name: Procesar el formulario
         env:
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
-          # GG lee el texto y el afiche de un post suelto (cartelera/lector_ia.py). Sin el secreto, van las reglas.
+          # GG lee el texto y el afiche de un post suelto o de un borrador para releer (cartelera/lector_ia.py).
+          # Sin el secreto, un post suelto va por las reglas.
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODELO: ${{ vars.GEMINI_MODELO }}
           GH_TOKEN: ${{ github.token }}
