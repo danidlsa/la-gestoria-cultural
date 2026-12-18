@@ -1,11 +1,10 @@
 {
  "fuente": "propuestos",
- "corrida": "2026-12-17T21:57:20.836857-03:00",
+ "corrida": "2026-12-18T07:58:31.262906-03:00",
  "ok": true,
- "cantidad": 5,
+ "cantidad": 6,
  "errores": [
-  "El Ritual de Gelos: falta la sala, el link o una fecha que se entienda",
-  "Despedimos el año en La Cuarenta: falta la sala, el link o una fecha que se entienda"
+  "El Ritual de Gelos: falta la sala, el link o una fecha que se entienda"
  ],
  "eventos": [
   {
@@ -141,6 +140,55 @@
    ],
    "beneficios": [],
    "imagen_url": "https://lagestoriacultural.uy/afiches/708a60afe483.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "propuestos",
+   "id_externo": "551bcd8d3e9e",
+   "url": "https://www.instagram.com/p/Dg5p09kkhQ5/?lqvp=MWxwejhic2pvaHFlcQ==",
+   "titulo": "Despedimos el año en La Cuarenta",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Los esperamos para festejar este año caminando juntos, con artistas y bandas invitadas.",
+   "lugar": {
+    "nombre": "La Cuarenta Bar",
+    "direccion": "Urquiza 2551",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-20T13:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/Dg5p09kkhQ5/?lqvp=MWxwejhic2pvaHFlcQ==",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/551bcd8d3e9e.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],

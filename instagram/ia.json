@@ -1,42 +1,4 @@
 {
- "17996371787858162": {
-  "es_evento": true,
-  "actividades": [
-   {
-    "titulo": "Palmar",
-    "funciones": [
-     {
-      "dia": "2026-12-18",
-      "hora": "19:00"
-     }
-    ],
-    "categoria": "exposicion",
-    "direccion": "18 de Julio 1772",
-    "lugar": "Sala Facultad de Artes"
-   }
-  ],
-  "motivo": null,
-  "modelo": "gemini-flash-lite-latest"
- },
- "18018762128993179": {
-  "es_evento": true,
-  "actividades": [
-   {
-    "titulo": "Fonoplatea abierta de Todo con cuerda",
-    "funciones": [
-     {
-      "dia": "2026-12-19",
-      "hora": "10:00"
-     }
-    ],
-    "categoria": "musica",
-    "direccion": "Avda. 18 de Julio 1772",
-    "lugar": "Auditorio de la Facultad de Artes"
-   }
-  ],
-  "motivo": null,
-  "modelo": "gemini-flash-lite-latest"
- },
  "17975206383187126": {
   "es_evento": true,
   "actividades": [
@@ -555,25 +517,6 @@
   "motivo": null,
   "modelo": "gemini-flash-lite-latest"
  },
- "18120365687045166": {
-  "es_evento": true,
-  "actividades": [
-   {
-    "titulo": "Piano Bar",
-    "funciones": [
-     {
-      "dia": "2026-12-17",
-      "hora": "21:30"
-     }
-    ],
-    "categoria": "musica",
-    "direccion": null,
-    "lugar": "Cordón Beer Pocitos"
-   }
-  ],
-  "motivo": null,
-  "modelo": "gemini-flash-lite-latest"
- },
  "18661125169047679": {
   "es_evento": false,
   "actividades": [],
@@ -594,25 +537,6 @@
     "categoria": "fiesta",
     "direccion": null,
     "lugar": "MBC Costa Urbana"
-   }
-  ],
-  "motivo": null,
-  "modelo": "gemini-flash-lite-latest"
- },
- "17925277239463245": {
-  "es_evento": true,
-  "actividades": [
-   {
-    "titulo": "DAME 5 en vivo",
-    "funciones": [
-     {
-      "dia": "2026-12-17",
-      "hora": null
-     }
-    ],
-    "categoria": "musica",
-    "direccion": null,
-    "lugar": "MBC Punta Carretas"
    }
   ],
   "motivo": null,
@@ -724,25 +648,6 @@
   "motivo": "El post anuncia horarios de apertura y cierres por fiestas",
   "modelo": "gemini-flash-lite-latest"
  },
- "18175345567464954": {
-  "es_evento": true,
-  "actividades": [
-   {
-    "titulo": "Clase especial de cierre de boxeo",
-    "funciones": [
-     {
-      "dia": "2026-12-17",
-      "hora": "19:30"
-     }
-    ],
-    "categoria": "otros",
-    "direccion": "Cádiz 3280",
-    "lugar": "Espacio Modelo"
-   }
-  ],
-  "motivo": null,
-  "modelo": "gemini-flash-lite-latest"
- },
  "18073895111685894": {
   "es_evento": true,
   "actividades": [
@@ -766,25 +671,6 @@
   "es_evento": false,
   "actividades": [],
   "motivo": "El post anuncia los horarios de una feria comercial con múltiples fechas y no un evento puntual con funciones específicas.",
-  "modelo": "gemini-flash-lite-latest"
- },
- "18110983487574990": {
-  "es_evento": true,
-  "actividades": [
-   {
-    "titulo": "Entrega de los Premios Onetti",
-    "funciones": [
-     {
-      "dia": "2026-12-17",
-      "hora": "20:00"
-     }
-    ],
-    "categoria": "charla",
-    "direccion": "Plaza Florencio Sánchez",
-    "lugar": "Feria Ideas+"
-   }
-  ],
-  "motivo": null,
   "modelo": "gemini-flash-lite-latest"
  },
  "18099620960161967": {
@@ -878,20 +764,112 @@
   "motivo": null,
   "modelo": "gemini-flash-lite-latest"
  },
- "18134532113482445": {
+ "18104875415676012": {
   "es_evento": true,
   "actividades": [
    {
-    "titulo": "Palo Santo",
+    "titulo": "Descubriendo texturas",
     "funciones": [
      {
-      "dia": "2026-12-17",
-      "hora": "21:30"
+      "dia": "2026-12-04",
+      "hora": "19:30"
      }
     ],
-    "categoria": "musica",
-    "direccion": "Av. Italia y Av. Dr. Américo Ricaldoni",
-    "lugar": "Feria Nocturna Parque Batlle"
+    "categoria": "taller",
+    "direccion": "Plaza Florencio Sánchez · Parque Rodó",
+    "lugar": "Feria Ideas+"
+   },
+   {
+    "titulo": "Inventamos monstruos",
+    "funciones": [
+     {
+      "dia": "2026-12-09",
+      "hora": "19:30"
+     }
+    ],
+    "categoria": "taller",
+    "direccion": "Plaza Florencio Sánchez · Parque Rodó",
+    "lugar": "Feria Ideas+"
+   },
+   {
+    "titulo": "Descubriendo los colores con masa",
+    "funciones": [
+     {
+      "dia": "2026-12-16",
+      "hora": "19:30"
+     }
+    ],
+    "categoria": "taller",
+    "direccion": "Plaza Florencio Sánchez · Parque Rodó",
+    "lugar": "Feria Ideas+"
+   },
+   {
+    "titulo": "Color y maquillaje",
+    "funciones": [
+     {
+      "dia": "2026-12-23",
+      "hora": "19:30"
+     }
+    ],
+    "categoria": "taller",
+    "direccion": "Plaza Florencio Sánchez · Parque Rodó",
+    "lugar": "Feria Ideas+"
+   },
+   {
+    "titulo": "Estación sensorial",
+    "funciones": [
+     {
+      "dia": "2026-12-05",
+      "hora": "19:30"
+     },
+     {
+      "dia": "2026-12-12",
+      "hora": "19:30"
+     },
+     {
+      "dia": "2026-12-19",
+      "hora": "19:30"
+     }
+    ],
+    "categoria": "infancias",
+    "direccion": "Plaza Florencio Sánchez · Parque Rodó",
+    "lugar": "Feria Ideas+"
+   },
+   {
+    "titulo": "Modelado en vivo",
+    "funciones": [
+     {
+      "dia": "2026-12-05",
+      "hora": "19:30"
+     },
+     {
+      "dia": "2026-12-12",
+      "hora": "19:30"
+     },
+     {
+      "dia": "2026-12-19",
+      "hora": "19:30"
+     }
+    ],
+    "categoria": "infancias",
+    "direccion": "Plaza Florencio Sánchez · Parque Rodó",
+    "lugar": "Feria Ideas+"
+   },
+   {
+    "titulo": "Taller con Cachimbo.uy",
+    "funciones": [
+     {
+      "dia": "2026-12-09",
+      "hora": "19:00"
+     },
+     {
+      "dia": "2026-12-16",
+      "hora": "19:00"
+     }
+    ],
+    "categoria": "taller",
+    "direccion": "Plaza Florencio Sánchez · Parque Rodó",
+    "lugar": "Feria Ideas+"
    }
   ],
   "motivo": null,
@@ -992,44 +970,6 @@
     "categoria": "musica",
     "direccion": null,
     "lugar": null
-   }
-  ],
-  "motivo": null,
-  "modelo": "gemini-flash-lite-latest"
- },
- "18130684079477657": {
-  "es_evento": true,
-  "actividades": [
-   {
-    "titulo": "Pianobar",
-    "funciones": [
-     {
-      "dia": "2026-12-17",
-      "hora": "20:30"
-     }
-    ],
-    "categoria": "musica",
-    "direccion": "Maldonado 1477",
-    "lugar": "Club Cultural Charco"
-   }
-  ],
-  "motivo": null,
-  "modelo": "gemini-flash-lite-latest"
- },
- "18367567738247388": {
-  "es_evento": true,
-  "actividades": [
-   {
-    "titulo": "Pianobar con Leandro Aquistapacie",
-    "funciones": [
-     {
-      "dia": "2026-12-17",
-      "hora": "20:30"
-     }
-    ],
-    "categoria": "musica",
-    "direccion": "Maldonado 1477",
-    "lugar": "Club Cultural Charco"
    }
   ],
   "motivo": null,
@@ -1578,25 +1518,6 @@
   "motivo": "El post anuncia horarios especiales de atencion y cierres por las fiestas.",
   "modelo": "gemini-flash-lite-latest"
  },
- "18082107671764936": {
-  "es_evento": true,
-  "actividades": [
-   {
-    "titulo": "El vermú de Escaramuza con Little Butterfly Records",
-    "funciones": [
-     {
-      "dia": "2026-12-17",
-      "hora": "20:00"
-     }
-    ],
-    "categoria": "otros",
-    "direccion": "Dr. Pablo de María 1185",
-    "lugar": "Escaramuza"
-   }
-  ],
-  "motivo": null,
-  "modelo": "gemini-flash-lite-latest"
- },
  "17898041382437082": {
   "es_evento": true,
   "actividades": [
@@ -1740,6 +1661,44 @@
     "categoria": "tour",
     "direccion": "Buenos Aires y Reconquista",
     "lugar": "Teatro Solís"
+   }
+  ],
+  "motivo": null,
+  "modelo": "gemini-flash-lite-latest"
+ },
+ "17996371787858162": {
+  "es_evento": true,
+  "actividades": [
+   {
+    "titulo": "Palmar",
+    "funciones": [
+     {
+      "dia": "2026-12-18",
+      "hora": "19:00"
+     }
+    ],
+    "categoria": "exposicion",
+    "direccion": "18 de Julio 1772",
+    "lugar": "Sala Facultad de Artes"
+   }
+  ],
+  "motivo": null,
+  "modelo": "gemini-flash-lite-latest"
+ },
+ "18018762128993179": {
+  "es_evento": true,
+  "actividades": [
+   {
+    "titulo": "Fonoplatea abierta de Todo con cuerda",
+    "funciones": [
+     {
+      "dia": "2026-12-19",
+      "hora": "10:00"
+     }
+    ],
+    "categoria": "musica",
+    "direccion": "Avda. 18 de Julio 1772",
+    "lugar": "Auditorio de la Facultad de Artes"
    }
   ],
   "motivo": null,

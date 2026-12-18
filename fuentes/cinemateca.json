@@ -1,8 +1,8 @@
 {
  "fuente": "cinemateca",
- "corrida": "2026-12-17T21:50:52.649970-03:00",
+ "corrida": "2026-12-18T07:52:27.448343-03:00",
  "ok": true,
- "cantidad": 20,
+ "cantidad": 19,
  "errores": [],
  "eventos": [
   {
@@ -355,13 +355,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-17T19:35:00-03:00",
-     "fin": "2026-12-17T21:30:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-18T19:35:00-03:00",
      "fin": "2026-12-18T21:30:00-03:00",
      "sin_hora": false,
@@ -476,13 +469,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-17T20:45:00-03:00",
-     "fin": "2026-12-17T22:40:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-18T21:10:00-03:00",
      "fin": "2026-12-18T23:05:00-03:00",
@@ -599,13 +585,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-17T21:50:00-03:00",
-     "fin": "2026-12-17T23:19:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-18T21:50:00-03:00",
      "fin": "2026-12-18T23:19:00-03:00",
      "sin_hora": false,
@@ -721,13 +700,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-17T21:55:00-03:00",
-     "fin": "2026-12-17T23:37:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-18T21:55:00-03:00",
      "fin": "2026-12-18T23:37:00-03:00",
      "sin_hora": false,
@@ -819,86 +791,6 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "cinemateca",
-   "id_externo": "9736",
-   "url": "https://cinemateca.org.uy/peliculas/9736",
-   "titulo": "Los ojos del siglo – Volumen 1",
-   "categoria": "cine",
-   "categoria_segura": true,
-   "descripcion_corta": "De Manuel Peña Rodríguez. Periodista, crítico y productor de cine, nacido en España pero radicado en Argentina desde muy joven, Peña Rodríguez tuvo el temprano olfato de juntar copias de películas que le parecían importantes cuando poca gente lo hacía y así llegó a reunir una colección…",
-   "lugar": {
-    "nombre": "Cinemateca",
-    "direccion": "Bartolomé Mitre 1236",
-    "lat": -34.908515,
-    "lon": -56.2008552,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-17T18:55:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 480.0,
-    "hasta": 480.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cinemateca.org.uy/peliculas/9736",
-     "via": "cinemateca"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socios Cinemateca",
-     "tipo": "Precio de socio",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "BROU",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Udelar",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Antel",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    }
-   ],
-   "imagen_url": "https://cinemateca.org.uy/web/image/kc_cinema.film/40934/image_still_binary",
-   "productor": "Cinemateca Uruguaya",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Peña Programa: Archivo Infinito",
    "etiquetas": [],
    "muestra": false,
    "hasta": null,
