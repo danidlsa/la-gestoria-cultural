@@ -1,8 +1,8 @@
 {
  "fuente": "cartelera_mvd",
- "corrida": "2026-12-18T07:53:44.877092-03:00",
+ "corrida": "2026-12-18T13:54:33.673463-03:00",
  "ok": true,
- "cantidad": 11,
+ "cantidad": 12,
  "errores": [],
  "eventos": [
   {
@@ -552,6 +552,90 @@
    "beneficios": [],
    "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42461.jpg",
    "productor": "Tom Brynner",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "cartelera_mvd",
+   "id_externo": "35146",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35146",
+   "titulo": "Trío de dos",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Dos reincidentes del humor uruguayo vuelven a compartir escenario en un espectáculo que reúne teatro, música en vivo, humor delirante y una insalubre falta de solemnidad. Jorge Esmoris y Diego Bello encarnan a Leopoldo «El Sordo» Galván y a Santiago «El Mudo» Malbrán, dos artistas populares de otro…",
+   "lugar": {
+    "nombre": "Auditorio Nelly Goitiño del SODRE - Sala Héctor Tosar",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-05T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-06T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-07T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-12T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-13T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-14T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 480.0,
+    "hasta": 480.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35146",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42532.jpg",
+   "productor": "Jorge Esmoris",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
