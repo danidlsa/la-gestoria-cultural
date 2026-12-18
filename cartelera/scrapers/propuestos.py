@@ -143,6 +143,26 @@ def via_de(url: str) -> str:
     return next((via for dominio, via in VIAS.items() if dominio in url), NOMBRE)
 
 
+SIN_PUBLICAR = ": aprobado pero no se publica: "
+
+
+def faltantes(datos: dict, ahora: datetime) -> str | None:
+    """Por qué una fila aprobada no entra ("falta el link (dice «x@hotmail.com»)"); None si ya pasó o si está bien."""
+    dia = leer_fecha(datos.get("fecha", ""), ahora.date())
+    if dia and dia < ahora.date() and not funciones(datos, ahora):
+        return None  # ya pasó: no hay nada que arreglar
+    motivos = []
+    if not texto_plano(datos.get("lugar")):
+        motivos.append("falta la sala")
+    if not _link(datos.get("link", "")):
+        dice = (datos.get("link") or "").strip()
+        motivos.append(f"falta el link (dice «{dice}»)" if dice else "falta el link")
+    if not dia:
+        dice = (datos.get("fecha") or "").strip()
+        motivos.append(f"no se entiende la fecha (dice «{dice}»)" if dice else "falta la fecha")
+    return ", ".join(motivos) or None
+
+
 def armar_evento(datos: dict, ahora: datetime) -> EventoCrudo | None:
     titulo = texto_plano(datos.get("titulo"))
     lugar = texto_plano(datos.get("lugar"))
@@ -231,9 +251,10 @@ def scrapear(cliente: Cliente, ahora: datetime) -> tuple[list[EventoCrudo], list
                 if problema:
                     errores.append(problema)
             eventos.append(armado)
-        elif not (datos.get("lugar") and _link(datos.get("link", "")) and leer_fecha(datos.get("fecha", ""), ahora.date())):
-            # Un evento que ya pasó no es un error; uno aprobado al que le falta algo, sí (para revisarlo).
-            errores.append(f"{datos.get('titulo')}: falta la sala, el link o una fecha que se entienda")
+        elif motivos := faltantes(datos, ahora):
+            # Un evento que ya pasó no es un error; uno aprobado al que le falta algo, sí: sale en el aviso de GitHub
+            # (cartelera/sin_publicar.py), que busca SIN_PUBLICAR en el error.
+            errores.append(f"{datos.get('titulo')}{SIN_PUBLICAR}{motivos}")
     # Los afiches de eventos que ya no se publican (pasaron o se desaprobaron) se borran.
     vigentes = {e.id_externo for e in eventos}
     for archivo in DIR_AFICHES.glob("*.jpg"):

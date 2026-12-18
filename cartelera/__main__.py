@@ -4,7 +4,8 @@
     python -m cartelera unificar                arma datos/eventos.json y datos/lugares.json
     python -m cartelera sitio                   genera la web en sitio_generado/
     python -m cartelera avisos [--github]       eventos especiales sin programa, tarea local sin datos, borradores de
-                                                Instagram para aprobar y eventos sin ubicación (con --github, issues)
+                                                Instagram para aprobar, eventos sin ubicación y aprobados
+                                                de "Agregá tu evento" sin publicar (con --github, issues)
     python -m cartelera formulario EVENTO.json  procesa un formulario del celular (corregir un borrador de Instagram o
                                                 sumar un post suelto): lo usa el workflow formularios.yml
     python -m cartelera historico --dir DIR     suma la cartelera al histórico privado (--reconstruir: desde la rama datos)
@@ -88,6 +89,8 @@ def main() -> int:
         avisar_sin_ubicacion(en_github=args.github)  # eventos que no salen por no saber dónde son
         from cartelera.donde_pasa import avisar as avisar_donde_pasa
         avisar_donde_pasa(en_github=args.github)  # lugares nuevos sin etiqueta de "Dónde pasa"
+        from cartelera.sin_publicar import avisar as avisar_sin_publicar
+        avisar_sin_publicar(en_github=args.github)  # aprobados en "Agregá tu evento" que no salen en el sitio
         return 0
     return 2
 

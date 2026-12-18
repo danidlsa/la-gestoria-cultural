@@ -145,7 +145,8 @@ jobs:
       # - la tarea local, si un día de semana no subió datos (se cierra solo cuando vuelven a llegar);
       # - posts nuevos de bares por Instagram, con una casilla para aprobar cada uno;
       # - eventos que no salen por no saber dónde son (uno solo, que se actualiza y se cierra cuando no queda ninguno);
-      # - cambios en la grilla de una feria navideña leídos de sus placas, con una casilla para aprobar cada uno.
+      # - cambios en la grilla de una feria navideña leídos de sus placas, con una casilla para aprobar cada uno;
+      # - eventos aprobados en "Agregá tu evento" que no salen en el sitio (uno solo, como el de sin ubicación).
       - name: Avisos (eventos especiales, tarea local, borradores de Instagram y eventos sin ubicación)
         continue-on-error: true
         env:
