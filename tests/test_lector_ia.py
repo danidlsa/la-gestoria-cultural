@@ -1,12 +1,9 @@
 import json
-from datetime import datetime
 from zoneinfo import ZoneInfo
 
 import httpx
 
 from cartelera import lector_ia
-from cartelera.modelo import Funcion
-from cartelera.scrapers import instagram_bares as ig
 
 MVD = ZoneInfo("America/Montevideo")
 POST = {"id": "1", "caption": "Viernes 18 de diciembre, 20 h: Los Nadie", "permalink": "https://www.instagram.com/p/a/",
@@ -70,20 +67,7 @@ def test_si_google_corta_frena_la_corrida(monkeypatch, tmp_path):
     assert len(pedidos) == 1
 
 
-def test_lo_que_la_ia_lee_va_al_aviso():
-    funcion = [Funcion(inicio=datetime(2026, 12, 18, 20, 0, tzinfo=MVD))]
-    ia = lector_ia.para_el_borrador(LECTURA, "2026-12-18")
-    assert ig.lectura_de_la_ia(ia, funcion) == "  GG: **Los Nadie** · 21:00 · musica · ⚠️ otra hora\n"
-    funcion = [Funcion(inicio=datetime(2026, 12, 18, 21, 0, tzinfo=MVD))]
-    assert "⚠️" not in ig.lectura_de_la_ia(ia, funcion)
-    assert "no encuentra este día" in ig.lectura_de_la_ia(lector_ia.para_el_borrador(LECTURA, "2026-12-19"), funcion)
-    no_es = lector_ia.para_el_borrador({"es_evento": False, "motivo": "horario de fiestas", "actividades": []}, "2026-12-24")
-    assert ig.lectura_de_la_ia(no_es, funcion) == "  GG ⚠️ no es un evento: horario de fiestas\n"
-    assert ig.lectura_de_la_ia(None, funcion) == ""
-
-
-def test_el_renglon_de_la_ia_no_cambia_lo_aprobado():
-    cuerpo = ("- [x] **The Shannon: LOS NADIE** <!-- ig:theshannonuy-20261218 -->\n"
-              "  GG: **Otro título** · 21:00 · musica · ⚠️ otra hora\n")
-    aprobados, _ = ig.leer_casillas([cuerpo])
-    assert aprobados == {"theshannonuy-20261218": "The Shannon: LOS NADIE"}
+def test_lo_que_lee_gg_para_un_dia():
+    assert lector_ia.para_el_borrador(LECTURA, "2026-12-18")["titulo"] == "Los Nadie"
+    assert lector_ia.para_el_borrador(LECTURA, "2026-12-19")["sin_ese_dia"]
+    assert lector_ia.para_el_borrador(None, "2026-12-19") is None

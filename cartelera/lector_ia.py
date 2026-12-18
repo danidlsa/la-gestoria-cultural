@@ -1,17 +1,16 @@
-"""Una segunda lectura de los posts de Instagram, con IA (Gemini, plan gratis): EN PRUEBA.
+"""GG (Google Gemini, plan gratis): una lectura de un post de Instagram, solo cuando se la pide.
 
 Solo lee: del texto del post y su afiche saca el nombre de lo que pasa, el día, la hora y el lugar, como un OCR que
 entiende la oración. No elige ni ordena nada: qué entra en la cartelera lo sigue decidiendo Daniela con las casillas
-del aviso, y lo que sale en el sitio sigue saliendo de las reglas (cartelera/scrapers/instagram_bares.py).
+del aviso. Los borradores los arman las reglas (cartelera/scrapers/instagram_bares.py); GG se usa en los formularios
+(cartelera/formularios.py): para leer un post suelto ("Sumar post") y para releer un borrador que las reglas leyeron
+mal ("🔁 releer con GG", en cada renglón del aviso). En los avisos se lo nombra "GG", nunca "IA".
 
-Durante la prueba, lo leído solo se muestra en el aviso, debajo de cada borrador ("GG: …", por Google Gemini; el aviso
-no dice "IA"), con ⚠️ cuando no coincide con las reglas en el día o la hora. Así se puede comparar antes de decidir si se usa para armar los
-borradores.
+(Del 15 al 18/12/2026 GG leía en prueba todos los posts de la corrida y lo mostraba en el aviso; las reglas andaban
+bien en casi todos, así que quedó solo a pedido.)
 
-- Sin la clave GEMINI_API_KEY no hace nada (y no frena la corrida).
-- Cada post se lee una sola vez: lo leído queda en datos/instagram/ia.json, por id del post.
-- Como mucho MAXIMO_POR_CORRIDA posts por corrida, para no pasarse del límite gratis; si Google corta (429), lo que
-  falta se lee en la corrida siguiente.
+- Sin la clave GEMINI_API_KEY no hace nada.
+- Como mucho MAXIMO_POR_CORRIDA posts por vez; si Google corta (429), frena.
 - El modelo se puede elegir con la variable GEMINI_MODELO; si no, el primer "flash-lite" que ofrezca la API.
 """
 

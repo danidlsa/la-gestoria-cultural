@@ -84,10 +84,6 @@ jobs:
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-          # EN PRUEBA: segunda lectura de los posts con IA (Gemini, plan gratis), solo para mostrar en el aviso
-          # (cartelera/lector_ia.py). Sin el secreto, no hace nada. GEMINI_MODELO es opcional.
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODELO: ${{ vars.GEMINI_MODELO }}
         run: uv run python -m cartelera scrapear --donde actions
 
       - name: Unificar
