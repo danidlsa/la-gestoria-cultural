@@ -95,7 +95,7 @@ def test_scrapear_avisa_lo_aprobado_que_esta_incompleto(monkeypatch, ahora):
     monkeypatch.setattr(propuestos, "configuracion", lambda: {"csv": "https://docs.google.com/spreadsheets/d/e/x/pub?output=csv"})
     eventos, errores = propuestos.scrapear(Cliente(), ahora)
     assert len(eventos) == 3
-    assert errores == ["Sin link: falta la sala, el link o una fecha que se entienda"]  # lo pasado no es un error
+    assert errores == ["Sin link: aprobado pero no se publica: falta el link"]  # lo pasado no es un error
 
 
 def test_cancelado_por_el_organizador_sale_suspendido(monkeypatch, tmp_path, ahora):
@@ -168,3 +168,12 @@ def test_afiche_que_no_es_imagen(tmp_path):
     assert not propuestos.guardar_afiche(b"<svg onload=alert(1)>", tmp_path / "a.jpg")
     assert not propuestos.guardar_afiche(_imagen("GIF", (10, 10))[:20], tmp_path / "b.jpg")  # cortado
     assert propuestos.guardar_afiche(_imagen("JPEG", (300, 200)), tmp_path / "c.jpg")
+
+
+def test_dice_que_le_falta_y_lo_pasado_no_avisa(ahora):
+    # La Cuarenta (18/12/2026) puso un mail en el link.
+    fila = {"titulo": "Despedimos el año", "lugar": "La Cuarenta Bar", "fecha": "2026-11-20", "link": "x@hotmail.com"}
+    assert propuestos.faltantes(fila, ahora) == "falta el link (dice «x@hotmail.com»)"
+    assert propuestos.faltantes({"titulo": "Algo", "fecha": "el sábado"}, ahora) == (
+        "falta la sala, falta el link, no se entiende la fecha (dice «el sábado»)")
+    assert propuestos.faltantes({**fila, "fecha": "2026-10-01"}, ahora) is None
