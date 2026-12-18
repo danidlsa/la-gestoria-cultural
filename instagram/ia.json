@@ -1,4 +1,42 @@
 {
+ "17996371787858162": {
+  "es_evento": true,
+  "actividades": [
+   {
+    "titulo": "Palmar",
+    "funciones": [
+     {
+      "dia": "2026-12-18",
+      "hora": "19:00"
+     }
+    ],
+    "categoria": "exposicion",
+    "direccion": "18 de Julio 1772",
+    "lugar": "Sala Facultad de Artes"
+   }
+  ],
+  "motivo": null,
+  "modelo": "gemini-flash-lite-latest"
+ },
+ "18018762128993179": {
+  "es_evento": true,
+  "actividades": [
+   {
+    "titulo": "Fonoplatea abierta de Todo con cuerda",
+    "funciones": [
+     {
+      "dia": "2026-12-19",
+      "hora": "10:00"
+     }
+    ],
+    "categoria": "musica",
+    "direccion": "Avda. 18 de Julio 1772",
+    "lugar": "Auditorio de la Facultad de Artes"
+   }
+  ],
+  "motivo": null,
+  "modelo": "gemini-flash-lite-latest"
+ },
  "17975206383187126": {
   "es_evento": true,
   "actividades": [
@@ -928,6 +966,56 @@
   "motivo": null,
   "modelo": "gemini-flash-lite-latest"
  },
+ "17948588397391320": {
+  "es_evento": true,
+  "actividades": [
+   {
+    "titulo": "Tercer sábado de ciudad vieja y el bajo",
+    "funciones": [
+     {
+      "dia": "2026-12-19",
+      "hora": null
+     }
+    ],
+    "categoria": "musica",
+    "direccion": null,
+    "lugar": null
+   },
+   {
+    "titulo": "Agrega La Catalina",
+    "funciones": [
+     {
+      "dia": "2026-12-19",
+      "hora": "19:00"
+     }
+    ],
+    "categoria": "musica",
+    "direccion": null,
+    "lugar": null
+   }
+  ],
+  "motivo": null,
+  "modelo": "gemini-flash-lite-latest"
+ },
+ "18130684079477657": {
+  "es_evento": true,
+  "actividades": [
+   {
+    "titulo": "Pianobar",
+    "funciones": [
+     {
+      "dia": "2026-12-17",
+      "hora": "20:30"
+     }
+    ],
+    "categoria": "musica",
+    "direccion": "Maldonado 1477",
+    "lugar": "Club Cultural Charco"
+   }
+  ],
+  "motivo": null,
+  "modelo": "gemini-flash-lite-latest"
+ },
  "18367567738247388": {
   "es_evento": true,
   "actividades": [
@@ -976,6 +1064,49 @@
   "es_evento": false,
   "actividades": [],
   "motivo": "El post pide sugerencias de bandas para un festival futuro pero no anuncia una actividad confirmada con fecha y hora.",
+  "modelo": "gemini-flash-lite-latest"
+ },
+ "18448065826198829": {
+  "es_evento": true,
+  "actividades": [
+   {
+    "titulo": "buenamadera_banda",
+    "funciones": [
+     {
+      "dia": "2026-12-19",
+      "hora": "13:00"
+     }
+    ],
+    "categoria": "musica",
+    "direccion": "Piedras y Colón",
+    "lugar": "Viti Bar de Vinos"
+   },
+   {
+    "titulo": "labandadeloslunes",
+    "funciones": [
+     {
+      "dia": "2026-12-19",
+      "hora": "14:30"
+     }
+    ],
+    "categoria": "musica",
+    "direccion": "Piedras y Colón",
+    "lugar": "Viti Bar de Vinos"
+   },
+   {
+    "titulo": "lamesadelosdiscos y danilo_vinilo_",
+    "funciones": [
+     {
+      "dia": "2026-12-19",
+      "hora": null
+     }
+    ],
+    "categoria": "musica",
+    "direccion": "Piedras y Colón",
+    "lugar": "Viti Bar de Vinos"
+   }
+  ],
+  "motivo": null,
   "modelo": "gemini-flash-lite-latest"
  },
  "18055462442608832": {
@@ -1093,6 +1224,25 @@
   "motivo": null,
   "modelo": "gemini-flash-lite-latest"
  },
+ "18110384075201269": {
+  "es_evento": true,
+  "actividades": [
+   {
+    "titulo": "ENSAMBLE TEXTIL",
+    "funciones": [
+     {
+      "dia": "2026-12-19",
+      "hora": "11:30"
+     }
+    ],
+    "categoria": "exposicion",
+    "direccion": "Piedras 604",
+    "lugar": "Casa Cultus"
+   }
+  ],
+  "motivo": null,
+  "modelo": "gemini-flash-lite-latest"
+ },
  "18386116159301122": {
   "es_evento": true,
   "actividades": [
@@ -1152,6 +1302,25 @@
      }
     ],
     "categoria": "tour",
+    "direccion": "Av. 18 de Julio 1012",
+    "lugar": "Sala Zitarrosa"
+   }
+  ],
+  "motivo": null,
+  "modelo": "gemini-flash-lite-latest"
+ },
+ "17892017025690345": {
+  "es_evento": true,
+  "actividades": [
+   {
+    "titulo": "Lubola Banda",
+    "funciones": [
+     {
+      "dia": "2026-12-20",
+      "hora": "20:00"
+     }
+    ],
+    "categoria": "musica",
     "direccion": "Av. 18 de Julio 1012",
     "lugar": "Sala Zitarrosa"
    }
@@ -1239,37 +1408,6 @@
    }
   ],
   "motivo": null,
-  "modelo": "gemini-flash-lite-latest"
- },
- "18118590161172984": {
-  "es_evento": false,
-  "actividades": [],
-  "motivo": "El post anuncia la entrega de contenedores intradomiciliarios, un trámite o servicio de gestión institucional y no un evento cultural.",
-  "modelo": "gemini-flash-lite-latest"
- },
- "18135756176510353": {
-  "es_evento": true,
-  "actividades": [
-   {
-    "titulo": "Asunción del Concejo Vecinal 6 y sesión abierta",
-    "funciones": [
-     {
-      "dia": "2026-12-17",
-      "hora": "18:30"
-     }
-    ],
-    "categoria": "charla",
-    "direccion": "Av. 8 de Octubre 4210 esq. Gral. José Villagrán",
-    "lugar": "Concejo Vecinal 6"
-   }
-  ],
-  "motivo": null,
-  "modelo": "gemini-flash-lite-latest"
- },
- "17999238698848411": {
-  "es_evento": false,
-  "actividades": [],
-  "motivo": "Es un aviso de gestión institucional y entrega de contenedores, no un evento cultural ni artístico.",
   "modelo": "gemini-flash-lite-latest"
  },
  "17900994648614461": {
@@ -1364,6 +1502,24 @@
   "motivo": null,
   "modelo": "gemini-flash-lite-latest"
  },
+ "18118896614139988": {
+  "es_evento": true,
+  "actividades": [
+   {
+    "titulo": "Próxima Parada: Parque Andalucía",
+    "funciones": [
+     {
+      "dia": "2026-12-19",
+      "hora": "18:00"
+     }
+    ],
+    "categoria": "otros",
+    "lugar": "Parque Andalucía"
+   }
+  ],
+  "motivo": null,
+  "modelo": "gemini-flash-lite-latest"
+ },
  "18186366169440292": {
   "es_evento": true,
   "actividades": [
@@ -1378,6 +1534,33 @@
     "categoria": "charla",
     "direccion": "Bv. José Batlle y Ordóñez 6182",
     "lugar": "Centro Cultural y Deportivo Sayago"
+   }
+  ],
+  "motivo": null,
+  "modelo": "gemini-flash-lite-latest"
+ },
+ "18007053848796908": {
+  "es_evento": true,
+  "actividades": [
+   {
+    "titulo": "Feria nocturna",
+    "funciones": [
+     {
+      "dia": "2026-12-21",
+      "hora": "18:00"
+     },
+     {
+      "dia": "2026-12-22",
+      "hora": "18:00"
+     },
+     {
+      "dia": "2026-12-23",
+      "hora": "18:00"
+     }
+    ],
+    "categoria": "feria",
+    "direccion": "Tristán Narvaja 1528 esq 18 de Julio",
+    "lugar": "Afrodita Libros"
    }
   ],
   "motivo": null,
@@ -1519,6 +1702,24 @@
    }
   ],
   "motivo": null,
+  "modelo": "gemini-flash-lite-latest"
+ },
+ "18150765562591334": {
+  "es_evento": true,
+  "actividades": [
+   {
+    "titulo": "Rueda de Candombe - T3 Ep 04",
+    "funciones": [
+     {
+      "dia": "2026-12-21",
+      "hora": "18:00"
+     }
+    ],
+    "categoria": "musica",
+    "direccion": null,
+    "lugar": "Parque Mauá"
+   }
+  ],
   "modelo": "gemini-flash-lite-latest"
  },
  "18001713452834854": {

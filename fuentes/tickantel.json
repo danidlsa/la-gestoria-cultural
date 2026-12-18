@@ -1,445 +1,12 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-17T14:14:48.112789-03:00",
+ "corrida": "2026-12-17T21:44:46.750656-03:00",
  "ok": true,
- "cantidad": 59,
+ "cantidad": 73,
  "errores": [
   "https://tickantel.com.uy/ng/espectaculo/40022081/quevedo: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-Quevedo?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
  ],
  "eventos": [
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021983",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021983/la-hija-condor",
-   "titulo": "La hija cóndor",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "“LA HIJA CÓNDOR” Clara (Marisol Vallejos Montaño) es una joven quechua de 19 años que vive en medio de las montañas de Los Andes, en Ayopaya, junto a su anciana madre adoptiva Ana (María Magdalena Sanizo). Ana es la partera de las comunidades quechuas de la zona y Clara, por designio tradicional…",
-   "lugar": {
-    "nombre": "Auditorio Nelly Goitiño",
-    "direccion": null,
-    "lat": -34.90642,
-    "lon": -56.19628,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-17T17:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-19T17:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 400.0,
-    "hasta": 400.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021983/la-hija-condor",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021983/700_x_390_lhc.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40022020",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40022020/la-mujer-del-rio",
-   "titulo": "La mujer del río",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "LA MUJER DEL RÍO Érica intenta reconstruir su vida junto a su hija tras un pasado marcado por la violencia. La salida de prisión de su ex pareja reabre heridas que parecían cerradas y la enfrenta nuevamente a un vínculo del que creía haber salido. Coproducción argentino-uruguaya entre Banda Aparte…",
-   "lugar": {
-    "nombre": "Auditorio Nelly Goitiño",
-    "direccion": null,
-    "lat": -34.90642,
-    "lon": -56.19628,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-17T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-19T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 400.0,
-    "hasta": 400.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40022020/la-mujer-del-rio",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022020/700_x_390_lmdr.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021687",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021687/tmc-el-contrabajo-desde-bach-a-la-actualidad",
-   "titulo": "TMC: El contrabajo desde Bach a la actualidad",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Diego Zecharies, contrabajo Obras de Bach, David Anderson y Simón Garcia. Duración aproximada . 60’ Cada obra será contextualizada y explicada brevemente al público para evidenciar que desde el SXVIII hasta la actualidad el mismo exacto instrumento ha evolucionado mucho más que el resto de los…",
-   "lugar": {
-    "nombre": "Auditorio Vaz Ferreira",
-    "direccion": null,
-    "lat": -34.9026912,
-    "lon": -56.1776624,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-17T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 250.0,
-    "hasta": 250.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021687/tmc-el-contrabajo-desde-bach-a-la-actualidad",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021687/Dic,_17_-_ADAPTACIONES_DIEGO_ZECHARIES_Tickantel.png",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40020133",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40020133/bns-el-cascanueces",
-   "titulo": "BNS - El Cascanueces",
-   "categoria": "danza",
-   "categoria_segura": false,
-   "descripcion_corta": "Vuelve uno de los ballets más queridos por nuestro público, presentando en esta temporada una nueva producción de los Talleres del Auditorio para una creación coreográfica de Rosina Gil. La fantasía de este ballet, que atrae a público de todas las edades, en un estreno absoluto para la compañía…",
-   "lugar": {
-    "nombre": "Auditorio Adela Reta",
-    "direccion": null,
-    "lat": -34.90428,
-    "lon": -56.19871,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-17T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    },
-    {
-     "inicio": "2026-12-18T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-19T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-20T17:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40020133/bns-el-cascanueces",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020133/Banner_nuevo.png",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021867",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021867/gala-35-anos-ballet-al",
-   "titulo": "Gala 35 años Ballet AL",
-   "categoria": "danza",
-   "categoria_segura": false,
-   "descripcion_corta": "Un recorrido por grandes variaciones del repertorio clásico y contemporáneo, con obras de El Cascanueces, Who Cares?, La Esmeralda y otras piezas emblemáticas, acompañadas por la música de compositores como George Gershwin, Piotr Ilich Tchaikovsky y Astor Piazzolla entre otros. Edad máxima…",
-   "lugar": {
-    "nombre": "Auditorio Nelly Goitiño",
-    "direccion": null,
-    "lat": -34.90642,
-    "lon": -56.19628,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-17T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021867/gala-35-anos-ballet-al",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021867/Banner.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40022037",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40022037/egreso-area-contemporanea-2026",
-   "titulo": "Egreso Área Contemporánea 2026",
-   "categoria": "otros",
-   "categoria_segura": false,
-   "descripcion_corta": "Egresos Contemporánea 2026 Este espectáculo consta de las diferentes tesis de egreso de los estudiantes de 4to año. Estos proyectos finales sintetiza el proceso vivido y pone en escena el trabajo técnico y artístico desarrollado a lo largo de la carrera.",
-   "lugar": {
-    "nombre": "Auditorio Adela Reta",
-    "direccion": null,
-    "lat": -34.90428,
-    "lon": -56.19871,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-17T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40022037/egreso-area-contemporanea-2026",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022037/Banner.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40022078",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40022078/la-sociedad-de-la-nieve-el-genesis",
-   "titulo": "La Sociedad de la Nieve. El Génesis",
-   "categoria": "cine",
-   "categoria_segura": false,
-   "descripcion_corta": "“LA SOCIEDAD DE LA NIEVE. EL GÉNESIS” Estrenada en 2008, la masterpiece del cineasta uruguayo Gonzalo Arijón es la piedra angular que inspiró el exitoso libro de Pablo Vierci y la posterior película de J. A. Bayona para Netflix. Desde una mirada íntima y profundamente uruguaya, el documental…",
-   "lugar": {
-    "nombre": "Auditorio Nelly Goitiño",
-    "direccion": null,
-    "lat": -34.90642,
-    "lon": -56.19628,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-17T20:45:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-18T20:45:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-19T20:45:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-20T20:45:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 400.0,
-    "hasta": 400.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40022078/la-sociedad-de-la-nieve-el-genesis",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022078/700x390_-_La_sociedad.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40020973",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40020973/seru-giran-por-lebon-y-aznar",
-   "titulo": "Serú Girán por Lebón y Aznar",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "La historia no se detiene. Sobre el escenario Lebón y Aznar recrean la química única que marcó la obra y la herencia de Serú Girán con una power banda que genera emoción, memoria y descubrimiento reinterpretando clásicos como Seminare, Canción de Alicia en el país, Esperando nacer, A cada hombre…",
-   "lugar": {
-    "nombre": "Antel Arena",
-    "direccion": null,
-    "lat": -34.8629904,
-    "lon": -56.1535167,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-17T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40020973/seru-giran-por-lebon-y-aznar",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020973/Grilla_Web_Tickantel_(700x390px).png",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
   {
    "fuente": "tickantel",
    "id_externo": "40021985",
@@ -596,6 +163,190 @@
   },
   {
    "fuente": "tickantel",
+   "id_externo": "40020133",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40020133/bns-el-cascanueces",
+   "titulo": "BNS - El Cascanueces",
+   "categoria": "danza",
+   "categoria_segura": false,
+   "descripcion_corta": "Vuelve uno de los ballets más queridos por nuestro público, presentando en esta temporada una nueva producción de los Talleres del Auditorio para una creación coreográfica de Rosina Gil. La fantasía de este ballet, que atrae a público de todas las edades, en un estreno absoluto para la compañía…",
+   "lugar": {
+    "nombre": "Auditorio Adela Reta",
+    "direccion": null,
+    "lat": -34.90428,
+    "lon": -56.19871,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-17T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": true
+    },
+    {
+     "inicio": "2026-12-18T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-19T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-20T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40020133/bns-el-cascanueces",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020133/Banner_nuevo.png",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022078",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022078/la-sociedad-de-la-nieve-el-genesis",
+   "titulo": "La Sociedad de la Nieve. El Génesis",
+   "categoria": "cine",
+   "categoria_segura": false,
+   "descripcion_corta": "“LA SOCIEDAD DE LA NIEVE. EL GÉNESIS” Estrenada en 2008, la masterpiece del cineasta uruguayo Gonzalo Arijón es la piedra angular que inspiró el exitoso libro de Pablo Vierci y la posterior película de J. A. Bayona para Netflix. Desde una mirada íntima y profundamente uruguaya, el documental…",
+   "lugar": {
+    "nombre": "Auditorio Nelly Goitiño",
+    "direccion": null,
+    "lat": -34.90642,
+    "lon": -56.19628,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-17T20:45:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-18T20:45:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-19T20:45:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-20T20:45:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 400.0,
+    "hasta": 400.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022078/la-sociedad-de-la-nieve-el-genesis",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022078/700x390_-_La_sociedad.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40021983",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40021983/la-hija-condor",
+   "titulo": "La hija cóndor",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "“LA HIJA CÓNDOR” Clara (Marisol Vallejos Montaño) es una joven quechua de 19 años que vive en medio de las montañas de Los Andes, en Ayopaya, junto a su anciana madre adoptiva Ana (María Magdalena Sanizo). Ana es la partera de las comunidades quechuas de la zona y Clara, por designio tradicional…",
+   "lugar": {
+    "nombre": "Auditorio Nelly Goitiño",
+    "direccion": null,
+    "lat": -34.90642,
+    "lon": -56.19628,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-19T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 400.0,
+    "hasta": 400.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40021983/la-hija-condor",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021983/700_x_390_lhc.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
    "id_externo": "40022017",
    "url": "https://tickantel.com.uy/ng/espectaculo/40022017/abrazo",
    "titulo": "Abrazo",
@@ -641,6 +392,55 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022017/Banner_(83).png",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022020",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022020/la-mujer-del-rio",
+   "titulo": "La mujer del río",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "LA MUJER DEL RÍO Érica intenta reconstruir su vida junto a su hija tras un pasado marcado por la violencia. La salida de prisión de su ex pareja reabre heridas que parecían cerradas y la enfrenta nuevamente a un vínculo del que creía haber salido. Coproducción argentino-uruguaya entre Banda Aparte…",
+   "lugar": {
+    "nombre": "Auditorio Nelly Goitiño",
+    "direccion": null,
+    "lat": -34.90642,
+    "lon": -56.19628,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-19T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 400.0,
+    "hasta": 400.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022020/la-mujer-del-rio",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022020/700_x_390_lmdr.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -1375,7 +1175,596 @@
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022099/banner.jpg",
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022099/BANNER_Fortalecimiento_de_las_artes_tickantel.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022120",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022120/edipo-en-ezeiza",
+   "titulo": "Edipo en ezeiza",
+   "categoria": "teatro",
+   "categoria_segura": false,
+   "descripcion_corta": "Dirección: Micaela Larrocca | Dramaturgia: Pompeyo Audivert En los restos fragmentados de un paisaje nacional, una familia se somete a feroces interrogatorios para descubrir al enemigo infiltrado. A más de un metro no se ve nada. Padre, madre e hijo son versiones incompletas y afásicas de un…",
+   "lugar": {
+    "nombre": "Sala Verdi",
+    "direccion": null,
+    "lat": -34.90821430964771,
+    "lon": -56.196500823734254,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-07T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-08T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022120/edipo-en-ezeiza",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022120/BANNER_Fortalecimiento_de_las_artes_tickantel.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022109",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022109/amor",
+   "titulo": "Amor",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Dirección y texto: Carolina Genoni Un grupo de amigos filósofos se juntan a hacer un asado en un parque de Berlín. Inventan categorías, comparan las ya inventadas, y contraponen su propia experiencia en cuerpos sudacas con teorías europeas. Se filtran así otros cuerpos en la escena. Las escenas…",
+   "lugar": {
+    "nombre": "Sala Verdi",
+    "direccion": null,
+    "lat": -34.90821430964771,
+    "lon": -56.196500823734254,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-09T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-10T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022109/amor",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022109/BANNER_Fortalecimiento_de_las_artes_tickantel.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022121",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022121/el-rey-de-los-hongos",
+   "titulo": "El Rey de los Hongos",
+   "categoria": "infantil",
+   "categoria_segura": false,
+   "descripcion_corta": "Dirección: Tamara Couto | Dramaturgia: Natacha Ortega El rey de los hongos es un espectáculo musical de teatro y títeres. La dramaturgia es de Natacha Ortega y es una adaptación del libro de cuentos homónimo escrito por ella misma. Con dirección de Tamara Couto, cuenta la historia de un reino que…",
+   "lugar": {
+    "nombre": "Sala Verdi",
+    "direccion": null,
+    "lat": -34.90821430964771,
+    "lon": -56.196500823734254,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-12T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022121/el-rey-de-los-hongos",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022121/BANNER_Fortalecimiento_de_las_artes_tickantel.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022106",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022106/un-lugar-al-que-volver",
+   "titulo": "Un Lugar al que Volver",
+   "categoria": "teatro",
+   "categoria_segura": false,
+   "descripcion_corta": "Dirección y dramaturgia: Virginia Rodríguez Olveyra En una habitación de hospital, Inés, una joven impredecible, ensaya su propio documental autobiográfico mientras atraviesa una internación tan ambigua como inquietante. Convencida de que su vida debe ser narrada como una serie cinematográfica…",
+   "lugar": {
+    "nombre": "Sala Verdi",
+    "direccion": null,
+    "lat": -34.90821430964771,
+    "lon": -56.196500823734254,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-13T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022106/un-lugar-al-que-volver",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022106/BANNER_Fortalecimiento_de_las_artes_tickantel.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022108",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022108/un-estupido-cuento",
+   "titulo": "Un Estúpido Cuento",
+   "categoria": "infantil",
+   "categoria_segura": false,
+   "descripcion_corta": "Dirección y dramaturgia: Chepe Irisity Una joven princesa mata a su padre, el rey, y huye del castillo junto a su gato. En su fuga atraviesa un bosque lleno de peligros, visiones y encuentros absurdos que desarman los clichés del cuento de hadas. Perseguida por una bruja capaz de invadir su mente…",
+   "lugar": {
+    "nombre": "Sala Verdi",
+    "direccion": null,
+    "lat": -34.90821430964771,
+    "lon": -56.196500823734254,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-14T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022108/un-estupido-cuento",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022108/BANNER_Fortalecimiento_de_las_artes_tickantel.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022116",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022116/napas-subterraneas",
+   "titulo": "Napas Subterráneas",
+   "categoria": "humor",
+   "categoria_segura": false,
+   "descripcion_corta": "Dirección: Nicolás Tapia (Anaconda Productora) | Dramaturgia: Micaela Fraga Este monólogo bucea en las aguas profundas de una mujer encerrada en el depósito de su trabajo. Su encierro no es solo físico, es también emocional. Mientras espera ser liberada, sin el ruido del exterior, la protagonista…",
+   "lugar": {
+    "nombre": "Sala Verdi",
+    "direccion": null,
+    "lat": -34.90821430964771,
+    "lon": -56.196500823734254,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-15T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022116/napas-subterraneas",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022116/BANNER_Fortalecimiento_de_las_artes_tickantel.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022112",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022112/como-llorar-en-una-casa-llena-de-ninos",
+   "titulo": "Cómo llorar en una casa llena de niños",
+   "categoria": "infantil",
+   "categoria_segura": false,
+   "descripcion_corta": "Dirección: Valeria de Souza | Dramaturgia: Victoria Vera Una obra sobre la maternidad, los cuidados, el deseo, la identidad, la ira, el amor y la soledad. Con humor, danza y una mirada feroz sobre las dificultades de maternar y conciliar en un país que cada vez quiere tener menos hijos. Duración…",
+   "lugar": {
+    "nombre": "Sala Verdi",
+    "direccion": null,
+    "lat": -34.90821430964771,
+    "lon": -56.196500823734254,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-16T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-17T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022112/como-llorar-en-una-casa-llena-de-ninos",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022112/BANNER_Fortalecimiento_de_las_artes_tickantel.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022113",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022113/plantar-bandera",
+   "titulo": "Plantar Bandera",
+   "categoria": "humor",
+   "categoria_segura": false,
+   "descripcion_corta": "Dirección y dramaturgia: Federico Silva Plantar Bandera es una obra de dramaturgia y dirección de Federico Silva, distinguida con el Primer Premio del Concurso Literario Juan Carlos Onetti 2024, que aborda con humor, poesía y crudeza los mitos fundacionales del Uruguay. A través de los personajes…",
+   "lugar": {
+    "nombre": "Sala Verdi",
+    "direccion": null,
+    "lat": -34.90821430964771,
+    "lon": -56.196500823734254,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-19T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022113/plantar-bandera",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022113/BANNER_Fortalecimiento_de_las_artes_tickantel.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022107",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022107/adicto",
+   "titulo": "Adicto",
+   "categoria": "teatro",
+   "categoria_segura": false,
+   "descripcion_corta": "Dirección y dramaturgia: Florencia Moreira Figueredo Una palabra alcanza para creer que sabemos quién es Vitto, pero esta vez, la historia la cuenta él. Solo frente a nosotros, habla, provoca, recuerda y se contradice. Intenta reconstruir una vida atravesada por una enfermedad, donde la memoria y…",
+   "lugar": {
+    "nombre": "Sala Verdi",
+    "direccion": null,
+    "lat": -34.90821430964771,
+    "lon": -56.196500823734254,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-20T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022107/adicto",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022107/BANNER_Fortalecimiento_de_las_artes_tickantel.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022123",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022123/el-nudo-de-gidion",
+   "titulo": "El Nudo de Gidion",
+   "categoria": "infantil",
+   "categoria_segura": false,
+   "descripcion_corta": "Dirección: Anthony Alan Fan | Dramaturgia: Johnna Adams En un aula vacía, una madre y una maestra se encuentran después de la muerte de Gidion, un niño de once años. Lo que comienza como una conversación para intentar desanudar lo ocurrido, se transforma en un enfrentamiento que pone en tela de…",
+   "lugar": {
+    "nombre": "Sala Verdi",
+    "direccion": null,
+    "lat": -34.90821430964771,
+    "lon": -56.196500823734254,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-21T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022123/el-nudo-de-gidion",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022123/BANNER_Fortalecimiento_de_las_artes_tickantel.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022118",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022118/la-puerta-azul",
+   "titulo": "La Puerta Azul",
+   "categoria": "teatro",
+   "categoria_segura": false,
+   "descripcion_corta": "Dirección y dramaturgia: Agustín Luque Un niño tiene que cazar un oso y no quiere morir. Escapa y se encuentra con un príncipe que no quiere ser rey y con una mesera que quiere ser la primera cartógrafa en encontrar la puerta azul. En este mundo un conejo a punto de morir negocia para no ser…",
+   "lugar": {
+    "nombre": "Sala Verdi",
+    "direccion": null,
+    "lat": -34.90821430964771,
+    "lon": -56.196500823734254,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-22T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022118/la-puerta-azul",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022118/BANNER_Fortalecimiento_de_las_artes_tickantel.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022111",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022111/samplers-tecnologia-ancestral",
+   "titulo": "SAMPLERS, Tecnología Ancestral",
+   "categoria": "teatro",
+   "categoria_segura": false,
+   "descripcion_corta": "Dirección, concepto, interpretación y creación sonora: Eugenia S. Chirimini “SAMPLERS, tecnología ancestral” reflexiona sobre la resignificación de la memoria no solo como un acto individual, sino como una práctica colectiva que atraviesa generaciones. A través del cuerpo, la música y la…",
+   "lugar": {
+    "nombre": "Sala Verdi",
+    "direccion": null,
+    "lat": -34.90821430964771,
+    "lon": -56.196500823734254,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-23T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022111/samplers-tecnologia-ancestral",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022111/BANNER_Fortalecimiento_de_las_artes_tickantel.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -1425,6 +1814,153 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022074/Tickantel_1.png",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022115",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022115/no-te-apures-luisa",
+   "titulo": "No Te Apures Luisa",
+   "categoria": "humor",
+   "categoria_segura": false,
+   "descripcion_corta": "Dirección: Martín García Gómez (Efímero Teatral) | Dramaturgia: Analía Torres No te apures Luisa es un monólogo sobre el cuerpo, el deseo y la necesidad de ser aceptada. Una mirada íntima y visceral sobre lo que sucede cuando la propia imagen queda atrapada bajo la mirada de los demás. Duración: 50…",
+   "lugar": {
+    "nombre": "Sala Verdi",
+    "direccion": null,
+    "lat": -34.90821430964771,
+    "lon": -56.196500823734254,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-26T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022115/no-te-apures-luisa",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022115/BANNER_Fortalecimiento_de_las_artes_tickantel.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022119",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022119/ida-la-madre-de-internet",
+   "titulo": "IDA, La Madre de Internet",
+   "categoria": "infantil",
+   "categoria_segura": false,
+   "descripcion_corta": "Dirección y dramaturgia: Melanie Catan IDA, la madre de Internet cuenta la historia de Amanda, una niña curiosa que, para una presentación escolar, decide investigar a una figura distinta de las habituales. Así descubre a Ida Holz, ingeniera uruguaya pionera, quien le revelará cómo llegó internet a…",
+   "lugar": {
+    "nombre": "Sala Verdi",
+    "direccion": null,
+    "lat": -34.90821430964771,
+    "lon": -56.196500823734254,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-27T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022119/ida-la-madre-de-internet",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022119/BANNER_Fortalecimiento_de_las_artes_tickantel.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022114",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022114/de-lirios-rosas-y-claveles",
+   "titulo": "De lirios, rosas y claveles",
+   "categoria": "danza",
+   "categoria_segura": false,
+   "descripcion_corta": "Dirección: Jésica Schapira “De Lirios, Rosas y Claveles” es una obra escénica inspirada en el universo poético de Horacio Ferrer. A través de la danza, el teatro y el circo, recrea sus imágenes y personajes en una propuesta que fusiona el tango con lenguajes contemporáneos. La ausencia, la memoria…",
+   "lugar": {
+    "nombre": "Sala Verdi",
+    "direccion": null,
+    "lat": -34.90821430964771,
+    "lon": -56.196500823734254,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-28T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022114/de-lirios-rosas-y-claveles",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022114/BANNER_Fortalecimiento_de_las_artes_tickantel.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -1495,6 +2031,104 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022095/UniversoTrocheTickantel1.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022117",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022117/la-rebelion-de-la-carne",
+   "titulo": "La Rebelión de la Carne",
+   "categoria": "teatro",
+   "categoria_segura": false,
+   "descripcion_corta": "“La rebelión de la carne” fusiona lo performativo y lo autobiográfico. La propuesta utiliza el cansancio extremo del cuerpo como detonador. Barroca y excesiva en la palabra, los movimientos y la transpiración, contrastando con una escenografía minimalista donde todo recae en un único cuerpo en…",
+   "lugar": {
+    "nombre": "Sala Verdi",
+    "direccion": null,
+    "lat": -34.90821430964771,
+    "lon": -56.196500823734254,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-29T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022117/la-rebelion-de-la-carne",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022117/BANNER_Fortalecimiento_de_las_artes_tickantel.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022110",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022110/tu-hija",
+   "titulo": "Tu Hija",
+   "categoria": "teatro",
+   "categoria_segura": false,
+   "descripcion_corta": "Dirección: Lucía García | Dramaturgia: Victoria Szpunberg ¿Qué harías si un día te dicen que tu hija es “el problema”? En Tu hija, Victoria Szpunberg construye un retrato ácido, incómodo y por momentos absurdo de un grupo de mujeres atravesadas por las exigencias de la vida contemporánea…",
+   "lugar": {
+    "nombre": "Sala Verdi",
+    "direccion": null,
+    "lat": -34.90821430964771,
+    "lon": -56.196500823734254,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-30T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022110/tu-hija",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022110/BANNER_Fortalecimiento_de_las_artes_tickantel.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -2200,6 +2834,50 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021115/GRILLA_WEB_TICKANTEL.png",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022124",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022124/bsm-studio-ghibli",
+   "titulo": "BSM - Studio Ghibli",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "La Banda Sinfónica de Montevideo vuelve a encontrarse con el universo de Studio Ghibli en el concierto inaugural de la temporada 2027. Un homenaje musical que evoca la fantasía, la aventura y la belleza de películas como, Mi vecino Totoro, El viaje de Chihiro y El castillo en el cielo. Sumérgete en…",
+   "lugar": {
+    "nombre": "Teatro Solís",
+    "direccion": null,
+    "lat": -34.90786,
+    "lon": -56.20101,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-23T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022124/bsm-studio-ghibli",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022124/700x390_banner_web_generico_TS.png",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],

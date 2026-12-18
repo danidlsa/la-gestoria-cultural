@@ -1,8 +1,8 @@
 {
  "fuente": "tikzet",
- "corrida": "2026-12-17T14:25:08.435572-03:00",
+ "corrida": "2026-12-17T21:57:28.340322-03:00",
  "ok": true,
- "cantidad": 6,
+ "cantidad": 7,
  "errores": [],
  "eventos": [
   {
@@ -242,6 +242,55 @@
    "beneficios": [],
    "imagen_url": "https://cdn.tikzet.com/images%2F9aee143c-30ff-4ad1-a8ab-31593d1fac13.original",
    "productor": "Sala Ducón",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tikzet",
+   "id_externo": "63068a10-6d58-4ba7-844f-cb228ba98367",
+   "url": "https://www.tikzet.com/events/hakuna-group-music-en-uruguay",
+   "titulo": "Hakuna Group Music en Uruguay",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Somos un grupo formado por jóvenes que, a través de nuestra pasión por la música, queremos contar al mundo una verdad que vivimos y llevamos muy dentro. Vivimos lo que cantamos y cantamos lo que vivimos. Nacimos en Madrid y, desde entonces, nuestras canciones nos han llevado a recorrer distintos…",
+   "lugar": {
+    "nombre": "Wannaclap",
+    "direccion": "Av. Pedragosa Sierra esq. Aparicio Saravia, Punta del Este",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-24T18:00:00-03:00",
+     "fin": "2027-01-24T23:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 1450.0,
+    "hasta": 1450.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.tikzet.com/events/hakuna-group-music-en-uruguay",
+     "via": "tikzet"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cdn.tikzet.com/images%2F61b9e05a-7153-4478-ab20-736e1d536a4f.original",
+   "productor": "Wannaclap",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,

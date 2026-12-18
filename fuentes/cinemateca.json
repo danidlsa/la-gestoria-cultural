@@ -1,8 +1,8 @@
 {
  "fuente": "cinemateca",
- "corrida": "2026-12-17T14:18:42.811511-03:00",
+ "corrida": "2026-12-17T21:50:52.649970-03:00",
  "ok": true,
- "cantidad": 21,
+ "cantidad": 20,
  "errores": [],
  "eventos": [
   {
@@ -23,13 +23,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-17T16:50:00-03:00",
-     "fin": "2026-12-17T18:20:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-18T16:50:00-03:00",
      "fin": "2026-12-18T18:20:00-03:00",
@@ -146,13 +139,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-17T17:00:00-03:00",
-     "fin": "2026-12-17T19:21:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-18T17:00:00-03:00",
      "fin": "2026-12-18T19:21:00-03:00",
      "sin_hora": false,
@@ -260,13 +246,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-17T18:40:00-03:00",
-     "fin": "2026-12-17T21:34:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-18T18:40:00-03:00",
      "fin": "2026-12-18T21:34:00-03:00",
@@ -840,86 +819,6 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "cinemateca",
-   "id_externo": "9735",
-   "url": "https://cinemateca.org.uy/peliculas/9735",
-   "titulo": "Propiedad privada",
-   "categoria": "cine",
-   "categoria_segura": true,
-   "descripcion_corta": "De Leslie Stevens. Al comienzo del film, dos hombres se apoderan de un automóvil que no les pertenece. No son exactamente delincuentes, aunque también. Bajo estrictas razones que esgrime el más carismático de ambos (Allen), intrusan, espían y se apropian de lo que no les pertenece. Pero también…",
-   "lugar": {
-    "nombre": "Cinemateca",
-    "direccion": "Bartolomé Mitre 1236",
-    "lat": -34.908515,
-    "lon": -56.2008552,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-17T17:15:00-03:00",
-     "fin": "2026-12-17T18:34:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 480.0,
-    "hasta": 480.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cinemateca.org.uy/peliculas/9735",
-     "via": "cinemateca"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socios Cinemateca",
-     "tipo": "Precio de socio",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "BROU",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Udelar",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Antel",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    }
-   ],
-   "imagen_url": "https://cinemateca.org.uy/web/image/kc_cinema.film/40933/image_still_binary",
-   "productor": "Cinemateca Uruguaya",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Peña Programa: Archivo Infinito",
    "etiquetas": [],
    "muestra": false,
    "hasta": null,
