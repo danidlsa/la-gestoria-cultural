@@ -1,38 +1,14 @@
 {
- "generado": "2026-12-18T21:53:57.549458-03:00",
- "cantidad": 18,
+ "generado": "2026-12-19T10:45:45.404154-03:00",
+ "cantidad": 20,
  "ciclos": [
-  {
-   "id": "ciclo-ferias-navidenas-2026",
-   "titulo": "Ferias navideñas 2026",
-   "lugar_id": null,
-   "desde": "2026-12-18T18:00:00-03:00",
-   "hasta": "2027-01-05T18:00:00-03:00",
-   "cantidad": 5
-  },
   {
    "id": "ciclo-facultad-de-artes-udelar",
    "titulo": "Facultad de Artes (Udelar)",
    "lugar_id": "sala-facultad-de-artes",
-   "desde": "2026-12-18T19:00:00-03:00",
+   "desde": "2026-12-19T00:00:00-03:00",
    "hasta": "2027-01-17T00:00:00-03:00",
    "cantidad": 2
-  },
-  {
-   "id": "ciclo-pena-programa-archivo-infinito",
-   "titulo": "Peña Programa: Archivo Infinito",
-   "lugar_id": "cinemateca",
-   "desde": "2026-12-18T19:05:00-03:00",
-   "hasta": "2026-12-19T19:20:00-03:00",
-   "cantidad": 3
-  },
-  {
-   "id": "ciclo-feria-ideas-2026",
-   "titulo": "Feria Ideas+ 2026",
-   "lugar_id": "plaza-florencio-sanchez",
-   "desde": "2026-12-18T20:45:00-03:00",
-   "hasta": "2026-12-24T20:45:00-03:00",
-   "cantidad": 7
   },
   {
    "id": "ciclo-sabados-en-ciudad-vieja-2026",
@@ -59,11 +35,35 @@
    "cantidad": 12
   },
   {
+   "id": "ciclo-pena-programa-archivo-infinito",
+   "titulo": "Peña Programa: Archivo Infinito",
+   "lugar_id": "cinemateca",
+   "desde": "2026-12-19T17:20:00-03:00",
+   "hasta": "2026-12-19T19:20:00-03:00",
+   "cantidad": 2
+  },
+  {
    "id": "ciclo-candlelight",
    "titulo": "Candlelight",
    "lugar_id": "sofitel-montevideo-casino-carrasco-and-spa",
    "desde": "2026-12-19T17:30:00-03:00",
    "hasta": "2027-03-13T17:30:00-03:00",
+   "cantidad": 6
+  },
+  {
+   "id": "ciclo-ferias-navidenas-2026",
+   "titulo": "Ferias navideñas 2026",
+   "lugar_id": null,
+   "desde": "2026-12-19T18:00:00-03:00",
+   "hasta": "2027-01-05T18:00:00-03:00",
+   "cantidad": 5
+  },
+  {
+   "id": "ciclo-feria-ideas-2026",
+   "titulo": "Feria Ideas+ 2026",
+   "lugar_id": "plaza-florencio-sanchez",
+   "desde": "2026-12-19T20:45:00-03:00",
+   "hasta": "2026-12-24T20:45:00-03:00",
    "cantidad": 6
   },
   {
@@ -113,6 +113,22 @@
    "desde": "2027-01-05T19:00:00-03:00",
    "hasta": "2027-02-07T19:00:00-03:00",
    "cantidad": 32
+  },
+  {
+   "id": "ciclo-desfile-de-llamadas-2027",
+   "titulo": "Desfile de Llamadas 2027",
+   "lugar_id": "isla-de-flores-carlos-quijano",
+   "desde": "2027-02-05T19:30:00-03:00",
+   "hasta": "2027-02-06T19:30:00-03:00",
+   "cantidad": 2
+  },
+  {
+   "id": "ciclo-desfile-de-llamadas-2027",
+   "titulo": "Desfile de Llamadas 2027",
+   "lugar_id": "isla-de-flores-santiago-de-chile",
+   "desde": "2027-02-05T19:30:00-03:00",
+   "hasta": "2027-02-06T19:30:00-03:00",
+   "cantidad": 2
   },
   {
    "id": "ciclo-beethoven-2027",

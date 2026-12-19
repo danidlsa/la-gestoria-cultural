@@ -1,9 +1,11 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-18T21:51:58.340609-03:00",
+ "corrida": "2026-12-19T10:43:33.504972-03:00",
  "ok": true,
- "cantidad": 44,
- "errores": [],
+ "cantidad": 43,
+ "errores": [
+  "Meta cortó por límite de pedidos: 25 cuentas sin leer (van primero la próxima vez)"
+ ],
  "eventos": [
   {
    "fuente": "instagram_bares",
@@ -179,13 +181,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-18T00:00:00-03:00",
-     "fin": null,
-     "sin_hora": true,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-19T00:00:00-03:00",
      "fin": null,
      "sin_hora": true,
@@ -242,13 +237,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-18T00:00:00-03:00",
-     "fin": null,
-     "sin_hora": true,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-19T00:00:00-03:00",
      "fin": null,
      "sin_hora": true,
@@ -278,50 +266,6 @@
   },
   {
    "fuente": "instagram_bares",
-   "id_externo": "ideasmasferia-20261218",
-   "url": "https://www.instagram.com/p/Dg8C4QGJU-U/",
-   "titulo": "Ideas+: Celebramos junto a Ricardo Alcántara el lanzamiento de El cumpleaños de Óscar, una…",
-   "categoria": "feria",
-   "categoria_segura": true,
-   "descripcion_corta": "Viernes 18: Celebramos junto a Ricardo Alcántara el lanzamiento de El cumpleaños de Óscar, una nueva entrega de la colección del Oso Óscar. Participan Viviana Echeverría, Maite González Vallejo y el propio Oso Óscar. Edita Santillana.",
-   "lugar": {
-    "nombre": "Feria Ideas+",
-    "direccion": "21 de Setiembre y Gonzalo Ramírez",
-    "lat": -34.9112717,
-    "lon": -56.165584,
-    "barrio": "Parque Rodó",
-    "alternativas": [],
-    "instagram": "ideasmasferia"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-18T00:00:00-03:00",
-     "fin": null,
-     "sin_hora": true,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/Dg8C4QGJU-U/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/6842a0611109.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
    "id_externo": "facultaddeartes_udelar-20261218",
    "url": "https://www.instagram.com/p/DhBPFlGREJE/",
    "titulo": "Facultad de Artes (Udelar): Exposición Palmar",
@@ -338,13 +282,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-18T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-19T00:00:00-03:00",
      "fin": null,
@@ -571,103 +508,6 @@
    "ciclo": null,
    "etiquetas": [],
    "muestra": true,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "andromedabarcoop-20261218",
-   "url": "https://www.instagram.com/p/Dg-EPL2ioQJ/",
-   "titulo": "ANDRÓMEDA Bar Cooperativo: Este viernes noche de jazz, funk y bossa!",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Éste viernes 18! La noche es de jazz, funk y bossa Nos acompañan surjam.music desde las 21! Entrada al sobre Y como siempre cosas ricas y beberajes para acompañar vení a la esquina más linda!",
-   "lugar": {
-    "nombre": "ANDRÓMEDA Bar Cooperativo",
-    "direccion": "Durazno y Convención",
-    "lat": -34.910982,
-    "lon": -56.196493,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": "andromedabarcoop"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-18T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/Dg-EPL2ioQJ/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/ccef5650f0d2.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [
-    "bar"
-   ],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "theshannonuy-20261218",
-   "url": "https://www.instagram.com/p/DhDJYhGKKOE/",
-   "titulo": "The Shannon: LOS NADIE",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Viernes 18/Diciembre: EFECTO DOMINO Rock&Roll - 22 hs Cubierto artístico $150",
-   "lugar": {
-    "nombre": "The Shannon irish pub",
-    "direccion": "Bartolomé Mitre 1318",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": "theshannonuy"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-18T22:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 150.0,
-    "hasta": 150.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DhDJYhGKKOE/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/851dd318769a.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [
-    "bar"
-   ],
-   "muestra": false,
    "hasta": null,
    "suspendido": false
   },
@@ -938,6 +778,55 @@
    "etiquetas": [
     "bar"
    ],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
+   "id_externo": "paseo_cultural_ciudad_vieja-20261219-plaza-zabala",
+   "url": "https://www.instagram.com/p/Dg_QBAIkY2q/",
+   "titulo": "Paseo Cultural Ciudad Vieja: CHAU 2026",
+   "categoria": "carnaval",
+   "categoria_segura": false,
+   "descripcion_corta": "¡ CHAU 2026 ! Despedimos el 2026 con musikita en vivo. 19 de diciembre 12 a 16 H Entrada libre Plaza Zabala Grilla: 12 00 Abrimos con nota en vivo 12 20 - Vivoquemado (hip hop) vivoquemado 13 00 - Hatö Mö (Jazz) hato_mo_ 13 40 - Waldemar del Rio trio (Musica popular uruguaya) waldemar.delrio 14 15…",
+   "lugar": {
+    "nombre": "Plaza Zabala",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-19T12:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/Dg_QBAIkY2q/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/d80384fea7cd.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
    "muestra": false,
    "hasta": null,
    "suspendido": false
@@ -1547,6 +1436,50 @@
    "etiquetas": [
     "bar"
    ],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
+   "id_externo": "_escaramuza-20261220",
+   "url": "https://www.instagram.com/p/DhGt8BAj2vn/",
+   "titulo": "Escaramuza: Te esperamos con toda la casa abierta de 10:00 a 19:00!",
+   "categoria": "otros",
+   "categoria_segura": false,
+   "descripcion_corta": "¡Este domingo 20 de diciembre te esperamos con toda la casa abierta de 10:00 a 19:00! Preparamos actividades especiales. ¿Nos vemos acá?",
+   "lugar": {
+    "nombre": "Escaramuza",
+    "direccion": "Dr. Pablo de María 1185",
+    "lat": null,
+    "lon": null,
+    "barrio": "Cordón",
+    "alternativas": [],
+    "instagram": "_escaramuza"
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-20T10:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/DhGt8BAj2vn/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/f21d34af4a76.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
    "muestra": false,
    "hasta": null,
    "suspendido": false

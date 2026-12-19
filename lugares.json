@@ -1,18 +1,7 @@
 {
- "generado": "2026-12-18T21:53:57.549458-03:00",
- "cantidad": 180,
+ "generado": "2026-12-19T10:45:45.404154-03:00",
+ "cantidad": 175,
  "lugares": [
-  {
-   "id": "25-de-mayo-263",
-   "nombre": "25 de Mayo 263",
-   "alias": [],
-   "direccion": "25 de Mayo 263, 11000 Montevideo, Depart",
-   "lat": -34.907359,
-   "lon": -56.210401,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
   {
    "id": "andromeda-bar-cooperativo",
    "nombre": "ANDRÓMEDA Bar Cooperativo",
@@ -161,17 +150,6 @@
    "instagram": null
   },
   {
-   "id": "bartolome-mitre-1321",
-   "nombre": "Bartolomé Mitre 1321",
-   "alias": [],
-   "direccion": "Sala Valentín",
-   "lat": -34.907138,
-   "lon": -56.201924,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
    "id": "bluzz-bar",
    "nombre": "Bluzz Bar",
    "alias": [],
@@ -216,17 +194,6 @@
    "lat": -34.90653,
    "lon": -56.20278,
    "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "cabra-bar",
-   "nombre": "Cabra Bar",
-   "alias": [],
-   "direccion": "Daniel Fernández Crespo y Colonia",
-   "lat": -34.901066,
-   "lon": -56.176587,
-   "barrio": "Cordón",
    "ciudad": "Montevideo",
    "instagram": null
   },
@@ -454,19 +421,6 @@
    "instagram": null
   },
   {
-   "id": "complejo-sala-show",
-   "nombre": "Complejo Sala Show",
-   "alias": [
-    "FIESTA EN LA CALLE (Complejo Sala Show)"
-   ],
-   "direccion": "Río Branco 1627, 11100 Montevideo",
-   "lat": -34.901084,
-   "lon": -56.196562,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
    "id": "cordon-beer",
    "nombre": "Cordón Beer",
    "alias": [],
@@ -508,17 +462,6 @@
    "direccion": "Av.Gral Rivera 2019",
    "lat": -34.902133,
    "lon": -56.172788,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "el-callejon-tango-bar",
-   "nombre": "El Callejon Tango Bar",
-   "alias": [],
-   "direccion": "Soriano 1203, 11100 Montevideo, Departam",
-   "lat": -34.907561,
-   "lon": -56.189819,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -590,21 +533,6 @@
    "instagram": null
   },
   {
-   "id": "emile-club",
-   "nombre": "Emile Club",
-   "alias": [
-    "EMILE CLUB",
-    "Emile",
-    "Mercedes 1820"
-   ],
-   "direccion": "Mercedes 1820",
-   "lat": -34.9007006,
-   "lon": -56.177957,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
    "id": "entre-masas-tannat",
    "nombre": "Entre masas & tannat",
    "alias": [],
@@ -614,6 +542,20 @@
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
+  },
+  {
+   "id": "escaramuza",
+   "nombre": "Escaramuza",
+   "alias": [
+    "Escaramuza Libros y Café",
+    "Escaramuza Libros & Café"
+   ],
+   "direccion": "Dr. Pablo de María 1185",
+   "lat": -34.9065054,
+   "lon": -56.17098,
+   "barrio": "Cordón",
+   "ciudad": "Montevideo",
+   "instagram": "_escaramuza"
   },
   {
    "id": "espacio-bilu",
@@ -630,7 +572,7 @@
    "id": "espacio-finisterre",
    "nombre": "Espacio Finisterre",
    "alias": [],
-   "direccion": "Convención 1328 - Galería del Sol",
+   "direccion": "Convención 1328",
    "lat": -34.9068458,
    "lon": -56.1968398,
    "barrio": null,
@@ -691,6 +633,19 @@
    "direccion": "Explanada del Teatro Solís, Buenos Aires s/n esq. Bartolomé Mitre",
    "lat": -34.9076336,
    "lon": -56.2011228,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "fiesta-en-la-calle-complejo-sala-show",
+   "nombre": "FIESTA EN LA CALLE (Complejo Sala Show)",
+   "alias": [
+    "Complejo Sala Show"
+   ],
+   "direccion": "Río Branco 1627",
+   "lat": -34.901084,
+   "lon": -56.196562,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -866,6 +821,30 @@
    "instagram": null
   },
   {
+   "id": "isla-de-flores-carlos-quijano",
+   "nombre": "Isla de Flores & Carlos Quijano",
+   "alias": [
+    "Isla de Flores & Doctor Aquiles R. Lanza"
+   ],
+   "direccion": "Isla de Flores-Carlos Quijano ACERA SUR",
+   "lat": -34.911297,
+   "lon": -56.188523,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "isla-de-flores-santiago-de-chile",
+   "nombre": "Isla de Flores & Santiago de Chile",
+   "alias": [],
+   "direccion": "Isla de Flores y Santiago de Chile NORTE",
+   "lat": -34.911031,
+   "lon": -56.184895,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
    "id": "jardin-botanico",
    "nombre": "Jardín Botánico",
    "alias": [],
@@ -1004,20 +983,6 @@
    "instagram": null
   },
   {
-   "id": "mbc-nuevocentro",
-   "nombre": "MBC Nuevocentro",
-   "alias": [
-    "MBC Nuevo Centro",
-    "Montevideo Beer Company Nuevocentro"
-   ],
-   "direccion": "Av. Luis Alberto de Herrera 3420",
-   "lat": -34.868292,
-   "lon": -56.169249,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
    "id": "mbc-ombu",
    "nombre": "MBC Ombú",
    "alias": [
@@ -1072,17 +1037,6 @@
    "direccion": "Miguelete & Piedra Alta, 11800 Montevide",
    "lat": -34.897587,
    "lon": -56.185189,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "minas-durazno",
-   "nombre": "Minas & Durazno",
-   "alias": [],
-   "direccion": "Minas & Durazno, 11200 Montevideo, Depar",
-   "lat": -34.909757,
-   "lon": -56.179353,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -1244,17 +1198,6 @@
    "barrio": "Parque Rodó",
    "ciudad": "Montevideo",
    "instagram": "orugalibros"
-  },
-  {
-   "id": "pivo-metal-rock-bar",
-   "nombre": "PIVO  Metal & Rock Bar",
-   "alias": [],
-   "direccion": "Yi 1587",
-   "lat": -34.9013834,
-   "lon": -56.1896664,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
   },
   {
    "id": "palacio-salvo",
@@ -1849,7 +1792,7 @@
    "id": "tazu-bar-cultural",
    "nombre": "Tazu Bar Cultural",
    "alias": [],
-   "direccion": "Canelones 782, 11100 Montevideo, Departa",
+   "direccion": "Canelones 782",
    "lat": -34.909444,
    "lon": -56.199444,
    "barrio": null,
@@ -2062,8 +2005,7 @@
    "id": "vou-club",
    "nombre": "VOU Club",
    "alias": [
-    "VOU",
-    "VOU CLUB"
+    "VOU"
    ],
    "direccion": "Plaza Mateo, Rbla. Pdte. Wilson esq, 11200 Montevideo, Departamento de Montevideo",
    "lat": -34.9155965,
@@ -2086,9 +2028,7 @@
   {
    "id": "viti-bar-de-vinos",
    "nombre": "Viti Bar de Vinos",
-   "alias": [
-    "Viti - Bar de Vinos"
-   ],
+   "alias": [],
    "direccion": "Colón 1543",
    "lat": -34.9057119,
    "lon": -56.2103205,

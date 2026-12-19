@@ -1,9 +1,11 @@
 {
  "fuente": "ferias_navidenas",
- "corrida": "2026-12-18T21:53:43.449395-03:00",
+ "corrida": "2026-12-19T10:45:43.478810-03:00",
  "ok": true,
- "cantidad": 22,
- "errores": [],
+ "cantidad": 21,
+ "errores": [
+  "ideas: no se pudo leer la grilla (RuntimeError: @ideasmasferia: (#4) Application request limit reached)"
+ ],
  "eventos": [
   {
    "fuente": "ferias_navidenas",
@@ -23,13 +25,6 @@
     "instagram": "ideasmasferia"
    },
    "funciones": [
-    {
-     "inicio": "2026-12-18T19:00:00-03:00",
-     "fin": "2026-12-19T00:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-19T19:00:00-03:00",
      "fin": "2026-12-20T00:00:00-03:00",
@@ -91,57 +86,6 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": "Ferias navideñas 2026",
-   "etiquetas": [
-    "feria-navidena"
-   ],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "ferias_navidenas",
-   "id_externo": "ideas-20261218-lys-gainza",
-   "url": "https://www.instagram.com/p/DgFp0Ogm-mN/",
-   "titulo": "Lys Gainza",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": null,
-   "lugar": {
-    "nombre": "Plaza Florencio Sánchez",
-    "direccion": "21 de Setiembre y Gonzalo Ramírez",
-    "lat": -34.9112717,
-    "lon": -56.165584,
-    "barrio": "Parque Rodó",
-    "alternativas": [],
-    "instagram": "ideasmasferia"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-18T20:45:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": null,
-    "hasta": null,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DgFp0Ogm-mN/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Feria Ideas+ 2026",
    "etiquetas": [
     "feria-navidena"
    ],
@@ -474,13 +418,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-18T18:00:00-03:00",
-     "fin": "2026-12-19T00:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-19T18:00:00-03:00",
      "fin": "2026-12-20T00:00:00-03:00",
      "sin_hora": false,
@@ -650,13 +587,6 @@
     "instagram": "ferianocturnaparquerodo"
    },
    "funciones": [
-    {
-     "inicio": "2026-12-18T18:00:00-03:00",
-     "fin": "2026-12-19T00:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-19T18:00:00-03:00",
      "fin": "2026-12-20T00:00:00-03:00",
@@ -828,13 +758,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-18T18:00:00-03:00",
-     "fin": "2026-12-19T00:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-19T18:00:00-03:00",
      "fin": "2026-12-20T00:00:00-03:00",
      "sin_hora": false,
@@ -1004,13 +927,6 @@
     "instagram": "a.v.v.z.o.e"
    },
    "funciones": [
-    {
-     "inicio": "2026-12-18T18:00:00-03:00",
-     "fin": "2026-12-19T00:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-19T18:00:00-03:00",
      "fin": "2026-12-20T00:00:00-03:00",
@@ -1574,13 +1490,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-18T10:00:00-03:00",
-     "fin": "2026-12-18T18:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-19T10:00:00-03:00",
      "fin": "2026-12-19T18:00:00-03:00",
      "sin_hora": false,
@@ -1631,13 +1540,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-18T10:00:00-03:00",
-     "fin": "2026-12-18T18:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-19T10:00:00-03:00",
      "fin": "2026-12-19T18:00:00-03:00",
