@@ -1,287 +1,10 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-18T13:49:51.812845-03:00",
+ "corrida": "2026-12-18T21:39:31.675232-03:00",
  "ok": true,
  "cantidad": 73,
- "errores": [
-  "https://tickantel.com.uy/ng/espectaculo/40022081/quevedo: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-Quevedo?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
- ],
+ "errores": [],
  "eventos": [
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021985",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021985/almudena",
-   "titulo": "Almudena",
-   "categoria": "teatro",
-   "categoria_segura": false,
-   "descripcion_corta": "“ALMUDENA” El retrato más íntimo de la escritora Almudena Grandes Con sus propias palabras, a lo largo de los años, Almudena Grandes cuenta su manera de ver el mundo, de entender la vida y la escritura. Pero Almudena ya no está. El anhelo de esta película es mantener viva su memoria, celebrar su…",
-   "lugar": {
-    "nombre": "Auditorio Nelly Goitiño",
-    "direccion": null,
-    "lat": -34.90642,
-    "lon": -56.19628,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-18T17:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-20T17:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 400.0,
-    "hasta": 400.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021985/almudena",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021985/700_x_390_a.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021955",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021955/las-7-balas",
-   "titulo": "Las 7 balas",
-   "categoria": "otros",
-   "categoria_segura": false,
-   "descripcion_corta": "Montevideo es golpeada por un violento copamiento en un bar céntrico. Una bala pérdida que impacta a un transeúnte. La prensa desesperada por dar la primicia y la policía tratando de proceder con cautela. La trama se complejiza conforme la historia narra los diferentes eventos del golpe, que se…",
-   "lugar": {
-    "nombre": "Auditorio Nelly Goitiño",
-    "direccion": null,
-    "lat": -34.90642,
-    "lon": -56.19628,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-18T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 400.0,
-    "hasta": 400.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021955/las-7-balas",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021955/Banner.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40022035",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40022035/suite-de-paquita",
-   "titulo": "Suite de Paquita",
-   "categoria": "danza",
-   "categoria_segura": false,
-   "descripcion_corta": "Federico Godoy Ballet presenta Suite de Paquita como cierre de su año académico 2026. Los estudiantes del estudio interpretan este clásico del repertorio del ballet, con coreografía de Marius Petipa, música de Ludwig Minkus, reposición de Georgina Ocampo y dirección de Federico Godoy.",
-   "lugar": {
-    "nombre": "Centro Cultural Florencio Sánchez",
-    "direccion": null,
-    "lat": -34.89231,
-    "lon": -56.24801,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-18T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 450.0,
-    "hasta": 450.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40022035/suite-de-paquita",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022035/SPaquita.JPG",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40020133",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40020133/bns-el-cascanueces",
-   "titulo": "BNS - El Cascanueces",
-   "categoria": "danza",
-   "categoria_segura": false,
-   "descripcion_corta": "Vuelve uno de los ballets más queridos por nuestro público, presentando en esta temporada una nueva producción de los Talleres del Auditorio para una creación coreográfica de Rosina Gil. La fantasía de este ballet, que atrae a público de todas las edades, en un estreno absoluto para la compañía…",
-   "lugar": {
-    "nombre": "Auditorio Adela Reta",
-    "direccion": null,
-    "lat": -34.90428,
-    "lon": -56.19871,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-18T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-19T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    },
-    {
-     "inicio": "2026-12-20T17:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40020133/bns-el-cascanueces",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020133/Banner_nuevo.png",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40022078",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40022078/la-sociedad-de-la-nieve-el-genesis",
-   "titulo": "La Sociedad de la Nieve. El Génesis",
-   "categoria": "cine",
-   "categoria_segura": false,
-   "descripcion_corta": "“LA SOCIEDAD DE LA NIEVE. EL GÉNESIS” Estrenada en 2008, la masterpiece del cineasta uruguayo Gonzalo Arijón es la piedra angular que inspiró el exitoso libro de Pablo Vierci y la posterior película de J. A. Bayona para Netflix. Desde una mirada íntima y profundamente uruguaya, el documental…",
-   "lugar": {
-    "nombre": "Auditorio Nelly Goitiño",
-    "direccion": null,
-    "lat": -34.90642,
-    "lon": -56.19628,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-18T20:45:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-19T20:45:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-20T20:45:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 400.0,
-    "hasta": 400.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40022078/la-sociedad-de-la-nieve-el-genesis",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022078/700x390_-_La_sociedad.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
   {
    "fuente": "tickantel",
    "id_externo": "40021983",
@@ -438,6 +161,127 @@
   },
   {
    "fuente": "tickantel",
+   "id_externo": "40020133",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40020133/bns-el-cascanueces",
+   "titulo": "BNS - El Cascanueces",
+   "categoria": "danza",
+   "categoria_segura": false,
+   "descripcion_corta": "Vuelve uno de los ballets más queridos por nuestro público, presentando en esta temporada una nueva producción de los Talleres del Auditorio para una creación coreográfica de Rosina Gil. La fantasía de este ballet, que atrae a público de todas las edades, en un estreno absoluto para la compañía…",
+   "lugar": {
+    "nombre": "Auditorio Adela Reta",
+    "direccion": null,
+    "lat": -34.90428,
+    "lon": -56.19871,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-18T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": true
+    },
+    {
+     "inicio": "2026-12-19T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": true
+    },
+    {
+     "inicio": "2026-12-20T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": true
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40020133/bns-el-cascanueces",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020133/Banner_nuevo.png",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022078",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022078/la-sociedad-de-la-nieve-el-genesis",
+   "titulo": "La Sociedad de la Nieve. El Génesis",
+   "categoria": "cine",
+   "categoria_segura": false,
+   "descripcion_corta": "“LA SOCIEDAD DE LA NIEVE. EL GÉNESIS” Estrenada en 2008, la masterpiece del cineasta uruguayo Gonzalo Arijón es la piedra angular que inspiró el exitoso libro de Pablo Vierci y la posterior película de J. A. Bayona para Netflix. Desde una mirada íntima y profundamente uruguaya, el documental…",
+   "lugar": {
+    "nombre": "Auditorio Nelly Goitiño",
+    "direccion": null,
+    "lat": -34.90642,
+    "lon": -56.19628,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-18T20:45:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-19T20:45:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-20T20:45:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 400.0,
+    "hasta": 400.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022078/la-sociedad-de-la-nieve-el-genesis",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022078/700x390_-_La_sociedad.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
    "id_externo": "40021887",
    "url": "https://tickantel.com.uy/ng/espectaculo/40021887/volando-voy-naranjo-olivo",
    "titulo": "“Volando voy” - Naranjo Olivo",
@@ -515,6 +359,55 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021215/700X390_karina.gif",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40021985",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40021985/almudena",
+   "titulo": "Almudena",
+   "categoria": "teatro",
+   "categoria_segura": false,
+   "descripcion_corta": "“ALMUDENA” El retrato más íntimo de la escritora Almudena Grandes Con sus propias palabras, a lo largo de los años, Almudena Grandes cuenta su manera de ver el mundo, de entender la vida y la escritura. Pero Almudena ya no está. El anhelo de esta película es mantener viva su memoria, celebrar su…",
+   "lugar": {
+    "nombre": "Auditorio Nelly Goitiño",
+    "direccion": null,
+    "lat": -34.90642,
+    "lon": -56.19628,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-20T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 400.0,
+    "hasta": 400.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40021985/almudena",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021985/700_x_390_a.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -3260,6 +3153,69 @@
   },
   {
    "fuente": "tickantel",
+   "id_externo": "40022091",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022091/la-radio",
+   "titulo": "La Radio",
+   "categoria": "otros",
+   "categoria_segura": false,
+   "descripcion_corta": "La Radio En el corazón de Montevideo, Gabriela y Lucas se reencuentran durante los años previos a la dictadura. Acompañados por una radio que anuncia cómo el país se precipita hacia la represión, recorren una historia en la que lo íntimo y lo político se vuelven inseparables. Entre 1971 y 2007, La…",
+   "lugar": {
+    "nombre": "Auditorio Adela Reta",
+    "direccion": null,
+    "lat": -34.90428,
+    "lon": -56.19871,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-03-17T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-18T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-19T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 750.0,
+    "hasta": 750.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022091/la-radio",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022091/BANNER-LA_RADIO.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
    "id_externo": "40020981",
    "url": "https://tickantel.com.uy/ng/espectaculo/40020981/la-oreja-de-van-gogh",
    "titulo": "La Oreja de Van Gogh",
@@ -3650,6 +3606,50 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021894/BANNER-YERAI.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022081",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022081/quevedo",
+   "titulo": "Quevedo",
+   "categoria": "carnaval",
+   "categoria_segura": false,
+   "descripcion_corta": "El Antel Arena se convierte en una verbena canaria el 25 de abril de 2027. Quevedo llega a Uruguay con EL BAIFO, el álbum que permaneció seis semanas consecutivas en el número uno de España y logró posicionar diez canciones simultáneamente en el Top 10, además de todos los grandes éxitos de su…",
+   "lugar": {
+    "nombre": "Antel Arena",
+    "direccion": null,
+    "lat": -34.8629904,
+    "lon": -56.1535167,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-04-25T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022081/quevedo",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022081/QUEVEDO-BANNER.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],

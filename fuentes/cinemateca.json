@@ -1,8 +1,8 @@
 {
  "fuente": "cinemateca",
- "corrida": "2026-12-18T13:53:16.292470-03:00",
+ "corrida": "2026-12-18T21:45:35.141701-03:00",
  "ok": true,
- "cantidad": 19,
+ "cantidad": 18,
  "errores": [],
  "eventos": [
   {
@@ -23,13 +23,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-18T16:50:00-03:00",
-     "fin": "2026-12-18T18:20:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-19T15:30:00-03:00",
      "fin": "2026-12-19T17:00:00-03:00",
@@ -139,13 +132,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-18T17:00:00-03:00",
-     "fin": "2026-12-18T19:21:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-19T16:15:00-03:00",
      "fin": "2026-12-19T18:36:00-03:00",
      "sin_hora": false,
@@ -246,13 +232,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-18T18:40:00-03:00",
-     "fin": "2026-12-18T21:34:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-19T20:50:00-03:00",
      "fin": "2026-12-19T23:44:00-03:00",
@@ -791,86 +770,6 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "cinemateca",
-   "id_externo": "9737",
-   "url": "https://cinemateca.org.uy/peliculas/9737",
-   "titulo": "Omar Gatlato",
-   "categoria": "cine",
-   "categoria_segura": true,
-   "descripcion_corta": "De Merzak Allouache. Esta ópera prima de Allouache, cuyo último film data de 2024, utiliza un tono de comedia para confrontar a un grupo de jóvenes argelinos con los tópicos culturales y sociales que los condicionan. Es considerada una película fundamental del cine de Argelia que, como el resto de…",
-   "lugar": {
-    "nombre": "Cinemateca",
-    "direccion": "Bartolomé Mitre 1236",
-    "lat": -34.908515,
-    "lon": -56.2008552,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-18T17:15:00-03:00",
-     "fin": "2026-12-18T18:45:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 480.0,
-    "hasta": 480.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cinemateca.org.uy/peliculas/9737",
-     "via": "cinemateca"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socios Cinemateca",
-     "tipo": "Precio de socio",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "BROU",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Udelar",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Antel",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    }
-   ],
-   "imagen_url": "https://images.mubicdn.net/images/film/41382/cache-31195-1745490323/image-w1280.jpg",
-   "productor": "Cinemateca Uruguaya",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Peña Programa: Archivo Infinito",
    "etiquetas": [],
    "muestra": false,
    "hasta": null,
