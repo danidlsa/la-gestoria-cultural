@@ -1,6 +1,6 @@
 {
  "fuente": "cinemateca",
- "corrida": "2026-12-19T21:01:03.035898-03:00",
+ "corrida": "2026-12-20T13:16:46.727844-03:00",
  "ok": true,
  "cantidad": 16,
  "errores": [],
@@ -400,13 +400,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-19T18:50:00-03:00",
-     "fin": "2026-12-19T20:32:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-20T18:50:00-03:00",
      "fin": "2026-12-20T20:32:00-03:00",
      "sin_hora": false,
@@ -507,13 +500,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-19T19:40:00-03:00",
-     "fin": "2026-12-19T21:35:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-20T19:40:00-03:00",
      "fin": "2026-12-20T21:35:00-03:00",
@@ -616,13 +602,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-19T20:50:00-03:00",
-     "fin": "2026-12-19T23:44:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-20T20:50:00-03:00",
      "fin": "2026-12-20T23:44:00-03:00",
      "sin_hora": false,
@@ -716,13 +695,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-19T21:15:00-03:00",
-     "fin": "2026-12-19T23:10:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-20T21:55:00-03:00",
      "fin": "2026-12-20T23:50:00-03:00",
@@ -825,13 +797,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-19T21:55:00-03:00",
-     "fin": "2026-12-19T23:25:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-20T22:20:00-03:00",
      "fin": "2026-12-20T23:50:00-03:00",
      "sin_hora": false,
@@ -888,86 +853,6 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "cinemateca",
-   "id_externo": "9740",
-   "url": "https://cinemateca.org.uy/peliculas/9740",
-   "titulo": "Un amor que se paga con la muerte",
-   "categoria": "cine",
-   "categoria_segura": true,
-   "descripcion_corta": "De Edwin Zbonek. La trama traslada un mito griego a la lógica inhumana de la guerra de guerrillas en la Grecia de 1944. Fue la ópera primera del director austríaco Zbonek y supuso además el descubrimiento de la actriz Marisa Mell, cuya impactante presencia la transformó luego en una heroína pop en…",
-   "lugar": {
-    "nombre": "Cinemateca",
-    "direccion": "Bartolomé Mitre 1236",
-    "lat": -34.908515,
-    "lon": -56.2008552,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-19T19:20:00-03:00",
-     "fin": "2026-12-19T20:53:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 480.0,
-    "hasta": 480.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cinemateca.org.uy/peliculas/9740",
-     "via": "cinemateca"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socios Cinemateca",
-     "tipo": "Precio de socio",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "BROU",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Udelar",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Antel",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    }
-   ],
-   "imagen_url": "https://cinemateca.org.uy/web/image/kc_cinema.film/40938/image_still_binary",
-   "productor": "Cinemateca Uruguaya",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Peña Programa: Archivo Infinito",
    "etiquetas": [],
    "muestra": false,
    "hasta": null,
@@ -1465,6 +1350,93 @@
     }
    ],
    "imagen_url": "https://hips.hearstapps.com/hmg-prod/images/laurel-canyon-frances-mcdormand-1624443322.jpg",
+   "productor": "Cinemateca Uruguaya",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Actrices: Frances McDormand",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "cinemateca",
+   "id_externo": "3441",
+   "url": "https://cinemateca.org.uy/peliculas/3441",
+   "titulo": "Simplemente sangre",
+   "categoria": "cine",
+   "categoria_segura": true,
+   "descripcion_corta": "De Joel Coen. Policial negro, con algo o bastante de El cartero llama dos veces o Pacto de sangre y un poco de desconcierto postmoderno. Debut de los Coen en el largo, con el ingenio de que solo el espectador tiene en sus manos todos los datos de la historia. McDormand es la cómplice perfecta…",
+   "lugar": {
+    "nombre": "Cinemateca",
+    "direccion": "Bartolomé Mitre 1236",
+    "lat": -34.908515,
+    "lon": -56.2008552,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-26T17:45:00-03:00",
+     "fin": "2026-12-26T19:24:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-26T19:40:00-03:00",
+     "fin": "2026-12-26T21:19:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 480.0,
+    "hasta": 480.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cinemateca.org.uy/peliculas/3441",
+     "via": "cinemateca"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Socios Cinemateca",
+     "tipo": "Precio de socio",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Socio Espectacular",
+     "tipo": "Socio Espectacular",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "BROU",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Udelar",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "la diaria",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    },
+    {
+     "programa": "Antel",
+     "tipo": "2x1",
+     "url": "https://cinemateca.org.uy/"
+    }
+   ],
+   "imagen_url": "https://wallpapers.com/images/hd/frances-mcdormand-in-blood-simple-1984-wkmsi466vx1lzsa4.jpg",
    "productor": "Cinemateca Uruguaya",
    "region": "montevideo",
    "enlaces": [],

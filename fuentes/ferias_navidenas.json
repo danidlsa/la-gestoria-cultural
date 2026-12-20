@@ -1,11 +1,9 @@
 {
  "fuente": "ferias_navidenas",
- "corrida": "2026-12-19T21:12:27.847446-03:00",
+ "corrida": "2026-12-20T13:24:58.182078-03:00",
  "ok": true,
- "cantidad": 21,
- "errores": [
-  "ideas: no se pudo leer la grilla (RuntimeError: @ideasmasferia: (#4) Application request limit reached)"
- ],
+ "cantidad": 16,
+ "errores": [],
  "eventos": [
   {
    "fuente": "ferias_navidenas",
@@ -25,13 +23,6 @@
     "instagram": "ideasmasferia"
    },
    "funciones": [
-    {
-     "inicio": "2026-12-19T19:00:00-03:00",
-     "fin": "2026-12-20T00:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-20T19:00:00-03:00",
      "fin": "2026-12-21T00:00:00-03:00",
@@ -86,57 +77,6 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": "Ferias navideñas 2026",
-   "etiquetas": [
-    "feria-navidena"
-   ],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "ferias_navidenas",
-   "id_externo": "ideas-20261219-mush",
-   "url": "https://www.instagram.com/p/DgFp0Ogm-mN/",
-   "titulo": "Mush",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": null,
-   "lugar": {
-    "nombre": "Plaza Florencio Sánchez",
-    "direccion": "21 de Setiembre y Gonzalo Ramírez",
-    "lat": -34.9112717,
-    "lon": -56.165584,
-    "barrio": "Parque Rodó",
-    "alternativas": [],
-    "instagram": "ideasmasferia"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-19T20:45:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": null,
-    "hasta": null,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DgFp0Ogm-mN/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Feria Ideas+ 2026",
    "etiquetas": [
     "feria-navidena"
    ],
@@ -418,13 +358,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-19T18:00:00-03:00",
-     "fin": "2026-12-20T00:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-20T18:00:00-03:00",
      "fin": "2026-12-21T00:00:00-03:00",
      "sin_hora": false,
@@ -587,13 +520,6 @@
     "instagram": "ferianocturnaparquerodo"
    },
    "funciones": [
-    {
-     "inicio": "2026-12-19T18:00:00-03:00",
-     "fin": "2026-12-20T00:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-20T18:00:00-03:00",
      "fin": "2026-12-21T00:00:00-03:00",
@@ -758,13 +684,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-19T18:00:00-03:00",
-     "fin": "2026-12-20T00:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-20T18:00:00-03:00",
      "fin": "2026-12-21T00:00:00-03:00",
      "sin_hora": false,
@@ -928,13 +847,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-19T18:00:00-03:00",
-     "fin": "2026-12-20T00:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-20T18:00:00-03:00",
      "fin": "2026-12-21T00:00:00-03:00",
      "sin_hora": false,
@@ -1072,57 +984,6 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": "Ferias navideñas 2026",
-   "etiquetas": [
-    "feria-navidena"
-   ],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "ferias_navidenas",
-   "id_externo": "ess-feria-prado-chico-20261205",
-   "url": "https://lagestoriacultural.uy/ferias",
-   "titulo": "Feria Prado Chico",
-   "categoria": "feria",
-   "categoria_segura": true,
-   "descripcion_corta": "Organiza Colectivo Sinergia.",
-   "lugar": {
-    "nombre": "Prado Chico",
-    "direccion": "Av. Millán y Arroyo Miguelete",
-    "lat": -34.8522,
-    "lon": -56.1974,
-    "barrio": "Prado",
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-19T16:00:00-03:00",
-     "fin": "2026-12-19T20:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": null,
-    "hasta": null,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://lagestoriacultural.uy/ferias",
-     "via": "ferias_navidenas"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Ferias de Economía Social y Solidaria 2026",
    "etiquetas": [
     "feria-navidena"
    ],
@@ -1323,66 +1184,8 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-19T13:00:00-03:00",
-     "fin": "2026-12-19T19:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-20T13:00:00-03:00",
      "fin": "2026-12-20T19:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": null,
-    "hasta": null,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://lagestoriacultural.uy/ferias",
-     "via": "ferias_navidenas"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Ferias de Economía Social y Solidaria 2026",
-   "etiquetas": [
-    "feria-navidena"
-   ],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "ferias_navidenas",
-   "id_externo": "ess-feria-plaza-soldados-de-san-martin-20261212",
-   "url": "https://lagestoriacultural.uy/ferias",
-   "titulo": "Feria Plaza Soldados de San Martín",
-   "categoria": "feria",
-   "categoria_segura": true,
-   "descripcion_corta": "Organiza Colectivo Feria Rota.",
-   "lugar": {
-    "nombre": "Plaza Soldados Orientales del General San Martín",
-    "direccion": "Cap. Manuel Antonio Artigas, Av. Agraciada y Uruguayana",
-    "lat": -34.8756,
-    "lon": -56.1999,
-    "barrio": "Bella Vista",
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-19T13:00:00-03:00",
-     "fin": "2026-12-19T20:00:00-03:00",
      "sin_hora": false,
      "sala": null,
      "agotada": false
@@ -1432,117 +1235,8 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-19T13:00:00-03:00",
-     "fin": "2026-12-19T18:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-20T13:00:00-03:00",
      "fin": "2026-12-20T18:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": null,
-    "hasta": null,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://lagestoriacultural.uy/ferias",
-     "via": "ferias_navidenas"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Ferias de Economía Social y Solidaria 2026",
-   "etiquetas": [
-    "feria-navidena"
-   ],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "ferias_navidenas",
-   "id_externo": "ess-feria-peatonal-sarandi-20261217",
-   "url": "https://lagestoriacultural.uy/ferias",
-   "titulo": "Feria Peatonal Sarandí",
-   "categoria": "feria",
-   "categoria_segura": true,
-   "descripcion_corta": "Organiza Colectivo Minka.",
-   "lugar": {
-    "nombre": "Peatonal Sarandí",
-    "direccion": "Sarandí entre Zabala y Misiones",
-    "lat": -34.908,
-    "lon": -56.2063,
-    "barrio": "Ciudad Vieja",
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-19T10:00:00-03:00",
-     "fin": "2026-12-19T18:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": null,
-    "hasta": null,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://lagestoriacultural.uy/ferias",
-     "via": "ferias_navidenas"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Ferias de Economía Social y Solidaria 2026",
-   "etiquetas": [
-    "feria-navidena"
-   ],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "ferias_navidenas",
-   "id_externo": "ess-feria-plaza-matriz-20261214",
-   "url": "https://lagestoriacultural.uy/ferias",
-   "titulo": "Feria Plaza Matriz",
-   "categoria": "feria",
-   "categoria_segura": true,
-   "descripcion_corta": "Organiza Colectivo CepueD.",
-   "lugar": {
-    "nombre": "Plaza Matriz",
-    "direccion": "Juan Carlos Gómez 1352-1400",
-    "lat": -34.9066,
-    "lon": -56.2035,
-    "barrio": "Ciudad Vieja",
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-19T10:00:00-03:00",
-     "fin": "2026-12-19T18:00:00-03:00",
      "sin_hora": false,
      "sala": null,
      "agotada": false
@@ -1591,13 +1285,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-19T13:00:00-03:00",
-     "fin": "2026-12-19T19:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-20T13:00:00-03:00",
      "fin": "2026-12-20T19:00:00-03:00",
