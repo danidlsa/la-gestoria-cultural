@@ -1221,6 +1221,8 @@ body.imprimiendo .imprimible { display: block; }
 .feria-lista.por-distancia .feria.con-shows { grid-column: auto; }
 .feria-mapa-panel .feria, .feria-mapa-panel .feria-otras { margin-bottom: 10px; }
 .punto-feria span { box-shadow: 2px 2px 0 #18264A; }
+/* La distancia, a la derecha y sin cortarse ("a 600 m"). */
+.feria-mapa-lista .esp-mapa-lugar small { flex: none; margin-left: auto; white-space: nowrap; }
 .yo-feria { border-radius: 50%; background: #2F7BF6; border: 3px solid #fff; box-shadow: 0 0 0 2px #18264A; box-sizing: border-box; }
 
 /* Museos en la Noche (`tema = "noche"`): la portada en azul de noche, lisa detrás del texto (se lee mejor), con una

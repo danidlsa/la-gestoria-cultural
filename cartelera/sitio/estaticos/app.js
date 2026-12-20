@@ -2087,7 +2087,7 @@
     const leyenda = el("div", { class: "esp-mapa-leyenda" }, ...GRUPOS_FERIA.filter(([g]) => grupos.has(g))
       .map(([, color, texto]) => el("span", { class: "esp-mapa-leyenda-item" }, el("span", { class: `punto-leyenda color-${color}` }), texto)));
     const color = (id) => GRUPOS_FERIA.find(([g]) => g === puntos.get(id).grupo)[1];
-    const lista = el("ul", { class: "esp-mapa-lista" }, ...ids.map((id) => el("li", {},
+    const lista = el("ul", { class: "esp-mapa-lista feria-mapa-lista" }, ...ids.map((id) => el("li", {},
       el("button", { type: "button", class: "esp-mapa-lugar", "data-feria-lugar": id, "aria-pressed": String(vistaFerias.lugarMapa === id) },
         el("span", { class: "esp-mapa-cuantas", "aria-hidden": "true" }, el("i", { class: `color-${color(id)}` })), nombre(id),
         distanciaA(id) != null ? el("small", {}, ` · ${aDistancia(distanciaA(id))}`) : null))));
