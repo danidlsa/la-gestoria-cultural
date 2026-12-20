@@ -10,7 +10,7 @@ import logging
 import re
 import shutil
 from collections import Counter
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from urllib.parse import unquote
 
@@ -282,6 +282,40 @@ def _cuando_feria(feria: dict) -> str:
     return texto[0].upper() + texto[1:]
 
 
+# Las noches en que muchas ferias cambian el horario (o cierran): si la feria está abierta y no hay un
+# [[feria.cambio]] cargado para ese día, la tarjeta lo avisa.
+NOCHES_DISTINTAS = {(12, 24): "el 24", (12, 31): "el 31"}
+
+
+def _avisos_feria(feria: dict) -> list[dict]:
+    """Los avisos de horario de la tarjeta, cada uno con los días a los que se refiere (para mostrarlo solo esos días):
+    'El 24, de 18 a 21 h', 'El 25 no abre', 'El 24 y el 31 el horario puede cambiar: confirmalo antes de ir'."""
+    hora = lambda h: str(int(h[:2])) + (h[2:] if h[3:] != "00" else "")  # noqa: E731
+    cambios = {c["fecha"]: c for c in feria.get("cambio", [])}
+    avisos = []
+    for fecha, cambio in sorted(cambios.items()):
+        if not feria["desde"] <= fecha <= feria["hasta"]:
+            continue
+        dia = f"El {fecha.day}" + ("" if fecha.month == 12 else f" de {especiales.NOMBRES_MES[fecha.month - 1]}")
+        if cambio.get("cerrada"):
+            avisos.append({"texto": f"{dia} no abre", "fechas": [fecha.isoformat()]})
+        elif cambio.get("horario"):
+            h = cambio["horario"]
+            texto = f"{dia}, de {hora(h[0])} a {hora(h[1])} h" if len(h) > 1 else f"{dia}, desde las {hora(h[0])} h"
+            avisos.append({"texto": texto, "fechas": [fecha.isoformat()]})
+    sin_dato = []
+    dia = feria["desde"]
+    while dia <= feria["hasta"]:
+        if (dia.month, dia.day) in NOCHES_DISTINTAS and dia not in cambios:
+            sin_dato.append(dia)
+        dia += timedelta(days=1)
+    if sin_dato:
+        noches = " y ".join(NOCHES_DISTINTAS[(d.month, d.day)] for d in sin_dato)
+        avisos.append({"texto": f"{noches[0].upper()}{noches[1:]} el horario puede cambiar: confirmalo antes de ir",
+                       "fechas": [d.isoformat() for d in sin_dato]})
+    return avisos
+
+
 def ferias_para_el_navegador(especial: dict | None, configuradas: list[dict]) -> dict | None:
     """Lo que necesita la pestaña "Ferias navideñas": cada feria con su evento (abierta tal día) y sus espectáculos.
 
@@ -306,6 +340,7 @@ def ferias_para_el_navegador(especial: dict | None, configuradas: list[dict]) ->
             "id": feria["id"], "nombre": feria["nombre"], "descripcion": feria.get("descripcion") or "",
             "lugar": base["lugar_id"], "base": base["id"], "programa": bool(feria.get("programa")),
             "cuando": _cuando_feria(feria), "instagram": feria.get("instagram"), "pagina": feria.get("pagina"),
+            "hay": ferias_navidenas.que_hay(feria), "avisos": _avisos_feria(feria),
             "shows": [e["id"] for e in sorted(shows, key=lambda e: e["funciones"][0]["inicio"])],
         })
     ess = {e["id"] for e in especial["eventos"]
@@ -317,6 +352,8 @@ def ferias_para_el_navegador(especial: dict | None, configuradas: list[dict]) ->
         "id": especial["id"], "nombre": especial["nombre"], "enlace": especial.get("enlace"), "ferias": ferias,
         # Las Ferias de Economía Social y Solidaria de la Intendencia: su propia sección, antes de "otras".
         "ess": [e["id"] for e in especial["eventos"] if e["id"] in ess],
+        "hay_ess": [c for c in ferias_navidenas.QUE_HAY if c in ferias_navidenas.hay_ess()],
+        "que_hay": ferias_navidenas.QUE_HAY,
         "otras": [e["id"] for e in especial["eventos"] if e["id"] not in usados and e["id"] not in ess],
         # Lo que acompaña al nombre en la grilla ("Presenta LBR"), y la descripción de las otras (en dos líneas, con
         # "Ver más" para leerla entera).

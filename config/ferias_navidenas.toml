@@ -14,6 +14,17 @@
 # `grilla_instagram`: la cuenta que sube la grilla en placas (imágenes). La fuente las lee con OCR y, si algo cambia
 # respecto de los [[feria.show]], lo avisa en GitHub para aprobar (ver cartelera/grillas.py). Lo aprobado se suma solo
 # en la corrida siguiente; para que quede para siempre, se pasa acá.
+#
+# `hay`: qué se encuentra en la feria, para el filtro "Qué hay" de la pestaña. Valores: libros, artesanias (arte y
+# diseño también), ropa (ropa y regalos), antiguedades, comida, musica (música en vivo), ninos (juegos para niños).
+# Las que tienen espectáculos suman musica solas. Sale de lo que dice cada feria: si no lo dice, no va.
+#
+# [[feria.cambio]]: un día con otro horario (`fecha` y `horario`) o cerrada (`fecha` y `cerrada = true`). Si la feria
+# está abierta el 24 o el 31 y no tiene un cambio cargado para ese día, la tarjeta avisa que el horario puede cambiar.
+
+# Las de Economía Social y Solidaria no traen el detalle una por una (son puestos de colectivos de emprendedores):
+# van todas con lo mismo.
+hay_ess = ["artesanias", "ropa"]
 
 [[feria]]
 id = "ideas"
@@ -27,6 +38,7 @@ lon = -56.165584
 desde = 2026-12-01
 hasta = 2026-12-24
 horario = ["19:00", "24:00"]
+hay = ["libros", "artesanias", "comida", "musica"]
 instagram = "ideasmasferia"
 pagina = "https://www.ideasmas.com/"
 programa = true
@@ -153,6 +165,7 @@ lon = -56.1551
 desde = 2026-12-04
 hasta = 2027-01-05
 horario = ["18:00", "24:00"]
+hay = ["comida", "musica"]
 instagram = "ferianocturnaparquebatlle"
 programa = true
 
@@ -167,6 +180,7 @@ lon = -56.1659
 desde = 2026-11-25
 hasta = 2027-01-05
 horario = ["18:00", "24:00"]
+hay = ["ropa", "artesanias", "comida"]
 instagram = "ferianocturnaparquerodo"
 
 [[feria]]
@@ -180,6 +194,7 @@ lon = -56.1249
 desde = 2026-11-27
 hasta = 2027-01-05
 horario = ["18:00", "24:00"]
+hay = ["comida", "ninos"]
 instagram = "ferianocturnadelbuceo"
 
 [[feria]]
@@ -194,7 +209,23 @@ lon = -56.2038
 desde = 2026-12-04
 hasta = 2027-01-05
 horario = ["18:00", "24:00"]
+hay = ["comida"]
 instagram = "a.v.v.z.o.e"
+
+[[feria]]
+id = "nocturna-tristan-narvaja"
+nombre = "Feria Nocturna Paseo Tristán Narvaja"
+descripcion = "1.ª edición: libros, antigüedades, artesanías, música en vivo, arte y gastronomía."
+direccion = "Tristán Narvaja y Colonia"
+lugar = "Paseo Cultural Tristán"
+barrio = "Cordón"
+# Del afiche (20/12/2026), sin cuenta de Instagram identificada. Coordenadas aproximadas: entre 18 de Julio y Uruguay.
+lat = -34.9010
+lon = -56.1781
+desde = 2026-12-21
+hasta = 2026-12-23
+horario = ["18:00", "24:00"]
+hay = ["libros", "antiguedades", "artesanias", "musica", "comida"]
 
 # --- Todavía sin fechas de 2026 (las de abajo son de 2025) -------------------------------------------------------
 
@@ -207,6 +238,7 @@ barrio = "Parque Rodó"
 desde = 2026-12-01
 hasta = 2026-12-23
 horario = ["19:00", "24:00"]
+hay = ["artesanias"]
 confirmada = false
 
 [[feria]]
@@ -218,6 +250,7 @@ barrio = "Parque Rodó"
 desde = 2026-12-01
 hasta = 2027-01-05
 horario = ["18:00", "24:00"]
+hay = ["artesanias", "ropa", "libros", "comida"]
 confirmada = false
 
 [[feria]]
@@ -230,6 +263,7 @@ barrio = "Centro"
 desde = 2026-12-08
 hasta = 2026-12-23
 horario = ["10:00", "19:00"]
+hay = ["comida", "ninos"]
 dias = ["lunes", "martes", "miercoles", "jueves", "viernes"]
 confirmada = false
 
@@ -242,6 +276,7 @@ barrio = "Centro"
 desde = 2026-12-19
 hasta = 2026-12-23
 horario = ["10:00", "21:00"]
+hay = ["artesanias"]
 confirmada = false
 
 [[feria]]
@@ -253,6 +288,7 @@ barrio = "Barrio Sur"
 desde = 2026-12-21
 hasta = 2026-12-21
 horario = ["17:00"]
+hay = ["musica"]
 programa = true
 confirmada = false
 

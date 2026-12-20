@@ -57,6 +57,30 @@ def cargar_ess(ruta: Path | None = None) -> list[dict]:
     return tomllib.loads(ruta.read_text(encoding="utf-8")).get("ess", [])
 
 
+# El filtro "Qué hay" de la pestaña: la clave (en `hay` de cada feria) y cómo se lee.
+QUE_HAY = {
+    "libros": "Libros", "artesanias": "Artesanías y diseño", "ropa": "Ropa y regalos", "antiguedades": "Antigüedades",
+    "comida": "Comida", "musica": "Música en vivo", "ninos": "Juegos para niños",
+}
+
+
+def hay_ess(ruta: Path | None = None) -> list[str]:
+    """Lo que tienen las de Economía Social y Solidaria (`hay_ess`): todas lo mismo."""
+    ruta = ruta or CONFIG
+    if not ruta.exists():
+        return []
+    return tomllib.loads(ruta.read_text(encoding="utf-8")).get("hay_ess", [])
+
+
+def que_hay(feria: dict) -> list[str]:
+    """Lo de `hay`, en el orden del filtro; las que tienen espectáculos, con música en vivo aunque no lo diga."""
+    hay = set(feria.get("hay", [])) | ({"musica"} if feria.get("programa") else set())
+    desconocidos = hay - QUE_HAY.keys()
+    if desconocidos:
+        log.warning("feria %s: no conozco %s en `hay` (valen: %s)", feria.get("id"), sorted(desconocidos), ", ".join(QUE_HAY))
+    return [clave for clave in QUE_HAY if clave in hay]
+
+
 def confirmadas(ferias: list[dict]) -> list[dict]:
     return [f for f in ferias if f.get("confirmada", True)]
 
@@ -85,20 +109,29 @@ def url_de(feria: dict) -> str:
 
 
 def funciones_de_la_feria(feria: dict, hoy: date) -> list[Funcion]:
-    """Una por día abierto, de hoy (o de cuando arranca) al cierre. "24:00" es la medianoche."""
+    """Una por día abierto, de hoy (o de cuando arranca) al cierre. "24:00" es la medianoche.
+
+    Los [[feria.cambio]] cambian un día puntual: otro `horario` (el 24 y el 31 muchas cierran antes) o
+    `cerrada = true` (el 25, el 1.º)."""
     horario = feria.get("horario") or ["18:00"]
     abre = _hora(horario[0])
     cierra = horario[1] if len(horario) > 1 else None
     dias = {DIAS_SEMANA.index(d) for d in feria.get("dias", DIAS_SEMANA)}
+    cambios = {c["fecha"]: c for c in feria.get("cambio", [])}
     funciones = []
     dia = max(feria["desde"], hoy)
     while dia <= feria["hasta"]:
-        if dia.weekday() in dias:
-            inicio = datetime.combine(dia, abre, tzinfo=MONTEVIDEO)
+        cambio = cambios.get(dia, {})
+        if dia.weekday() in dias and not cambio.get("cerrada"):
+            abre_hoy, cierra_hoy = abre, cierra
+            if cambio.get("horario"):
+                abre_hoy = _hora(cambio["horario"][0])
+                cierra_hoy = cambio["horario"][1] if len(cambio["horario"]) > 1 else None
+            inicio = datetime.combine(dia, abre_hoy, tzinfo=MONTEVIDEO)
             fin = None
-            if cierra:
-                fin_hora = _hora(cierra)
-                fin = datetime.combine(dia + timedelta(days=1 if fin_hora <= abre else 0), fin_hora, tzinfo=MONTEVIDEO)
+            if cierra_hoy:
+                fin_hora = _hora(cierra_hoy)
+                fin = datetime.combine(dia + timedelta(days=1 if fin_hora <= abre_hoy else 0), fin_hora, tzinfo=MONTEVIDEO)
             funciones.append(Funcion(inicio=inicio, fin=fin))
         dia += timedelta(days=1)
     return funciones

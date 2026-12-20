@@ -372,7 +372,8 @@
   function marcarBotonPlan(boton, id, inicio) {
     const enPlan = plan.has(clavePlan(id, inicio));
     boton.dataset.agregarFuncion = clavePlan(id, inicio);
-    boton.textContent = enPlan ? "✓ En mi plan" : "＋ Mi plan";
+    // Los días para elegir de una feria ("＋ lun 21 dic"): el botón lleva el día en vez de "Mi plan".
+    boton.textContent = boton.dataset.diaPlan ? `${enPlan ? "✓" : "＋"} ${boton.dataset.diaPlan}` : enPlan ? "✓ En mi plan" : "＋ Mi plan";
     boton.classList.toggle("en-plan", enPlan);
     // Para lectores de pantalla: el botón dice de qué evento es y si ya está en el plan.
     boton.setAttribute("aria-pressed", String(enPlan));
@@ -1788,21 +1789,31 @@
   // --- Ferias navideñas: cada feria con sus días y horarios, y la grilla de las que tienen programa -----------
   // No es una jornada de una noche: son ferias abiertas todo diciembre. Se elige un día (o todo) y se ve qué ferias
   // están abiertas y quién toca. Cada espectáculo se suma a Mi plan o se comparte como cualquier evento.
-  const vistaFerias = { dia: "todo" };
+  // La pestaña de las ferias: qué día (todas, o uno de la semana que viene), qué hay (libros, comida…), lista o mapa,
+  // y "Cerca mío" (con la ubicación del celular: ordena por distancia y dice a cuánto queda cada una).
+  const vistaFerias = { dia: "todo", hay: null, modo: "lista", yo: null, buscando: false, sinUbicacion: false, lugarMapa: null, elegir: new Set() };
   const ESS_A_LA_VISTA = 6; // las de Economía Social y Solidaria, sin día elegido: las próximas
   const SHOWS_A_LA_VISTA = 4; // sin día elegido: los próximos; el resto, detrás de "Ver toda la grilla"
+  const DIAS_DE_FERIAS = 7; // los chips de días: de hoy a una semana
+  const mapaFerias = { mapa: null, capa: null, nodo: null, marcadores: new Map(), yo: null, primera: true };
+  // Un color por grupo, en el mapa y en la leyenda.
+  const GRUPOS_FERIA = [["feria", "coral", "Ferias navideñas"], ["ess", "mostaza", "Economía Social y Solidaria"], ["otra", "cobalto", "Otras actividades"]];
 
   function diasDeFerias() {
-    if (vistaFerias.dia === "hoy") return [hoy];
-    if (vistaFerias.dia === "manana") return [sumarDias(hoy, 1)];
-    if (vistaFerias.dia === "finde") {
-      const semana = diaSemana(hoy);
-      const desde = semana === 0 || semana >= 5 ? 0 : 5 - semana;
-      const hasta = semana === 0 ? 0 : 7 - semana;
-      return rango(sumarDias(hoy, desde), hasta - desde + 1);
-    }
-    return null;
+    return vistaFerias.dia === "todo" ? null : [vistaFerias.dia];
   }
+
+  const distanciaA = (lugarId) => {
+    const lugar = datos.lugares[lugarId];
+    const [lat, lon] = vistaFerias.yo || [];
+    return vistaFerias.yo && lugar?.lat != null ? distanciaKm({ lat, lon }, lugar) : null;
+  };
+  // En línea recta: "a 800 m", "a 2,3 km" (redondeado de a 100 m, que la ubicación del celular no es exacta).
+  const aDistancia = (km) => `a ${textoDistancia(Math.max(100, Math.round(km * 10) * 100))}`;
+  const etiquetaDistancia = (lugarId) => {
+    const km = distanciaA(lugarId);
+    return km == null ? null : el("span", { class: "feria-distancia" }, aDistancia(km));
+  };
 
   function filaDeShow(evento, funcion) {
     const [inicio] = funcion;
@@ -1820,6 +1831,8 @@
       el("div", { class: "esp-acciones" }, invitar, plan));
   }
 
+  const hastaLas = (fin) => (hhmm(fin) === "00:00" ? "24" : hhmm(fin).replace(":00", ""));
+
   function tarjetaDeFeria(feria, dias) {
     const enDias = (inicio) => inicio.slice(0, 10) >= hoy && (!dias || dias.includes(inicio.slice(0, 10)));
     const base = porId.get(feria.base);
@@ -1833,10 +1846,10 @@
     const enlaces = [el("a", { class: "esp-como-llegar", href: comoLlegar(lugar), target: "_blank", rel: "noopener" }, "Cómo llegar ↗"),
       ...instagramDe({ instagram: feria.instagram || lugar.instagram })];
     const horario = dias && abierta.length
-      ? el("p", { class: "feria-abierta" }, abierta.length === 1
-        ? `Abierta de ${hhmm(abierta[0][0])}${abierta[0][2] ? ` a ${hhmm(abierta[0][2]) === "00:00" ? "24" : hhmm(abierta[0][2])}` : ""} h`
-        : `Abierta ${plural(abierta.length, "día")} de estos`)
+      ? el("p", { class: "feria-abierta" }, `Abierta de ${hhmm(abierta[0][0]).replace(":00", "")}${abierta[0][2] ? ` a ${hastaLas(abierta[0][2])}` : ""} h`)
       : null;
+    // Los avisos de horario (el 24, el 31): sin día elegido, todos; con un día, solo los de ese día.
+    const avisos = (feria.avisos || []).filter((a) => !dias || a.fechas.some((f) => dias.includes(f))).map((a) => a.texto);
     let lista = null;
     if (shows.length) {
       const vista = dias ? shows : shows.slice(0, SHOWS_A_LA_VISTA);
@@ -1848,52 +1861,188 @@
           el("summary", {}, `Ver toda la grilla (${resto.length} más)`),
           el("ul", { class: "esp-actividades" }, ...resto.map(([e, f]) => filaDeShow(e, f)))) : null);
     } else if (feria.programa && dias) {
-      lista = el("p", { class: "feria-sin-shows" }, "Esos días no hay espectáculos anunciados.");
+      lista = el("p", { class: "feria-sin-shows" }, dias.length === 1 ? "Ese día no hay espectáculos anunciados." : "Esos días no hay espectáculos anunciados.");
     }
+    // Mi plan e invitar, arriba en la tarjeta. Con un día elegido, van con ese día; sin día, "Mi plan" abre las
+    // noches que quedan para elegir (una o varias) e "Invitá" manda la feria con sus fechas.
+    let botones = null;
+    let elegirDias = null;
+    const noches = base ? base.funciones.filter(([i]) => i.slice(0, 10) >= hoy) : [];
+    if (base && noches.length) {
+      const invitar = el("button", { type: "button", class: "compartir", title: "Invitá a alguien" }, iconoCompartir());
+      const plan = el("button", { type: "button", class: "agregar-plan" });
+      if (dias && abierta.length) {
+        marcarBotonPlan(plan, base.id, abierta[0][0]);
+        marcarCompartir(invitar, base, abierta[0][0]);
+      } else {
+        invitar.dataset.feriaInvitar = feria.id;
+        invitar.setAttribute("aria-label", `Invitá a alguien a ${feria.nombre}`);
+        const abiertoElegir = vistaFerias.elegir.has(feria.id);
+        plan.dataset.feriaPlan = feria.id;
+        plan.setAttribute("aria-expanded", String(abiertoElegir));
+        marcarPlanDeFeria(plan, base, noches);
+        if (abiertoElegir) {
+          elegirDias = el("div", { class: "feria-elegir", role: "group", "aria-label": `Qué noches de ${feria.nombre}` },
+            el("p", { class: "feria-elegir-titulo" }, "¿Qué noche vas? Podés elegir más de una."),
+            el("div", { class: "feria-elegir-dias" }, ...noches.map(([inicio]) => {
+              const dia = el("button", { type: "button", class: "agregar-plan feria-dia-plan", "data-dia-plan": textoFuncion([inicio, true]) });
+              marcarBotonPlan(dia, base.id, inicio);
+              return dia;
+            })),
+            el("button", { type: "button", class: "esp-enlace", "data-feria-plan": feria.id }, "Listo"));
+        }
+      }
+      botones = el("div", { class: "esp-acciones feria-botones" }, invitar, plan);
+    }
+    const nombresHay = datos.ferias.que_hay || {};
     return el("article", { class: `esp-lugar feria${feria.programa ? " con-shows" : ""}`, id: `feria-${feria.id}` },
       el("header", {},
-        el("h5", {}, feria.nombre, feria.programa ? el("span", { class: "feria-insignia" }, "Con espectáculos") : null),
+        botones,
+        el("h5", {}, feria.nombre, feria.programa ? el("span", { class: "feria-insignia" }, "Con espectáculos") : null,
+          etiquetaDistancia(feria.lugar)),
         el("p", { class: "feria-cuando" }, feria.cuando),
         el("p", { class: "esp-dir" }, [lugar.nombre !== feria.nombre ? lugar.nombre : null, lugar.direccion].filter(Boolean).join(" · "),
           " · ", ...enlaces)),
       el("div", { class: "feria-cuerpo" },
-        feria.descripcion ? el("p", { class: "feria-desc" }, feria.descripcion) : null, horario, lista));
+        feria.descripcion ? el("p", { class: "feria-desc" }, feria.descripcion) : null,
+        feria.hay?.length ? el("ul", { class: "feria-hay", "aria-label": "Qué hay" },
+          ...feria.hay.map((c) => el("li", { class: c === vistaFerias.hay ? "elegido" : "" }, nombresHay[c] || c))) : null,
+        elegirDias,
+        horario,
+        ...avisos.map((a) => el("p", { class: "feria-aviso" }, a)),
+        lista));
+  }
+
+  // "＋ Mi plan" de una feria sin día elegido: dice cuántas noches ya están en el plan.
+  function marcarPlanDeFeria(boton, base, noches) {
+    const cuantas = noches.filter(([i]) => plan.has(clavePlan(base.id, i))).length;
+    boton.textContent = cuantas ? `✓ En mi plan${noches.length > 1 ? ` (${cuantas})` : ""}` : "＋ Mi plan";
+    boton.classList.toggle("en-plan", cuantas > 0);
+    boton.title = "Elegí qué noche vas";
+  }
+
+  async function invitarAFeria(feria) {
+    const lugar = datos.lugares[feria.lugar] || {};
+    const url = feria.pagina || porId.get(feria.base)?.url || URL_SITIO;
+    const texto = [
+      `¿Vamos? ${feria.nombre}`,
+      `📅 ${feria.cuando}`,
+      `📍 ${[lugar.nombre !== feria.nombre ? lugar.nombre : null, lugar.direccion].filter(Boolean).join(" · ")}`,
+      `🔗 ${url}`,
+      "",
+      `Lo vi en La Gestoría Cultural: ${URL_SITIO}`,
+    ].join("\n");
+    if (navigator.share) {
+      try {
+        await navigator.share({ title: feria.nombre, text: texto });
+        return;
+      } catch (error) {
+        if (error.name === "AbortError") return;
+      }
+    }
+    window.open(`https://wa.me/?text=${encodeURIComponent(texto)}`, "_blank", "noopener");
+  }
+
+  // Lo que se ve con los filtros de arriba: las ferias de la lista, las de Economía Social (una fila por día) y las
+  // otras actividades, cada cosa con su día.
+  function feriasElegidas() {
+    const dias = diasDeFerias();
+    const enDias = (inicio) => inicio.slice(0, 10) >= hoy && (!dias || dias.includes(inicio.slice(0, 10)));
+    const hay = vistaFerias.hay;
+    const ferias = datos.ferias.ferias.filter((f) => !hay || (f.hay || []).includes(hay));
+    const essSi = !hay || (datos.ferias.hay_ess || []).includes(hay);
+    const ess = (essSi ? datos.ferias.ess || [] : []).map((id) => porId.get(id)).filter(Boolean)
+      .flatMap((e) => e.funciones.filter(([i]) => enDias(i)).map((f) => [e, f]))
+      .sort((a, b) => a[1][0].localeCompare(b[1][0]) || a[0].titulo.localeCompare(b[0].titulo));
+    // Las otras no dicen qué tienen: con un "qué hay" elegido no van.
+    const otras = (hay ? [] : datos.ferias.otras).map((id) => porId.get(id)).filter(Boolean)
+      .flatMap((e) => { const f = e.funciones.find(([i]) => enDias(i)); return f ? [[e, f]] : []; })
+      .sort((a, b) => a[1][0].localeCompare(b[1][0]));
+    return { dias, ferias, ess, otras };
+  }
+
+  function filaEss([e, f]) {
+    const fila = filaDeShow(e, f);
+    const hasta = f[2] ? ` a ${hhmm(f[2])}` : "";
+    fila.querySelector(".esp-hora small").textContent = `${hhmm(f[0])}${hasta} h`.replace(/:00/g, "");
+    const lugar = datos.lugares[e.lugar] || {};
+    fila.querySelector(".esp-titulo").after(el("p", { class: "esp-meta" },
+      [lugar.direccion, lugar.barrio].filter(Boolean).join(" · ") || nombreLugar(e), " ", etiquetaDistancia(e.lugar)));
+    return fila;
+  }
+
+  function filaOtra([e, f]) {
+    const fila = filaDeShow(e, f);
+    fila.querySelector(".esp-cuerpo").append(el("p", { class: "esp-meta" }, nombreLugar(e), " ", etiquetaDistancia(e.lugar)));
+    return fila;
+  }
+
+  function controlesFerias(diasConAlgo, hayPresentes) {
+    const nombreDia = (d, i) => (i === 0 ? "Hoy" : i === 1 ? "Mañana" : `${DIAS[diaSemana(d)]} ${Number(d.slice(8, 10))}`);
+    const dias = el("div", { class: "esp-chips feria-dias" },
+      chip("Todas las fechas", vistaFerias.dia === "todo", { "data-feria-dia": "todo" }),
+      ...rango(hoy, DIAS_DE_FERIAS).map((d, i) => (diasConAlgo.has(d)
+        ? chip(nombreDia(d, i), vistaFerias.dia === d, { "data-feria-dia": d }) : null)).filter(Boolean));
+    const nombresHay = datos.ferias.que_hay || {};
+    const hay = el("div", { class: "esp-chips feria-que-hay" },
+      chip("Todo", !vistaFerias.hay, { "data-feria-hay": "" }),
+      ...Object.keys(nombresHay).filter((c) => hayPresentes.has(c))
+        .map((c) => chip(nombresHay[c], vistaFerias.hay === c, { "data-feria-hay": c })));
+    const modos = el("div", { class: "esp-modos", role: "group", "aria-label": "Cómo ver las ferias" },
+      chip("Lista", vistaFerias.modo === "lista", { "data-feria-modo": "lista" }),
+      chip("Mapa", vistaFerias.modo === "mapa", { "data-feria-modo": "mapa" }));
+    const cerca = "geolocation" in navigator
+      ? el("button", { type: "button", class: `esp-chip feria-cerca${vistaFerias.yo ? " activo" : ""}`, "data-feria-cerca": "",
+        "aria-pressed": String(Boolean(vistaFerias.yo)) },
+      vistaFerias.buscando ? "📍 Buscando…" : vistaFerias.sinUbicacion ? "📍 No se pudo saber dónde estás" : "📍 Cerca mío")
+      : null;
+    return el("div", { class: "esp-controles feria-controles" },
+      el("div", { class: "esp-fila", role: "group", "aria-label": "Qué día" }, el("span", { class: "esp-fila-titulo" }, "Día"), dias),
+      el("div", { class: "esp-fila", role: "group", "aria-label": "Qué hay" }, el("span", { class: "esp-fila-titulo" }, "Qué hay"), hay),
+      el("div", { class: "esp-arriba" }, modos, cerca));
   }
 
   function dibujarFerias() {
     const contenedor = document.querySelector("[data-programa-ferias]");
     if (!contenedor || !datos.ferias) return;
-    const dias = diasDeFerias();
-    const opciones = [["todo", "Todas las fechas"], ["hoy", "Hoy"], ["manana", "Mañana"], ["finde", "Este finde"]];
-    const chips = el("div", { class: "esp-chips feria-dias", role: "group", "aria-label": "Qué día" },
-      ...opciones.map(([clave, texto]) => chip(texto, vistaFerias.dia === clave, { "data-feria-dia": clave })));
-    const tarjetas = datos.ferias.ferias.map((f) => tarjetaDeFeria(f, dias)).filter(Boolean);
-    const enDias = (inicio) => inicio.slice(0, 10) >= hoy && (!dias || dias.includes(inicio.slice(0, 10)));
-    const otras = datos.ferias.otras.map((id) => porId.get(id)).filter(Boolean)
-      .flatMap((e) => { const f = e.funciones.find(([i]) => enDias(i)); return f ? [[e, f]] : []; })
-      .sort((a, b) => a[1][0].localeCompare(b[1][0]));
-    // Las de Economía Social y Solidaria: una fila por día, con el horario, el lugar y el colectivo que la organiza.
-    const ess = (datos.ferias.ess || []).map((id) => porId.get(id)).filter(Boolean)
-      .flatMap((e) => e.funciones.filter(([i]) => enDias(i)).map((f) => [e, f]))
-      .sort((a, b) => a[1][0].localeCompare(b[1][0]) || a[0].titulo.localeCompare(b[0].titulo));
-    const filaEss = ([e, f]) => {
-      const fila = filaDeShow(e, f);
-      const hasta = f[2] ? ` a ${hhmm(f[2])}` : "";
-      fila.querySelector(".esp-hora small").textContent = `${hhmm(f[0])}${hasta} h`.replace(/:00/g, "");
-      const lugar = datos.lugares[e.lugar] || {};
-      fila.querySelector(".esp-titulo").after(el("p", { class: "esp-meta" },
-        [lugar.direccion, lugar.barrio].filter(Boolean).join(" · ") || nombreLugar(e)));
-      return fila;
-    };
-    const essVista = dias ? ess : ess.slice(0, ESS_A_LA_VISTA);
-    const essResto = dias ? [] : ess.slice(ESS_A_LA_VISTA);
-    const resumen = dias
-      ? `${plural(tarjetas.length, "feria")} ${tarjetas.length === 1 ? "abierta" : "abiertas"}${vistaFerias.dia === "hoy" ? " hoy" : ""}.`
-      : `${plural(tarjetas.length, "feria")}: arriba, las que tienen espectáculos.`;
+    // Los días con alguna feria abierta (para los chips) y lo que hay en alguna (para "Qué hay").
+    const diasConAlgo = new Set();
+    for (const f of datos.ferias.ferias) for (const [i] of porId.get(f.base)?.funciones || []) diasConAlgo.add(i.slice(0, 10));
+    for (const id of [...(datos.ferias.ess || []), ...datos.ferias.otras]) {
+      for (const [i] of porId.get(id)?.funciones || []) diasConAlgo.add(i.slice(0, 10));
+    }
+    const hayPresentes = new Set([...datos.ferias.ferias.flatMap((f) => f.hay || []),
+      ...((datos.ferias.ess || []).length ? datos.ferias.hay_ess || [] : [])]);
+    if (vistaFerias.dia !== "todo" && !diasConAlgo.has(vistaFerias.dia)) vistaFerias.dia = "todo";
+
+    const { dias, ferias, ess, otras } = feriasElegidas();
+    let tarjetas = ferias.map((f) => [f, tarjetaDeFeria(f, dias)]).filter(([, t]) => t);
+    const cerca = Boolean(vistaFerias.yo);
+    const lejania = (lugarId) => distanciaA(lugarId) ?? Infinity;
+    if (cerca) {
+      tarjetas = tarjetas.sort((a, b) => lejania(a[0].lugar) - lejania(b[0].lugar));
+      ess.sort((a, b) => lejania(a[0].lugar) - lejania(b[0].lugar) || a[1][0].localeCompare(b[1][0]));
+      otras.sort((a, b) => lejania(a[0].lugar) - lejania(b[0].lugar) || a[1][0].localeCompare(b[1][0]));
+    }
+    const cuantas = tarjetas.length;
+    const queHay = vistaFerias.hay ? ` con ${(datos.ferias.que_hay[vistaFerias.hay] || "").toLowerCase()}` : "";
+    const cuando = !dias ? "" : dias[0] === hoy ? " hoy" : ` el ${tituloDia(dias[0]).toLowerCase()}`;
+    const resumen = `${plural(cuantas, "feria")}${queHay}${dias ? ` ${cuantas === 1 ? "abierta" : "abiertas"}${cuando}` : ""}`
+      + (cerca ? ", de la más cerca a la más lejos." : dias ? "." : ": arriba, las que tienen espectáculos.");
+
+    const arriba = [controlesFerias(diasConAlgo, hayPresentes), el("p", { class: "esp-resumen", "aria-live": "polite" }, resumen)];
+    if (vistaFerias.modo === "mapa") {
+      contenedor.replaceChildren(...arriba, ...vistaMapaFerias(tarjetas.map(([f]) => f), ess, otras, dias));
+      dibujarMapaFerias(tarjetas.map(([f]) => f), ess, otras).catch(() => {
+        mapaFerias.nodo.textContent = "No se pudo cargar el mapa.";
+      });
+      return;
+    }
+    const essVista = dias || cerca ? ess : ess.slice(0, ESS_A_LA_VISTA);
+    const essResto = dias || cerca ? [] : ess.slice(ESS_A_LA_VISTA);
     contenedor.replaceChildren(...[
-      el("div", { class: "esp-controles" }, chips),
-      el("p", { class: "esp-resumen", "aria-live": "polite" }, resumen),
-      el("div", { class: "feria-lista" }, ...tarjetas),
+      ...arriba,
+      el("div", { class: `feria-lista${cerca ? " por-distancia" : ""}` }, ...tarjetas.map(([, t]) => t)),
       ess.length ? el("section", { class: "esp-lugar feria-otras feria-ess" },
         el("header", {}, el("h5", {}, "Ferias de Economía Social y Solidaria"),
           el("p", { class: "esp-dir" }, "Las organiza la Intendencia con colectivos de emprendedores, en plazas y parques de todo Montevideo.")),
@@ -1903,20 +2052,222 @@
           el("ul", { class: "esp-actividades" }, ...essResto.map(filaEss))) : null) : null,
       otras.length ? el("section", { class: "esp-lugar feria-otras" },
         el("header", {}, el("h5", {}, "Más ferias y actividades navideñas")),
-        el("ul", { class: "esp-actividades" }, ...otras.map(([e, f]) => {
-          const fila = filaDeShow(e, f);
-          fila.querySelector(".esp-cuerpo").append(el("p", { class: "esp-meta" }, nombreLugar(e)));
-          return fila;
-        }))) : null,
-      tarjetas.length || otras.length || ess.length ? null : el("p", { class: "especial-sin-programa" }, "Esos días no hay ninguna abierta."),
+        el("ul", { class: "esp-actividades" }, ...otras.map(filaOtra))) : null,
+      tarjetas.length || otras.length || ess.length ? null : el("p", { class: "especial-sin-programa" },
+        vistaFerias.hay ? "Con eso, esos días no hay ninguna abierta." : "Esos días no hay ninguna abierta."),
     ].filter(Boolean));
   }
 
+  // El mapa: un punto por lugar (una feria, una plaza de las de Economía Social, otra actividad), con el color de
+  // su grupo. Tocar un punto (o un nombre de la lista de abajo) abre su tarjeta debajo del mapa.
+  function puntosDeFerias(ferias, ess, otras) {
+    const puntos = new Map();
+    const sumar = (lugarId, grupo, cosa) => {
+      const lugar = datos.lugares[lugarId];
+      if (!lugar || lugar.lat == null) return;
+      if (!puntos.has(lugarId)) puntos.set(lugarId, { grupo, ferias: [], filas: [] });
+      const p = puntos.get(lugarId);
+      if (grupo === "feria") p.grupo = "feria";
+      if (cosa.feria) p.ferias.push(cosa.feria);
+      else p.filas.push(cosa.fila);
+    };
+    for (const f of ferias) sumar(f.lugar, "feria", { feria: f });
+    for (const fila of ess) sumar(fila[0].lugar, "ess", { fila: [...fila, "ess"] });
+    for (const fila of otras) sumar(fila[0].lugar, "otra", { fila: [...fila, "otra"] });
+    return puntos;
+  }
+
+  function vistaMapaFerias(ferias, ess, otras, dias) {
+    const puntos = puntosDeFerias(ferias, ess, otras);
+    if (!mapaFerias.nodo) mapaFerias.nodo = el("div", { class: "mapa esp-mapa esp-mapa-programa feria-mapa" });
+    const nombre = (id) => (puntos.get(id).ferias[0]?.nombre || datos.lugares[id]?.nombre || "");
+    const ids = [...puntos.keys()].sort((a, b) => (vistaFerias.yo ? (distanciaA(a) - distanciaA(b)) : nombre(a).localeCompare(nombre(b), "es")));
+    if (vistaFerias.lugarMapa && !puntos.has(vistaFerias.lugarMapa)) vistaFerias.lugarMapa = null;
+    const grupos = new Set([...puntos.values()].map((p) => p.grupo));
+    const leyenda = el("div", { class: "esp-mapa-leyenda" }, ...GRUPOS_FERIA.filter(([g]) => grupos.has(g))
+      .map(([, color, texto]) => el("span", { class: "esp-mapa-leyenda-item" }, el("span", { class: `punto-leyenda color-${color}` }), texto)));
+    const color = (id) => GRUPOS_FERIA.find(([g]) => g === puntos.get(id).grupo)[1];
+    const lista = el("ul", { class: "esp-mapa-lista" }, ...ids.map((id) => el("li", {},
+      el("button", { type: "button", class: "esp-mapa-lugar", "data-feria-lugar": id, "aria-pressed": String(vistaFerias.lugarMapa === id) },
+        el("span", { class: "esp-mapa-cuantas", "aria-hidden": "true" }, el("i", { class: `color-${color(id)}` })), nombre(id),
+        distanciaA(id) != null ? el("small", {}, ` · ${aDistancia(distanciaA(id))}`) : null))));
+    const panel = el("div", { class: "esp-mapa-panel feria-mapa-panel", "aria-live": "polite" });
+    mapaFerias.panel = panel;
+    mapaFerias.lista = lista;
+    mapaFerias.puntos = puntos;
+    mapaFerias.dias = dias;
+    mapaFerias.color = color;
+    return [
+      el("p", { class: "esp-mapa-sub" }, ids.length ? "Tocá un punto para ver qué hay ahí." : "Con esos filtros no hay ninguna en el mapa."),
+      mapaFerias.nodo, leyenda, panel,
+      ids.length ? el("h4", { class: "esp-mapa-titulo-lista" }, vistaFerias.yo ? "De la más cerca a la más lejos" : "Todas las del mapa") : null,
+      lista,
+    ].filter(Boolean);
+  }
+
+  function elegirEnMapaFerias(id, { mover = false } = {}) {
+    vistaFerias.lugarMapa = id;
+    const { panel, lista, puntos, dias } = mapaFerias;
+    for (const [otro, marcador] of mapaFerias.marcadores) marcador.getElement()?.classList.toggle("elegido", otro === id);
+    for (const b of lista.querySelectorAll("[data-feria-lugar]")) b.setAttribute("aria-pressed", String(b.dataset.feriaLugar === id));
+    const p = id && puntos.get(id);
+    if (!p) {
+      panel.replaceChildren();
+      return;
+    }
+    const lugar = datos.lugares[id] || {};
+    const filas = p.filas.map((fila) => (fila[2] === "ess" ? filaEss(fila) : filaOtra(fila)));
+    panel.replaceChildren(...[
+      ...p.ferias.map((f) => tarjetaDeFeria(f, dias)),
+      filas.length ? el("section", { class: "esp-lugar feria-otras" },
+        el("header", {}, el("h5", {}, lugar.nombre || ""),
+          el("p", { class: "esp-dir" }, lugar.direccion && lugar.direccion !== lugar.nombre ? `${lugar.direccion} · ` : "",
+            el("a", { href: comoLlegar(lugar), target: "_blank", rel: "noopener" }, "Cómo llegar ↗"))),
+        el("ul", { class: "esp-actividades" }, ...filas)) : null,
+      el("button", { type: "button", class: "esp-enlace esp-mapa-cerrar", "data-feria-cerrar": "" }, "Cerrar")].filter(Boolean));
+    if (mover) {
+      mapaFerias.mapa?.panTo([lugar.lat, lugar.lon]);
+      mapaFerias.nodo.scrollIntoView({ behavior: suave(), block: "start" });
+    } else {
+      panel.scrollIntoView({ behavior: suave(), block: "nearest" });
+    }
+    contarUso("ferias-mapa-lugar");
+  }
+
+  async function dibujarMapaFerias() {
+    await cargarLeaflet();
+    const m = mapaFerias;
+    if (!m.mapa) {
+      m.mapa = L.map(m.nodo, { wheelPxPerZoomLevel: 90, dragging: !TACTIL }).setView([-34.895, -56.17], 12);
+      if (TACTIL) activarDosDedos(m.nodo);
+      else activarZoomConRueda(m.nodo);
+      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+      }).addTo(m.mapa);
+      m.capa = L.layerGroup().addTo(m.mapa);
+    }
+    m.mapa.invalidateSize();
+    m.capa.clearLayers();
+    m.marcadores.clear();
+    const ids = [...m.puntos.keys()];
+    for (const id of ids) {
+      const lugar = datos.lugares[id];
+      const p = m.puntos.get(id);
+      const rotulo = p.ferias[0]?.nombre || lugar.nombre;
+      const lado = p.grupo === "feria" ? 30 : 22;
+      const marcador = L.marker([lugar.lat, lugar.lon], {
+        icon: L.divIcon({ className: "punto-programa punto-feria", html: `<span><i class="color-${m.color(id)}"></i></span>`, iconSize: [lado, lado], iconAnchor: [lado / 2, lado / 2] }),
+        title: rotulo, alt: rotulo, keyboard: true, zIndexOffset: p.grupo === "feria" ? 300 : 0,
+      }).bindTooltip(rotulo, { direction: "top", offset: [0, -lado / 2] }).addTo(m.capa);
+      marcador.on("click", () => elegirEnMapaFerias(id));
+      m.marcadores.set(id, marcador);
+    }
+    if (vistaFerias.yo) {
+      if (m.yo) m.yo.setLatLng(vistaFerias.yo);
+      // Un marcador (y no un círculo) para que quede arriba de los puntos de las ferias.
+      else m.yo = L.marker(vistaFerias.yo, { icon: L.divIcon({ className: "yo-feria", iconSize: [20, 20], iconAnchor: [10, 10] }),
+        zIndexOffset: 1000, title: "Estás acá", alt: "Estás acá", interactive: false });
+      m.yo.addTo(m.capa);
+    }
+    // Encuadrar todo cuando el mapa ya tiene tamaño (si la pestaña recién se abrió, puede medir 0 un momento).
+    const encuadrar = () => {
+      if (!m.nodo.clientHeight) return false;
+      m.mapa.invalidateSize();
+      const todos = ids.map((id) => [datos.lugares[id].lat, datos.lugares[id].lon]);
+      if (vistaFerias.yo) todos.push(vistaFerias.yo);
+      if (todos.length) m.mapa.fitBounds(todos, { padding: [28, 28], maxZoom: 15 });
+      return true;
+    };
+    if (m.primera || m.reencuadrar) {
+      if (encuadrar()) m.primera = m.reencuadrar = false;
+      else if ("ResizeObserver" in window && !m.observador) {
+        m.observador = new ResizeObserver(() => { if (encuadrar()) { m.primera = m.reencuadrar = false; m.observador.disconnect(); m.observador = null; } });
+        m.observador.observe(m.nodo);
+      }
+    }
+    elegirEnMapaFerias(vistaFerias.lugarMapa, {});
+  }
+
+  function buscarmeParaFerias() {
+    vistaFerias.buscando = true;
+    vistaFerias.sinUbicacion = false;
+    dibujarFerias();
+    navigator.geolocation.getCurrentPosition((pos) => {
+      vistaFerias.yo = [pos.coords.latitude, pos.coords.longitude];
+      vistaFerias.buscando = false;
+      mapaFerias.reencuadrar = true;
+      contarUso("ferias-cerca");
+      dibujarFerias();
+    }, () => {
+      vistaFerias.buscando = false;
+      vistaFerias.sinUbicacion = true;
+      dibujarFerias();
+    }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 60000 });
+  }
+
   document.getElementById("ferias")?.addEventListener("click", (e) => {
-    const boton = e.target.closest("[data-feria-dia]");
+    // Un día de una feria: lo suma o lo saca el manejador general del plan; después se actualiza el "Mi plan" de arriba.
+    const dia = e.target.closest("[data-dia-plan]");
+    if (dia) {
+      setTimeout(() => {
+        const tarjeta = dia.closest(".feria");
+        const feria = datos.ferias.ferias.find((f) => `feria-${f.id}` === tarjeta?.id);
+        const base = feria && porId.get(feria.base);
+        const boton = tarjeta?.querySelector(".feria-botones [data-feria-plan]");
+        if (base && boton) marcarPlanDeFeria(boton, base, base.funciones.filter(([i]) => i.slice(0, 10) >= hoy));
+      });
+      return;
+    }
+    const boton = e.target.closest("[data-feria-dia], [data-feria-hay], [data-feria-modo], [data-feria-cerca], [data-feria-lugar], [data-feria-cerrar], [data-feria-plan], [data-feria-invitar]");
     if (!boton) return;
-    vistaFerias.dia = boton.dataset.feriaDia;
-    contarUso(`ferias-dia-${vistaFerias.dia}`);
+    const d = boton.dataset;
+    if (d.feriaInvitar) {
+      const feria = datos.ferias.ferias.find((f) => f.id === d.feriaInvitar);
+      if (feria) invitarAFeria(feria);
+      contarUso("ferias-invitar");
+      return;
+    }
+    if (d.feriaPlan) {
+      if (vistaFerias.elegir.has(d.feriaPlan)) vistaFerias.elegir.delete(d.feriaPlan);
+      else {
+        vistaFerias.elegir.add(d.feriaPlan);
+        contarUso("ferias-plan-elegir");
+      }
+      const tarjeta = boton.closest(".feria");
+      const feria = datos.ferias.ferias.find((f) => f.id === d.feriaPlan);
+      const nueva = feria && tarjetaDeFeria(feria, diasDeFerias());
+      if (tarjeta && nueva) {
+        tarjeta.replaceWith(nueva);
+        nueva.querySelector(vistaFerias.elegir.has(d.feriaPlan) ? ".feria-dia-plan" : ".feria-botones [data-feria-plan]")?.focus();
+      }
+      return;
+    }
+    if (d.feriaDia) {
+      vistaFerias.dia = d.feriaDia;
+      mapaFerias.reencuadrar = true;
+      contarUso(`ferias-dia-${["todo", hoy, sumarDias(hoy, 1)].includes(d.feriaDia) ? (d.feriaDia === "todo" ? "todo" : d.feriaDia === hoy ? "hoy" : "manana") : "otro"}`);
+    } else if ("feriaHay" in d) {
+      vistaFerias.hay = d.feriaHay || null;
+      mapaFerias.reencuadrar = true;
+      if (vistaFerias.hay) contarUso(`ferias-hay-${vistaFerias.hay}`);
+    } else if (d.feriaModo) {
+      vistaFerias.modo = d.feriaModo;
+      contarUso(`ferias-modo-${vistaFerias.modo}`);
+    } else if ("feriaCerca" in d) {
+      if (vistaFerias.yo) {
+        vistaFerias.yo = null;
+        mapaFerias.yo?.remove();
+      } else {
+        buscarmeParaFerias();
+        return;
+      }
+    } else if (d.feriaLugar) {
+      elegirEnMapaFerias(d.feriaLugar, { mover: true });
+      return;
+    } else if ("feriaCerrar" in d) {
+      elegirEnMapaFerias(null);
+      return;
+    }
     dibujarFerias();
   });
 

@@ -1188,6 +1188,40 @@ body.imprimiendo .imprimible { display: block; }
   .ferias-cabeza h3 { padding-right: 78px; }
 }
 .feria-ess .feria-resto { padding: 0 14px 10px; }
+/* Los filtros de la pestaña (día, qué hay, lista o mapa, cerca mío) y lo que suman a cada tarjeta. */
+.feria-controles { margin-bottom: 4px; }
+.feria-controles .esp-fila-titulo { width: 4.8em; }
+.feria-controles .esp-arriba { flex-wrap: nowrap; }
+.feria-controles .esp-modos { width: auto; flex: 0 1 240px; }
+.feria-controles .esp-modos .esp-chip { flex: 1; }
+.feria-cerca { min-height: 40px; flex: none; }
+.feria-hay { display: flex; flex-wrap: wrap; gap: 4px 6px; list-style: none; margin: 0 0 8px; padding: 0; }
+.feria-hay li {
+  font-size: 0.78rem; font-weight: 700; padding: 2px 9px; border-radius: 999px;
+  background: color-mix(in srgb, var(--mostaza) 22%, var(--superficie)); border: 1px solid color-mix(in srgb, var(--borde) 30%, transparent);
+}
+.feria-hay li.elegido { background: var(--mostaza); color: var(--tinta); border-color: var(--borde); }
+.feria-aviso { margin: 0 0 8px; font-size: 0.88rem; font-weight: 600; color: var(--coral-texto); }
+.feria-aviso::before { content: "🕘 "; }
+.feria-distancia {
+  display: inline-block; margin-left: 8px; padding: 1px 8px; border-radius: 999px; vertical-align: 2px;
+  font: 700 0.75rem var(--sans); background: var(--cobalto); color: #fff;
+}
+.esp-meta .feria-distancia { margin-left: 2px; vertical-align: 0; }
+/* Invitá y Mi plan, arriba a la derecha de la tarjeta; sin día elegido, Mi plan abre las noches para elegir. */
+.feria > header { display: flow-root; }
+.feria-botones { float: right; margin: 0 0 6px 10px; }
+.feria-elegir {
+  margin: 0 0 10px; padding: 10px 12px; border: 2px solid var(--borde); border-radius: 12px;
+  background: var(--superficie);
+}
+.feria-elegir-titulo { margin: 0 0 8px; font-weight: 700; font-size: 0.9rem; }
+.feria-elegir-dias { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
+.feria-elegir-dias .agregar-plan { margin-left: 0; white-space: nowrap; min-height: 34px; padding: 4px 11px; font-size: 0.85rem; }
+.feria-lista.por-distancia .feria.con-shows { grid-column: auto; }
+.feria-mapa-panel .feria, .feria-mapa-panel .feria-otras { margin-bottom: 10px; }
+.punto-feria span { box-shadow: 2px 2px 0 #18264A; }
+.yo-feria { border-radius: 50%; background: #2F7BF6; border: 3px solid #fff; box-shadow: 0 0 0 2px #18264A; box-sizing: border-box; }
 
 /* Museos en la Noche (`tema = "noche"`): la portada en azul de noche, lisa detrás del texto (se lee mejor), con una
    fachada de museo bajo la luna y las estrellas alrededor del dibujo; el programa, sobre el papel de siempre. En modo oscuro manda el

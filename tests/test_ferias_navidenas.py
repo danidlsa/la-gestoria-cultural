@@ -5,7 +5,7 @@ import pytest
 
 from cartelera import grillas
 from cartelera.scrapers import ferias_navidenas
-from cartelera.sitio.generar import _cuando_feria, pestana_de_la_barra, separar_ferias
+from cartelera.sitio.generar import _avisos_feria, _cuando_feria, pestana_de_la_barra, separar_ferias
 
 FIXTURES = Path(__file__).parent / "fixtures"
 
@@ -37,6 +37,36 @@ def test_los_dias_de_la_semana_limitan_las_funciones():
     funciones = ferias_navidenas.funciones_de_la_feria(mypes, hoy=date(2026, 12, 1))
     assert [f.inicio.day for f in funciones] == [7, 8, 9, 10, 11]
     assert funciones[0].fin.day == 7
+
+
+def test_un_cambio_de_un_dia_cambia_el_horario_o_la_cierra():
+    nocturna = {**IDEAS, "hasta": date(2026, 12, 26), "horario": ["18:00", "24:00"],
+                "cambio": [{"fecha": date(2026, 12, 24), "horario": ["18:00", "21:00"]},
+                           {"fecha": date(2026, 12, 25), "cerrada": True}]}
+    funciones = ferias_navidenas.funciones_de_la_feria(nocturna, hoy=date(2026, 12, 23))
+    assert [f.inicio.day for f in funciones] == [23, 24, 26]
+    assert (funciones[1].fin.day, funciones[1].fin.hour) == (24, 21)
+    assert (funciones[0].fin.day, funciones[0].fin.hour) == (24, 0)
+
+
+def test_los_avisos_del_24_y_el_31():
+    nocturna = {**IDEAS, "desde": date(2026, 12, 4), "hasta": date(2027, 1, 5), "horario": ["18:00", "24:00"]}
+    assert _avisos_feria(nocturna) == [{"texto": "El 24 y el 31 el horario puede cambiar: confirmalo antes de ir",
+                                        "fechas": ["2026-12-24", "2026-12-31"]}]
+    con_dato = {**nocturna, "cambio": [{"fecha": date(2026, 12, 24), "horario": ["18:00", "21:00"]},
+                                       {"fecha": date(2027, 1, 1), "cerrada": True}]}
+    assert [a["texto"] for a in _avisos_feria(con_dato)] == [
+        "El 24, de 18 a 21 h", "El 1 de enero no abre", "El 31 el horario puede cambiar: confirmalo antes de ir"]
+    corta = {**nocturna, "desde": date(2026, 12, 21), "hasta": date(2026, 12, 23)}
+    assert _avisos_feria(corta) == []
+
+
+def test_que_hay_va_en_el_orden_del_filtro_y_las_de_shows_tienen_musica():
+    assert ferias_navidenas.que_hay({"hay": ["comida", "libros"]}) == ["libros", "comida"]
+    assert ferias_navidenas.que_hay({"hay": ["comida"], "programa": True}) == ["comida", "musica"]
+    for feria in ferias_navidenas.cargar():
+        assert set(feria.get("hay", [])) <= ferias_navidenas.QUE_HAY.keys(), feria["id"]
+    assert set(ferias_navidenas.hay_ess()) <= ferias_navidenas.QUE_HAY.keys()
 
 
 def test_una_feria_que_ya_termino_no_es_evento():
