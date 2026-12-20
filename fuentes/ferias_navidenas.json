@@ -1,9 +1,11 @@
 {
  "fuente": "ferias_navidenas",
- "corrida": "2026-12-19T16:41:04.507171-03:00",
+ "corrida": "2026-12-19T21:12:27.847446-03:00",
  "ok": true,
  "cantidad": 21,
- "errores": [],
+ "errores": [
+  "ideas: no se pudo leer la grilla (RuntimeError: @ideasmasferia: (#4) Application request limit reached)"
+ ],
  "eventos": [
   {
    "fuente": "ferias_navidenas",

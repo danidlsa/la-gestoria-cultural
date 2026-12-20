@@ -1,8 +1,8 @@
 {
  "fuente": "cinemateca",
- "corrida": "2026-12-19T16:33:16.242610-03:00",
+ "corrida": "2026-12-19T21:01:03.035898-03:00",
  "ok": true,
- "cantidad": 17,
+ "cantidad": 16,
  "errores": [],
  "eventos": [
   {
@@ -23,13 +23,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-19T15:30:00-03:00",
-     "fin": "2026-12-19T17:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-20T15:30:00-03:00",
      "fin": "2026-12-20T17:00:00-03:00",
@@ -132,13 +125,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-19T15:35:00-03:00",
-     "fin": "2026-12-19T17:33:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-20T15:35:00-03:00",
      "fin": "2026-12-20T17:33:00-03:00",
      "sin_hora": false,
@@ -218,13 +204,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-19T16:15:00-03:00",
-     "fin": "2026-12-19T18:36:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-20T16:15:00-03:00",
      "fin": "2026-12-20T18:36:00-03:00",
@@ -319,13 +298,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-19T17:50:00-03:00",
-     "fin": "2026-12-19T19:19:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-20T17:50:00-03:00",
      "fin": "2026-12-20T19:19:00-03:00",
@@ -916,86 +888,6 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "cinemateca",
-   "id_externo": "9739",
-   "url": "https://cinemateca.org.uy/peliculas/9739",
-   "titulo": "Los miedos",
-   "categoria": "cine",
-   "categoria_segura": true,
-   "descripcion_corta": "De Alejandro Doria. Una peste invade las ciudades y obliga a un heterogéneo grupo de personajes a escapar en dirección al sur. Si en su anterior La isla la intención alegórica de Doria se organizaba en torno a la idea del encierro, en Los miedos esa misma intención se desplegó hacia paisajes…",
-   "lugar": {
-    "nombre": "Cinemateca",
-    "direccion": "Bartolomé Mitre 1236",
-    "lat": -34.908515,
-    "lon": -56.2008552,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-19T17:20:00-03:00",
-     "fin": "2026-12-19T18:59:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 480.0,
-    "hasta": 480.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cinemateca.org.uy/peliculas/9739",
-     "via": "cinemateca"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socios Cinemateca",
-     "tipo": "Precio de socio",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "BROU",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Udelar",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Antel",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    }
-   ],
-   "imagen_url": "https://cinemateca.org.uy/web/image/kc_cinema.film/40937/image_still_binary",
-   "productor": "Cinemateca Uruguaya",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Peña Programa: Archivo Infinito",
    "etiquetas": [],
    "muestra": false,
    "hasta": null,

@@ -1,217 +1,10 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-19T16:30:31.776873-03:00",
+ "corrida": "2026-12-19T20:55:37.277093-03:00",
  "ok": true,
- "cantidad": 72,
- "errores": [
-  "https://tickantel.com.uy/ng/espectaculo/40022081/quevedo: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-Quevedo?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
- ],
+ "cantidad": 71,
+ "errores": [],
  "eventos": [
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021983",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021983/la-hija-condor",
-   "titulo": "La hija cóndor",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "“LA HIJA CÓNDOR” Clara (Marisol Vallejos Montaño) es una joven quechua de 19 años que vive en medio de las montañas de Los Andes, en Ayopaya, junto a su anciana madre adoptiva Ana (María Magdalena Sanizo). Ana es la partera de las comunidades quechuas de la zona y Clara, por designio tradicional…",
-   "lugar": {
-    "nombre": "Auditorio Nelly Goitiño",
-    "direccion": null,
-    "lat": -34.90642,
-    "lon": -56.19628,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-19T17:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 400.0,
-    "hasta": 400.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021983/la-hija-condor",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021983/700_x_390_lhc.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40022017",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40022017/abrazo",
-   "titulo": "Abrazo",
-   "categoria": "danza",
-   "categoria_segura": false,
-   "descripcion_corta": "ABRAZO La nueva obra del colectivo de danza inclusivo PRIMOR, que junto a la banda OTROS INDIOS celebran el tango como lenguaje de encuentro, identidad y fusión cultural, promoviendo equidad, creatividad y acceso interseccional a la cultura. Apta para todo público. La obra cuenta con recursos de…",
-   "lugar": {
-    "nombre": "Auditorio Adela Reta",
-    "direccion": null,
-    "lat": -34.90428,
-    "lon": -56.19871,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-19T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-20T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 650.0,
-    "hasta": 650.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40022017/abrazo",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022017/Banner_(83).png",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40022020",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40022020/la-mujer-del-rio",
-   "titulo": "La mujer del río",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "LA MUJER DEL RÍO Érica intenta reconstruir su vida junto a su hija tras un pasado marcado por la violencia. La salida de prisión de su ex pareja reabre heridas que parecían cerradas y la enfrenta nuevamente a un vínculo del que creía haber salido. Coproducción argentino-uruguaya entre Banda Aparte…",
-   "lugar": {
-    "nombre": "Auditorio Nelly Goitiño",
-    "direccion": null,
-    "lat": -34.90642,
-    "lon": -56.19628,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-19T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 400.0,
-    "hasta": 400.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40022020/la-mujer-del-rio",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022020/700_x_390_lmdr.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40020133",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40020133/bns-el-cascanueces",
-   "titulo": "BNS - El Cascanueces",
-   "categoria": "danza",
-   "categoria_segura": false,
-   "descripcion_corta": "Vuelve uno de los ballets más queridos por nuestro público, presentando en esta temporada una nueva producción de los Talleres del Auditorio para una creación coreográfica de Rosina Gil. La fantasía de este ballet, que atrae a público de todas las edades, en un estreno absoluto para la compañía…",
-   "lugar": {
-    "nombre": "Auditorio Adela Reta",
-    "direccion": null,
-    "lat": -34.90428,
-    "lon": -56.19871,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-19T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    },
-    {
-     "inicio": "2026-12-20T17:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40020133/bns-el-cascanueces",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020133/Banner_nuevo.png",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
   {
    "fuente": "tickantel",
    "id_externo": "40022078",
@@ -358,6 +151,57 @@
   },
   {
    "fuente": "tickantel",
+   "id_externo": "40020133",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40020133/bns-el-cascanueces",
+   "titulo": "BNS - El Cascanueces",
+   "categoria": "danza",
+   "categoria_segura": false,
+   "descripcion_corta": "Vuelve uno de los ballets más queridos por nuestro público, presentando en esta temporada una nueva producción de los Talleres del Auditorio para una creación coreográfica de Rosina Gil. La fantasía de este ballet, que atrae a público de todas las edades, en un estreno absoluto para la compañía…",
+   "lugar": {
+    "nombre": "Auditorio Adela Reta",
+    "direccion": null,
+    "lat": -34.90428,
+    "lon": -56.19871,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-19T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": true
+    },
+    {
+     "inicio": "2026-12-20T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": true
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40020133/bns-el-cascanueces",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020133/Banner_nuevo.png",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
    "id_externo": "40021985",
    "url": "https://tickantel.com.uy/ng/espectaculo/40021985/almudena",
    "titulo": "Almudena",
@@ -396,6 +240,62 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021985/700_x_390_a.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022017",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022017/abrazo",
+   "titulo": "Abrazo",
+   "categoria": "danza",
+   "categoria_segura": false,
+   "descripcion_corta": "ABRAZO La nueva obra del colectivo de danza inclusivo PRIMOR, que junto a la banda OTROS INDIOS celebran el tango como lenguaje de encuentro, identidad y fusión cultural, promoviendo equidad, creatividad y acceso interseccional a la cultura. Apta para todo público. La obra cuenta con recursos de…",
+   "lugar": {
+    "nombre": "Auditorio Adela Reta",
+    "direccion": null,
+    "lat": -34.90428,
+    "lon": -56.19871,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-19T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-20T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 650.0,
+    "hasta": 650.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022017/abrazo",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022017/Banner_(83).png",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -3594,6 +3494,50 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021894/BANNER-YERAI.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022081",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022081/quevedo",
+   "titulo": "Quevedo",
+   "categoria": "carnaval",
+   "categoria_segura": false,
+   "descripcion_corta": "El Antel Arena se convierte en una verbena canaria el 25 de abril de 2027. Quevedo llega a Uruguay con EL BAIFO, el álbum que permaneció seis semanas consecutivas en el número uno de España y logró posicionar diez canciones simultáneamente en el Top 10, además de todos los grandes éxitos de su…",
+   "lugar": {
+    "nombre": "Antel Arena",
+    "direccion": null,
+    "lat": -34.8629904,
+    "lon": -56.1535167,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-04-25T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022081/quevedo",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022081/QUEVEDO-BANNER.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],

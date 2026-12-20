@@ -1,9 +1,11 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-19T16:39:22.091634-03:00",
+ "corrida": "2026-12-19T21:10:20.039974-03:00",
  "ok": true,
- "cantidad": 40,
- "errores": [],
+ "cantidad": 35,
+ "errores": [
+  "Meta cortó por límite de pedidos: 10 cuentas sin leer (van primero la próxima vez)"
+ ],
  "eventos": [
   {
    "fuente": "instagram_bares",
@@ -69,13 +71,6 @@
     "instagram": "sala_zitarrosa"
    },
    "funciones": [
-    {
-     "inicio": "2026-12-19T15:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-26T15:30:00-03:00",
      "fin": null,
@@ -396,150 +391,6 @@
   },
   {
    "fuente": "instagram_bares",
-   "id_externo": "descubri_montevideo-20261219",
-   "url": "https://www.instagram.com/p/Dg-NlEuRW1l/",
-   "titulo": "Descubrí Montevideo: En este sábado 19/12, no te podés perder el último caminatour del año",
-   "categoria": "tour",
-   "categoria_segura": true,
-   "descripcion_corta": "¡En este sábado 19/12, no te podés perder el último caminatour del año! En el marco de Sábados en Ciudad Vieja, te invitamos a recorrer y redescubrir el casco histórico de una manera diferente, explorando las rutas culturales creadas por la División Turismo: Latido Afro, Mirada Benedetti, \"Me…",
-   "lugar": {
-    "nombre": "Teatro Solís",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-19T14:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-19T17:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/Dg-NlEuRW1l/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/1b9e76643ffb.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "orugalibros-20261219",
-   "url": "https://www.instagram.com/p/Dg9A3rclv4Y/",
-   "titulo": "Oruga libros: Presentación de “El zapato aventurero”",
-   "categoria": "humor",
-   "categoria_segura": false,
-   "descripcion_corta": "Viaja, viaja ese zapato, ¿qué será, será en un rato? Esta aventura viajó desde el kamishibai para tener ahora también forma de libro. Saben que ellas son parte de Oruga y qué mejor manera de terminar el año con ellas y un nuevo libro! euge.chanes y lourmedina_ilustradora presentan El zapato…",
-   "lugar": {
-    "nombre": "Oruga Libros",
-    "direccion": "Constituyente 2022",
-    "lat": null,
-    "lon": null,
-    "barrio": "Parque Rodó",
-    "alternativas": [],
-    "instagram": "orugalibros"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-19T16:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/Dg9A3rclv4Y/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/03796e694b90.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "cultus_uy-20261219",
-   "url": "https://www.instagram.com/p/DhBkreIGLhj/",
-   "titulo": "Casa Cultus: Ciudad Vieja se encuentra con el arte, la música y la cultura",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Este sábado, Ciudad Vieja se encuentra con el arte, la música y la cultura. El sábado 19 de diciembre, diferentes espacios del casco histórico de Montevideo abrirán sus puertas con propuestas para disfrutar, recorrer y descubrir la riqueza cultural del barrio. CASA CULTUS – Piedras 604 Ensamble…",
-   "lugar": {
-    "nombre": "Casa Cultus",
-    "direccion": "Piedras 604",
-    "lat": null,
-    "lon": null,
-    "barrio": "Ciudad Vieja",
-    "alternativas": [],
-    "instagram": "cultus_uy"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-19T17:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DhBkreIGLhj/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/1e0a7679417c.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
    "id_externo": "municipiofmvd-20261219",
    "url": "https://www.instagram.com/reel/DhGg2XPCVJl/",
    "titulo": "Municipio F: Solsticio",
@@ -557,9 +408,9 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-19T17:00:00-03:00",
+     "inicio": "2026-12-19T00:00:00-03:00",
      "fin": null,
-     "sin_hora": false,
+     "sin_hora": true,
      "sala": null,
      "agotada": false
     }
@@ -578,94 +429,6 @@
    ],
    "beneficios": [],
    "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/e9d4efbda525.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "paseo_cultural_ciudad_vieja-20261219",
-   "url": "https://www.instagram.com/p/DhGuRK8pNMv/",
-   "titulo": "Paseo Cultural Ciudad Vieja: CHAU 2026",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "repost cultus_uy Este sábado Ciudad Vieja se encuentra con el arte, la música y la cultura. El sábado 19 de diciembre, diferentes espacios del Casco histórico de Montevideo abrirán sus puertas con propuestas para disfrutar, recorrer y descubrir la riqueza cultural del barrio. CASA CULTUS Piedras…",
-   "lugar": {
-    "nombre": "Casa Cultus",
-    "direccion": "Piedras 604",
-    "lat": null,
-    "lon": null,
-    "barrio": "Ciudad Vieja",
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-19T17:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DhGuRK8pNMv/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/53dd83d94501.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "municipiogmvd-20261219",
-   "url": "https://www.instagram.com/reel/DhJDZE6R4rB/",
-   "titulo": "Municipio G: Próxima Parada: Parque Andalucía",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "¡Próxima Parada: Parque Andalucía! ¡Se viene una nueva jornada para encontrarnos y disfrutar de nuestros espacios públicos! Esta vez celebramos la inauguración de las obras realizadas en el Parque Andalucía. Hoy sábado 19 de diciembre Parque Andalucía (a pasitos de Av. Millán). Actividades a partir…",
-   "lugar": {
-    "nombre": "Parque Andalucía",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-19T18:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/reel/DhJDZE6R4rB/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/f58914a5d97d.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
