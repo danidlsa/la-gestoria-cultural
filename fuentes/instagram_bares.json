@@ -1,8 +1,8 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-20T15:35:41.659075-03:00",
+ "corrida": "2026-12-20T21:39:35.148383-03:00",
  "ok": true,
- "cantidad": 29,
+ "cantidad": 33,
  "errores": [],
  "eventos": [
   {
@@ -940,6 +940,57 @@
   },
   {
    "fuente": "instagram_bares",
+   "id_externo": "finisterrebaruy-20261224",
+   "url": "https://www.instagram.com/p/DhJU_0An76n/",
+   "titulo": "finisterrebaruy: 24 EN EL FINI",
+   "categoria": "fiesta",
+   "categoria_segura": false,
+   "descripcion_corta": "Se acerca otro 24 de diciembre y nos encanta celebrarlo como de costumbre cablequemado_ estará musicalizando la tarde, así que calenta bien esos motores, porque será hasta abajo y más Acordarte de traer tu vaso, toda la basura que podamos reducir siempre ayuda Y obvio tráete a esxs amigxs a lxs que…",
+   "lugar": {
+    "nombre": "Finisterre Bar Cooperativo",
+    "direccion": "Rodó y Gaboto",
+    "lat": -34.904705,
+    "lon": -56.177463,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": "finisterrebaruy"
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-24T13:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/DhJU_0An76n/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/c24c3cdb81dd.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [
+    "bar"
+   ],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
    "id_externo": "theshannonuy-20261224",
    "url": "https://www.instagram.com/p/Dga78a_qUXS/",
    "titulo": "The Shannon: BRINDIS DE NAVIDAD",
@@ -1360,14 +1411,72 @@
   },
   {
    "fuente": "instagram_bares",
-   "id_externo": "laventoleracandombe-20261220",
-   "url": "https://www.instagram.com/reel/DhB5iRhBg05/",
-   "titulo": "DesfiLa Ventolera y Los Ticholos",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "Este domingo! DesfiLa Ventolera el último del 2026! Y en el Parque Mauá!! ENTRADA GRATUITA A partir de 18h. No se lo pierdan! Producción laventoleracandombe Banda invitada los_ticholos Feria expo.macamba Apoya montevideoim Auspician Pilsen Oficio Taller de Café Tercer Espacio",
+   "id_externo": "escalahumana.arte-20261212",
+   "url": "https://www.instagram.com/reel/DhIkC9DI42Y/",
+   "titulo": "Colectivo Escala Humana: REMOLINO 2",
+   "categoria": "exposicion",
+   "categoria_segura": false,
+   "descripcion_corta": "REMOLINO 2 Hasta el 23 de diciembre les esperamos en el Molino de Pérez. 34 artistas de Uruguay y Argentina exponen y venden 2 colecciones de Artesanías y Arte Popular en exhibición Talleres (sábado 19 y domingo 20) Música para cerrar el sábado y el domingo 12 al 23 de diciembre 17 a 21:30 h…",
    "lugar": {
-    "nombre": "Parque Mauá",
+    "nombre": "Molino de Pérez",
+    "direccion": "Pasaje Arq. Juan Veltroni",
+    "lat": -34.8941793,
+    "lon": -56.0905563,
+    "barrio": "Malvín",
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-21T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-22T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-23T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/reel/DhIkC9DI42Y/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
+   "id_externo": "cerveceria_viejachela-20261224",
+   "url": "https://www.instagram.com/p/DgNtd-FMabi/",
+   "titulo": "Vieja Chela: DJ invitado: rodrigonzalez_dj",
+   "categoria": "fiesta",
+   "categoria_segura": false,
+   "descripcion_corta": "¡24 DE DICIEMBRE EN VIEJA CHELA! ¡Cortamos la calle para arrancar la Navidad como se debe! Birra fría, buena música y la mejor energía en la vereda. DJ invitado: rodrigonzalez_dj Horario: de 12:00 a 18:00 hs Reservá tu lugar al privado antes de que se agoten. ¡Te esperamos!",
+   "lugar": {
+    "nombre": "Vieja Chela",
     "direccion": null,
     "lat": null,
     "lon": null,
@@ -1377,7 +1486,51 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-20T18:00:00-03:00",
+     "inicio": "2026-12-24T12:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/DgNtd-FMabi/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/90a03b524dad.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
+   "id_externo": "osopardo.uy-20261224",
+   "url": "https://www.instagram.com/p/DgN_G9shGaW/",
+   "titulo": "Oso Pardo: Navidad es en el Oso con Sonidero Mandinga",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": "Navidad es en el Oso El 24 a la noche tenemos compromisos. Al mediodía, tenemos prioridades Burgers, birritas y Sonidero Mandiga poniendo la música para gozarla. 24 de diciembre, desde las 12 hs. Entrada libre Obligado 1317 Reservá tu mesa, que se llena! sonideromandinga",
+   "lugar": {
+    "nombre": "Oso Pardo",
+    "direccion": "Obligado 1317",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-24T12:00:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
@@ -1392,12 +1545,56 @@
    },
    "entradas": [
     {
-     "url": "https://www.instagram.com/reel/DhB5iRhBg05/",
+     "url": "https://www.instagram.com/p/DgN_G9shGaW/",
      "via": "instagram"
     }
    ],
    "beneficios": [],
-   "imagen_url": null,
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/a76399992771.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
+   "id_externo": "volveminegra-20261224",
+   "url": "https://www.instagram.com/p/Dg54ndXM6aK/",
+   "titulo": "Volve Mi Negra: Navidad al mediodía",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": "Line up listo Nos vemos el 24 al medio día Rambla club de golf",
+   "lugar": {
+    "nombre": "Rambla club de golf",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-24T12:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/Dg54ndXM6aK/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/b47c217a2ebb.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
