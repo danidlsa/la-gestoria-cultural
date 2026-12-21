@@ -1,8 +1,8 @@
 {
  "fuente": "redtickets",
- "corrida": "2026-12-21T13:36:59.378265-03:00",
+ "corrida": "2026-12-21T17:20:19.286250-03:00",
  "ok": true,
- "cantidad": 159,
+ "cantidad": 162,
  "errores": [],
  "eventos": [
   {
@@ -23,13 +23,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-21T10:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-21T14:00:00-03:00",
      "fin": null,
@@ -178,13 +171,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-21T10:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-21T14:00:00-03:00",
      "fin": null,
      "sin_hora": false,
@@ -332,13 +318,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-21T10:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-21T14:00:00-03:00",
      "fin": null,
      "sin_hora": false,
@@ -471,20 +450,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-21T10:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-21T11:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-21T11:30:00-03:00",
      "fin": null,
@@ -1537,55 +1502,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35470",
-   "url": "https://www.redtickets.uy/evento/TROTSKY-VENGARAN--Noche-de-los-deseos-en-Live-Era/35470/",
-   "titulo": "TROTSKY VENGARÁN - Noche de los deseos en Live Era",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "A pedido del público TROTSKY VENGARÁN repite su clásica “Noche de los Deseos” en Live Era, bien de cerca. Nuevamente con una lista de temas extensa, integrada mayormente por canciones pedidas por el público, que mezcla clásicos con temas nuevos y joyas escondidas de su extenso repertorio. Para los…",
-   "lugar": {
-    "nombre": "Live Era",
-    "direccion": "Uruguay 960, 11200 Montevideo, Departame",
-    "lat": -34.903487,
-    "lon": -56.195803,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-21T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    }
-   ],
-   "precio": {
-    "desde": 880.0,
-    "hasta": 880.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/TROTSKY-VENGARAN--Noche-de-los-deseos-en-Live-Era/35470/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/22ebd8a6-63ef-4999-9c2d-65cf95e476d3_Event_0.jpg",
-   "productor": "Live Era",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "34965",
    "url": "https://www.redtickets.uy/evento/MOCCHI-CIERRA-EL-ANO-EN-LA-SALA-CAMACUA/34965/",
    "titulo": "MOCCHI CIERRA EL AÑO EN LA SALA CAMACUÁ",
@@ -1638,6 +1554,55 @@
    ],
    "imagen_url": "https://files.redtickets.uy/imagenes/0f2b56cc-ea05-481c-a765-9d006c753bfb_Event_34965.jpg",
    "productor": "Sala Camacuá",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35470",
+   "url": "https://www.redtickets.uy/evento/TROTSKY-VENGARAN--Noche-de-los-deseos-en-Live-Era/35470/",
+   "titulo": "TROTSKY VENGARÁN - Noche de los deseos en Live Era",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "A pedido del público TROTSKY VENGARÁN repite su clásica “Noche de los Deseos” en Live Era, bien de cerca. Nuevamente con una lista de temas extensa, integrada mayormente por canciones pedidas por el público, que mezcla clásicos con temas nuevos y joyas escondidas de su extenso repertorio. Para los…",
+   "lugar": {
+    "nombre": "Live Era",
+    "direccion": "Uruguay 960, 11200 Montevideo, Departame",
+    "lat": -34.903487,
+    "lon": -56.195803,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-21T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": true
+    }
+   ],
+   "precio": {
+    "desde": 880.0,
+    "hasta": 880.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/TROTSKY-VENGARAN--Noche-de-los-deseos-en-Live-Era/35470/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/22ebd8a6-63ef-4999-9c2d-65cf95e476d3_Event_0.jpg",
+   "productor": "Live Era",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -1997,55 +1962,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35114",
-   "url": "https://www.redtickets.uy/evento/PABLO-COCINA-y-KIMBA-PINTOS-en-TEATRON-CENA--SHOW--BAILE/35114/",
-   "titulo": "PABLO COCINA y KIMBA PINTOS en TEATRÓN: CENA - SHOW - BAILE",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "🎶✨ PABLO COCINA y KIMBA PINTOS llegan a Teatrón ✨🎶 Una noche para cantar, bailar y disfrutar con amigos. Música en vivo, buena energía y la mejor gastronomía en un solo lugar. 📅 23 de diciembre 🕘 21 hs 📍 Teatrón – Espacio de Arte y Gastronomía: Av. Rivera 3406 INFORMACIÓN IMPORTANTE SOBRE TUS…",
-   "lugar": {
-    "nombre": "Teatrón",
-    "direccion": "Av.Gral Rivera 3406, 11300 Montevideo, D",
-    "lat": -34.902037,
-    "lon": -56.140804,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-23T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 385.0,
-    "hasta": 3570.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/PABLO-COCINA-y-KIMBA-PINTOS-en-TEATRON-CENA--SHOW--BAILE/35114/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/e3834755-7cc6-40cf-8ac7-40ab4acf3328_Event_35114.jpg",
-   "productor": "TEATRON",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "27639",
    "url": "https://www.redtickets.uy/evento/EL-CLUB-DEL-LOBO---Jam/27639/",
    "titulo": "EL CLUB DEL LOBO + Jam",
@@ -2134,6 +2050,55 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/cd520207-1e58-4b0a-8f82-d38d38054fb0_Event_35386.jpg",
    "productor": "La Cretina",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35114",
+   "url": "https://www.redtickets.uy/evento/PABLO-COCINA-y-KIMBA-PINTOS-en-TEATRON-CENA--SHOW--BAILE/35114/",
+   "titulo": "PABLO COCINA y KIMBA PINTOS en TEATRÓN: CENA - SHOW - BAILE",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "🎶✨ PABLO COCINA y KIMBA PINTOS llegan a Teatrón ✨🎶 Una noche para cantar, bailar y disfrutar con amigos. Música en vivo, buena energía y la mejor gastronomía en un solo lugar. 📅 23 de diciembre 🕘 21 hs 📍 Teatrón – Espacio de Arte y Gastronomía: Av. Rivera 3406 INFORMACIÓN IMPORTANTE SOBRE TUS…",
+   "lugar": {
+    "nombre": "Teatrón",
+    "direccion": "Av.Gral Rivera 3406, 11300 Montevideo, D",
+    "lat": -34.902037,
+    "lon": -56.140804,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-23T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 385.0,
+    "hasta": 3570.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/PABLO-COCINA-y-KIMBA-PINTOS-en-TEATRON-CENA--SHOW--BAILE/35114/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/e3834755-7cc6-40cf-8ac7-40ab4acf3328_Event_35114.jpg",
+   "productor": "TEATRON",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -2242,55 +2207,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35359",
-   "url": "https://www.redtickets.uy/evento/Tarde-Buena/35359/",
-   "titulo": "Tarde Buena",
-   "categoria": "fiesta",
-   "categoria_segura": true,
-   "descripcion_corta": "🎄🍻 ¡SE VIENE OTRA EDICIÓN DE LA TARDE BUENA! 🍻🎄 Hay clásicos que se disfrutan y otros que se esperan todo el año… ❤️ Vuelve la Tarde Buena, ese encuentro que ya es parte del barrio, para brindar, compartir, disfrutar de buena música y, sobre todo, volver a encontrarnos con nuestra hermosa…",
-   "lugar": {
-    "nombre": "Hotel del Prado",
-    "direccion": "Av. Gabriela Mistral 4223, 11900 Montevi",
-    "lat": -34.85503,
-    "lon": -56.207084,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-24T12:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/Tarde-Buena/35359/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/43a0321c-7199-42f1-9fb1-251e5fcd9466_Event_35359.jpg",
-   "productor": "pradobierhaus@gmail.com",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35351",
    "url": "https://www.redtickets.uy/evento/NAVIDAD---CORDON-BEER/35351/",
    "titulo": "NAVIDAD -  CORDON BEER",
@@ -2330,6 +2246,55 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/b259aa70-8bbf-423d-a0b7-655e2a5b9a6f_Event_35351.jpg",
    "productor": "Cordon Beer",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35359",
+   "url": "https://www.redtickets.uy/evento/Tarde-Buena/35359/",
+   "titulo": "Tarde Buena",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": "🎄🍻 ¡SE VIENE OTRA EDICIÓN DE LA TARDE BUENA! 🍻🎄 Hay clásicos que se disfrutan y otros que se esperan todo el año… ❤️ Vuelve la Tarde Buena, ese encuentro que ya es parte del barrio, para brindar, compartir, disfrutar de buena música y, sobre todo, volver a encontrarnos con nuestra hermosa…",
+   "lugar": {
+    "nombre": "Hotel del Prado",
+    "direccion": "Av. Gabriela Mistral 4223, 11900 Montevi",
+    "lat": -34.85503,
+    "lon": -56.207084,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-24T12:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/Tarde-Buena/35359/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/43a0321c-7199-42f1-9fb1-251e5fcd9466_Event_35359.jpg",
+   "productor": "pradobierhaus@gmail.com",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -2640,55 +2605,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35131",
-   "url": "https://www.redtickets.uy/evento/Permitidos-Navidad/35131/",
-   "titulo": "Permitidos Navidad",
-   "categoria": "fiesta",
-   "categoria_segura": true,
-   "descripcion_corta": "PERMITIDOS NAVIDAD 🎄🍒 En Navidad, después del brindis, nos vemos en Lotus, bajo las torres del WTC. Juntá a tus amigos, elegí el outfit y vení a bailar hasta que amanezca. Y si te cruzás con esa persona… bueno, es Navidad. Portarse bien era hasta el brindis 🥂🤫",
-   "lugar": {
-    "nombre": "Lotus Club",
-    "direccion": "Contador Luis E. Lecueder 3536, 11300 Mo",
-    "lat": -34.904232,
-    "lon": -56.136056,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-24T23:59:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 460.0,
-    "hasta": 575.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/Permitidos-Navidad/35131/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/ea2ddb1b-e265-41fd-b02b-fb8283582c72_Event_0.jpg",
-   "productor": "Lotus Club",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35703",
    "url": "https://www.redtickets.uy/evento/NAVIDAD-en-El-Club-de-El-Viejo-Oeste/35703/",
    "titulo": "NAVIDAD en El Club de El Viejo Oeste",
@@ -2728,6 +2644,55 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/e4f877da-2af8-4613-b094-1acd0e5e2a6b_Event_35703.jpg",
    "productor": "Sala Botanica",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35131",
+   "url": "https://www.redtickets.uy/evento/Permitidos-Navidad/35131/",
+   "titulo": "Permitidos Navidad",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": "PERMITIDOS NAVIDAD 🎄🍒 En Navidad, después del brindis, nos vemos en Lotus, bajo las torres del WTC. Juntá a tus amigos, elegí el outfit y vení a bailar hasta que amanezca. Y si te cruzás con esa persona… bueno, es Navidad. Portarse bien era hasta el brindis 🥂🤫",
+   "lugar": {
+    "nombre": "Lotus Club",
+    "direccion": "Contador Luis E. Lecueder 3536, 11300 Mo",
+    "lat": -34.904232,
+    "lon": -56.136056,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-24T23:59:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 460.0,
+    "hasta": 575.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/Permitidos-Navidad/35131/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/ea2ddb1b-e265-41fd-b02b-fb8283582c72_Event_0.jpg",
+   "productor": "Lotus Club",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -2787,55 +2752,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "34721",
-   "url": "https://www.redtickets.uy/evento/NO-SLEEP-pres-CHRISTMAS-SESSION--OSCAR-L--WESKA/34721/",
-   "titulo": "NO SLEEP pres. CHRISTMAS SESSION | OSCAR L & WESKA",
-   "categoria": "fiesta",
-   "categoria_segura": true,
-   "descripcion_corta": null,
-   "lugar": {
-    "nombre": "The Cube",
-    "direccion": "Rincón 687",
-    "lat": -34.905411,
-    "lon": -56.201545,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-25T02:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 750.0,
-    "hasta": 1650.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/NO-SLEEP-pres-CHRISTMAS-SESSION--OSCAR-L--WESKA/34721/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/e290c055-2ec5-4814-8abb-b22a412b5221_Event_34721.jpg",
-   "productor": "No Sleep Club",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35283",
    "url": "https://www.redtickets.uy/evento/DANZERIA--AREA-T--CHRISTMAS-EDITION/35283/",
    "titulo": "DANZERÍA × ÁREA T — CHRISTMAS EDITION",
@@ -2885,6 +2801,55 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "34721",
+   "url": "https://www.redtickets.uy/evento/NO-SLEEP-pres-CHRISTMAS-SESSION--OSCAR-L--WESKA/34721/",
+   "titulo": "NO SLEEP pres. CHRISTMAS SESSION | OSCAR L & WESKA",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "The Cube",
+    "direccion": "Rincón 687",
+    "lat": -34.905411,
+    "lon": -56.201545,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-25T02:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 750.0,
+    "hasta": 1650.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/NO-SLEEP-pres-CHRISTMAS-SESSION--OSCAR-L--WESKA/34721/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/e290c055-2ec5-4814-8abb-b22a412b5221_Event_34721.jpg",
+   "productor": "No Sleep Club",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "35059",
    "url": "https://www.redtickets.uy/evento/Almuerzo-buffet-Navidad-Polo-Bamba-Skybar-piso-10/35059/",
    "titulo": "Almuerzo buffet Navidad, Polo Bamba Skybar, piso 10",
@@ -2924,6 +2889,55 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/eeb91313-4bd9-4ebf-862e-737b21fe9d01_Event_35059.jpg",
    "productor": "Hotel Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35647",
+   "url": "https://www.redtickets.uy/evento/VIERNES-2512-EN-EL-VIEJO-OESTE/35647/",
+   "titulo": "VIERNES 25.12 EN EL VIEJO OESTE",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": "🎅🔥 REZACÓN DE NAVIDAD 🔥🎅 ¡La Navidad se sigue festejando en El Viejo Oeste! 🎄🥂 Este VIERNES 25/12 nos encontramos para una noche a puro baile, música y fiesta. 💃🕺 🎤 EN VIVO: 🔥 JUANJO MORGADE 🔥 EL KARNAL 🔥 LA BOCHA 12 🕛 ABRIMOS 23:59 HS 🌵 MODO BAILE – NO HAY CENA SHOW. 🎟️ ENTRADAS BONIFICADAS hasta…",
+   "lugar": {
+    "nombre": "Club de El Viejo Oeste",
+    "direccion": "Complejo Prado",
+    "lat": -34.861076,
+    "lon": -56.20152,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-25T23:59:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 110.0,
+    "hasta": 330.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/VIERNES-2512-EN-EL-VIEJO-OESTE/35647/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/3acaebaf-bb1d-4d6a-9709-2fdac0898027_Event_35647.jpg",
+   "productor": "Sala Botanica",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -2989,24 +3003,24 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35647",
-   "url": "https://www.redtickets.uy/evento/VIERNES-2512-EN-EL-VIEJO-OESTE/35647/",
-   "titulo": "VIERNES 25.12 EN EL VIEJO OESTE",
-   "categoria": "fiesta",
+   "id_externo": "35395",
+   "url": "https://www.redtickets.uy/evento/FIESTA-BRASILENA-con-BAFO-DA-ONA-en-TEATRON-CENA--SHOW--BAILE/35395/",
+   "titulo": "FIESTA BRASILEÑA con BAFO DA ONÇA en TEATRÓN: CENA - SHOW - BAILE",
+   "categoria": "musica",
    "categoria_segura": true,
-   "descripcion_corta": "🎅🔥 REZACÓN DE NAVIDAD 🔥🎅 ¡La Navidad se sigue festejando en El Viejo Oeste! 🎄🥂 Este VIERNES 25/12 nos encontramos para una noche a puro baile, música y fiesta. 💃🕺 🎤 EN VIVO: 🔥 JUANJO MORGADE 🔥 EL KARNAL 🔥 LA BOCHA 12 🕛 ABRIMOS 23:59 HS 🌵 MODO BAILE – NO HAY CENA SHOW. 🎟️ ENTRADAS BONIFICADAS hasta…",
+   "descripcion_corta": "🔥 ¡DESPEDIMOS EL AÑO A PURO SAMBA! 🇧🇷 Este sábado 26 de diciembre, BAFO DA ONÇA llega a TEATRÓN para vivir una noche llena de ritmo, alegría y toda la energía de la música brasileña. ¡Vení a cantar, bailar, brindar y celebrar con amigos! 🥁 Cena - Show y Música en vivo 🍹 Gastronomía y coctelería 💃…",
    "lugar": {
-    "nombre": "Club de El Viejo Oeste",
-    "direccion": "Complejo Prado",
-    "lat": -34.861076,
-    "lon": -56.20152,
+    "nombre": "Teatrón",
+    "direccion": "Av.Gral Rivera 3406, 11300 Montevideo, D",
+    "lat": -34.902037,
+    "lon": -56.140804,
     "barrio": null,
     "alternativas": [],
     "instagram": null
    },
    "funciones": [
     {
-     "inicio": "2026-12-25T23:59:00-03:00",
+     "inicio": "2026-12-26T21:00:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
@@ -3014,20 +3028,20 @@
     }
    ],
    "precio": {
-    "desde": 110.0,
-    "hasta": 330.0,
+    "desde": 385.0,
+    "hasta": 3570.0,
     "moneda": "UYU",
     "gratis": false
    },
    "entradas": [
     {
-     "url": "https://www.redtickets.uy/evento/VIERNES-2512-EN-EL-VIEJO-OESTE/35647/",
+     "url": "https://www.redtickets.uy/evento/FIESTA-BRASILENA-con-BAFO-DA-ONA-en-TEATRON-CENA--SHOW--BAILE/35395/",
      "via": "redtickets"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/3acaebaf-bb1d-4d6a-9709-2fdac0898027_Event_35647.jpg",
-   "productor": "Sala Botanica",
+   "imagen_url": "https://files.redtickets.uy/imagenes/884542f8-92da-4d19-9a19-02c32b56e1d8_Event_35395.jpg",
+   "productor": "TEATRON",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -3087,24 +3101,24 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35395",
-   "url": "https://www.redtickets.uy/evento/FIESTA-BRASILENA-con-BAFO-DA-ONA-en-TEATRON-CENA--SHOW--BAILE/35395/",
-   "titulo": "FIESTA BRASILEÑA con BAFO DA ONÇA en TEATRÓN: CENA - SHOW - BAILE",
+   "id_externo": "35482",
+   "url": "https://www.redtickets.uy/evento/SE-TERMINA-EL-ANO-Por-Un-Dia-La-Dama-Juana-y-La-Botella-de-Klein-en-Tazu-Bar-Cultural/35482/",
+   "titulo": "SE TERMINA EL AÑO: Por Un Día, La Dama Juana y La Botella de Klein en Tazu Bar Cultural",
    "categoria": "musica",
    "categoria_segura": true,
-   "descripcion_corta": "🔥 ¡DESPEDIMOS EL AÑO A PURO SAMBA! 🇧🇷 Este sábado 26 de diciembre, BAFO DA ONÇA llega a TEATRÓN para vivir una noche llena de ritmo, alegría y toda la energía de la música brasileña. ¡Vení a cantar, bailar, brindar y celebrar con amigos! 🥁 Cena - Show y Música en vivo 🍹 Gastronomía y coctelería 💃…",
+   "descripcion_corta": "SE TERMINA EL AÑO: Por Un Día, La Dama Juana y La Botella de Klein en Tazu Bar Cultural. Se termina el año y lo despedimos como corresponde: A tres bandas, volumen alto y pogo en Tazu Bar Cultural. Por Un Día cierra su 2026 en vivo con su mezcla de rock, ska, punk y otras yerbas y para la ocasión…",
    "lugar": {
-    "nombre": "Teatrón",
-    "direccion": "Av.Gral Rivera 3406, 11300 Montevideo, D",
-    "lat": -34.902037,
-    "lon": -56.140804,
+    "nombre": "Tazu Bar Cultural",
+    "direccion": "Canelones 782",
+    "lat": -34.909444,
+    "lon": -56.199444,
     "barrio": null,
     "alternativas": [],
     "instagram": null
    },
    "funciones": [
     {
-     "inicio": "2026-12-26T21:00:00-03:00",
+     "inicio": "2026-12-26T21:30:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
@@ -3112,20 +3126,20 @@
     }
    ],
    "precio": {
-    "desde": 385.0,
-    "hasta": 3570.0,
+    "desde": 400.0,
+    "hasta": 400.0,
     "moneda": "UYU",
     "gratis": false
    },
    "entradas": [
     {
-     "url": "https://www.redtickets.uy/evento/FIESTA-BRASILENA-con-BAFO-DA-ONA-en-TEATRON-CENA--SHOW--BAILE/35395/",
+     "url": "https://www.redtickets.uy/evento/SE-TERMINA-EL-ANO-Por-Un-Dia-La-Dama-Juana-y-La-Botella-de-Klein-en-Tazu-Bar-Cultural/35482/",
      "via": "redtickets"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/884542f8-92da-4d19-9a19-02c32b56e1d8_Event_35395.jpg",
-   "productor": "TEATRON",
+   "imagen_url": "https://files.redtickets.uy/imagenes/40bb4c34-9d5f-4d39-9b77-f24743e1d438_Event_35482.jpg",
+   "productor": "Tazu Bar Cultural",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -3175,55 +3189,6 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/87202199-3b2c-4c75-8831-2eb7f9d5de9d_Event_35751.jpg",
    "productor": "Mariano Rotunno",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "35482",
-   "url": "https://www.redtickets.uy/evento/SE-TERMINA-EL-ANO-Por-Un-Dia-La-Dama-Juana-y-La-Botella-de-Klein-en-Tazu-Bar-Cultural/35482/",
-   "titulo": "SE TERMINA EL AÑO: Por Un Día, La Dama Juana y La Botella de Klein en Tazu Bar Cultural",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "SE TERMINA EL AÑO: Por Un Día, La Dama Juana y La Botella de Klein en Tazu Bar Cultural. Se termina el año y lo despedimos como corresponde: A tres bandas, volumen alto y pogo en Tazu Bar Cultural. Por Un Día cierra su 2026 en vivo con su mezcla de rock, ska, punk y otras yerbas y para la ocasión…",
-   "lugar": {
-    "nombre": "Tazu Bar Cultural",
-    "direccion": "Canelones 782",
-    "lat": -34.909444,
-    "lon": -56.199444,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-26T21:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 400.0,
-    "hasta": 400.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/SE-TERMINA-EL-ANO-Por-Un-Dia-La-Dama-Juana-y-La-Botella-de-Klein-en-Tazu-Bar-Cultural/35482/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/40bb4c34-9d5f-4d39-9b77-f24743e1d438_Event_35482.jpg",
-   "productor": "Tazu Bar Cultural",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -5441,6 +5406,55 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "35772",
+   "url": "https://www.redtickets.uy/evento/Ritmo-de-la-Noche---Edicion-Noche-de-Blanco/35772/",
+   "titulo": "Ritmo de la Noche -  Edición Noche de Blanco",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": "¡Una noche para disfrutar, bailar y pasarla bomba! Un evento pensado para personas de 40 años en adelante, con ganas de divertirse y disfrutar de una gran noche. Vení solo, sola, en pareja o con tu grupo de amigas y amigos. Te esperamos con música variada y bien arriba para no parar de bailar y…",
+   "lugar": {
+    "nombre": "Radisson Montevideo Victoria Plaza Hotel",
+    "direccion": "Pl. Independencia 759, 11100 Montevideo,",
+    "lat": -34.90581,
+    "lon": -56.199503,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-23T22:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 550.0,
+    "hasta": 550.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/Ritmo-de-la-Noche---Edicion-Noche-de-Blanco/35772/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/6d28315c-cffb-49f8-90e3-73b968b50269_Event_35772.jpg",
+   "productor": "MASIDEAS",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "35698",
    "url": "https://www.redtickets.uy/evento/ENCUENTRO-CON-UNA-MEDIUM-en-Castillo-Pittamiglio--24-de-Enero/35698/",
    "titulo": "ENCUENTRO CON UNA MEDIUM en Castillo Pittamiglio - 24 de Enero",
@@ -5969,17 +5983,17 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35742",
-   "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Santiago-Norte/35742/",
-   "titulo": "Desfile de Llamadas 2027: Palco Santiago Norte",
+   "id_externo": "35598",
+   "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Premium/35598/",
+   "titulo": "Desfile de Llamadas 2027: Palco Premium",
    "categoria": "carnaval",
    "categoria_segura": true,
-   "descripcion_corta": "Entrada y ubicación que permite vibrar con la magia del desfile desde cerca. Ingreso al palco por Durazno y Santiago de Chile, desde las 19:00 horas. Comienzo del desfile: 19:30 hs. Duración: 5 horas aprox. Incluye: anfitriones, seguridad y baños exclusivos del palco. Accesibilidad: Debido al tipo…",
+   "descripcion_corta": "Entrada y ubicación preferencial al tradicional Desfile de Llamadas. Este palco se localiza en donde las comparsas hacen el clásico “corte” para desplegar al máximo su espectáculo. Ingreso al palco por Durazno y Aquiles Lanza, desde las 19:00 horas. Comienzo del desfile: 19:30 hs. Duración: 5 horas…",
    "lugar": {
-    "nombre": "Isla de Flores & Santiago de Chile",
-    "direccion": "Isla de Flores y Santiago de Chile NORTE",
-    "lat": -34.911031,
-    "lon": -56.184895,
+    "nombre": "Isla de Flores & Doctor Aquiles R. Lanza",
+    "direccion": "Isla de Flores-Aquiles Lanza ACERA NORTE",
+    "lat": -34.91122,
+    "lon": -56.187407,
     "barrio": null,
     "alternativas": [],
     "instagram": null
@@ -5990,7 +6004,7 @@
      "fin": null,
      "sin_hora": false,
      "sala": null,
-     "agotada": false
+     "agotada": true
     },
     {
      "inicio": "2027-02-06T19:30:00-03:00",
@@ -6001,19 +6015,19 @@
     }
    ],
    "precio": {
-    "desde": 60.0,
-    "hasta": 101.0,
+    "desde": 90.0,
+    "hasta": 126.0,
     "moneda": "UYU",
     "gratis": false
    },
    "entradas": [
     {
-     "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Santiago-Norte/35742/",
+     "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Premium/35598/",
      "via": "redtickets"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/290fc6a0-fa98-4583-8d32-3323d0ef765f_Event_35742.jpg",
+   "imagen_url": "https://files.redtickets.uy/imagenes/13bdf26f-6cba-44b1-af25-185727589f6e_Event_35598.jpg",
    "productor": "www.museodelcarnaval.org",
    "region": "montevideo",
    "enlaces": [],
@@ -6081,6 +6095,62 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "35742",
+   "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Santiago-Norte/35742/",
+   "titulo": "Desfile de Llamadas 2027: Palco Santiago Norte",
+   "categoria": "carnaval",
+   "categoria_segura": true,
+   "descripcion_corta": "Entrada y ubicación que permite vibrar con la magia del desfile desde cerca. Ingreso al palco por Durazno y Santiago de Chile, desde las 19:00 horas. Comienzo del desfile: 19:30 hs. Duración: 5 horas aprox. Incluye: anfitriones, seguridad y baños exclusivos del palco. Accesibilidad: Debido al tipo…",
+   "lugar": {
+    "nombre": "Isla de Flores & Santiago de Chile",
+    "direccion": "Isla de Flores y Santiago de Chile NORTE",
+    "lat": -34.911031,
+    "lon": -56.184895,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-05T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-06T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 60.0,
+    "hasta": 101.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Santiago-Norte/35742/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/290fc6a0-fa98-4583-8d32-3323d0ef765f_Event_35742.jpg",
+   "productor": "www.museodelcarnaval.org",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "35649",
    "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Quijano-Sur/35649/",
    "titulo": "Desfile de Llamadas 2027: Palco Quijano Sur",
@@ -6137,31 +6207,24 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35598",
-   "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Premium/35598/",
-   "titulo": "Desfile de Llamadas 2027: Palco Premium",
-   "categoria": "carnaval",
-   "categoria_segura": true,
-   "descripcion_corta": "Entrada y ubicación preferencial al tradicional Desfile de Llamadas. Este palco se localiza en donde las comparsas hacen el clásico “corte” para desplegar al máximo su espectáculo. Ingreso al palco por Durazno y Aquiles Lanza, desde las 19:00 horas. Comienzo del desfile: 19:30 hs. Duración: 5 horas…",
+   "id_externo": "35767",
+   "url": "https://www.redtickets.uy/evento/EL-FANTASMA-DEL-RELOJERO-en-Vieja-Farmacia-Solis/35767/",
+   "titulo": "EL FANTASMA DEL RELOJERO en Vieja Farmacia Solis",
+   "categoria": "teatro",
+   "categoria_segura": false,
+   "descripcion_corta": "En el corazón de esta vieja farmacia, donde las paredes aún guardan el eco de voces y pasos olvidados, se esconde una presencia que desafía el tiempo. La vieja farmacia Solís, con su aire elegante y sus vitrinas cargadas de polvo, se convierte en escenario de un relato que mezcla historia e…",
    "lugar": {
-    "nombre": "Isla de Flores & Doctor Aquiles R. Lanza",
-    "direccion": "Isla de Flores-Aquiles Lanza ACERA NORTE",
-    "lat": -34.91122,
-    "lon": -56.187407,
+    "nombre": "Vieja Farmacia Solís",
+    "direccion": "Av. Agraciada 2623, 11800 Montevideo, De",
+    "lat": -34.883768,
+    "lon": -56.194264,
     "barrio": null,
     "alternativas": [],
     "instagram": null
    },
    "funciones": [
     {
-     "inicio": "2027-02-05T19:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    },
-    {
-     "inicio": "2027-02-06T19:30:00-03:00",
+     "inicio": "2027-02-05T21:00:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
@@ -6169,20 +6232,20 @@
     }
    ],
    "precio": {
-    "desde": 90.0,
-    "hasta": 126.0,
+    "desde": 794.0,
+    "hasta": 1932.0,
     "moneda": "UYU",
     "gratis": false
    },
    "entradas": [
     {
-     "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Premium/35598/",
+     "url": "https://www.redtickets.uy/evento/EL-FANTASMA-DEL-RELOJERO-en-Vieja-Farmacia-Solis/35767/",
      "via": "redtickets"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/13bdf26f-6cba-44b1-af25-185727589f6e_Event_35598.jpg",
-   "productor": "www.museodelcarnaval.org",
+   "imagen_url": "https://files.redtickets.uy/imagenes/4c385a7a-7b6a-4307-a97d-012eb9c15cd0_Event_35767.jpg",
+   "productor": "Museo del Terror - Voces Anónimas",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -6924,6 +6987,68 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/10cf5898-0baa-4533-ab90-3247c988a4b8_Event_35719.jpg",
    "productor": "Teatro Victoria",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "34685",
+   "url": "https://www.redtickets.uy/evento/Chillan-Las-Bestias/34685/",
+   "titulo": "Chillan Las Bestias",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Chillan las Bestias es una banda argentina/uruguaya formada en 2011 y liderada por Pedro Dalton . El primer disco de Chillan las Bestias , lanzado en 2014, fue grabado en vivo en los estudios ION de Buenos Aires, reflejando la esencia cruda y emotiva de la banda. En 2016, la banda regresó con un…",
+   "lugar": {
+    "nombre": "Sociedad Urbana Villa Dolores",
+    "direccion": "Alejo Rosell y Rius 1483, Montevideo",
+    "lat": -34.900614,
+    "lon": -56.146561,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-19T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-20T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 1000.0,
+    "hasta": 1000.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/Chillan-Las-Bestias/34685/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Socios SUVD",
+     "tipo": "SOCIOS SUVD",
+     "url": "https://www.redtickets.uy/evento/Chillan-Las-Bestias/34685/"
+    }
+   ],
+   "imagen_url": "https://files.redtickets.uy/imagenes/6b5bd2d0-198f-4f5f-ab97-862d0ef4f0b9_Event_34685.jpg",
+   "productor": "SOCIEDAD URBANA VILLA DOLORES",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -8080,73 +8205,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "27048",
-   "url": "https://www.redtickets.uy/evento/ENTRE-ELLA-Y-YO/27048/",
-   "titulo": "ENTRE ELLA Y YO",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "¡¡ÚLTIMAS 10 FUNCIÓNES!! ¡¡DESPEDIDA DEFINITIVA!! ¡¡3era TEMPORADA!! + DE 10.000 ESPECTADORES Luego de dos temporadas de éxito nos despedimos con esta comdeia que no parás de reír. Vuelve ENTRE ELLA Y YO solamente por 10 funciones. Una comedia delirante, cargada de humor y situaciones radicales que…",
-   "lugar": {
-    "nombre": "Teatro del Anglo",
-    "direccion": "S. José 1426, 11100 Montevideo, Departam",
-    "lat": -34.906601,
-    "lon": -56.184888,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-03-13T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2027-03-20T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 620.0,
-    "hasta": 780.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/ENTRE-ELLA-Y-YO/27048/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Otras promos",
-     "tipo": "ANDA - 20% descuento",
-     "url": "https://www.redtickets.uy/evento/ENTRE-ELLA-Y-YO/27048/"
-    },
-    {
-     "programa": "Club El País",
-     "tipo": "2x1",
-     "url": "https://www.redtickets.uy/evento/ENTRE-ELLA-Y-YO/27048/"
-    }
-   ],
-   "imagen_url": "https://files.redtickets.uy/imagenes/745c3b50-88aa-4991-992f-ad73f2fc225d_Event_27048.jpg",
-   "productor": "Instituto Cultural Anglo-Uruguayo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "26813",
    "url": "https://www.redtickets.uy/evento/MI-MADRE-MI-NOVIA-Y-YO/26813/",
    "titulo": "MI MADRE MI NOVIA Y YO",
@@ -8204,6 +8262,73 @@
    ],
    "imagen_url": "https://files.redtickets.uy/imagenes/487d3539-1c51-494f-a5e5-24ffb48a9e2a_Event_26813.jpg",
    "productor": "Teatro del Notariado",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "27048",
+   "url": "https://www.redtickets.uy/evento/ENTRE-ELLA-Y-YO/27048/",
+   "titulo": "ENTRE ELLA Y YO",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "¡¡ÚLTIMAS 10 FUNCIÓNES!! ¡¡DESPEDIDA DEFINITIVA!! ¡¡3era TEMPORADA!! + DE 10.000 ESPECTADORES Luego de dos temporadas de éxito nos despedimos con esta comdeia que no parás de reír. Vuelve ENTRE ELLA Y YO solamente por 10 funciones. Una comedia delirante, cargada de humor y situaciones radicales que…",
+   "lugar": {
+    "nombre": "Teatro del Anglo",
+    "direccion": "S. José 1426, 11100 Montevideo, Departam",
+    "lat": -34.906601,
+    "lon": -56.184888,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-03-13T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-20T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 620.0,
+    "hasta": 780.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/ENTRE-ELLA-Y-YO/27048/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Otras promos",
+     "tipo": "ANDA - 20% descuento",
+     "url": "https://www.redtickets.uy/evento/ENTRE-ELLA-Y-YO/27048/"
+    },
+    {
+     "programa": "Club El País",
+     "tipo": "2x1",
+     "url": "https://www.redtickets.uy/evento/ENTRE-ELLA-Y-YO/27048/"
+    }
+   ],
+   "imagen_url": "https://files.redtickets.uy/imagenes/745c3b50-88aa-4991-992f-ad73f2fc225d_Event_27048.jpg",
+   "productor": "Instituto Cultural Anglo-Uruguayo",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,

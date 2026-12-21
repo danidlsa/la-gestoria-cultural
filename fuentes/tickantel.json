@@ -1,11 +1,9 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-21T13:35:28.719312-03:00",
+ "corrida": "2026-12-21T17:18:44.729015-03:00",
  "ok": true,
- "cantidad": 62,
- "errores": [
-  "https://tickantel.com.uy/ng/espectaculo/40022081/quevedo: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-Quevedo?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
- ],
+ "cantidad": 64,
+ "errores": [],
  "eventos": [
   {
    "fuente": "tickantel",
@@ -331,78 +329,6 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020161/GALA-DE_NAVIDAD_Adaptaciones_Tickantel_Banner.png",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40021906",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021906/el-duo-de-la-africana",
-   "titulo": "El dúo de \"La Africana\"",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Temporada lírica 2026 El dúo de \"La Africana\" Una de las zarzuelas más célebres del repertorio español. Concebida como sátira del propio mundo teatral, su eficacia musical y su precisión cómica la convierten en emblema del género chico. En esta temporada completa el recorrido desde la parodia, no…",
-   "lugar": {
-    "nombre": "Teatro Solís",
-    "direccion": null,
-    "lat": -34.90786,
-    "lon": -56.20101,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-23T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-26T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-27T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-28T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-29T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021906/el-duo-de-la-africana",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021906/Tickantel_Funciones_(1).png",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -3098,6 +3024,138 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021894/BANNER-YERAI.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022081",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022081/quevedo",
+   "titulo": "Quevedo",
+   "categoria": "carnaval",
+   "categoria_segura": false,
+   "descripcion_corta": "El Antel Arena se convierte en una verbena canaria el 25 de abril de 2027. Quevedo llega a Uruguay con EL BAIFO, el álbum que permaneció seis semanas consecutivas en el número uno de España y logró posicionar diez canciones simultáneamente en el Top 10, además de todos los grandes éxitos de su…",
+   "lugar": {
+    "nombre": "Antel Arena",
+    "direccion": null,
+    "lat": -34.8629904,
+    "lon": -56.1535167,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-04-25T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022081/quevedo",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022081/QUEVEDO-BANNER.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022080",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022080/el-arte-de-vivir-con-proposito-torre-de-antel",
+   "titulo": "El arte de vivir con propósito - Torre de Antel",
+   "categoria": "charla",
+   "categoria_segura": false,
+   "descripcion_corta": "Experiencia IKIGAI en Uruguay Francesc Miralles por primera vez en el país. El autor internacional superventas de Ikigai: Los secretos de Japón para una vida larga y feliz llega por primera vez a Uruguay en un encuentro transformador diseñado por YVY para despertar conciencia, expandir el bienestar…",
+   "lugar": {
+    "nombre": "Torre de las Telecomunicaciones",
+    "direccion": null,
+    "lat": -34.8921362,
+    "lon": -56.1945192,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-04-27T18:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022080/el-arte-de-vivir-con-proposito-torre-de-antel",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022080/IKIGAI-B-ANTEL_1.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022063",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022063/taller-encuentra-tu-ikigai-con-francesc-miralles",
+   "titulo": "Taller \"Encuentra tu Ikigai\" con Francesc Miralles",
+   "categoria": "taller",
+   "categoria_segura": false,
+   "descripcion_corta": "Francesc Miralles, coautor de \"Ikigai\", el libro traducido a más de 70 idiomas, llega por primera vez a Uruguay. En este taller guía en persona un espacio para pasar de la idea a la experiencia y explorar tu propio para qué. En el taller vas a: Reconocer tus talentos y lo que te mueve. Explorar los…",
+   "lugar": {
+    "nombre": "Auditorio World Trade Center",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-04-28T09:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022063/taller-encuentra-tu-ikigai-con-francesc-miralles",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022063/IKIGAI-B-ANTEL_2.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
