@@ -1,8 +1,8 @@
 {
  "fuente": "cartelera_mvd",
- "corrida": "2026-12-21T10:48:32.878919-03:00",
+ "corrida": "2026-12-21T13:38:43.393379-03:00",
  "ok": true,
- "cantidad": 7,
+ "cantidad": 10,
  "errores": [],
  "eventos": [
   {
@@ -25,6 +25,20 @@
    "funciones": [
     {
      "inicio": "2027-03-31T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-04-01T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-04-02T20:00:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
@@ -117,6 +131,55 @@
    ],
    "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/41171.jpg",
    "productor": "Fabián Soneira",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "cartelera_mvd",
+   "id_externo": "35148",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35148",
+   "titulo": "El fuego de los olvidados",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Un paseo guiado y teatralizado por el Castillo Pittamiglio que invita a descubrir sus rincones más enigmáticos en una noche donde el misterio, la fantasía y el terror se encuentran. De la mano de tres guardianes, un recorrido por las galerías, salones y escaleras del castillo hasta llegar al…",
+   "lugar": {
+    "nombre": "Castillo Pittamiglio",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-09T21:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 800.0,
+    "hasta": 1400.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35148",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42536.jpg",
+   "productor": null,
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -317,6 +380,55 @@
   },
   {
    "fuente": "cartelera_mvd",
+   "id_externo": "34926",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?34926",
+   "titulo": "Merlina y Pericles",
+   "categoria": "infantil",
+   "categoria_segura": true,
+   "descripcion_corta": "¿Qué tienen en común Merlina, Pericles y el Castillo Pittamiglio? Que los tres son bastante raros... y ninguno tiene intenciones de cambiar. Esta vez, los hermanos más particulares llegan a uno de los lugares más misteriosos de Montevideo. Un castillo lleno de símbolos extraños, secretos, leyendas…",
+   "lugar": {
+    "nombre": "Castillo Pittamiglio",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-09T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 800.0,
+    "hasta": 1400.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?34926",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42535.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "cartelera_mvd",
    "id_externo": "35146",
    "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35146",
    "titulo": "Trío de dos",
@@ -391,6 +503,55 @@
    "beneficios": [],
    "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42532.jpg",
    "productor": "Jorge Esmoris",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "cartelera_mvd",
+   "id_externo": "33175",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33175",
+   "titulo": "Visita Guiada con el Rey Baltasar",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "El rey Baltasar está algo despistado. Una señal misteriosa apareció en el cielo: una estrella tan, pero tan brillante que parece un diamante gigante. Dicen que esta estrella mostrará el lugar donde todo cambiará para siempre. Mientras Baltasar explora y nos enseña sobre las habitaciones mágicas y…",
+   "lugar": {
+    "nombre": "Castillo Pittamiglio",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-05T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 800.0,
+    "hasta": 1400.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?33175",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42534.jpg",
+   "productor": null,
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,

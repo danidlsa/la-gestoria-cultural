@@ -1,8 +1,8 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-21T10:53:28.616374-03:00",
+ "corrida": "2026-12-21T13:43:41.223699-03:00",
  "ok": true,
- "cantidad": 28,
+ "cantidad": 29,
  "errores": [],
  "eventos": [
   {
@@ -103,11 +103,11 @@
   {
    "fuente": "instagram_bares",
    "id_externo": "andromedabarcoop-20261207",
-   "url": "https://www.instagram.com/reel/DgprYeBiqoK/",
+   "url": "https://www.instagram.com/reel/DhN5xfriQgW/",
    "titulo": "ANDRÓMEDA Bar cooperativo: TOCO Ciclo de Candombe",
    "categoria": "carnaval",
    "categoria_segura": false,
-   "descripcion_corta": "Entonces claro!!!, hoy -y todos los lunes de diciembre 22hs- hay \"TOCO\", Ciclo de Candombe en Bar Andrómeda. En este primer encuentro nos aconpañan los reputados músicos: Diego Perez en congas y Gonzalo Gravina en Piano.",
+   "descripcion_corta": "TOCO Ciclo de música candombera en Bar Andrómeda. Hoy lunes desde las 22 hs nos acompaña Beti en casa \"con amigos\" y sus canciones. Entrada libre.",
    "lugar": {
     "nombre": "ANDRÓMEDA Bar Cooperativo",
     "direccion": "Durazno y Convención",
@@ -133,10 +133,15 @@
      "agotada": false
     }
    ],
-   "precio": null,
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
    "entradas": [
     {
-     "url": "https://www.instagram.com/reel/DgprYeBiqoK/",
+     "url": "https://www.instagram.com/reel/DhN5xfriQgW/",
      "via": "instagram"
     }
    ],
@@ -700,6 +705,55 @@
    ],
    "beneficios": [],
    "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/7454fd82a12f.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
+   "id_externo": "rodasuruguay-20261223",
+   "url": "https://www.instagram.com/p/DhNY0GtCccn/",
+   "titulo": "Rodas Uruguay: Roda de Samba Elloy",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Miércoles 23 de Diciembre 21hs Roda de Samba Elloy Tazú Bar Cultural Canelones y Florida Entrada Libre tazubarcultural",
+   "lugar": {
+    "nombre": "Tazú Bar Cultural",
+    "direccion": "Canelones y Florida",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-23T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/DhNY0GtCccn/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/0a83ca0474ba.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
