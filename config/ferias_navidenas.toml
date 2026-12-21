@@ -20,7 +20,11 @@
 # Las que tienen espectáculos suman musica solas. Sale de lo que dice cada feria: si no lo dice, no va.
 #
 # [[feria.cambio]]: un día con otro horario (`fecha` y `horario`) o cerrada (`fecha` y `cerrada = true`). Si la feria
-# está abierta el 24 o el 31 y no tiene un cambio cargado para ese día, la tarjeta avisa que el horario puede cambiar.
+# está abierta el 24 o el 31 y no tiene un cambio cargado para ese día, la tarjeta avisa que puede no abrir o cambiar el horario.
+
+# `sin_fechas`: días que no se muestran (de todas: ferias, espectáculos y Economía Social), ni en la pestaña ni en la
+# cartelera. Daniela, 21/12/2026: el 24, el 25 y el 1.º no abren, y el 31 por las dudas tampoco sale; el resto de los días salen solos.
+sin_fechas = [2026-12-24, 2026-12-25, 2026-12-31, 2027-01-01]
 
 # Las de Economía Social y Solidaria no traen el detalle una por una (son puestos de colectivos de emprendedores):
 # van todas con lo mismo.

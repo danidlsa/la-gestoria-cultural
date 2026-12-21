@@ -49,14 +49,15 @@ def test_un_cambio_de_un_dia_cambia_el_horario_o_la_cierra():
     assert (funciones[0].fin.day, funciones[0].fin.hour) == (24, 0)
 
 
-def test_los_avisos_del_24_y_el_31():
+def test_los_avisos_del_24_y_el_31(monkeypatch):
+    monkeypatch.setattr(ferias_navidenas, "sin_fechas", lambda ruta=None: set())
     nocturna = {**IDEAS, "desde": date(2026, 12, 4), "hasta": date(2027, 1, 5), "horario": ["18:00", "24:00"]}
-    assert _avisos_feria(nocturna) == [{"texto": "El 24 y el 31 el horario puede cambiar: confirmalo antes de ir",
+    assert _avisos_feria(nocturna) == [{"texto": "El 24 y el 31 puede que no abra o que cambie el horario: confirmalo antes de ir",
                                         "fechas": ["2026-12-24", "2026-12-31"]}]
     con_dato = {**nocturna, "cambio": [{"fecha": date(2026, 12, 24), "horario": ["18:00", "21:00"]},
                                        {"fecha": date(2027, 1, 1), "cerrada": True}]}
     assert [a["texto"] for a in _avisos_feria(con_dato)] == [
-        "El 24, de 18 a 21 h", "El 1 de enero no abre", "El 31 el horario puede cambiar: confirmalo antes de ir"]
+        "El 24, de 18 a 21 h", "El 1 de enero no abre", "El 31 puede que no abra o que cambie el horario: confirmalo antes de ir"]
     corta = {**nocturna, "desde": date(2026, 12, 21), "hasta": date(2026, 12, 23)}
     assert _avisos_feria(corta) == []
 
@@ -209,3 +210,23 @@ def test_las_de_economia_social_y_solidaria_son_un_evento_por_feria_y_horario():
     assert plaza33[0].ciclo == "Ferias de Economía Social y Solidaria 2026"
     assert all(e.id_externo.startswith("ess-") for e in eventos)
     assert not any(e.titulo == "Feria Plaza Huelga General" for e in eventos)  # fue el 4
+
+
+def test_sin_fechas_saca_esos_dias_y_vuelve_despues(tmp_path):
+    feria = {"id": "x", "nombre": "X", "desde": date(2026, 12, 20), "hasta": date(2026, 12, 27),
+             "lat": -34.9, "lon": -56.16, "direccion": "Algún lado", "horario": ["18:00", "24:00"]}
+    navidad = {date(2026, 12, 24), date(2026, 12, 25)}
+    evento = ferias_navidenas.evento_de_la_feria(feria, date(2026, 12, 21))
+    solo_navidad = ferias_navidenas.evento_de_la_feria({**feria, "desde": date(2026, 12, 24), "hasta": date(2026, 12, 25)},
+                                                       date(2026, 12, 21))
+    quedan = ferias_navidenas.sin_esos_dias([evento, solo_navidad], navidad)
+    assert [f.inicio.day for f in quedan[0].funciones] == [21, 22, 23, 26, 27]
+    assert len(quedan) == 1
+    config = tmp_path / "ferias.toml"
+    config.write_text("sin_fechas = [2026-12-24, 2026-12-25]\n", encoding="utf-8")
+    assert ferias_navidenas.sin_fechas(config) == navidad
+    nocturna = {**IDEAS, "desde": date(2026, 12, 4), "hasta": date(2027, 1, 5), "horario": ["18:00", "24:00"]}
+    with pytest.MonkeyPatch.context() as m:
+        m.setattr(ferias_navidenas, "sin_fechas", lambda ruta=None: navidad)
+        assert _avisos_feria(nocturna) == [{"texto": "El 31 puede que no abra o que cambie el horario: confirmalo antes de ir",
+                                            "fechas": ["2026-12-31"]}]

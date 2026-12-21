@@ -70,6 +70,26 @@ SIEMPRE = {"ropa"}
 SIEMPRE_ESS = SIEMPRE | {"artesanias"}
 
 
+def sin_fechas(ruta: Path | None = None) -> set[date]:
+    """`sin_fechas`: los días que no se muestran (el 24 y el 25 de 2026). Sin la línea, ninguno."""
+    ruta = ruta or CONFIG
+    if not ruta.exists():
+        return set()
+    return set(tomllib.loads(ruta.read_text(encoding="utf-8")).get("sin_fechas", []))
+
+
+def sin_esos_dias(eventos: list[EventoCrudo], dias: set[date]) -> list[EventoCrudo]:
+    """Los eventos sin las funciones de esos días (y sin los que se quedan sin ninguna)."""
+    if not dias:
+        return eventos
+    quedan = []
+    for evento in eventos:
+        evento.funciones = [f for f in evento.funciones if f.inicio.date() not in dias]
+        if evento.funciones:
+            quedan.append(evento)
+    return quedan
+
+
 def hay_ess(ruta: Path | None = None) -> list[str]:
     """Lo que tienen las de Economía Social y Solidaria (`hay_ess` más lo de siempre): todas lo mismo, en el orden del filtro."""
     ruta = ruta or CONFIG
@@ -384,7 +404,7 @@ def scrapear(cliente, ahora: datetime) -> tuple[list[EventoCrudo], list[str]]:
         de_esta = [c for c in aprobados if c.get("feria") == feria["id"]]
         eventos += eventos_de_la_grilla(feria, con_cambios(feria.get("show", []), de_esta), ahora.date())
     eventos += eventos_ess(cargar_ess(), ahora.date())
-    return eventos, errores
+    return sin_esos_dias(eventos, sin_fechas()), errores
 
 
 # --- El aviso -------------------------------------------------------------------------------------------------------

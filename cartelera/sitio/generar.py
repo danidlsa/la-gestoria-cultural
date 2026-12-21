@@ -22,7 +22,7 @@ from cartelera.caminatas import caminatas
 from cartelera.donde_pasa import cargar as donde_pasa
 from cartelera.donde_pasa import donde as donde_del_evento
 from cartelera.donde_pasa import reglas_aire_libre
-from cartelera.geo import VARIOS_BARRIOS, sin_tildes
+from cartelera.geo import VARIOS_BARRIOS
 from cartelera.scrapers import ferias_navidenas, programas_especiales
 from cartelera.scrapers.base import MONTEVIDEO
 from cartelera.scrapers.propuestos import configuracion as configuracion_agrega
@@ -170,11 +170,6 @@ def especiales_para_la_pagina(eventos: list[dict], ciclos: list[dict], lugares: 
             for e in especial["eventos"]
         ]
         especial["cantidad_lugares"] = len({e["lugar_id"] for e in especial["eventos"]})
-        if especiales.es_temporada(especial) and especial["eventos"]:
-            funciones, _, _ = funciones_de_temporada(especial, lugares)
-            especial["cantidad_lugares"] = len({lugar for _, _, lugar in funciones})
-            especial["cantidad_funciones"] = len(funciones)
-            especial["cantidad_obras"] = len({_clave_sala(e["titulo"]) for e in especial["eventos"]})
         if especial.get("horario"):
             # "01:00" -> "1:00"
             desde, hasta = (f"{int(h[:2])}:{h[3:]}" for h in especial["horario"])
@@ -182,93 +177,11 @@ def especiales_para_la_pagina(eventos: list[dict], ciclos: list[dict], lugares: 
     return armados
 
 
-def _clave_sala(nombre: str | None) -> str:
-    return re.sub(r"\s+", " ", sin_tildes(nombre or "").lower()).strip()
-
-
-def salas_de_temporada(especial: dict, lugares: dict[str, dict]):
-    """Para un especial que dura semanas (`vista = "temporada"`, Montevideo de las Artes): en qué sala es cada función.
-
-    Las obras que giran vienen en un lugar "Varios barrios de Montevideo" con la sala en cada función; las de una sala,
-    en su lugar. Cada sala se busca entre los lugares conocidos (por nombre o alias) y se completa con lo de
-    `[especial.salas]`: barrio, cómo se consiguen las entradas y, si no la conocíamos, dirección y coordenadas.
-    Devuelve una función (evento, función) -> id del lugar, los lugares tocados (para el navegador) y las entradas
-    por lugar."""
-    por_nombre = {}
-    for id_, lugar in lugares.items():
-        for nombre in [lugar.get("nombre"), *lugar.get("alias", [])]:
-            por_nombre.setdefault(_clave_sala(nombre), id_)
-    config = {_clave_sala(nombre): datos for nombre, datos in (especial.get("salas") or {}).items()}
-    tocados: dict[str, dict] = {}
-    entradas: dict[str, str] = {}
-
-    def lugar_de(evento: dict, funcion: dict) -> str:
-        propio = lugares.get(evento["lugar_id"], {})
-        nombre = funcion.get("sala") or propio.get("nombre") or ""
-        if funcion.get("sala"):
-            id_ = por_nombre.get(_clave_sala(nombre)) or "sala-" + re.sub(r"[^a-z0-9]+", "-", _clave_sala(nombre)).strip("-")
-        else:
-            id_ = evento["lugar_id"]
-        if id_ not in tocados:
-            lugar = {**lugares.get(id_, {"nombre": nombre})}
-            extra = config.get(_clave_sala(lugar.get("nombre"))) or config.get(_clave_sala(nombre)) or {}
-            for clave in ("barrio", "direccion"):
-                if extra.get(clave):
-                    lugar[clave] = extra[clave]
-            if lugar.get("lat") is None and extra.get("lat") is not None:
-                lugar["lat"], lugar["lon"] = extra["lat"], extra["lon"]
-            tocados[id_] = lugar
-            if extra.get("entradas"):
-                entradas[id_] = extra["entradas"]
-        return id_
-
-    return lugar_de, tocados, entradas
-
-
-def funciones_de_temporada(especial: dict, lugares: dict[str, dict]) -> tuple[list[tuple[dict, dict, str]], dict, dict]:
-    """Cada función del especial dentro de sus fechas, con el id de su sala, en orden."""
-    lugar_de, tocados, entradas = salas_de_temporada(especial, lugares)
-    desde, hasta = especial["desde"].isoformat(), especial["hasta"].isoformat()
-    funciones = sorted(((e, f, lugar_de(e, f)) for e in especial["eventos"] for f in e["funciones"]
-                        if desde <= f["inicio"][:10] <= hasta), key=lambda x: x[1]["inicio"])
-    return funciones, tocados, entradas
-
-
-def publico_de(especial: dict) -> dict[str, str]:
-    """La edad de cada obra (`[especial.publico]`: un pedazo del título, sin tildes, y "+15 años"), por id de evento."""
-    edades = especial.get("publico") or {}
-    resultado = {}
-    for e in especial["eventos"]:
-        titulo = _clave_sala(e["titulo"])
-        # El pedazo más largo primero: "un lugar al que volver" antes que "amor" (si alguno lo contuviera).
-        for pedazo in sorted(edades, key=len, reverse=True):
-            if _clave_sala(pedazo) in titulo:
-                resultado[e["id"]] = edades[pedazo]
-                break
-    return resultado
-
-
 def especiales_para_el_navegador(armados: list[dict], lugares: dict[str, dict], calcular_caminatas=caminatas) -> list[dict]:
     """Lo que necesita la pestaña "Especiales": qué eventos son de cada uno y cuánto se camina entre sus lugares."""
     resultado = []
     for a in armados:
         if not a["eventos"]:
-            continue
-        if especiales.es_temporada(a):
-            funciones, _, entradas = funciones_de_temporada(a, lugares)
-            resultado.append({
-                "id": a["id"], "nombre": a["nombre"], "lugares": a.get("lugares", "salas"), "enlace": a.get("enlace"),
-                "vista": "temporada", "grilla": False, "corto": a.get("pestana_corta") or a["nombre"], "filtros": a.get("filtros", True),
-                "nombresTipo": a.get("nombres_tipo", {}),
-                "desde": a["desde"].isoformat(), "hasta": a["hasta"].isoformat(),
-                # Una actividad por función: cada una en su sala (las obras giran por los barrios).
-                "actividades": [{"id": e["id"], "inicio": f["inicio"], "lugar": lugar,
-                                 # "En 5 lugares: Sala Verdi, …" lo pone el portal: acá cada función ya dice su sala.
-                                 "desc": re.sub(r"^En \d+ lugares: [^.]*\.\s*", "", e.get("descripcion_corta") or "")}
-                                for e, f, lugar in funciones],
-                "entradas": entradas, "publico": publico_de(a),
-                **({"mapaPrograma": True} if a.get("mapa_programa") else {}),
-            })
             continue
         zonas = zonas_del_programa(a, lugares)
         ubicados = {
@@ -376,12 +289,13 @@ NOCHES_DISTINTAS = {(12, 24): "el 24", (12, 31): "el 31"}
 
 def _avisos_feria(feria: dict) -> list[dict]:
     """Los avisos de horario de la tarjeta, cada uno con los días a los que se refiere (para mostrarlo solo esos días):
-    'El 24, de 18 a 21 h', 'El 25 no abre', 'El 24 y el 31 el horario puede cambiar: confirmalo antes de ir'."""
+    'El 24, de 18 a 21 h', 'El 25 no abre', 'El 31 puede que no abra o que cambie el horario: confirmalo antes de ir'."""
     hora = lambda h: str(int(h[:2])) + (h[2:] if h[3:] != "00" else "")  # noqa: E731
     cambios = {c["fecha"]: c for c in feria.get("cambio", [])}
+    sin_fechas = ferias_navidenas.sin_fechas()
     avisos = []
     for fecha, cambio in sorted(cambios.items()):
-        if not feria["desde"] <= fecha <= feria["hasta"]:
+        if not feria["desde"] <= fecha <= feria["hasta"] or fecha in sin_fechas:
             continue
         dia = f"El {fecha.day}" + ("" if fecha.month == 12 else f" de {especiales.NOMBRES_MES[fecha.month - 1]}")
         if cambio.get("cerrada"):
@@ -393,12 +307,12 @@ def _avisos_feria(feria: dict) -> list[dict]:
     sin_dato = []
     dia = feria["desde"]
     while dia <= feria["hasta"]:
-        if (dia.month, dia.day) in NOCHES_DISTINTAS and dia not in cambios:
+        if (dia.month, dia.day) in NOCHES_DISTINTAS and dia not in cambios and dia not in sin_fechas:
             sin_dato.append(dia)
         dia += timedelta(days=1)
     if sin_dato:
         noches = " y ".join(NOCHES_DISTINTAS[(d.month, d.day)] for d in sin_dato)
-        avisos.append({"texto": f"{noches[0].upper()}{noches[1:]} el horario puede cambiar: confirmalo antes de ir",
+        avisos.append({"texto": f"{noches[0].upper()}{noches[1:]} puede que no abra o que cambie el horario: confirmalo antes de ir",
                        "fechas": [d.isoformat() for d in sin_dato]})
     return avisos
 
@@ -703,21 +617,6 @@ def pagina_de_especial(especial: dict, lugares: dict[str, dict], ferias: dict | 
             if ids:
                 grupos.append({"titulo": titulo, "filas": sorted((fila(por_id[i]) for i in ids if i in por_id),
                                                                   key=lambda f: (f["dia"], f["hora"] or ""))})
-    elif especiales.es_temporada(especial):
-        # Función por función, cada una en su sala (las obras giran por los barrios).
-        funciones, salas, entradas = funciones_de_temporada(especial, lugares)
-        filas = []
-        for evento, funcion, sala in funciones:
-            lugar = salas.get(sala, {})
-            enlace = entrada_principal(evento)
-            filas.append({
-                "titulo": evento["titulo"], "url": enlace["url"] if enlace else None,
-                "lugar": lugar.get("nombre", ""), "direccion": lugar.get("direccion"), "barrio": lugar.get("barrio"),
-                "hora": None if funcion.get("sin_hora") else funcion["inicio"][11:16], "dia": funcion["inicio"][:10],
-                "precio": precio_texto(evento.get("precio")), "descripcion": entradas.get(sala, ""),
-            })
-        for dia in dict.fromkeys(f["dia"] for f in filas):
-            grupos.append({"titulo": _dia_largo(dia), "por_dia": True, "filas": [f for f in filas if f["dia"] == dia]})
     else:
         filas = sorted((fila(e) for e in especial["eventos"]), key=lambda f: (f["dia"], f["hora"] or "", f["lugar"]))
         for dia in dict.fromkeys(f["dia"] for f in filas):
@@ -728,7 +627,7 @@ def pagina_de_especial(especial: dict, lugares: dict[str, dict], ferias: dict | 
         "descripcion": especial.get("descripcion") or "", "fecha_texto": especial.get("fecha_texto") or "",
         "horario_texto": especial.get("horario_texto"), "pagina": especial.get("pagina"),
         "enlace": especial.get("enlace") or ("ferias" if ferias else None),
-        "cantidad": especial.get("cantidad_funciones") or len(especial["eventos"]), "cantidad_lugares": especial.get("cantidad_lugares") or len({e["lugar_id"] for e in especial["eventos"]}),
+        "cantidad": len(especial["eventos"]), "cantidad_lugares": len({e["lugar_id"] for e in especial["eventos"]}),
         "grupos": grupos,
         "schema": [evento_schema(e, lugares.get(e["lugar_id"], {}), desde) for e in especial["eventos"]],
     }
@@ -822,12 +721,6 @@ def generar() -> Path:
     # Las ferias navideñas van en su propia pestaña (ver pestana_de_la_barra).
     lista_especiales, especial_ferias = separar_ferias(lista_especiales)
     datos["especiales"] = especiales_para_el_navegador(lista_especiales, lugares)
-    # Las salas de un especial que dura semanas (con su barrio y, las que no conocíamos, su dirección y coordenadas).
-    for e in lista_especiales:
-        if especiales.es_temporada(e) and e["eventos"]:
-            for id_, lugar in funciones_de_temporada(e, lugares)[1].items():
-                datos["lugares"][id_] = {**datos["lugares"].get(id_, {"tipo": "sala", "instagram": None}),
-                                         **{k: lugar.get(k) for k in ("nombre", "lat", "lon", "direccion", "barrio")}}
     datos["ferias"] = ferias_para_el_navegador(especial_ferias, ferias_navidenas.confirmadas(ferias_navidenas.cargar()))
     if not datos["ferias"]:
         especial_ferias = None
