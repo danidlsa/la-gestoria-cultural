@@ -7,7 +7,7 @@ activo = true
 # viene y tiene programa. Los demás quedan guardados acá abajo, sin mostrarse (y sin avisos).
 # Cada uno que se muestra lleva la fecha de esa edición (`desde`, y `hasta` si dura más de un día): cuando termina,
 # la pestaña desaparece sola, aunque siga en esta lista. Sin fecha, uno que se repite pasaría solo a la edición siguiente.
-mostrar = ["museos-en-la-noche", "noche-de-los-cafes-y-bares-notables", "sabados-en-ciudad-vieja", "ferias-navidenas"]
+mostrar = ["museos-en-la-noche", "noche-de-los-cafes-y-bares-notables", "sabados-en-ciudad-vieja", "ferias-navidenas", "montevideo-de-las-artes"]
 
 # `sitio` no se muestra en la web (varios no eran el sitio correcto): solo va en el aviso interno, para revisar.
 # `pagina` sí se muestra: es la página oficial del programa (con `pagina_texto`, el enlace dice eso en vez de la dirección). `pestana` y `pestana_corta` son el nombre de la pestaña
@@ -23,6 +23,11 @@ mostrar = ["museos-en-la-noche", "noche-de-los-cafes-y-bares-notables", "sabados
 # fuentes que traen actividades del especial en uno de sus lugares no se suman (el programa ya las tiene).
 # `mapa_programa = true` suma la vista "Mapa" (segunda, después de "Por tipo"): un punto por lugar, se toca y abajo aparece lo que hay ahí.
 # `tema = "noche"` le pone a la pestaña los colores de noche.
+# `aparece_desde` deja el especial cargado sin mostrarlo hasta esa fecha (se commitea antes y se prende solo ese día).
+# `vista = "temporada"` es para lo que dura semanas (Montevideo de las Artes): el programa función por función, cada una
+# en su sala, "Por día", "Por obra", el mapa de las salas y "Mi plan". Lleva `[especial.salas]` (por nombre de sala: su
+# barrio, cómo se consiguen las entradas y, si no la conocemos, dirección y coordenadas) y `[especial.publico]` (un
+# pedazo del título y la edad: "+15 años"). Como con los demás, mientras se muestra no va "Festivales".
 # Con `mapa` y `mapa_suma = true`, el mapa suma lo que no trae otra fuente: un punto que ya vino del portal (mismo lugar
 # o a pocos metros, el mismo día y a la misma hora) no se repite (ver especiales.sin_repetir_del_mapa).
 # `en_descripcion = true` busca las `palabras` también en la descripción del evento, no solo en el título y el ciclo
@@ -327,3 +332,134 @@ enlace = "ferias"  # lagestoriacultural.uy/ferias lleva directo a la pestaña
 pestana = "Ferias navideñas"
 pestana_corta = "Ferias"
 vista = "ferias"
+
+# Montevideo de las Artes: teatro y danza gratis durante todo enero, en salas y centros culturales de toda la ciudad.
+# No es una noche sino casi un mes, y cada obra va rotando de sala: `vista = "temporada"` (ver arriba). Las funciones
+# llegan solas por el portal de eventos de la IM (fuente "portal_im", ciclo "Montevideo de las Artes 2027").
+[[especial]]
+id = "montevideo-de-las-artes"
+nombre = "Montevideo de las Artes"
+descripcion = "Teatro y danza gratis durante todo enero, en salas y centros culturales de toda la ciudad. Cada obra va rotando por varios barrios. Organiza la Intendencia de Montevideo."
+cuando = "en enero"
+regla = "meses"
+meses = [1]
+# Edición 2027 (página oficial: del 5 al 30 de enero). Una función suelta del 7/2 (el circo, en el Sacude) queda en la
+# agenda de siempre. La pestaña se prende el viernes 1/1, aunque esté commiteada antes.
+desde = 2027-01-05
+hasta = 2027-01-30
+aparece_desde = 2027-01-01
+sitio = "https://eventos.montevideo.gub.uy/node/87"
+pagina = "https://eventos.montevideo.gub.uy/node/87"
+pagina_texto = "eventos.montevideo.gub.uy"
+palabras = ["montevideo de las artes"]
+lugares = "salas"
+enlace = "artes"  # lagestoriacultural.uy/artes lleva directo a la pestaña
+pestana = "Montevideo de las Artes"
+pestana_corta = "MVD Artes"
+icono = "mascaras"
+vista = "temporada"
+grilla = false
+mapa_programa = true
+# El portal pone casi todo como "teatro". Las que la IM presenta para chicos (en las visitas guiadas de Turismo para la
+# Ciudadanía) van como "Infantil". "El Rey de los Hongos" ya viene así.
+categorias = { "ida, la madre de internet" = "infantil", "el eterno, glorioso" = "infantil" }
+
+# La edad de cada obra ("Perfil" en su página del portal, revisado el 21/12/2026). Las "Todo público" no van.
+[especial.publico]
+"adicto" = "+18 años"
+"amor" = "+15 años"
+"edipo en ezeiza" = "+15 años"
+"tu hija" = "+15 años"
+"un estupido cuento" = "+15 años"
+"el nudo de gidion" = "+15 años"
+"la rebelion de la carne" = "+15 años"
+"diciembre" = "+12 años"
+"no te apures luisa" = "+12 años"
+"un lugar al que volver" = "+12 años"
+"como llorar en una casa llena de ninos" = "+9 años"
+
+# Cada sala: el barrio y cómo se consiguen las entradas (todas son gratis; el texto es el de la página de cada obra,
+# revisado el 21/12/2026). Las que no estaban en lugares.json llevan dirección y coordenadas (`aprox`: a ojo).
+[especial.salas."Sala Verdi"]
+barrio = "Centro"
+entradas = "Retirá la entrada en Tickantel o en boletería, desde el día anterior a partir de las 15:30."
+
+[especial.salas."Centro Cultural Florencio Sánchez"]
+barrio = "Cerro"
+entradas = "Reservas por WhatsApp al 099 774 039, al 1950 8921 o a reservaselflorencio@gmail.com."
+
+[especial.salas."Sala Lazaroff"]
+barrio = "Unión"  # a confirmar
+direccion = "Intercambiador Belloni, 1.er piso (8 de Octubre y José Belloni)"
+entradas = "Reservas por WhatsApp al 099 612 009, al 1950 9075 o a sala.lazaroff@imm.gub.uy."
+
+[especial.salas."Centro Cultural Artesano"]
+barrio = "Peñarol"  # a confirmar (sale de las coordenadas)
+entradas = "Reservas por WhatsApp al 091 224 997, al 1950 3997 o a centroculturalartesano@imm.gub.uy."
+
+[especial.salas."Centro Cultural La Experimental"]
+barrio = "Malvín Norte"
+entradas = "Por orden de llegada, hasta completar la sala."
+
+[especial.salas."Centro Cultural Terminal Goes"]
+barrio = "Goes"
+entradas = "Reservas por WhatsApp al 091 601 488."
+
+[especial.salas."Plaza Ex Terminal Goes"]
+barrio = "Goes"
+direccion = "Gral. Flores y Domingo Aramburú"
+lat = -34.8829
+lon = -56.1690
+aprox = true
+entradas = "Entrada libre, sin reserva."
+
+[especial.salas."Complejo Sacude"]
+barrio = "Casavalle"
+direccion = "Los Ángeles y Curitiba"
+lat = -34.8370
+lon = -56.1665
+aprox = true
+entradas = "Por orden de llegada, hasta completar la sala."
+
+[especial.salas."Centro Cultural Alba Roballo"]
+barrio = "Nuevo París"  # a confirmar (sale de las coordenadas)
+entradas = "Por orden de llegada, hasta completar la sala."
+
+[especial.salas."Teatro El Galpón"]
+barrio = "Cordón"
+entradas = "Las entradas se entregan el día de la función, desde las 18:00."
+
+[especial.salas."Teatro de la Candela"]
+barrio = "Punta Carretas"
+direccion = "José Ellauri 308"
+lat = -34.9240642
+lon = -56.1601433
+entradas = "Por orden de llegada, desde dos horas antes de la función."
+
+[especial.salas."Teatro Victoria"]
+barrio = "Centro"
+entradas = "Por orden de llegada, hasta completar la sala."
+
+[especial.salas."Parque Villa Dolores"]
+barrio = "Parque Batlle"
+direccion = "Rivera y Félix Buxareo"
+lat = -34.9007158
+lon = -56.1452772
+entradas = "Entrada libre, sin reserva."
+
+[especial.salas."Espacio Modelo"]
+barrio = "Bolívar"
+direccion = "Ex Mercado Modelo"
+lat = -34.8828
+lon = -56.1639
+aprox = true
+entradas = "Entrada libre, sin reserva."
+
+# Sin coordenadas: no va en el mapa, pero "Cómo llegar" busca la dirección.
+[especial.salas."Salón Comunal Francisco Acuña de Figueroa"]
+direccion = "Blanca Luz Brum 5315 esq. Mercedes Pintos"
+entradas = "Por orden de llegada, hasta completar la sala."
+
+[especial.salas."Instituto Nacional de Artes Escénicas"]
+barrio = "Ciudad Vieja"
+entradas = "Por orden de llegada, hasta completar la sala."

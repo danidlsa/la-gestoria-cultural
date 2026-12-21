@@ -206,6 +206,16 @@ def sin_repetir_programa(encontrados: list[dict]) -> list[dict]:
     return [e for e in encontrados if del_programa(e) or e["lugar_id"] not in lugares]
 
 
+def visible(especial: dict, hoy: date) -> bool:
+    """Si ya se muestra: con `aparece_desde`, recién desde ese día (se commitea antes y se prende solo)."""
+    return not especial.get("aparece_desde") or especial["aparece_desde"] <= hoy
+
+
+def es_temporada(especial: dict) -> bool:
+    """Lo que dura semanas (Montevideo de las Artes) y no una noche: se arma función por función."""
+    return especial.get("vista") == "temporada"
+
+
 def termina(especial: dict) -> datetime | None:
     """Cuándo termina la edición: con `horario`, a esa hora (la noche del viernes, el sábado a la 1); si no, al
     terminar su último día. Sin fecha confirmada, no se sabe."""
@@ -255,6 +265,8 @@ def armar(eventos: list[dict], ciclos: list[dict], hoy: date, especiales: list[d
     titulos_ciclos = {c["id"]: c["titulo"] for c in ciclos}
     armados = []
     for especial in elegidos() if especiales is None else especiales:
+        if not visible(especial, hoy):
+            continue
         edicion = proxima_edicion(especial, hoy)
         encontrados = actividades(especial, edicion["ventana"], eventos, titulos_ciclos)
         if especial.get("programa"):
@@ -290,6 +302,8 @@ def armar(eventos: list[dict], ciclos: list[dict], hoy: date, especiales: list[d
             "programa": especial.get("programa"), "zonas": especial.get("zonas", []),
             "tema": especial.get("tema"), "mapa_zonas": especial.get("mapa_zonas"),
             "mapa_programa": especial.get("mapa_programa", False),
+            # `vista = "temporada"`: cada sala con su barrio y sus entradas, y la edad de cada obra.
+            "salas": especial.get("salas", {}), "publico": especial.get("publico", {}),
             "desde": desde, "hasta": hasta, "estimada": estimada, "a_confirmar": a_confirmar,
             "en_curso": desde <= hoy <= hasta,
             "dias_para": (desde - hoy).days,

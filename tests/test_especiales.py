@@ -127,3 +127,18 @@ def test_corregir_categorias_de_un_especial():
     especiales.corregir_categorias([catalina, otra], ciclos, date(2026, 12, 15), [especial])
     assert (catalina["categoria"], catalina["subcategoria"]) == ("musica", None)
     assert otra["categoria"] == "teatro"  # no es del especial: no se toca
+
+
+ARTES = {
+    "id": "montevideo-de-las-artes", "nombre": "Montevideo de las Artes", "descripcion": "", "cuando": "en enero",
+    "sitio": "https://example.org/", "regla": "meses", "meses": [1], "desde": date(2027, 1, 5), "hasta": date(2027, 1, 30),
+    "aparece_desde": date(2027, 1, 1), "vista": "temporada", "palabras": ["montevideo de las artes"],
+}
+
+
+def test_aparece_desde_lo_deja_cargado_sin_mostrarlo():
+    eventos = [{**evento("Amor", "2027-01-09T20:30:00-03:00"), "ciclo_nombre": "Montevideo de las Artes 2027"}]
+    assert especiales.armar(eventos, [], date(2026, 12, 31), [ARTES]) == []
+    armados = especiales.armar(eventos, [], date(2027, 1, 1), [ARTES])
+    assert [a["id"] for a in armados] == ["montevideo-de-las-artes"] and len(armados[0]["eventos"]) == 1
+    assert especiales.es_temporada(armados[0])

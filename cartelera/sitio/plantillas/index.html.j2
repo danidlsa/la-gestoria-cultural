@@ -63,6 +63,7 @@
       <button type="button" class="pestana-especial" data-seccion="especiales">
         {%- if icono_especial == "libro" %}<svg class="icono-seccion" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M9 7h7M9 10.5h5"/></svg>
         {%- elif icono_especial == "museo" %}<svg class="icono-seccion" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 4l9 5.5z"/><path d="M5.5 10v8M10 10v8M14 10v8M18.5 10v8"/><path d="M3.5 21h17M4.5 18.5h15"/></svg>
+        {%- elif icono_especial == "mascaras" %}<svg class="icono-seccion" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4.5c2.6 1.3 6.4 1.3 9 0v6a4.5 4.5 0 0 1-9 0z"/><path d="M5.6 9h1M8.4 9h1M6 12.2c.8.7 2.2.7 3 0"/><path d="M14.5 9.5c2 .9 4.6.9 6.5 0v5.5a4.2 4.2 0 0 1-6.5 3.5"/><path d="M16.3 13h.8M18.4 13h.8M16.4 17c.7-.6 2-.6 2.7 0"/></svg>
         {%- elif icono_especial == "taza" %}<svg class="icono-seccion" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h12v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 11h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 2.5c0 1.5 1.5 1.5 1.5 3M12 2.5c0 1.5 1.5 1.5 1.5 3"/></svg>
         {%- else %}<svg class="icono-seccion" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17l-5.9 3.3 1.3-6.5L2.5 9.3l6.6-.8z"/></svg>{% endif -%}
         {{ pestana_celu }}<span class="solo-lectores"> ({{ nombre_pestana }})</span></button>
@@ -293,7 +294,9 @@
               {%- if e.estimada %} <span class="especial-nota">· fecha estimada</span>
               {%- elif e.a_confirmar %} <span class="especial-nota">· fecha a confirmar</span>{% endif %}</p>
             <p class="especial-descripcion">{{ e.descripcion }}</p>
-            {%- if e.actividades and e.tema == "noche" %}
+            {%- if e.actividades and e.cantidad_funciones %}
+            <p class="especial-cifras"><strong>{{ e.cantidad_funciones }}</strong> funciones · <strong>{{ e.cantidad_obras }}</strong> obras · <strong>{{ e.cantidad_lugares }}</strong> {{ e.lugares }} · entrada libre</p>
+            {%- elif e.actividades and e.tema == "noche" %}
             <p class="especial-cifras"><strong>{{ e.cantidad_lugares }}</strong> {{ e.lugares }} · <strong>{{ e.actividades|length }}</strong> actividades · entrada libre</p>
             {%- endif %}
             {%- if e.pagina %}

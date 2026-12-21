@@ -479,7 +479,7 @@
     const especialesPorDia = new Map(); // día -> Map(id del especial -> { jornada, cantidad, lugares })
     for (const evento of visibles) {
       if (evento.enCartel) continue;
-      const jornada = agruparEspeciales ? jornadaDe.get(evento.id) : null;
+      const jornada = agruparEspeciales && !esTemporada(jornadaDe.get(evento.id)) ? jornadaDe.get(evento.id) : null;
       const vistos = new Set();
       for (const funcion of evento.funciones) {
         // Lo de la madrugada de un especial (la 1 del sábado) es de su noche (el viernes).
@@ -718,11 +718,21 @@
   // --- Especiales: el programa de una jornada grande (la Noche de las Librerías…) ------------------
   // Cada actividad es un evento más de la cartelera (con su compartir y su lugar en Mi plan). Acá se muestran
   // juntas para armar el recorrido de la noche: por lugar, por hora o en un mapa, y "Mi recorrido" con lo elegido.
+  // Un especial que dura semanas (`vista = "temporada"`, Montevideo de las Artes) trae una actividad por función, cada
+  // una en su sala (las obras giran por los barrios): el evento de cada una lleva solo esa función y esa sala.
+  const esTemporada = (jornada) => jornada?.vista === "temporada";
+  const actividadDeFuncion = (a) => {
+    const evento = porId.get(a.id);
+    const funcion = evento?.funciones.find(([inicio]) => inicio === a.inicio);
+    return funcion ? { ...a, evento: { ...evento, funciones: [funcion], lugar: a.lugar } } : null;
+  };
   const jornadas = (datos.especiales || []).map((jornada) => ({
     ...jornada,
-    actividades: jornada.actividades
-      .map((a) => ({ ...a, evento: porId.get(a.id) }))
-      .filter((a) => a.evento && a.evento.funciones.length),
+    actividades: esTemporada(jornada)
+      ? jornada.actividades.map(actividadDeFuncion).filter(Boolean)
+      : jornada.actividades
+        .map((a) => ({ ...a, evento: porId.get(a.id) }))
+        .filter((a) => a.evento && a.evento.funciones.length),
   })).filter((jornada) => jornada.actividades.length);
   const jornadaDe = new Map(); // id de evento -> su especial
   for (const jornada of jornadas) for (const a of jornada.actividades) jornadaDe.set(a.id, jornada);
@@ -822,7 +832,8 @@
     return [...cuenta];
   };
   const alternar = (lista, valor) => (lista.includes(valor) ? lista.filter((x) => x !== valor) : [...lista, valor]);
-  const textoMio = (n) => `★ Mi recorrido${n ? ` (${n})` : ""}`;
+  const textoMio = (n, jornada) => `★ ${esTemporada(jornada) ? `Mi plan ${jornada.corto || ""}`.trim() : "Mi recorrido"}${n ? ` (${n})` : ""}`;
+  const palabraActividades = (jornada, n) => (esTemporada(jornada) ? (n === 1 ? "función" : "funciones") : (n === 1 ? "actividad" : "actividades"));
 
   function controlesJornada(jornada, v) {
     const barrios = contar(jornada.actividades, barrioDe).sort((a, b) => compararBarrios(jornada, a[0], b[0]));
@@ -836,10 +847,13 @@
     const enMio = v.modo === "mio";
     const modos = el("div", { class: "esp-arriba" },
       el("div", { class: "esp-modos", role: "group", "aria-label": "Cómo ver el programa" },
-        ...[["lugares", jornada.vista === "tipo" ? "Por tipo" : `Por ${singular(jornada.lugares)}`],
-          ...(jornada.mapaPrograma ? [["mapa", "Mapa"]] : []), ["hora", "Por hora"]]
+        ...(esTemporada(jornada)
+          // Lo que dura semanas: por día o por obra (cada una con todas sus funciones), y el mapa de las salas.
+          ? [["lugares", "Por día"], ["obra", "Por obra"], ...(jornada.mapaPrograma ? [["mapa", "Mapa"]] : [])]
+          : [["lugares", jornada.vista === "tipo" ? "Por tipo" : `Por ${singular(jornada.lugares)}`],
+            ...(jornada.mapaPrograma ? [["mapa", "Mapa"]] : []), ["hora", "Por hora"]])
           .map(([modo, texto]) => chip(texto, v.modo === modo, { "data-esp-modo": modo }))),
-      chip(textoMio(elegidas), enMio, { "data-esp-modo": "mio", class: `esp-chip esp-mio${enMio ? " activo" : ""}` }));
+      chip(textoMio(elegidas, jornada), enMio, { "data-esp-modo": "mio", class: `esp-chip esp-mio${enMio ? " activo" : ""}` }));
     // En "Mi recorrido" no hay filtros: es tu lista. Tampoco en un especial chico (`filtros = false`).
     if (enMio || jornada.filtros === false) return el("div", { class: "esp-controles" }, modos);
     // Barrio y tipo: en la compu, a la vista; en el celular, en un panel que entra desde la izquierda, como los
@@ -868,8 +882,13 @@
   }
 
   // El botón de cada actividad: lo mismo que "＋ Mi plan", pero dicho como parte del recorrido.
-  function etiquetarRecorrido(boton) {
+  function etiquetarRecorrido(boton, temporada = Boolean(boton.closest(".temporada"))) {
     const enPlan = boton.classList.contains("en-plan");
+    if (temporada) {
+      boton.textContent = enPlan ? "★ En mi plan" : "＋ Mi plan";
+      boton.title = enPlan ? "Sacar de mi plan" : "Sumar a mi plan";
+      return;
+    }
     boton.textContent = enPlan ? "★ En mi recorrido" : "＋ Mi recorrido";
     boton.title = enPlan ? "Sacar de mi recorrido" : "Sumar a mi recorrido (también queda en Mi plan)";
   }
@@ -878,7 +897,7 @@
     const inicio = funcionDe(a)[0];
     const botonPlan = el("button", { type: "button", class: "agregar-plan" });
     marcarBotonPlan(botonPlan, a.id, inicio);
-    etiquetarRecorrido(botonPlan);
+    etiquetarRecorrido(botonPlan, esTemporada(jornadaDe.get(a.id)));
     const botonCompartir = el("button", { type: "button", class: "compartir", title: "Invitá a alguien" }, iconoCompartir());
     marcarCompartir(botonCompartir, a.evento, inicio);
     return el("div", { class: "esp-acciones" }, botonCompartir, botonPlan);
@@ -886,9 +905,11 @@
 
   // Con `alMapa` (un especial con mapa del programa), "Ver en el mapa" lleva al lugar en nuestro mapa en vez de a
   // Google Maps (el "Cómo llegar" sigue en la tarjeta del lugar, en el mapa).
-  function filaActividad(a, { conLugar, comoLlegarAca = false, conTipo = true, alMapa = false }) {
+  function filaActividad(a, { conLugar, comoLlegarAca = false, conTipo = true, alMapa = false, conDia = true, conTitulo = true }) {
     const [inicio, , fin] = funcionDe(a);
     const evento = a.evento;
+    const jornada = jornadaDe.get(a.id);
+    if (esTemporada(jornada)) return filaFuncion(jornada, a, { conDia, conTitulo, alMapa });
     return el("li", { class: `esp-act cat-${evento.categoria}${enRecorrido(a) ? " en-plan" : ""}` },
       el("time", { class: "esp-hora", datetime: inicio }, hhmm(inicio), fin ? el("small", {}, `a ${hhmm(fin)}`) : null),
       el("div", { class: "esp-cuerpo" },
@@ -905,6 +926,34 @@
             : comoLlegarAca ? el("a", { class: "esp-como-llegar", href: comoLlegar(lugarDe(a)), target: "_blank", rel: "noopener" }, "Cómo llegar ↗") : null,
           ...(comoLlegarAca ? instagramDe(lugarDe(a)) : [])),
         a.desc ? descripcionLarga(a.desc, evento.url) : null),
+      botonesActividad(a));
+  }
+
+  // Una función de una temporada (Montevideo de las Artes): día y hora, la obra, la sala con su barrio y cómo llegar, la
+  // edad si la tiene y cómo se consigue la entrada en esa sala (cada una tiene su modalidad).
+  function filaFuncion(jornada, a, { conDia, conTitulo, alMapa }) {
+    const [inicio] = funcionDe(a);
+    const evento = a.evento;
+    const lugar = lugarDe(a);
+    const [, mes, numero] = inicio.slice(0, 10).split("-").map(Number);
+    const publico = jornada.publico?.[a.id];
+    const entradas = jornada.entradas?.[evento.lugar];
+    return el("li", { class: `esp-act esp-funcion cat-${evento.categoria}${enRecorrido(a) ? " en-plan" : ""}` },
+      el("time", { class: `esp-hora${conDia ? " con-dia" : ""}`, datetime: inicio },
+        conDia ? el("small", {}, `${DIAS[diaSemana(inicio.slice(0, 10))]} ${numero} ${MESES[mes - 1].slice(0, 3)}`) : null, hhmm(inicio)),
+      el("div", { class: "esp-cuerpo" },
+        conTitulo ? el("p", { class: "esp-titulo" }, el("a", { href: evento.url, target: "_blank", rel: "noopener", title: "Ver la obra en la página oficial" }, evento.titulo)) : null,
+        el("p", { class: "esp-meta" },
+          conTitulo ? el("span", { class: "esp-tipo" }, jornada.nombresTipo?.[evento.categoria] || datos.categorias[evento.categoria] || "") : null,
+          conTitulo && publico ? el("span", { class: "esp-publico" }, publico) : null,
+          el("span", { class: "esp-lugar-chico" }, el("strong", {}, lugar.nombre || ""),
+            lugar.barrio ? ` · ${lugar.barrio}` : "",
+            lugar.direccion && lugar.direccion !== lugar.nombre ? ` · ${lugar.direccion}` : ""),
+          alMapa && lugar.lat != null
+            ? el("button", { type: "button", class: "esp-como-llegar esp-enlace", "data-esp-ver-en-mapa": evento.lugar }, "Ver en el mapa")
+            : el("a", { class: "esp-como-llegar", href: comoLlegar(lugar), target: "_blank", rel: "noopener" }, "Cómo llegar ↗")),
+        entradas ? el("p", { class: "esp-entradas" }, el("strong", {}, "Entradas: "), entradas) : null,
+        conTitulo && a.desc ? descripcionLarga(a.desc, evento.url) : null),
       botonesActividad(a));
   }
 
@@ -949,8 +998,9 @@
     alternarDescripcion(caja);
   });
 
-  const ordenNoche = (a, b) => horaNoche(funcionDe(a)[0]) - horaNoche(funcionDe(b)[0])
-    || nombreLugar(a.evento).localeCompare(nombreLugar(b.evento), "es");
+  const ordenNoche = (a, b) => (esTemporada(jornadaDe.get(a.id)) ? funcionDe(a)[0].localeCompare(funcionDe(b)[0]) : 0)
+    || horaNoche(funcionDe(a)[0]) - horaNoche(funcionDe(b)[0])
+    || (lugarDe(a).nombre || "").localeCompare(lugarDe(b).nombre || "", "es");
 
   function agruparPorLugar(lista) {
     const porLugar = new Map();
@@ -1214,18 +1264,19 @@
     }
     const panel = el("div", { class: "esp-mapa-panel", "aria-live": "polite" });
     const hay = new Set(estados.values());
-    const colores = new Map(ids.map((id) => [id, coloresDe(porLugar.get(id))]));
+    // En una temporada todo es teatro y danza: los puntos van de un solo color, sin leyenda de tipos.
+    const colores = new Map(ids.map((id) => [id, esTemporada(jornada) ? ["cobalto"] : coloresDe(porLugar.get(id))]));
     // La leyenda también sirve para resaltar: se toca un tipo (o "En tu recorrido") y el resto del mapa se apaga.
     // Otro toque, o tocar el mismo, lo saca.
     const botonLeyenda = (clave, ...hijos) => el("button", { type: "button", class: "esp-mapa-leyenda-item",
       "data-resaltar": clave, "aria-pressed": String(v.resaltar === clave), title: "Resaltar en el mapa" }, ...hijos);
     const leyendaRecorrido = botonLeyenda("recorrido",
-      el("span", { class: "estrella-leyenda", "aria-hidden": "true" }, "★"), "En tu recorrido");
+      el("span", { class: "estrella-leyenda", "aria-hidden": "true" }, "★"), esTemporada(jornada) ? "En tu plan" : "En tu recorrido");
     leyendaRecorrido.hidden = true;
     // La leyenda: un color por tipo de los que hay, con el nombre que tiene en "Por tipo" ("Exposiciones y charlas").
     const nombreTipo = (tipo) => jornada.nombresTipo?.[tipo] || datos.categorias[tipo] || tipo;
     const tiposPorColor = new Map();
-    for (const a of lista) {
+    for (const a of esTemporada(jornada) ? [] : lista) {
       if (!porLugar.has(a.evento.lugar)) continue;
       const color = colorDeTipo(a.evento.categoria);
       if (!tiposPorColor.has(color)) tiposPorColor.set(color, new Set());
@@ -1237,13 +1288,13 @@
       leyendaRecorrido,
       ...(hay.has("ahora") ? [el("span", { class: "esp-mapa-leyenda-item" }, el("span", { class: "punto-leyenda ahora" }), "Pasa algo ahora")] : []),
       ...(hay.has("termino") ? [el("span", { class: "esp-mapa-leyenda-item" }, el("span", { class: "punto-leyenda termino" }), "Ya terminó")] : []));
-    const botonUbicacion = "geolocation" in navigator
+    const botonUbicacion = "geolocation" in navigator && !esTemporada(jornada)
       ? el("button", { type: "button", class: "boton-recorrido secundario esp-donde-estoy" }, "📍 Dónde estoy") : null;
     const listaLugares = el("ul", { class: "esp-mapa-lista" }, ...ids.map((id) => el("li", {},
       el("button", { type: "button", class: `esp-mapa-lugar ${estados.get(id)}`.trim(), "data-mapa-lugar": id,
         "aria-pressed": String(v.lugarMapa === id) },
         el("span", { class: "esp-mapa-cuantas", "aria-hidden": "true" }, ...colores.get(id).map((c) => el("i", { class: `color-${c}` }))), nombre(id),
-        porLugar.get(id).length > 1 ? el("small", {}, ` · ${porLugar.get(id).length} actividades`) : null,
+        porLugar.get(id).length > 1 ? el("small", {}, ` · ${porLugar.get(id).length} ${palabraActividades(jornada, 2)}`) : null,
         estados.get(id) === "ahora" ? el("small", {}, " · ahora") : null))));
     resultados.replaceChildren(el("div", { class: "esp-mapa-arriba" }, el("p", { class: "esp-mapa-sub" }, "Tocá un punto para ver qué hay ahí."), botonUbicacion),
       m.nodo, leyenda, panel, el("h4", { class: "esp-mapa-titulo-lista" }, `Los ${cuantosLugares(ids.length, jornada.lugares)}`), listaLugares);
@@ -1301,7 +1352,7 @@
       // El tamaño del punto dice cuántas actividades hay ahí: más grande, más cosas (con tope, para no tapar el mapa).
       // Lo fija Leaflet en el ícono (por JS, que la CSP deja) y el círculo lo llena.
       const lado = Math.min(22 + 8 * (cantidad - 1), 46);
-      const rotulo = cantidad > 1 ? `${lugar.nombre} · ${cantidad} actividades` : lugar.nombre;
+      const rotulo = cantidad > 1 ? `${lugar.nombre} · ${cantidad} ${palabraActividades(jornada, 2)}` : lugar.nombre;
       const marcador = L.marker([lugar.lat, lugar.lon], {
         icon: L.divIcon({ className: `punto-programa ${estados.get(id)}`.trim(), html: `<span>${colores.get(id).map((c) => `<i class="color-${c}"></i>`).join("")}</span><b class="estrella" aria-hidden="true">★</b>`, iconSize: [lado, lado], iconAnchor: [lado / 2, lado / 2] }),
         title: rotulo, alt: rotulo, keyboard: true,
@@ -1488,9 +1539,24 @@
 
   // El enlace a un recorrido: lleva las actividades en la dirección (#recorrido=id,id…). Quien lo abre (vos en
   // otro celular, o alguien a quien se lo mandaste) lo ve armado y le queda guardado.
-  const enlaceRecorrido = (lista) => `${URL_SITIO.split("#")[0]}#recorrido=${lista.map((a) => a.id).join(",")}`;
+  // En una temporada, cada función va con su día y hora (ev_….20270107T2030): la misma obra tiene varias.
+  const claveEnlace = (a) => (esTemporada(jornadaDe.get(a.id)) ? `${a.id}.${funcionDe(a)[0].slice(0, 16).replace(/[-:]/g, "")}` : a.id);
+  const enlaceRecorrido = (lista) => `${URL_SITIO.split("#")[0]}#recorrido=${lista.map(claveEnlace).join(",")}`;
 
   function textoRecorrido(jornada, lista) {
+    if (esTemporada(jornada)) {
+      return [
+        `Mi plan para ${jornada.nombre}:`,
+        ...lista.map((a) => {
+          const lugar = lugarDe(a);
+          const entradas = jornada.entradas?.[a.evento.lugar];
+          return `${textoFuncion([funcionDe(a)[0], false])} · ${a.evento.titulo} — ${lugar.nombre}${lugar.direccion ? ` (${lugar.direccion})` : ""}`
+            + (entradas ? `\n   Entradas: ${entradas}` : "");
+        }),
+        "",
+        `Abrilo en la cartelera: ${enlaceRecorrido(lista)}`,
+      ].join("\n");
+    }
     return [
       `Mi recorrido por ${jornada.nombre}:`,
       ...lista.map((a) => {
@@ -1521,11 +1587,11 @@
   }
 
   function cargarRecorridoCompartido() {
-    const encontrado = location.hash.match(/^#recorrido=([\w,-]+)$/);
+    const encontrado = location.hash.match(/^#recorrido=([\w,.-]+)$/);
     if (!encontrado) return;
     history.replaceState(null, "", location.pathname + location.search); // que no se vuelva a cargar al recargar
     for (const jornada of jornadas) {
-      const actividades = encontrado[1].split(",").map((id) => jornada.actividades.find((a) => a.id === id)).filter(Boolean);
+      const actividades = encontrado[1].split(",").map((clave) => jornada.actividades.find((a) => claveEnlace(a) === clave || a.id === clave)).filter(Boolean);
       if (!actividades.length) continue;
       for (const a of actividades) if (!enRecorrido(a)) alternarPlan(a.id, funcionDe(a)[0]);
       vistaDe(jornada.id).modo = "mio";
@@ -1650,10 +1716,15 @@
     cerrarFicha();
     if (v.modo === "mio") {
       resumen.replaceChildren();
-      vistaRecorrido(jornada, resultados);
+      if (esTemporada(jornada)) vistaPlanTemporada(jornada, resultados);
+      else vistaRecorrido(jornada, resultados);
       return;
     }
     const lista = filtrarJornada(jornada, v);
+    if (esTemporada(jornada)) {
+      dibujarTemporada(jornada, v, lista, resumen, resultados);
+      return;
+    }
     const lugares = new Set(lista.map((a) => a.evento.lugar)).size;
     resumen.replaceChildren(...[
       el("span", {}, el("strong", {}, String(lista.length)), ` ${lista.length === 1 ? "actividad" : "actividades"} en `,
@@ -1759,14 +1830,136 @@
     // Sin el botón de WhatsApp queda un null: replaceChildren (a diferencia de el) lo escribiría como texto.
     // En el celular no entran el texto y los dos botones: con WhatsApp, la barra dice solo "★ 3" (ver estilos.css).
     barra.classList.toggle("con-whatsapp", elegidas >= 3);
-    barra.replaceChildren(...[el("span", {}, "★ ", el("span", { class: "esp-barra-largo" }, "Tu recorrido: "),
-      el("strong", {}, String(elegidas), el("span", { class: "esp-barra-largo" }, elegidas === 1 ? " actividad" : " actividades"))),
+    barra.replaceChildren(...[el("span", {}, "★ ", el("span", { class: "esp-barra-largo" }, esTemporada(jornada) ? "Tu plan: " : "Tu recorrido: "),
+      el("strong", {}, String(elegidas), el("span", { class: "esp-barra-largo" }, ` ${palabraActividades(jornada, elegidas)}`))),
       elegidas >= 3 ? el("button", { type: "button", class: "esp-barra-whatsapp", "data-esp-whatsapp-recorrido": "", title: "Mandátelo por WhatsApp para no perderlo" }, "WhatsApp") : null,
       el("button", { type: "button", "data-esp-modo": "mio" }, "Verlo en orden →")].filter(Boolean));
   }
 
+  // --- Temporada: lo que dura semanas (Montevideo de las Artes) -------------------------------------------------
+  // No es una noche: son casi 30 días con funciones todos los días, y cada obra gira por varias salas. Se mira por día
+  // (una tira con los días; arranca en el primero que queda), por obra (cada una con todas sus funciones) o en el mapa
+  // de las salas, y lo elegido queda en "Mi plan", en orden y con cómo se consigue cada entrada.
+  const diaDe = (a) => funcionDe(a)[0].slice(0, 10);
+  function dibujarTemporada(jornada, v, lista, resumen, resultados) {
+    const salas = new Set(lista.map((a) => a.evento.lugar)).size;
+    const obras = new Set(lista.map((a) => plano(a.evento.titulo))).size;
+    resumen.replaceChildren(...[
+      el("span", {}, el("strong", {}, String(lista.length)), ` ${palabraActividades(jornada, lista.length)} de `,
+        el("strong", {}, String(obras)), ` ${obras === 1 ? "obra" : "obras"} en `,
+        el("strong", {}, String(salas)), ` ${salas === 1 ? singular(jornada.lugares) : jornada.lugares}`),
+      conFiltros(v) ? el("button", { type: "button", class: "esp-borrar", "data-esp-borrar": "" }, "Borrar filtros") : null,
+    ].filter(Boolean));
+    if (!lista.length) {
+      resultados.replaceChildren(el("div", { class: "esp-vacio" }, el("p", {}, "Nada con estos filtros."),
+        el("button", { type: "button", class: "esp-borrar", "data-esp-borrar": "" }, "Borrar filtros")));
+      return;
+    }
+    if (v.modo === "mapa") vistaMapaPrograma(jornada, lista, resultados);
+    else if (v.modo === "obra") resultados.replaceChildren(vistaPorObra(jornada, lista));
+    else resultados.replaceChildren(vistaPorDia(jornada, v, lista));
+  }
+
+  function vistaPorDia(jornada, v, lista) {
+    const dias = [...new Set(lista.map(diaDe))].sort();
+    if (v.dia !== "todos" && !dias.includes(v.dia)) v.dia = dias[0];
+    const corto = (dia) => {
+      const [, mes, numero] = dia.split("-").map(Number);
+      return [el("small", {}, DIAS[diaSemana(dia)]), ` ${numero}`, mes !== Number(dias[0].slice(5, 7)) ? el("small", {}, ` ${MESES[mes - 1].slice(0, 3)}`) : null];
+    };
+    const tira = el("div", { class: "esp-dias", role: "group", "aria-label": "Elegí un día" },
+      chip("Todos", v.dia === "todos", { "data-esp-dia": "todos" }),
+      ...dias.map((dia) => {
+        const boton = chip("", v.dia === dia, { "data-esp-dia": dia, "aria-label": tituloDia(dia) });
+        boton.replaceChildren(...corto(dia).filter(Boolean));
+        if (dia === hoy) boton.classList.add("es-hoy");
+        return boton;
+      }));
+    const fila = (a) => filaActividad(a, { conDia: false, alMapa: jornada.mapaPrograma });
+    const delDia = (dia) => lista.filter((a) => diaDe(a) === dia).sort(ordenNoche);
+    const titulo = (dia) => [dia === hoy ? `Hoy, ${tituloDia(dia).toLowerCase()}` : tituloDia(dia),
+      el("small", {}, ` · ${delDia(dia).length} ${palabraActividades(jornada, delDia(dia).length)}`)];
+    // Con "Todos", cada día se pliega tocando su título (arranca desplegado y se recuerda, como los barrios).
+    const bloques = v.dia === "todos"
+      ? dias.map((dia) => plegable(v, `dia:${dia}`, "esp-dia",
+        el("summary", {}, el("span", { class: "esp-dia-titulo" }, ...titulo(dia))),
+        el("ol", { class: "esp-actividades" }, ...delDia(dia).map(fila))))
+      : [el("section", { class: "esp-dia" }, el("h4", {}, ...titulo(v.dia)), el("ol", { class: "esp-actividades" }, ...delDia(v.dia).map(fila)))];
+    return el("div", { class: "esp-por-dia" }, tira, ...bloques);
+  }
+
+  // Un bloque que se pliega tocando su título. Usa la clase esp-barrio para que el clic lo recuerde (ver v.plegadas).
+  function plegable(v, clave, clase, resumen, ...contenido) {
+    const bloque = el("details", { class: `esp-barrio esp-plegable ${clase}`, "data-esp-bloque": clave }, resumen, ...contenido);
+    bloque.open = !v.plegadas.has(clave);
+    return bloque;
+  }
+
+  // Por obra: una tarjeta por obra, con todas sus funciones (día, hora y sala) en orden. Sin destacar ninguna: van por
+  // la fecha de su primera función.
+  function vistaPorObra(jornada, lista) {
+    const porObra = new Map();
+    for (const a of [...lista].sort(ordenNoche)) {
+      const clave = plano(a.evento.titulo);
+      if (!porObra.has(clave)) porObra.set(clave, []);
+      porObra.get(clave).push(a);
+    }
+    let n = 0;
+    return el("div", { class: "esp-por-obra" }, ...[...porObra.values()].map((funciones) => {
+      const primera = funciones[0];
+      const publico = jornada.publico?.[primera.id];
+      const salas = new Set(funciones.map((a) => a.evento.lugar)).size;
+      const clave = `obra:${plano(primera.evento.titulo)}`;
+      return plegable(vistaDe(jornada.id), clave, `esp-lugar esp-obra acento-${ACENTOS[n++ % ACENTOS.length]}`,
+        el("summary", {},
+          el("h5", {}, el("a", { href: primera.evento.url, target: "_blank", rel: "noopener", title: "Ver la obra en la página oficial" }, primera.evento.titulo)),
+          el("p", { class: "esp-dir" },
+            jornada.nombresTipo?.[primera.evento.categoria] || datos.categorias[primera.evento.categoria] || "",
+            publico ? el("span", { class: "esp-publico" }, publico) : null,
+            ` · ${funciones.length} ${palabraActividades(jornada, funciones.length)}`,
+            salas > 1 ? ` en ${salas} ${jornada.lugares}` : "")),
+        primera.desc ? descripcionLarga(primera.desc, primera.evento.url) : null,
+        el("ol", { class: "esp-actividades" }, ...funciones.map((a) => filaActividad(a, { conTitulo: false, alMapa: jornada.mapaPrograma }))));
+    }));
+  }
+
+  // Mi plan de la temporada: lo elegido día por día, con la entrada de cada sala; para llevárselo, WhatsApp o el enlace.
+  // También está en "Mi plan" de la cartelera, para mandarlo al calendario.
+  function vistaPlanTemporada(jornada, contenedor) {
+    const lista = jornada.actividades.filter(enRecorrido).sort(ordenNoche);
+    if (!lista.length) {
+      contenedor.replaceChildren(el("div", { class: "esp-recorrido-vacio" },
+        el("p", { class: "esp-recorrido-titulo" }, "Armá tu plan"),
+        el("ol", {},
+          el("li", {}, "Mirá el programa ", el("button", { type: "button", class: "esp-enlace", "data-esp-modo": "lugares" }, "por día"),
+            " o ", el("button", { type: "button", class: "esp-enlace", "data-esp-modo": "obra" }, "por obra"), "."),
+          el("li", {}, "Tocá ", el("b", {}, "＋ Mi plan"), " en las funciones que te tienten."),
+          el("li", {}, "Acá las ves en orden, con cómo se consigue la entrada en cada sala. Las podés mandar por WhatsApp o pasar al calendario."))));
+      return;
+    }
+    const dias = [...new Set(lista.map(diaDe))];
+    const choques = new Set(lista.filter((a, i) => lista.some((b, j) => i !== j && funcionDe(a)[0] === funcionDe(b)[0])).map(diaDe));
+    contenedor.replaceChildren(el("div", { class: "esp-recorrido esp-plan-temporada" },
+      el("div", { class: "esp-recorrido-cabeza" },
+        el("p", { class: "esp-recorrido-titulo" }, `Tu plan: ${lista.length} ${palabraActividades(jornada, lista.length)} en ${dias.length} ${dias.length === 1 ? "día" : "días"}`),
+        el("div", { class: "esp-recorrido-acciones" },
+          el("button", { type: "button", class: "boton-recorrido", "data-esp-compartir-recorrido": "" }, "Compartir"),
+          el("button", { type: "button", class: "boton-recorrido secundario", "data-seccion": "plan" }, "Al calendario"))),
+      ...dias.map((dia) => el("section", { class: "esp-dia" },
+        el("h4", {}, tituloDia(dia)),
+        choques.has(dia) ? el("p", { class: "esp-zonas-aviso" }, "Elegiste dos funciones a la misma hora.") : null,
+        el("ol", { class: "esp-actividades" }, ...lista.filter((a) => diaDe(a) === dia).map((a) => filaActividad(a, { conDia: false, alMapa: false }))))),
+      el("div", { class: "esp-guardalo", role: "note" },
+        el("p", {}, el("strong", {}, "Guardá tu plan. "),
+          "Queda solo en este navegador: si cambiás de celular, borrás los datos o pasan unos días sin entrar, se puede perder."),
+        el("div", { class: "esp-guardalo-botones" },
+          el("button", { type: "button", class: "boton-recorrido boton-whatsapp", "data-esp-whatsapp-recorrido": "" }, "Mandátelo por WhatsApp"),
+          el("button", { type: "button", class: "boton-recorrido secundario", "data-esp-copiar-recorrido": "" }, "Copiar enlace")))));
+  }
+
   function dibujarJornada(jornada, programa) {
     const v = vistaDe(jornada.id);
+    programa.classList.toggle("temporada", esTemporada(jornada));
     programa.replaceChildren(...[controlesJornada(jornada, v), el("p", { class: "esp-resumen", "aria-live": "polite" }), el("div", { class: "esp-resultados" })].filter(Boolean));
     dibujarResultadosJornada(jornada, programa);
     barraRecorrido(jornada, programa);
@@ -2353,7 +2546,7 @@
           bloque?.classList.toggle("en-plan", plan.has(d.agregarFuncion));
           const elegidas = jornada.actividades.filter(enRecorrido).length;
           const botonMio = programa.querySelector(".esp-mio");
-          if (botonMio) botonMio.textContent = textoMio(elegidas);
+          if (botonMio) botonMio.textContent = textoMio(elegidas, jornada);
           if (v.modo === "mio") dibujarResultadosJornada(jornada, programa);
           mapasPrograma.get(jornada.id)?.marcarRecorrido?.();
           barraRecorrido(jornada, programa);
@@ -2392,6 +2585,7 @@
       else if ("espBorrar" in d) Object.assign(v, { barrios: [], tipos: [], texto: "" });
       else if (d.espForma) { v.formaCelu = d.espForma; enfocar = `[data-esp-forma="${d.espForma}"]`; contarUso(`celu-${d.espForma}`, jornada); }
       else if (d.espLugar) { irALugar(jornada, programa, d.espLugar); return; }
+      else if (d.espDia) { v.dia = d.espDia; enfocar = `[data-esp-dia="${d.espDia}"]`; contarUso(d.espDia === "todos" ? "dia-todos" : "dia", jornada); }
       else if (d.espVerEnMapa) {
         Object.assign(v, { modo: "mapa", lugarMapa: d.espVerEnMapa, moverAlLugar: true });
         contarUso("ver-en-mapa", jornada);

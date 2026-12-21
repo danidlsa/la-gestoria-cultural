@@ -1335,3 +1335,32 @@ body.imprimiendo .imprimible { display: block; }
   max-width: 560px; margin: 0 auto;
 }
 @media print { .nav-ig { display: none; } }
+
+/* Temporada (Montevideo de las Artes: casi un mes, cada obra en varias salas). Arriba, una tira con los días; cada
+   día en un bloque, con sus funciones por hora. Cada función dice cómo se consigue la entrada en esa sala. */
+.esp-dias { display: flex; gap: 6px; overflow-x: auto; padding: 2px 2px 8px; margin-bottom: 12px; scrollbar-width: thin; }
+.esp-dias .esp-chip { flex: none; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.1; min-width: 3.3em; }
+.esp-dias .esp-chip small { font-size: 0.66rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
+.esp-dias .esp-chip.es-hoy:not(.activo) { box-shadow: inset 0 -3px 0 var(--coral); }
+.esp-dia { margin-bottom: 18px; background: var(--superficie); border: 2px solid var(--borde); border-radius: var(--radio); overflow: hidden; box-shadow: 4px 4px 0 var(--cobalto); }
+.esp-dia > h4 { margin: 0; padding: 10px 14px; font: 800 1.1rem var(--display); background: color-mix(in srgb, var(--cobalto) 14%, var(--superficie)); border-bottom: 2px solid var(--borde); }
+.esp-dia > h4 small { font: 600 0.85rem var(--sans); color: var(--texto-suave); }
+.esp-dia > .esp-zonas-aviso { margin: 10px 14px 0; }
+.esp-plan-temporada .esp-dia { box-shadow: 4px 4px 0 var(--mostaza); margin-top: 14px; }
+.esp-hora.con-dia small { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.03em; white-space: nowrap; }
+.esp-entradas { font-size: 0.82rem; margin-top: 5px !important; padding: 4px 8px; border-left: 3px solid var(--mostaza); background: color-mix(in srgb, var(--mostaza) 14%, transparent); border-radius: 0 6px 6px 0; }
+.esp-publico { font-weight: 700; font-size: 0.72rem; padding: 0 7px; border: 1.5px solid currentColor; border-radius: 999px; white-space: nowrap; }
+.esp-dir .esp-publico { margin-left: 8px; }
+.esp-por-obra { display: grid; gap: 14px; }
+.esp-obra > .esp-desc-caja { padding: 10px 14px 4px; }
+/* Plegables de la temporada: cada obra y, con "Todos", cada día. El título va en el renglón que se toca. */
+.esp-plegable.esp-barrio + .esp-plegable.esp-barrio { margin-top: 14px; }
+.esp-plegable > summary { margin: 0; padding: 10px 14px; align-items: center; }
+.esp-dia.esp-plegable > summary { background: color-mix(in srgb, var(--cobalto) 14%, var(--superficie)); border-bottom: 2px solid var(--borde); }
+.esp-dia.esp-plegable:not([open]) > summary { border-bottom: 0; }
+.esp-dia-titulo { font: 800 1.1rem var(--display); }
+.esp-obra.esp-plegable > summary { display: grid; grid-template-columns: minmax(0, 1fr) auto; background: color-mix(in srgb, var(--hora) 22%, var(--superficie)); border-left: 10px solid var(--hora); border-bottom: 2px solid var(--borde); }
+.esp-obra.esp-plegable > summary::after { grid-column: 2; grid-row: 1 / span 2; }
+.esp-obra.esp-plegable:not([open]) > summary { border-bottom: 0; }
+.esp-titulo a, .esp-obra h5 a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.esp-titulo a:hover, .esp-obra h5 a:hover { color: var(--cobalto-texto); }

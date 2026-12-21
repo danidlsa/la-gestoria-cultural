@@ -245,3 +245,33 @@ def test_pagina_de_especial_va_dia_por_dia():
 def test_el_sitemap_lleva_las_paginas_de_especiales():
     from cartelera.sitio.generar import sitemap_xml
     assert "<loc>https://ejemplo.uy/ferias-navidenas.html</loc>" in sitemap_xml("https://ejemplo.uy/", "2026-12-05", especiales=("ferias-navidenas.html",))
+
+
+def test_temporada_cada_funcion_en_su_sala():
+    from datetime import date
+
+    from cartelera.sitio.generar import funciones_de_temporada, publico_de
+
+    lugares = {
+        "varios": {"nombre": "Varios barrios de Montevideo"},
+        "sala-verdi": {"nombre": "Sala Verdi", "lat": -34.9, "lon": -56.19, "direccion": "Soriano 914"},
+    }
+    especial = {
+        "desde": date(2027, 1, 5), "hasta": date(2027, 1, 30),
+        "salas": {
+            "Sala Verdi": {"barrio": "Centro", "entradas": "Tickantel"},
+            "Complejo Sacude": {"barrio": "Casavalle", "lat": -34.83, "lon": -56.16, "entradas": "Por orden de llegada"},
+        },
+        "publico": {"amor": "+15 años"},
+        "eventos": [{
+            "id": "ev_1", "titulo": "Amor", "lugar_id": "varios",
+            "funciones": [{"inicio": "2027-01-11T20:30:00-03:00", "sala": "Complejo Sacude"},
+                          {"inicio": "2027-01-09T20:30:00-03:00", "sala": "Sala Verdi"},
+                          {"inicio": "2027-02-07T19:00:00-03:00", "sala": "Complejo Sacude"}],  # fuera de las fechas
+        }],
+    }
+    funciones, salas, entradas = funciones_de_temporada(especial, lugares)
+    assert [(f["inicio"][:10], sala) for _, f, sala in funciones] == [("2027-01-09", "sala-verdi"), ("2027-01-11", "sala-complejo-sacude")]
+    assert salas["sala-verdi"]["barrio"] == "Centro" and salas["sala-complejo-sacude"]["lat"] == -34.83
+    assert entradas == {"sala-verdi": "Tickantel", "sala-complejo-sacude": "Por orden de llegada"}
+    assert publico_de(especial) == {"ev_1": "+15 años"}

@@ -6,12 +6,16 @@
   <key>Label</key>
   <string>io.github.danidlsa.cartelera</string>
   <key>ProgramArguments</key>
+  <!-- caffeinate -i: que el equipo no vuelva a dormirse a mitad de la corrida si se despertó solo para esto
+       (ver scripts/local/despertar.sh). -->
   <array>
+    <string>/usr/bin/caffeinate</string>
+    <string>-i</string>
     <string>/bin/bash</string>
     <string>__CORRER__</string>
   </array>
   <!-- Días de semana a las 11 y fines de semana a las 12 (para lo que se cancela a último momento). Si el equipo
-       está dormido a esa hora, corre apenas se despierta. En launchd, el 6 es sábado y el 0, domingo. -->
+       está dormido a esa hora, corre apenas se despierta (despertar.sh lo programa para que se despierte solo). En launchd, el 6 es sábado y el 0, domingo. -->
   <key>StartCalendarInterval</key>
   <array>
     <dict><key>Weekday</key><integer>1</integer><key>Hour</key><integer>11</integer><key>Minute</key><integer>0</integer></dict>
