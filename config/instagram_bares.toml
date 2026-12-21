@@ -1025,3 +1025,14 @@ barrio = "Cordón"
 lat = -34.9028328
 lon = -56.1779016
 notas = "📍 «Auditorio de la Facultad de Artes -Avda. 18 de Julio 1772-»: el guion pegado juntaba nombre y dirección"
+
+# Revisión del aviso de eventos sin ubicación (20/12/2026). El post dice «en Massini y Gestido» (con doble s): el
+# buscador no encuentra esa esquina porque la calle es Ramón Masini. Coordenadas del cruce en OpenStreetMap.
+[[correccion]]
+id = "rodasuruguay-20261224"
+lugar = "Masini y Gestido"
+direccion = "Ramón Masini y Presidente Gestido"
+barrio = "Pocitos"
+lat = -34.905993
+lon = -56.153552
+notas = "Roda de Samba con Bota Um, mediodía del 24/12: «en Massini y Gestido», sin otro nombre de lugar"

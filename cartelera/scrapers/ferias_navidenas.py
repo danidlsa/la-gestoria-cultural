@@ -64,17 +64,23 @@ QUE_HAY = {
 }
 
 
+# Daniela (21/12/2026): toda feria tiene ropa y regalos, y las de Economía Social y Solidaria, además, artesanías.
+# Va en el código para que no dependa de acordarse de ponerlo en cada una.
+SIEMPRE = {"ropa"}
+SIEMPRE_ESS = SIEMPRE | {"artesanias"}
+
+
 def hay_ess(ruta: Path | None = None) -> list[str]:
-    """Lo que tienen las de Economía Social y Solidaria (`hay_ess`): todas lo mismo."""
+    """Lo que tienen las de Economía Social y Solidaria (`hay_ess` más lo de siempre): todas lo mismo, en el orden del filtro."""
     ruta = ruta or CONFIG
-    if not ruta.exists():
-        return []
-    return tomllib.loads(ruta.read_text(encoding="utf-8")).get("hay_ess", [])
+    cargado = tomllib.loads(ruta.read_text(encoding="utf-8")).get("hay_ess", []) if ruta.exists() else []
+    hay = set(cargado) | SIEMPRE_ESS
+    return [clave for clave in QUE_HAY if clave in hay]
 
 
 def que_hay(feria: dict) -> list[str]:
-    """Lo de `hay`, en el orden del filtro; las que tienen espectáculos, con música en vivo aunque no lo diga."""
-    hay = set(feria.get("hay", [])) | ({"musica"} if feria.get("programa") else set())
+    """Lo de `hay`, en el orden del filtro: siempre con ropa y regalos, y las que tienen espectáculos, con música en vivo aunque no lo diga."""
+    hay = set(feria.get("hay", [])) | SIEMPRE | ({"musica"} if feria.get("programa") else set())
     desconocidos = hay - QUE_HAY.keys()
     if desconocidos:
         log.warning("feria %s: no conozco %s en `hay` (valen: %s)", feria.get("id"), sorted(desconocidos), ", ".join(QUE_HAY))

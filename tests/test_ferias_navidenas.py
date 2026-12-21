@@ -62,11 +62,19 @@ def test_los_avisos_del_24_y_el_31():
 
 
 def test_que_hay_va_en_el_orden_del_filtro_y_las_de_shows_tienen_musica():
-    assert ferias_navidenas.que_hay({"hay": ["comida", "libros"]}) == ["libros", "comida"]
-    assert ferias_navidenas.que_hay({"hay": ["comida"], "programa": True}) == ["comida", "musica"]
+    assert ferias_navidenas.que_hay({"hay": ["comida", "libros"]}) == ["libros", "ropa", "comida"]
+    assert ferias_navidenas.que_hay({"hay": ["comida"], "programa": True}) == ["ropa", "comida", "musica"]
     for feria in ferias_navidenas.cargar():
         assert set(feria.get("hay", [])) <= ferias_navidenas.QUE_HAY.keys(), feria["id"]
     assert set(ferias_navidenas.hay_ess()) <= ferias_navidenas.QUE_HAY.keys()
+
+
+def test_todas_tienen_ropa_y_regalos_y_las_ess_tambien_artesanias(tmp_path):
+    for feria in ferias_navidenas.cargar():
+        assert "ropa" in ferias_navidenas.que_hay(feria), feria["id"]
+    sin_nada = tmp_path / "ferias.toml"
+    sin_nada.write_text('hay_ess = ["comida"]\n', encoding="utf-8")
+    assert ferias_navidenas.hay_ess(sin_nada) == ["artesanias", "ropa", "comida"]
 
 
 def test_una_feria_que_ya_termino_no_es_evento():
