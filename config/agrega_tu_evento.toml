@@ -15,3 +15,99 @@ csv = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTe36z4GVBkyFk5BuBzI1FuG7
 suspendidos = [
     "b26238609f0b",  # Vinilo Inmersivo, Viti Bar, 18/12: lo canceló Claudio (comentario del formulario, 15/12/2026)
 ]
+
+# Eventos cargados a mano, sin pasar por el formulario (ver cartelera/scrapers/propuestos.py): mismos campos que el
+# formulario (titulo, lugar, direccion, fecha, hora, tipo, precio, link, descripcion) y, si el buscador no encuentra el
+# lugar, lat y lon. `etiquetas = ["bar"]` lo suma a "Bares". Cuando la fecha pasa, dejan de salir solos.
+#
+# 24/12/2026: los que faltaban de la agenda de Navidad de @hoyquehagomontevideo (instagram.com/p/DhNp6AqkZvK).
+[[a_mano]]
+titulo = "Ábalos: Última bailanta del año con Ojos Finos + Chino"
+lugar = "Ábalos casa de cervezas"
+direccion = "Ábalos 3196"
+lat = -34.888826
+lon = -56.144721
+fecha = "2026-12-24"
+hora = "12:30"
+tipo = "fiesta"
+precio = "Gratis"
+link = "https://www.instagram.com/p/DhG0YhWkcRz/"
+descripcion = "Falsa Navidad en Ábalos: bailanta navideña al mediodía, de 12:30 a 17:30, con barra de chivitos."
+etiquetas = ["bar"]
+
+[[a_mano]]
+titulo = "Gota Bar: Navidad al Mediodía"
+lugar = "Gota Bar"
+direccion = "José Enrique Rodó 1830"
+lat = -34.9044515
+lon = -56.1765918
+fecha = "2026-12-24"
+hora = "12:00"
+tipo = "musica"
+precio = "Gratis"
+link = "https://www.instagram.com/p/DhNp6AqkZvK/"
+descripcion = "Latinoamérica se junta en un solo lugar: cultura, música y tradición, con agrupaciones en vivo. De 12:00 a 18:00."
+etiquetas = ["bar"]
+
+[[a_mano]]
+titulo = "24 en la Fabini"
+lugar = "Plaza Fabini"
+lat = -34.9056266
+lon = -56.1942305
+fecha = "2026-12-24"
+hora = "13:00"
+tipo = "fiesta"
+precio = "Gratis"
+link = "https://www.instagram.com/p/DhNp6AqkZvK/"
+descripcion = "DJ Tincho, Diego Pereyra, Voltaire, Tripaldi y Los Disparos y DJ Tito, desde las 13:00."
+
+[[a_mano]]
+titulo = "Navifaro: Navidad en El Faro"
+lugar = "El Faro del CEI"
+direccion = "Julio Herrera y Reissig 633"
+lat = -34.9171106
+lon = -56.1662559
+fecha = "2026-12-24"
+hora = "12:00"
+tipo = "fiesta"
+precio = "Gratis"
+link = "https://www.instagram.com/p/DhMmA8psij8/"
+descripcion = "Guerra de agua y música para despedir el año. Traé ropa para mojarte."
+
+[[a_mano]]
+titulo = "Pantagruel: Día bueno con La Mesa de los Discos"
+lugar = "Pantagruel"
+direccion = "Obligado y Maldonado"
+lat = -34.9075
+lon = -56.1609
+fecha = "2026-12-24"
+hora = "12:00"
+tipo = "fiesta"
+link = "https://www.instagram.com/p/DhMA-uCysRS/"
+descripcion = "Danilo Vinilo, Mr Koolt, Garra Selector y Primmo. Venite con algo rojo a bailar hasta las 17 h; cocina abierta."
+etiquetas = ["bar"]
+
+[[a_mano]]
+titulo = "Navidad en MBC Nuevocentro con Marka Akme"
+lugar = "MBC Nuevocentro"
+direccion = "Nuevocentro Shopping, Av. Luis Alberto de Herrera"
+lat = -34.8688546
+lon = -56.1697834
+fecha = "2026-12-25"
+hora = "00:45"
+tipo = "musica"
+precio = "Gratis"
+link = "https://www.instagram.com/p/DhNp6AqkZvK/"
+descripcion = "Después del brindis, Marka Akme en vivo. Entrada libre."
+etiquetas = ["bar"]
+
+[[a_mano]]
+titulo = "Farra Navideña"
+lugar = "Plaza Mateo"
+lat = -34.915753
+lon = -56.168935
+fecha = "2026-12-25"
+hora = "01:00"
+tipo = "fiesta"
+link = "https://www.instagram.com/p/DhNp6AqkZvK/"
+descripcion = "El último Farra del año, después del brindis. Entradas en RedTickets."

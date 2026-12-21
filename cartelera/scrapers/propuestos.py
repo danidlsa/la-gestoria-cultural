@@ -10,6 +10,10 @@ Sin eventos aprobados la fuente queda vacía, y eso no es una falla (`PUEDE_ESTA
 El afiche (si la pestaña pública trae su columna) se baja una sola vez, se valida que sea una imagen, se achica y se
 guarda en `datos/afiches/`; el sitio lo publica desde su propia dirección. Así no depende de los enlaces del
 servicio de formularios, que son privados y pueden vencer. Los afiches de eventos que ya no están se borran.
+
+También se pueden cargar eventos a mano, sin pasar por el formulario: los `[[a_mano]]` de `config/agrega_tu_evento.toml`
+(con los mismos campos que una fila, más `lat`, `lon`, `barrio` y `etiquetas` si hacen falta). Sirve para un post que
+junta muchos eventos de lugares distintos (una agenda de Nochebuena), que el lector de Instagram no puede separar.
 """
 
 import csv
@@ -163,6 +167,21 @@ def faltantes(datos: dict, ahora: datetime) -> str | None:
     return ", ".join(motivos) or None
 
 
+A_MANO = "a_mano"  # va en lugar de la marca temporal del formulario: el id sale de esto y del título
+
+
+def filas_a_mano(config: dict) -> list[dict]:
+    """Los eventos cargados a mano en la config, como filas del formulario (todo en texto)."""
+    resultado = []
+    for entrada in config.get("a_mano", []):
+        datos = {clave: valor if isinstance(valor, (list, float, int)) and clave in ("lat", "lon", "etiquetas")
+                 else str(valor).strip() for clave, valor in entrada.items()}
+        datos["enviado"] = A_MANO
+        if datos.get("titulo"):
+            resultado.append(datos)
+    return resultado
+
+
 def armar_evento(datos: dict, ahora: datetime) -> EventoCrudo | None:
     titulo = texto_plano(datos.get("titulo"))
     lugar = texto_plano(datos.get("lugar"))
@@ -188,12 +207,14 @@ def armar_evento(datos: dict, ahora: datetime) -> EventoCrudo | None:
         categoria=categoria,
         categoria_segura=categoria != "otros",
         descripcion_corta=recortar(datos.get("descripcion")),
-        lugar=LugarCrudo(nombre=lugar, direccion=direccion),
+        lugar=LugarCrudo(nombre=lugar, direccion=direccion, barrio=texto_plano(datos.get("barrio")) or None,
+                         lat=datos.get("lat"), lon=datos.get("lon")),
         funciones=lista,
         # "Gratis", "$500" o "$400 anticipadas - $500 en puerta".
         precio=precio_de(precio if "$" in precio or re.search(r"grat|libre", precio, re.I) else f"$ {precio}")
         if precio else None,
         entradas=[Entrada(url=url, via=via_de(url))],
+        etiquetas=list(datos.get("etiquetas") or []),
     )
 
 
@@ -231,14 +252,17 @@ def poner_afiche(cliente: Cliente, evento: EventoCrudo, enlace: str) -> str | No
 
 
 def scrapear(cliente: Cliente, ahora: datetime) -> tuple[list[EventoCrudo], list[str]]:
-    direccion_csv = configuracion().get("csv", "").strip()
-    if not direccion_csv:
+    config = configuracion()
+    direccion_csv = config.get("csv", "").strip()
+    a_mano = filas_a_mano(config)
+    if not direccion_csv and not a_mano:
         return [], []  # el formulario todavía no está armado
     # Eventos que el organizador avisó que se cancelaron: siguen en la cartelera con la etiqueta "Suspendido" (para
     # quien ya lo tenía anotado), igual que los de los bares. Se nombran por id (el nombre del afiche) o por link.
-    suspendidos = {str(x).strip() for x in configuracion().get("suspendidos", [])}
+    suspendidos = {str(x).strip() for x in config.get("suspendidos", [])}
     eventos, errores = [], []
-    for datos in filas(cliente.texto(direccion_csv)):
+    del_formulario = filas(cliente.texto(direccion_csv)) if direccion_csv else []
+    for datos in del_formulario + a_mano:
         try:
             armado = armar_evento(datos, ahora)
         except Exception as error:  # noqa: BLE001 - una fila rara no frena las demás

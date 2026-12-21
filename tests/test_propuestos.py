@@ -98,6 +98,22 @@ def test_scrapear_avisa_lo_aprobado_que_esta_incompleto(monkeypatch, ahora):
     assert errores == ["Sin link: aprobado pero no se publica: falta el link"]  # lo pasado no es un error
 
 
+def test_eventos_cargados_a_mano_sin_formulario(monkeypatch, tmp_path, ahora):
+    monkeypatch.setattr(propuestos, "DIR_AFICHES", tmp_path)
+    monkeypatch.setattr(propuestos, "configuracion", lambda: {"csv": "", "a_mano": [
+        {"titulo": "Fiesta en la plaza", "lugar": "Plaza Fabini", "lat": -34.9056, "lon": -56.1942,
+         "fecha": "2026-11-20", "hora": "13:00", "tipo": "fiesta", "precio": "Gratis",
+         "link": "https://www.instagram.com/p/X/", "etiquetas": ["bar"]},
+        {"titulo": "Ya pasó", "lugar": "Sala X", "fecha": "2026-10-10", "link": "https://salax.uy"},
+    ]})
+    eventos, errores = propuestos.scrapear(None, ahora)  # sin CSV no se pide nada
+    assert errores == []
+    [fiesta] = eventos
+    assert (fiesta.titulo, fiesta.categoria, fiesta.precio.gratis) == ("Fiesta en la plaza", "fiesta", True)
+    assert (fiesta.lugar.lat, fiesta.lugar.lon, fiesta.etiquetas) == (-34.9056, -56.1942, ["bar"])
+    assert fiesta.funciones[0].inicio.hour == 13
+
+
 def test_cancelado_por_el_organizador_sale_suspendido(monkeypatch, tmp_path, ahora):
     class Cliente:
         def texto(self, url):
