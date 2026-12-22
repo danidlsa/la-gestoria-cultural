@@ -48,7 +48,9 @@ def en_montevideo(lat: float | None, lon: float | None) -> bool:
 # "Cardal Florida". Solo al final: en el medio, muchas calles de Montevideo se llaman así (Colonia, Paysandú).
 _OTRA_CIUDAD = re.compile(
     r"(?:\ben\b|[–,-]|\s)\s*(artigas|canelones|cerro largo|colonia|durazno|flores|florida|lavalleja|maldonado|"
-    r"punta del este|paysandu|rio negro|rivera|rocha|salto|san jose|soriano|tacuarembo|treinta y tres)\s*\.?$"
+    r"punta del este|paysandu|rio negro|rivera|rocha|salto|san jose|soriano|tacuarembo|treinta y tres|"
+    # Y algunas ciudades del interior que aparecen en las ticketeras ("Club Uruguay - Fraile Muerto", 22/12/2026).
+    r"fraile muerto|melo)\s*\.?$"
 )
 
 

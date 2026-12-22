@@ -157,6 +157,8 @@ def test_tikzet_ficha_de_una_sala_chica(pagina):
         ("Hotel Esplendor Cervantes", "Soriano 868", "Natalia Ehagaraz")
     cafe = tikzet.armar_evento({**ficha, "organization": {"name": "Willow"}, "address": "Laberinto café"}, ahora)
     assert (cafe.lugar.nombre, cafe.productor) == ("Laberinto café", "Willow")
+    # Del interior: el Club Uruguay de Fraile Muerto (22/12/2026) no es el de Montevideo.
+    assert tikzet.armar_evento({**ficha, "address": "Club Uruguay - Fraile Muerto"}, ahora) is None
 
 
 def test_tikzet_sin_descripcion_y_vendido_por_otro_no_es_musica_por_defecto(pagina):

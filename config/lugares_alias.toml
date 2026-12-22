@@ -528,3 +528,12 @@ direccion = "Daniel Fernández Crespo y Colonia"
 barrio = "Cordón"
 lat = -34.901066
 lon = -56.176587
+
+# Tickantel lo pone como "Piso 22, WTC Free Zone", sin dirección (22/12/2026). Es la torre del WTC Free Zone, en el
+# mismo complejo que el auditorio del WTC: ubicación del auditorio.
+[[lugar]]
+id = "wtc-free-zone"
+nombre = "WTC Free Zone"
+direccion = "Dr. Luis Bonavita 1294"
+lat = -34.902821
+lon = -56.134717

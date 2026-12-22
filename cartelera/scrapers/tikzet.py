@@ -14,7 +14,7 @@ from datetime import datetime, timezone
 
 from cartelera.categorias import clasificar, es_deporte, esta_cancelado
 from cartelera.extraer import recortar, texto_plano
-from cartelera.geo import sin_tildes
+from cartelera.geo import menciona_otra_ciudad, sin_tildes
 from cartelera.scrapers.instagram_bares import lugar_del_texto
 from cartelera.http import Cliente
 from cartelera.modelo import Entrada, EventoCrudo, Funcion, LugarCrudo, Precio
@@ -66,6 +66,9 @@ def armar_evento(ficha: dict, ahora: datetime) -> EventoCrudo | None:
     # Quien vende no es la sala ni una productora (una persona que alquila un salón de hotel): ver `por_defecto` abajo.
     vende_otro = False
     direccion = texto_plano(ficha.get("address")) or None
+    # Tikzet vende en todo el país: "Club Uruguay - Fraile Muerto" no es el Club Uruguay de la Ciudad Vieja.
+    if direccion and menciona_otra_ciudad(direccion):
+        return None
     # Si la dirección empieza por el nombre del lugar ("Hotel Esplendor Cervantes, Soriano 868, Montevideo"), la sala es
     # ese nombre: la organización es quien vende (una persona, como Natalia Ehagaraz) y no dice dónde es.
     if direccion and (con_nombre := re.match(r"^\s*([^,\d]+?)\s*,\s*([^,]*\d[^,]*)", direccion)) \

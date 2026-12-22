@@ -53,6 +53,7 @@ def test_una_esquina_o_una_sala_no_es_otra_ciudad():
     assert not menciona_otra_ciudad("GUTIÉRREZ RUIZ 1111 esq. DURAZNO")
     assert not menciona_otra_ciudad("Universidad Católica del Uruguay (UCU) – Auditorio San José")
     assert not menciona_otra_ciudad("Soriano y Colonia")
+    assert menciona_otra_ciudad("Club Uruguay - Fraile Muerto")
 
 
 def test_la_direccion_sin_la_esquina():
