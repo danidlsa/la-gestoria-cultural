@@ -1,8 +1,8 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-21T23:54:02.823641-03:00",
+ "corrida": "2026-12-22T12:13:09.944782-03:00",
  "ok": true,
- "cantidad": 28,
+ "cantidad": 30,
  "errores": [],
  "eventos": [
   {
@@ -57,11 +57,11 @@
   {
    "fuente": "instagram_bares",
    "id_externo": "andromedabarcoop-20261207",
-   "url": "https://www.instagram.com/reel/DhN5xfriQgW/",
+   "url": "https://www.instagram.com/reel/DgprYeBiqoK/",
    "titulo": "ANDRÓMEDA Bar cooperativo: TOCO Ciclo de Candombe",
    "categoria": "carnaval",
    "categoria_segura": false,
-   "descripcion_corta": "TOCO Ciclo de música candombera en Bar Andrómeda. Hoy lunes desde las 22 hs nos acompaña Beti en casa \"con amigos\" y sus canciones. Entrada libre.",
+   "descripcion_corta": "Entonces claro!!!, hoy -y todos los lunes de diciembre 22hs- hay \"TOCO\", Ciclo de Candombe en Bar Andrómeda. En este primer encuentro nos aconpañan los reputados músicos: Diego Perez en congas y Gonzalo Gravina en Piano.",
    "lugar": {
     "nombre": "ANDRÓMEDA Bar Cooperativo",
     "direccion": "Durazno y Convención",
@@ -73,13 +73,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-21T22:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-28T22:00:00-03:00",
      "fin": null,
      "sin_hora": false,
@@ -87,15 +80,10 @@
      "agotada": false
     }
    ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
+   "precio": null,
    "entradas": [
     {
-     "url": "https://www.instagram.com/reel/DhN5xfriQgW/",
+     "url": "https://www.instagram.com/reel/DgprYeBiqoK/",
      "via": "instagram"
     }
    ],
@@ -130,13 +118,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-21T00:00:00-03:00",
-     "fin": null,
-     "sin_hora": true,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-22T00:00:00-03:00",
      "fin": null,
@@ -1125,6 +1106,50 @@
   },
   {
    "fuente": "instagram_bares",
+   "id_externo": "guarida_uy-20270121",
+   "url": "https://www.instagram.com/p/DhOadMkmPDq/",
+   "titulo": "Guarida, Casa de Libros: Gabriela Cabezón Cámara: La imaginación insumisa",
+   "categoria": "charla",
+   "categoria_segura": true,
+   "descripcion_corta": "Del 1 al 18 de enero nos tomamos un descanso. El 18 volvemos a abrir las puertas de nuestra Guarida. Ahora bien, ¿ustedes están viendo lo que será nuestro comienzo de año? El jueves 21/1 recibimos a la maestra cabezoncamara , quien tendrá un mano a mano con noe_lk y una conversación con fraanlector…",
+   "lugar": {
+    "nombre": "Guarida, Casa de Libros",
+    "direccion": "Héctor Miranda 2410",
+    "lat": null,
+    "lon": null,
+    "barrio": "Punta Carretas",
+    "alternativas": [],
+    "instagram": "guarida_uy"
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-21T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/DhOadMkmPDq/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/4f5d3ef263f6.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
    "id_externo": "escalahumana.arte-20261212",
    "url": "https://www.instagram.com/reel/DhIkC9DI42Y/",
    "titulo": "Colectivo Escala Humana: REMOLINO 2",
@@ -1346,6 +1371,55 @@
    ],
    "beneficios": [],
    "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/b47c217a2ebb.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
+   "id_externo": "power.chocolatin.experimento-20261226",
+   "url": "https://www.instagram.com/p/DhD4m6Lhva2/",
+   "titulo": "power.chocolatin.experimento: Noche Buena Con Las Estrellas",
+   "categoria": "humor",
+   "categoria_segura": false,
+   "descripcion_corta": "Desde la terquedad y los agujeros del año, vuelve la celebración anual de todo lo que salió mal ¡Noche Buena Con Las Estrellas! Este Sábado 26 de diciembre, desde las 15 hs en la Plaza Terminal Goes (Av. Gral. Flores 2521) actuacionees de - Aguante el fasismo amigos.son.los.huevos - _mira.ro_ -…",
+   "lugar": {
+    "nombre": "Power.Chocolatín.Experimento",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-26T15:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/DhD4m6Lhva2/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/36a8eaa358ac.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
