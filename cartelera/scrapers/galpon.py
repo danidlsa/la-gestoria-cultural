@@ -2,22 +2,73 @@
 
 Casi todo se vende por RedTickets y cada función enlaza ahí, así que el cruce es exacto. El Galpón
 suma la duración (para la hora de fin), la sala interna y las promociones escritas en la ficha.
+
+El calendario de la ficha se rellena solo, por día de semana, entre el "Inicio" y el "Fin" que cargó el teatro, y a
+veces marca días sin función: Kinky Boots (22/12/2026) tenía de inicio el 8 de diciembre y salía con 78 funciones desde
+entonces, cuando estrena el 31 de marzo. Por eso se cruza con el texto "Funciones:" de la misma ficha.
 """
 
 import html
 import re
-from datetime import datetime, time, timedelta
+from collections.abc import Callable
+from datetime import date, datetime, time, timedelta
 
 from cartelera.beneficios import beneficios_de_entradas
 from cartelera.categorias import clasificar, esta_cancelado
 from cartelera.extraer import meta, recortar, texto_plano
+from cartelera.geo import sin_tildes
 from cartelera.http import Cliente
 from cartelera.modelo import Entrada, EventoCrudo, Funcion, LugarCrudo, Precio
+from cartelera.scrapers.mvd_cms import MESES
 
 NOMBRE = "galpon"
 BASE = "https://www.teatroelgalpon.org.uy"
 LUGAR = LugarCrudo(nombre="Teatro El Galpón", direccion="Av. 18 de Julio 1618", lat=-34.90403, lon=-56.181082)
 _DIA = re.compile(r'<li\s+data-day="(\d{4}-\d{2}-\d{2})"\s+class="per_day"(.*?)</li>\s*(?=<li\s+data-day|</ol>)', re.S)
+_FUNCIONES = re.compile(r'<li class="Funciones">(.*?)</li>', re.S)
+_SEMANA = ["lunes", "martes", "miercoles", "jueves", "viernes", "sabado", "domingo"]
+_DIA_SEMANA = rf"(?:{'|'.join(_SEMANA)})s?"
+_MES = rf"(?:{'|'.join(MESES)})"
+_LISTA = r"\d{1,2}(?:\s*(?:,|y)\s*\d{1,2})*"
+_HORA = re.compile(r"\bhoras?\s*\d{1,2}(?:[:.]\d{2})?(?:\s*hs?\b)?|\b\d{1,2}[:.]\d{2}(?:\s*hs?\b)?|\b\d{1,2}\s*hs?\b")
+# "Desde el 1 al 30 de abril: miércoles, jueves y viernes" (con los días de semana hasta el final de la frase).
+_PERIODO = re.compile(rf"\b(?:desde el|del) (\d{{1,2}})(?: de ({_MES}))? al (\d{{1,2}}) de ({_MES})\b([^.\d]*)")
+_NO_SE_ENTIENDE = re.compile(r"\d|\b(?:desde|hasta|excepto|salvo|todos|menos)\b")
+
+
+def dias_del_texto(texto: str) -> Callable[[date], bool] | None:
+    """Qué días nombra el texto "Funciones:" de la ficha. None si alguna parte no se entiende (o no nombra ninguno)."""
+    plano = _HORA.sub(" ", sin_tildes(texto).lower())
+    plano = re.sub(r"\s+", " ", re.sub(r"\b20\d{2}\b", " ", plano))
+    sueltos: set[tuple[int, int]] = set()
+    periodos: list[tuple[tuple[int, int], tuple[int, int], set[int]]] = []
+
+    def periodo(m: re.Match) -> str:
+        fin = (MESES[m.group(4)], int(m.group(3)))
+        inicio = (MESES[m.group(2) or m.group(4)], int(m.group(1)))
+        semana = {i for i, dia in enumerate(_SEMANA) if re.search(rf"\b{dia}s?\b", m.group(5))}
+        periodos.append((inicio, fin, semana or set(range(7))))
+        return " "
+
+    def lista(dias: str, mes: str) -> str:
+        sueltos.update((MESES[mes], int(d)) for d in re.findall(r"\d+", dias))
+        return " "
+
+    plano = _PERIODO.sub(periodo, plano)
+    plano = re.sub(rf"\b{_DIA_SEMANA} (?=\d)", "", plano)
+    plano = re.sub(rf"\b({_LISTA}) de ({_MES})\b", lambda m: lista(m.group(1), m.group(2)), plano)
+    plano = re.sub(rf"\b({_MES}): ?({_LISTA})", lambda m: lista(m.group(2), m.group(1)), plano)
+    if _NO_SE_ENTIENDE.search(plano) or not (sueltos or periodos):
+        return None
+
+    def nombrado(dia: date) -> bool:
+        clave = (dia.month, dia.day)
+        return clave in sueltos or any(
+            (inicio <= clave <= fin if inicio <= fin else clave >= inicio or clave <= fin) and dia.weekday() in semana
+            for inicio, fin, semana in periodos
+        )
+
+    return nombrado
 
 
 def _campo(texto: str, nombre: str) -> str | None:
@@ -49,6 +100,12 @@ def parsear_ficha(pagina: str, url: str, ahora: datetime) -> EventoCrudo | None:
                 fin=inicio + timedelta(minutes=int(duracion.group(1))) if duracion else None,
                 sala=f"Sala {html.unescape(sala.group(1)).strip()}" if sala else None,
             ))
+    # Si el texto se entiende, el calendario vale solo en los días que nombra. Los que falten y se estén vendiendo los
+    # suma la ticketera al unificar. Si no se entiende, o no coincide en nada, queda el calendario como está.
+    escrito = _FUNCIONES.search(pagina)
+    nombrado = dias_del_texto(texto_plano(escrito.group(1))) if escrito else None
+    if nombrado:
+        funciones = [f for f in funciones if nombrado(f.inicio.date())] or funciones
     if not funciones:
         return None
 

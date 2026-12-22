@@ -6,8 +6,8 @@ import logging
 import math
 import re
 import tomllib
-from collections import defaultdict
-from datetime import datetime, timedelta
+from collections import Counter, defaultdict
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 from rapidfuzz import fuzz
@@ -34,6 +34,10 @@ PRIORIDAD = {
     # Las ferias navideñas (config/ferias_navidenas.toml): la grilla de la feria, como la nota de un especial.
     "ferias_navidenas": 2,
 }
+# Las que venden la entrada: si las fuentes no coinciden, su fecha y su hora son las que están al día.
+TICKETERAS = {"tickantel", "redtickets", "ticketmaster_uy", "fever", "mientrada", "cobraticket", "entraste", "tikzet"}
+# Dos fuentes que dan el mismo día con esta diferencia de hora (o menos) hablan de la misma función.
+MISMA_FUNCION = timedelta(minutes=90)
 MARGEN_PASADO = timedelta(hours=6)
 DISTANCIA_MISMO_LUGAR_M = 120
 log = logging.getLogger(__name__)
@@ -376,7 +380,47 @@ def agrupar(crudos: list[EventoCrudo], lugar_de: list[str], sueltos: set[int] = 
 
 # --- Fusión --------------------------------------------------------------------------------------
 
+def _segun_la_ticketera(crudos: list[EventoCrudo]) -> list[EventoCrudo]:
+    """Corrige las funciones de las demás fuentes con las de la ticketera, si el evento está en alguna.
+
+    - Las fechas de la diaria no se suman: son un texto escrito a mano, sin año (La casa de Bernarda Alba, 22/12/2026,
+      salía en diciembre y es en febrero).
+    - Si otra fuente da una sola función ese día, a una hora apenas distinta de la única de la ticketera, es la misma:
+      vale la hora de la ticketera (Zombi Manifiesto salía a las 21:00 y a las 21:30).
+    """
+    horas: dict[date, set[datetime]] = defaultdict(set)
+    for crudo in crudos:
+        if crudo.fuente in TICKETERAS:
+            for f in crudo.funciones:
+                if not f.sin_hora:
+                    horas[f.inicio.date()].add(f.inicio)
+    if not any(c.fuente in TICKETERAS and c.funciones for c in crudos):
+        return crudos
+
+    def corregida(f: Funcion, cuantas: int) -> Funcion:
+        oficiales = horas.get(f.inicio.date(), set())
+        if f.sin_hora or cuantas != 1 or len(oficiales) != 1:
+            return f
+        diferencia = next(iter(oficiales)) - f.inicio
+        if not diferencia or abs(diferencia) > MISMA_FUNCION:
+            return f
+        return f.model_copy(update={"inicio": f.inicio + diferencia, "fin": f.fin + diferencia if f.fin else None})
+
+    corregidos = []
+    for crudo in crudos:
+        if crudo.fuente == "ladiaria":
+            continue
+        if crudo.fuente not in TICKETERAS:
+            por_dia = Counter(f.inicio.date() for f in crudo.funciones)
+            crudo = crudo.model_copy(update={
+                "funciones": [corregida(f, por_dia[f.inicio.date()]) for f in crudo.funciones],
+            })
+        corregidos.append(crudo)
+    return corregidos
+
+
 def _fusionar_funciones(crudos: list[EventoCrudo]) -> list[Funcion]:
+    crudos = _segun_la_ticketera(crudos)
     por_inicio: dict[datetime, list[Funcion]] = defaultdict(list)
     for crudo in crudos:
         for funcion in crudo.funciones:
@@ -412,6 +456,16 @@ def _fusionar_precio(crudos: list[EventoCrudo]) -> Precio | None:
     )
 
 
+def _afiche_al_dia(crudos: list[EventoCrudo], principal: EventoCrudo) -> str | None:
+    """El afiche de la fuente principal, salvo en El Galpón: cuelga el mismo de RedTickets y no lo actualiza cuando
+    cambia (Kinky Boots, "¡Nuevas funciones!"). No sirve para todas las salas: en Tickantel varias obras comparten un
+    banner genérico, y la foto de la sala es mejor."""
+    if principal.fuente == "galpon":
+        if afiche := next((c.imagen_url for c in crudos if c.fuente == "redtickets" and c.imagen_url), None):
+            return afiche
+    return principal.imagen_url
+
+
 def fusionar(crudos: list[EventoCrudo], lugar_id: str, corridas: dict[str, datetime], ahora: datetime) -> Evento:
     principal = max(crudos, key=lambda c: (PRIORIDAD.get(c.fuente, 1), len(c.funciones)))
     con_categoria_segura = [c for c in crudos if c.categoria_segura]
@@ -431,7 +485,7 @@ def fusionar(crudos: list[EventoCrudo], lugar_id: str, corridas: dict[str, datet
         precio=_fusionar_precio(crudos),
         entradas=list(entradas.values()),
         beneficios=list(beneficios.values()),
-        imagen_url=principal.imagen_url or next((c.imagen_url for c in crudos if c.imagen_url), None),
+        imagen_url=_afiche_al_dia(crudos, principal) or next((c.imagen_url for c in crudos if c.imagen_url), None),
         ciclo_nombre=next((c.ciclo for c in crudos if c.ciclo), None),
         etiquetas=sorted({e for c in crudos for e in c.etiquetas}),
         muestra=any(c.muestra for c in crudos),

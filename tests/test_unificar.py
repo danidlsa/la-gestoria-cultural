@@ -351,3 +351,59 @@ def test_la_sala_con_la_direccion_entre_parentesis(ahora):
                                           alias, ahora, geocodificar=lambda texto: None)
     assert {e.titulo: e.lugar_id for e in eventos} == {"Lactolate Core": "live-era", "Otra banda": "live-era"}
     assert [(l.nombre, l.direccion) for l in lugares] == [("Live Era", "Uruguay 960")]
+
+
+def test_la_hora_de_la_ticketera_gana_y_no_duplica_la_funcion(ahora):
+    """Zombi Manifiesto (22/12/2026): El Galpón decía 21:30 y RedTickets 21:00, y salían las dos."""
+    funcion = ahora + timedelta(days=5)
+    tarde = funcion + timedelta(minutes=30)
+    del_teatro = crudo("galpon", "obra", "Obra", "Teatro El Galpón", tarde,
+                       funciones=[Funcion(inicio=tarde, fin=tarde + timedelta(hours=1), sala="Sala Cero")])
+    eventos, _, _ = armar_cartelera([
+        resultado("galpon", [del_teatro], ahora),
+        resultado("redtickets", [crudo("redtickets", "1", "Obra", "Teatro El Galpón", funcion)], ahora),
+    ], ALIAS, ahora)
+    [unica] = eventos[0].funciones
+    assert (unica.inicio, unica.fin, unica.sala) == (funcion, funcion + timedelta(hours=1), "Sala Cero")
+
+
+def test_dos_funciones_el_mismo_dia_no_se_pisan(ahora):
+    primera = ahora + timedelta(days=5)
+    segunda = primera + timedelta(minutes=80)
+    del_teatro = crudo("galpon", "obra", "Obra", "Teatro El Galpón", primera,
+                       funciones=[Funcion(inicio=primera), Funcion(inicio=segunda)])
+    eventos, _, _ = armar_cartelera([
+        resultado("galpon", [del_teatro], ahora),
+        resultado("redtickets", [crudo("redtickets", "1", "Obra", "Teatro El Galpón", primera)], ahora),
+    ], ALIAS, ahora)
+    assert [f.inicio for f in eventos[0].funciones] == [primera, segunda]
+
+
+def test_las_fechas_de_la_diaria_no_se_suman_a_las_de_la_ticketera(ahora):
+    """La casa de Bernarda Alba (22/12/2026): la diaria la daba en diciembre y es en febrero."""
+    funcion, mal = ahora + timedelta(days=45), ahora + timedelta(days=5)
+    beneficio = crudo("ladiaria", "9", "Obra", "Teatro El Galpón", mal, enlaces=["https://redtickets.uy/evento/OBRA/1/"],
+                      beneficios=[Beneficio(programa="la diaria", tipo="2x1", url="https://x")])
+    eventos, _, _ = armar_cartelera([
+        resultado("ladiaria", [beneficio], ahora),
+        resultado("redtickets", [crudo("redtickets", "1", "Obra", "Teatro El Galpón", funcion)], ahora),
+    ], ALIAS, ahora)
+    assert [f.inicio for f in eventos[0].funciones] == [funcion]
+    assert [b.programa for b in eventos[0].beneficios] == ["la diaria"]
+    # Sin ticketera, la fecha de la diaria es la única que hay.
+    solo, _, _ = armar_cartelera([resultado("ladiaria", [beneficio], ahora)], ALIAS, ahora)
+    assert [f.inicio for f in solo[0].funciones] == [mal]
+
+
+def test_el_afiche_de_redtickets_gana_solo_en_el_galpon(ahora):
+    funcion = ahora + timedelta(days=5)
+
+    def afiche(sala, ticketera):
+        eventos, _, _ = armar_cartelera([
+            resultado(sala, [crudo(sala, "obra", "Obra", "Teatro El Galpón", funcion, imagen_url="https://x/sala.jpg")], ahora),
+            resultado(ticketera, [crudo(ticketera, "1", "Obra", "Teatro El Galpón", funcion, imagen_url="https://x/venta.jpg")], ahora),
+        ], ALIAS, ahora)
+        return eventos[0].imagen_url
+
+    assert afiche("galpon", "redtickets") == "https://x/venta.jpg"
+    assert afiche("solis", "tickantel") == "https://x/sala.jpg"
