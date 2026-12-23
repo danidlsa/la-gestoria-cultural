@@ -1,11 +1,9 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-22T22:56:34.915509-03:00",
+ "corrida": "2026-12-23T11:54:33.532435-03:00",
  "ok": true,
  "cantidad": 32,
- "errores": [
-  "Meta cortó por límite de pedidos: 61 cuentas sin leer (van primero la próxima vez)"
- ],
+ "errores": [],
  "eventos": [
   {
    "fuente": "instagram_bares",
@@ -120,13 +118,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-22T00:00:00-03:00",
-     "fin": null,
-     "sin_hora": true,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-23T00:00:00-03:00",
      "fin": null,
@@ -619,11 +610,11 @@
   {
    "fuente": "instagram_bares",
    "id_externo": "theshannonuy-20261224",
-   "url": "https://www.instagram.com/p/Dga78a_qUXS/",
+   "url": "https://www.instagram.com/p/DhS3i6mxzoq/",
    "titulo": "The Shannon: BRINDIS DE NAVIDAD",
    "categoria": "musica",
    "categoria_segura": false,
-   "descripcion_corta": "Jueves 24: BRINDIS DE NAVIDAD",
+   "descripcion_corta": "BRINDIS DE NAVIDAD EN THE SHANNON Este 24 de diciembre abrimos nuestras puertas para disfrutar de la víspera de Navidad. HORARIO ESPECIAL Jueves: 11:00 a 17:00 hs. Viernes: 18:00 a 03:00 hs. Bartolomé Mitre 1318 ¡Los esperamos para celebrar!",
    "lugar": {
     "nombre": "The Shannon irish pub",
     "direccion": "Bartolomé Mitre 1318",
@@ -635,9 +626,9 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-24T00:00:00-03:00",
+     "inicio": "2026-12-24T11:00:00-03:00",
      "fin": null,
-     "sin_hora": true,
+     "sin_hora": false,
      "sala": null,
      "agotada": false
     }
@@ -645,7 +636,7 @@
    "precio": null,
    "entradas": [
     {
-     "url": "https://www.instagram.com/p/Dga78a_qUXS/",
+     "url": "https://www.instagram.com/p/DhS3i6mxzoq/",
      "via": "instagram"
     }
    ],

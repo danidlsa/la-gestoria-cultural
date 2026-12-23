@@ -1,59 +1,10 @@
 {
  "fuente": "fever",
- "corrida": "2026-12-22T22:52:53.447936-03:00",
+ "corrida": "2026-12-23T11:50:48.632824-03:00",
  "ok": true,
  "cantidad": 16,
  "errores": [],
  "eventos": [
-  {
-   "fuente": "fever",
-   "id_externo": "658964",
-   "url": "https://feverup.com/m/658964",
-   "titulo": "Candlelight: Disney Canciones de Amor",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "⭐ Candlelight: Disney Canciones de Amor es la experiencia de concierto definitiva para los fans de Disney! Sumérgete en el mundo de Disney a través de interpretaciones en vivo de tus canciones de amor favoritas, todas interpretadas al estilo clásico bajo la luz de miles de velas. 🪑 Los asientos se…",
-   "lugar": {
-    "nombre": "Sofitel Montevideo Casino Carrasco and Spa",
-    "direccion": null,
-    "lat": -34.8905846,
-    "lon": -56.0553743,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-03-13T17:30:00-03:00",
-     "fin": "2027-03-14T20:30:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 1400.0,
-    "hasta": 1400.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://feverup.com/m/658964",
-     "via": "fever"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/076f362f-42ec-4563-8023-66307b00b7a7.jpg",
-   "productor": "Fever",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
   {
    "fuente": "fever",
    "id_externo": "662344",
@@ -633,6 +584,55 @@
    ],
    "beneficios": [],
    "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/b2a5d1a8-1396-11f0-9f4b-e25e224a365e.jpg",
+   "productor": "Fever",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "fever",
+   "id_externo": "658964",
+   "url": "https://feverup.com/m/658964",
+   "titulo": "Candlelight: Disney Canciones de Amor",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "⭐ Candlelight: Disney Canciones de Amor es la experiencia de concierto definitiva para los fans de Disney! Sumérgete en el mundo de Disney a través de interpretaciones en vivo de tus canciones de amor favoritas, todas interpretadas al estilo clásico bajo la luz de miles de velas. 🪑 Los asientos se…",
+   "lugar": {
+    "nombre": "Sofitel Montevideo Casino Carrasco and Spa",
+    "direccion": null,
+    "lat": -34.8905846,
+    "lon": -56.0553743,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-03-13T17:30:00-03:00",
+     "fin": "2027-03-14T20:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 1400.0,
+    "hasta": 1400.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://feverup.com/m/658964",
+     "via": "fever"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/076f362f-42ec-4563-8023-66307b00b7a7.jpg",
    "productor": "Fever",
    "region": "montevideo",
    "enlaces": [],
