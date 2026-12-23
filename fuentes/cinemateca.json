@@ -1,8 +1,8 @@
 {
  "fuente": "cinemateca",
- "corrida": "2026-12-22T20:18:59.370433-03:00",
+ "corrida": "2026-12-22T22:30:31.754620-03:00",
  "ok": true,
- "cantidad": 13,
+ "cantidad": 11,
  "errores": [],
  "eventos": [
   {
@@ -183,13 +183,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-22T19:05:00-03:00",
-     "fin": "2026-12-22T21:00:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-23T19:30:00-03:00",
      "fin": "2026-12-23T21:25:00-03:00",
@@ -421,166 +414,6 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "cinemateca",
-   "id_externo": "9745",
-   "url": "https://cinemateca.org.uy/peliculas/9745",
-   "titulo": "Mississippi en llamas",
-   "categoria": "cine",
-   "categoria_segura": true,
-   "descripcion_corta": "De Alan Parker. Año 1964, estado de Mississippi sacudido por la segregación racial y la violencia del Ku Klux Klan. Dos agentes del FBI de temperamentos opuestos investigan la desaparición de tres activistas por los derechos humanos. A pesar de que el eje está puesto en el enfrentamiento de sus dos…",
-   "lugar": {
-    "nombre": "Cinemateca",
-    "direccion": "Bartolomé Mitre 1236",
-    "lat": -34.908515,
-    "lon": -56.2008552,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-22T19:25:00-03:00",
-     "fin": "2026-12-22T21:33:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 480.0,
-    "hasta": 480.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cinemateca.org.uy/peliculas/9745",
-     "via": "cinemateca"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socios Cinemateca",
-     "tipo": "Precio de socio",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "BROU",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Udelar",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Antel",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    }
-   ],
-   "imagen_url": "https://cinemateca.org.uy/web/image/kc_cinema.film/40944/image_still_binary",
-   "productor": "Cinemateca Uruguaya",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Actrices: Frances McDormand",
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "cinemateca",
-   "id_externo": "9743",
-   "url": "https://cinemateca.org.uy/peliculas/9743",
-   "titulo": "La bola negra",
-   "categoria": "cine",
-   "categoria_segura": true,
-   "descripcion_corta": "De Javier Calvo, Javier Ambrossi. El título refiere a una obra inacabada de Federico García Lorca, y la película construye a partir de ahí una historia que conecta distintas épocas de la sociedad española, abordando cuestiones como la homosexualidad, la represión, la memoria histórica, el deseo, la…",
-   "lugar": {
-    "nombre": "Cinemateca",
-    "direccion": "Bartolomé Mitre 1236",
-    "lat": -34.908515,
-    "lon": -56.2008552,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-22T19:15:00-03:00",
-     "fin": "2026-12-22T21:54:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 480.0,
-    "hasta": 480.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cinemateca.org.uy/peliculas/9743",
-     "via": "cinemateca"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socios Cinemateca",
-     "tipo": "Precio de socio",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "BROU",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Udelar",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Antel",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    }
-   ],
-   "imagen_url": "https://ladiaria.com.uy/media/photologue/photos/cache/CUL_La_bola_negra_web_1200w.webp",
-   "productor": "Cinemateca Uruguaya",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Día del socio y la socia de Cinemateca 2026",
    "etiquetas": [],
    "muestra": false,
    "hasta": null,
