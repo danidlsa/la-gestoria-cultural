@@ -847,6 +847,48 @@ bar = false
 por_defecto = "musica"
 notas = "rodas de samba y MPB en distintos lugares (Mercado Ferrando, por ejemplo)"
 
+# Sumadas el 23/12/2026: las que pasó Daniela. Datos de la bio de cada perfil (Volvé Mi Negra tiene el perfil
+# restringido a mayores de 18: la dirección sale de guías y de lugares.json).
+[[bar]]
+usuario = "paseo.tristan"
+nombre = "Paseo Cultural Tristán"  # como ya está en el sitio
+direccion = "Tristán Narvaja y Colonia"
+barrio = "Cordón"
+lat = -34.901
+lon = -56.1781
+bar = false
+notas = "«si Montevideo es tu casa, Tristán Narvaja es tu biblioteca»: actividades en la calle Tristán Narvaja; si un post dice otra cuadra o lugar, manda el 📍"
+
+[[bar]]
+usuario = "volveminegra"
+nombre = "Volvé Mi Negra"
+direccion = "Rambla Wilson (Plaza Mateo)"
+barrio = "Parque Rodó"
+lat = -34.915823
+lon = -56.169081
+por_defecto = "musica"
+notas = "bar con DJs en Plaza Mateo, junto a VOU Club; perfil +18: si la API de Meta no lo lee, va a aparecer como no leída"
+
+[[bar]]
+usuario = "rulay_club"
+nombre = "Demodé"
+corto = "Rulay Club"
+alias = ["Demodé Bar", "DeModé", "Demode"]
+direccion = "Bulevar España"
+barrio = "Parque Rodó"
+lat = -34.9099466
+lon = -56.16582
+por_defecto = "fiesta"
+notas = "ciclo de house, minimal y groove todos los domingos en Demodé Bar (bio); punto de OpenStreetMap"
+
+[[bar]]
+usuario = "patio_shelter"
+nombre = "Patio Shelter"  # como ya está en el sitio
+direccion = "Andresito Guacurarí 1806"
+lat = -34.9061933
+lon = -56.1767941
+notas = "«un callejón, una casa, el patio»: lun a jue 20 a 01, vie y sáb 20 a 02; +18"
+
 # --- Correcciones a mano ---------------------------------------------------------------------------------------------
 [[correccion]]
 id = "mambapercusion-20261205"
