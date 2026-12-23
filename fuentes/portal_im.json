@@ -1,8 +1,8 @@
 {
  "fuente": "portal_im",
- "corrida": "2026-12-21T11:00:14.175319-03:00",
+ "corrida": "2026-12-23T11:00:14.716401-03:00",
  "ok": true,
- "cantidad": 40,
+ "cantidad": 54,
  "errores": [],
  "eventos": [
   {
@@ -44,6 +44,50 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": "Carnaval de las Promesas",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "605-101",
+   "url": "https://eventos.montevideo.gub.uy/evento/cine-en-el-botanico/un-cabo-suelto",
+   "titulo": "Un cabo suelto",
+   "categoria": "exposicion",
+   "categoria_segura": true,
+   "descripcion_corta": "Santiago, un cabo de la policía argentina, cruza la frontera hacia Uruguay huyendo de otros agentes policiales que lo andan buscando. Valiéndose de su uniforme, intenta pasar desapercibido entre los lugareños. Sin dinero ni hospedaje pero con empatía y astucia, comienza a tramar una nueva vida…",
+   "lugar": {
+    "nombre": "Jardín Botánico",
+    "direccion": "Av. 19 de Abril 1181",
+    "lat": -34.861277,
+    "lon": -56.198477,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-30T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-06/Un%20cabo%20suelto%20%282025%29%20-%20STILL%2001.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Cine en el Botánico",
    "etiquetas": [],
    "muestra": false,
    "hasta": null,
@@ -670,55 +714,11 @@
    },
    "entradas": [],
    "beneficios": [],
-   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-09/Rey%20de%20los%20hongos.jpg",
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/El%20rey%20de%20los%20hongos%202%20-%20Pablo%20Sosa%20-%20Mari%CC%81a%20Jose%CC%81%20Fuentes%281%29.jpg",
    "productor": "Intendencia de Montevideo",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": "Montevideo de las Artes 2027",
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "portal_im",
-   "id_externo": "978",
-   "url": "https://eventos.montevideo.gub.uy/evento/carnaval-de-las-promesas/etapa-1-carnaval-de-las-promesas",
-   "titulo": "Etapa 1: Carnaval de las Promesas",
-   "categoria": "carnaval",
-   "categoria_segura": false,
-   "descripcion_corta": "Conocé la programación de la primera etapa de la primera rueda del Concurso de Carnaval de las Promesas 2026-2027, en el Teatro de Verano Ramón Collazo. Lunes 21 de diciembre 20:30 – Surgen (Sociedades de Negros y Lubolos) 21:30 – La Zafada (Murgas) 22:30 – Príncipes (Parodistas) 23:35 – Descara2…",
-   "lugar": {
-    "nombre": "Teatro de Verano",
-    "direccion": "Rambla Wilson s/n esq. Andrés Cachón",
-    "lat": -34.918974,
-    "lon": -56.16947,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-21T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 290.0,
-    "hasta": 290.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [],
-   "beneficios": [],
-   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/20251226dicimouyjmr8386.jpg",
-   "productor": "Intendencia de Montevideo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Carnaval de las Promesas",
    "etiquetas": [],
    "muestra": false,
    "hasta": null,
@@ -805,50 +805,6 @@
   },
   {
    "fuente": "portal_im",
-   "id_externo": "980",
-   "url": "https://eventos.montevideo.gub.uy/evento/carnaval-de-las-promesas/etapa-2-carnaval-de-las-promesas",
-   "titulo": "Etapa 2: Carnaval de las Promesas",
-   "categoria": "carnaval",
-   "categoria_segura": false,
-   "descripcion_corta": "Conocé la programación de la segunda etapa de la primera rueda del Concurso de Carnaval de las Promesas 2026-2027, en el Teatro de Verano Ramón Collazo. Martes 22 de diciembre 20:30 – Sueño Candombero (Sociedades de Negros y Lubolos) 21:30 – Mano a Mano (Murgas) 22:30 – Los Chapitas (Parodistas)…",
-   "lugar": {
-    "nombre": "Teatro de Verano",
-    "direccion": "Rambla Wilson s/n esq. Andrés Cachón",
-    "lat": -34.918974,
-    "lon": -56.16947,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-22T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 290.0,
-    "hasta": 290.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [],
-   "beneficios": [],
-   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/20250102dicimouyit3600.jpg",
-   "productor": "Intendencia de Montevideo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Carnaval de las Promesas",
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "portal_im",
    "id_externo": "981",
    "url": "https://eventos.montevideo.gub.uy/evento/montevideo-de-las-artes-2027/no-te-apures-luisa",
    "titulo": "No te apures Luisa",
@@ -908,7 +864,7 @@
      "agotada": false
     },
     {
-     "inicio": "2027-01-29T19:00:00-03:00",
+     "inicio": "2027-01-29T20:30:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": "Centro Cultural La Experimental",
@@ -1366,6 +1322,138 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": "Carnaval de las Promesas",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "990",
+   "url": "https://eventos.montevideo.gub.uy/evento/carnaval-de-las-promesas/etapa-7-carnaval-de-las-promesas",
+   "titulo": "Etapa 7: Carnaval de las Promesas",
+   "categoria": "carnaval",
+   "categoria_segura": false,
+   "descripcion_corta": "Conocé la programación de la séptima etapa de la primera rueda del Concurso de Carnaval de las Promesas 2026-2027, en el Teatro de Verano Ramón Collazo. Martes 29 de diciembre 20:30 – Aprendices (Parodistas) 21:35 – Wonkas (Parodistas) 22:40 – Fantástica (Revistas) 23:45 – Los Pepinitos (Murgas)…",
+   "lugar": {
+    "nombre": "Teatro de Verano",
+    "direccion": "Rambla Wilson s/n esq. Andrés Cachón",
+    "lat": -34.918974,
+    "lon": -56.16947,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-29T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 290.0,
+    "hasta": 290.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/20231219dicimouyvc0054.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Carnaval de las Promesas",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "991",
+   "url": "https://eventos.montevideo.gub.uy/evento/carnaval-de-las-promesas/etapa-8-carnaval-de-las-promesas",
+   "titulo": "Etapa 8: Carnaval de las Promesas",
+   "categoria": "carnaval",
+   "categoria_segura": false,
+   "descripcion_corta": "Conocé la programación de la octava etapa de la primera rueda del Concurso de Carnaval de las Promesas 2026-2027, en el Teatro de Verano Ramón Collazo. Miércoles 30 de diciembre 20:30 – Wizards (Parodistas) 21:35 – Gnomos (Humoristas) 22:30 – Fénix (Revistas) 23:35 – La Descocada (Murgas) Entradas…",
+   "lugar": {
+    "nombre": "Teatro de Verano",
+    "direccion": "Rambla Wilson s/n esq. Andrés Cachón",
+    "lat": -34.918974,
+    "lon": -56.16947,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-30T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 290.0,
+    "hasta": 290.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/20260105dicimouyit8699.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Carnaval de las Promesas",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "1033",
+   "url": "https://eventos.montevideo.gub.uy/evento/cine-en-el-botanico/un-futuro-brillante",
+   "titulo": "Un futuro brillante",
+   "categoria": "cine",
+   "categoria_segura": true,
+   "descripcion_corta": "Elisa vive con su madre en un complejo habitacional detenido en el tiempo, donde fumigan masivamente. Las mascotas han desaparecido y la población está envejecida. Los jóvenes más ilustres son enviados al Norte, a una tierra prometida donde «se reescribe la historia sin errores». Elisa es la última…",
+   "lugar": {
+    "nombre": "Jardín Botánico",
+    "direccion": "Av. 19 de Abril 1181",
+    "lat": -34.861277,
+    "lon": -56.198477,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-16T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/Fotograma%2003%20%E2%80%94%20Un%20futuro%20brillante.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Cine en el Botánico",
    "etiquetas": [],
    "muestra": false,
    "hasta": null,
@@ -2180,6 +2268,982 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": "Montevideo de las Artes 2027",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "1126",
+   "url": "https://eventos.montevideo.gub.uy/evento/cine-en-el-botanico/mama-esta-aca",
+   "titulo": "Mamá está acá",
+   "categoria": "cine",
+   "categoria_segura": true,
+   "descripcion_corta": "Es un retrato de amor incondicional, del vínculo invisible de amistad y complicidad que se da entre las mujeres que se sostienen. En el proceso de crear juntas una obra de teatro, cuatro artistas abren las puertas a sus historias más íntimas de maternidad: la experiencia de adopción de una madre…",
+   "lugar": {
+    "nombre": "Jardín Botánico",
+    "direccion": "Av. 19 de Abril 1181",
+    "lat": -34.861277,
+    "lon": -56.198477,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-15T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/Fotograma%2003%20%E2%80%94%20Mam%C3%A1%20est%C3%A1%20ac%C3%A1.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Cine en el Botánico",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "1127",
+   "url": "https://eventos.montevideo.gub.uy/evento/cine-en-el-botanico/nico",
+   "titulo": "Nico",
+   "categoria": "cine",
+   "categoria_segura": true,
+   "descripcion_corta": "Al cumplirse tres años de la muerte de su hijo Nico, Florencia organiza un camping familiar en el mismo bosque donde ocurrió el accidente que mató al niño. Invita a sus hijas, Lita y Joaquina, con las que tiene una difícil relación y a su exmarido Axel, del cual se separó después de la muerte del…",
+   "lugar": {
+    "nombre": "Jardín Botánico",
+    "direccion": "Av. 19 de Abril 1181",
+    "lat": -34.861277,
+    "lon": -56.198477,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-29T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/Fotograma%2001%20%E2%80%94%20Nico.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Cine en el Botánico",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "1128",
+   "url": "https://eventos.montevideo.gub.uy/evento/cine-en-el-maua/selkirk-el-verdadero-robinson-crusoe",
+   "titulo": "Selkirk, el verdadero Robinson Crusoe",
+   "categoria": "cine",
+   "categoria_segura": true,
+   "descripcion_corta": "Sinopsis Selkirk, pirata rebelde y egoísta, es el piloto del Esperanza, galeón inglés que surca los mares del sur en busca de tesoros. A falta de buques enemigos, los corsarios se entretienen apostando y en poco tiempo Selkirk se lleva todos sus ahorros, ganándose le enemistad de la tripulación y…",
+   "lugar": {
+    "nombre": "Parque Mauá",
+    "direccion": "Rambla Sur",
+    "lat": -34.912177,
+    "lon": -56.196065,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-19T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/SELKIRK_DISNEY.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Cine en el Mauá",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "1129",
+   "url": "https://eventos.montevideo.gub.uy/evento/cine-en-el-maua/escuela-de-monstruos",
+   "titulo": "Escuela de Monstruos",
+   "categoria": "taller",
+   "categoria_segura": true,
+   "descripcion_corta": "Sinopsis Tras ser expulsada del colegio, Mía y su mascota Quentin llegan a la Escuela Bosque Muerto, donde ella es la única humana entre sus compañeros monstruosos. Debido al odio del director Van Vlad hacia los humanos, Mia deberá aliarse con los monstruos para desbaratar sus planes. Dirección…",
+   "lugar": {
+    "nombre": "Parque Mauá",
+    "direccion": "Rambla Sur",
+    "lat": -34.912177,
+    "lon": -56.196065,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-26T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/WhatsApp%20Image%202026-12-16%20at%204.20.58%20PM%281%29.jpeg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Cine en el Mauá",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "1132",
+   "url": "https://eventos.montevideo.gub.uy/evento/cine-en-el-maua/gigantes",
+   "titulo": "Gigantes",
+   "categoria": "cine",
+   "categoria_segura": true,
+   "descripcion_corta": "Sinopsis Alfonso, heredero de Don Quijote, está convencido de que un gigante provocó la tormenta que amenaza a su pueblo. Con sus amigos Pancho y Victoria y tres conejos imaginarios, se propone salvar La Mancha. Dirección: Gonzalo Gutiérrez Género: Animación Duración: 88 minutos Calificación: Apta…",
+   "lugar": {
+    "nombre": "Parque Mauá",
+    "direccion": "Rambla Sur",
+    "lat": -34.912177,
+    "lon": -56.196065,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-09T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/Fotograma%2003%20%E2%80%94%20Gigantes.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Cine en el Mauá",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "1133",
+   "url": "https://eventos.montevideo.gub.uy/evento/talleres-de-robotica-en-verano/taller-de-robotica-con-lego-partir-de-10-anos",
+   "titulo": "Taller de robótica con LEGO a partir de 10 años",
+   "categoria": "taller",
+   "categoria_segura": true,
+   "descripcion_corta": "Taller de robótica con LEGO para niños y niñas a partir de los 10 años. Todos los lunes de 14:00 a 16:00 a partir del 18 de enero. Se necesita inscripción previa. Espacio Modelo (Cádiz 3280, oficina 09).",
+   "lugar": {
+    "nombre": "Espacio Modelo",
+    "direccion": "Espacio Modelo. Cádiz 3294",
+    "lat": -34.871917,
+    "lon": -56.154874,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-18T14:00:00-03:00",
+     "fin": "2027-01-18T16:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-25T14:00:00-03:00",
+     "fin": "2027-01-25T16:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-01T14:00:00-03:00",
+     "fin": "2027-02-01T16:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-08T14:00:00-03:00",
+     "fin": "2027-02-08T16:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-15T14:00:00-03:00",
+     "fin": "2027-02-15T16:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-22T14:00:00-03:00",
+     "fin": "2027-02-22T16:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-01T14:00:00-03:00",
+     "fin": "2027-03-01T16:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-08T14:00:00-03:00",
+     "fin": "2027-03-08T16:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/robotica%20con%20lego%20infancias.JPG",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Talleres de robótica en verano",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "1134",
+   "url": "https://eventos.montevideo.gub.uy/evento/talleres-de-robotica-en-verano/taller-de-programacion-con-microbit",
+   "titulo": "Taller de programación con Micro:bit",
+   "categoria": "taller",
+   "categoria_segura": true,
+   "descripcion_corta": "Taller de programación con Micro:bit para adolescentes hasta los 17 años a cargo de Ceilab Comunitario de Montevideo LAB. Todos los martes de 10:30 a 12:30, a partir del 19 de enero. Espacio Modelo (Cádiz 3280, oficina 09)",
+   "lugar": {
+    "nombre": "Espacio Modelo",
+    "direccion": "Espacio Modelo. Cádiz 3294",
+    "lat": -34.871917,
+    "lon": -56.154874,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-19T10:30:00-03:00",
+     "fin": "2027-01-19T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-26T10:30:00-03:00",
+     "fin": "2027-01-26T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-02T10:30:00-03:00",
+     "fin": "2027-02-02T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-09T10:30:00-03:00",
+     "fin": "2027-02-09T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-16T10:30:00-03:00",
+     "fin": "2027-02-16T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-23T10:30:00-03:00",
+     "fin": "2027-02-23T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-02T10:30:00-03:00",
+     "fin": "2027-03-02T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-09T10:30:00-03:00",
+     "fin": "2027-03-09T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/Microbit_Estudiante-1024x563.png",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Talleres de robótica en verano",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "1135",
+   "url": "https://eventos.montevideo.gub.uy/evento/talleres-de-robotica-en-verano/taller-de-modelado-3d-con-tinkercad",
+   "titulo": "Taller de modelado 3D con Tinkercad",
+   "categoria": "taller",
+   "categoria_segura": true,
+   "descripcion_corta": "Taller de modelado 3D con Tinkercad para personas mayores de 60 años a cargo de Ceilab Comunitario de Montevideo LAB. Todos los martes de 14:30 a 16:00 a partir del 19 de enero. Espacio Modelo (Cádiz 3280, oficina 09)",
+   "lugar": {
+    "nombre": "Espacio Modelo",
+    "direccion": "Espacio Modelo. Cádiz 3294",
+    "lat": -34.871917,
+    "lon": -56.154874,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-19T14:30:00-03:00",
+     "fin": "2027-01-19T16:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-26T14:30:00-03:00",
+     "fin": "2027-01-26T16:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-02T14:30:00-03:00",
+     "fin": "2027-02-02T16:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-09T14:30:00-03:00",
+     "fin": "2027-02-09T16:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-16T14:30:00-03:00",
+     "fin": "2027-02-16T16:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-23T14:30:00-03:00",
+     "fin": "2027-02-23T16:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-02T14:30:00-03:00",
+     "fin": "2027-03-02T16:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-09T14:30:00-03:00",
+     "fin": "2027-03-09T16:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/fabricacion%20digital.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Talleres de robótica en verano",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "1136",
+   "url": "https://eventos.montevideo.gub.uy/evento/talleres-de-robotica-en-verano/taller-de-impresion-3d-para-personas-mayores",
+   "titulo": "Taller de impresión 3D para personas mayores",
+   "categoria": "taller",
+   "categoria_segura": true,
+   "descripcion_corta": "Taller de impresión 3D para personas mayores de 60 años a cargo de Ceilab Comunitario de Montevideo LAB. Todos los miércoles de 11:00 a 12:00 a partir del 20 de enero. Se necesita inscripción previa. Espacio Modelo (Cádiz 3280, oficina 09).",
+   "lugar": {
+    "nombre": "Espacio Modelo",
+    "direccion": "Espacio Modelo. Cádiz 3294",
+    "lat": -34.871917,
+    "lon": -56.154874,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-20T11:00:00-03:00",
+     "fin": "2027-01-20T12:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-22T14:00:00-03:00",
+     "fin": "2027-01-22T15:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-27T11:00:00-03:00",
+     "fin": "2027-01-27T12:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-29T14:00:00-03:00",
+     "fin": "2027-01-29T15:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-03T11:00:00-03:00",
+     "fin": "2027-02-03T12:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-05T14:00:00-03:00",
+     "fin": "2027-02-05T15:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-10T11:00:00-03:00",
+     "fin": "2027-02-10T12:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-12T14:00:00-03:00",
+     "fin": "2027-02-12T15:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-17T11:00:00-03:00",
+     "fin": "2027-02-17T12:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-19T14:00:00-03:00",
+     "fin": "2027-02-19T15:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-24T11:00:00-03:00",
+     "fin": "2027-02-24T12:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-26T14:00:00-03:00",
+     "fin": "2027-02-26T15:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-03T11:00:00-03:00",
+     "fin": "2027-03-03T12:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-05T14:00:00-03:00",
+     "fin": "2027-03-05T15:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-10T11:00:00-03:00",
+     "fin": "2027-03-10T12:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-12T14:00:00-03:00",
+     "fin": "2027-03-12T15:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-17T11:00:00-03:00",
+     "fin": "2027-03-17T12:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-19T14:00:00-03:00",
+     "fin": "2027-03-19T15:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-24T11:00:00-03:00",
+     "fin": "2027-03-24T12:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-26T14:00:00-03:00",
+     "fin": "2027-03-26T15:00:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/impresion%203d.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Talleres de robótica en verano",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "1137",
+   "url": "https://eventos.montevideo.gub.uy/evento/talleres-de-robotica-en-verano/taller-de-robotica-con-lego-para-adolescentes",
+   "titulo": "Taller de robótica con LEGO para adolescentes",
+   "categoria": "taller",
+   "categoria_segura": true,
+   "descripcion_corta": "Taller de robótica con LEGO para adolescentes hasta los 17 años. Todos los jueves de 10:30 a 12:30 a partir del 21 de enero, a cargo de Ceilab Comunitario de Montevideo LAB. Se necesita inscripción previa. Espacio Modelo (Cádiz 3280, oficina 09).",
+   "lugar": {
+    "nombre": "Espacio Modelo",
+    "direccion": "Espacio Modelo. Cádiz 3294",
+    "lat": -34.871917,
+    "lon": -56.154874,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-21T10:30:00-03:00",
+     "fin": "2027-01-21T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-28T10:30:00-03:00",
+     "fin": "2027-01-28T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-04T10:30:00-03:00",
+     "fin": "2027-02-04T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-11T10:30:00-03:00",
+     "fin": "2027-02-11T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-18T10:30:00-03:00",
+     "fin": "2027-02-18T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-25T10:30:00-03:00",
+     "fin": "2027-02-25T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-04T10:30:00-03:00",
+     "fin": "2027-03-04T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-11T10:30:00-03:00",
+     "fin": "2027-03-11T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-18T10:30:00-03:00",
+     "fin": "2027-03-18T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/robotica%20con%20lego%20adolescentes.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Talleres de robótica en verano",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "1138",
+   "url": "https://eventos.montevideo.gub.uy/evento/talleres-de-robotica-en-verano/taller-de-programacion-de-drones-para-adolescentes",
+   "titulo": "Taller de programación de drones para adolescentes",
+   "categoria": "taller",
+   "categoria_segura": true,
+   "descripcion_corta": "Taller de programación de drones para adolescentes hasta los 17 años a cargo de Ceilab Comunitario de Montevideo LAB. Todos los jueves de 14:30 a 16:30 h a partir del 21 de enero. Se necesita inscripción previa. Espacio Modelo (Cádiz 3280, oficina 09).",
+   "lugar": {
+    "nombre": "Espacio Modelo",
+    "direccion": "Espacio Modelo. Cádiz 3294",
+    "lat": -34.871917,
+    "lon": -56.154874,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-21T14:30:00-03:00",
+     "fin": "2027-01-21T16:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-28T14:30:00-03:00",
+     "fin": "2027-01-28T16:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-04T14:30:00-03:00",
+     "fin": "2027-02-04T16:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-11T14:30:00-03:00",
+     "fin": "2027-02-11T16:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-18T14:30:00-03:00",
+     "fin": "2027-02-18T16:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-25T14:30:00-03:00",
+     "fin": "2027-02-25T16:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-04T14:30:00-03:00",
+     "fin": "2027-03-04T16:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-11T14:30:00-03:00",
+     "fin": "2027-03-11T16:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-18T14:30:00-03:00",
+     "fin": "2027-03-18T16:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/drones%201.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Talleres de robótica en verano",
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "portal_im",
+   "id_externo": "1139",
+   "url": "https://eventos.montevideo.gub.uy/evento/talleres-de-robotica-en-verano/taller-libre-de-fabricacion-digital-asistida",
+   "titulo": "Taller libre de fabricación digital asistida",
+   "categoria": "taller",
+   "categoria_segura": true,
+   "descripcion_corta": "Taller libre de fabricación digital asistida para familias y personas adultas a cargo de Ceilab Comunitario de Montevideo LAB. Todos los viernes de 10:30 a 12:30 h a partir del 22 de enero. Se necesita inscripción previa. Espacio Modelo (Cádiz 3280, oficina 09).",
+   "lugar": {
+    "nombre": "Espacio Modelo",
+    "direccion": "Espacio Modelo. Cádiz 3294",
+    "lat": -34.871917,
+    "lon": -56.154874,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-22T10:30:00-03:00",
+     "fin": "2027-01-22T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-29T10:30:00-03:00",
+     "fin": "2027-01-29T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-05T10:30:00-03:00",
+     "fin": "2027-02-05T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-12T10:30:00-03:00",
+     "fin": "2027-02-12T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-19T10:30:00-03:00",
+     "fin": "2027-02-19T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-26T10:30:00-03:00",
+     "fin": "2027-02-26T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-05T10:30:00-03:00",
+     "fin": "2027-03-05T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-12T10:30:00-03:00",
+     "fin": "2027-03-12T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-19T10:30:00-03:00",
+     "fin": "2027-03-19T12:30:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://eventos.montevideo.gub.uy/sites/eventos.montevideo.gub.uy/files/2026-12/fabricaci%C3%B3n%20digital%20%282%29.jpg",
+   "productor": "Intendencia de Montevideo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": "Talleres de robótica en verano",
    "etiquetas": [],
    "muestra": false,
    "hasta": null,
