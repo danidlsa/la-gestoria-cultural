@@ -1,9 +1,11 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-22T22:35:58.388062-03:00",
+ "corrida": "2026-12-22T22:56:34.915509-03:00",
  "ok": true,
- "cantidad": 31,
- "errores": [],
+ "cantidad": 32,
+ "errores": [
+  "Meta cortó por límite de pedidos: 61 cuentas sin leer (van primero la próxima vez)"
+ ],
  "eventos": [
   {
    "fuente": "instagram_bares",
@@ -1206,6 +1208,55 @@
    ],
    "beneficios": [],
    "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/f8ad1c05a64c.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
+   "id_externo": "lapera.producciones-20261224",
+   "url": "https://www.instagram.com/reel/DhRbfzQh5NX/",
+   "titulo": "La Pera Producciones: Navidad en la Pera",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": "AHORA SI ÚLTIMO LOTE DISPONIBLE Son muy poquitos accesos gratuitos (ingresando hasta las 14:30) para Navidad en la Pera Dónde? En la calle en complejosalashow Si llueve? NO SE SUSPENDE! Lo hacemos en el local! Evento apto para mayores de 18 años! 5 bandas en vivo para gozarse sin parar! Corran a…",
+   "lugar": {
+    "nombre": "complejosalashow",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-24T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/reel/DhRbfzQh5NX/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
