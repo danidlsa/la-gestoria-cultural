@@ -1,8 +1,8 @@
 {
  "fuente": "cinemateca",
- "corrida": "2026-12-23T14:59:35.204915-03:00",
+ "corrida": "2026-12-23T22:37:38.112403-03:00",
  "ok": true,
- "cantidad": 16,
+ "cantidad": 15,
  "errores": [],
  "eventos": [
   {
@@ -23,13 +23,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-23T16:50:00-03:00",
-     "fin": "2026-12-23T18:20:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-28T22:10:00-03:00",
      "fin": "2026-12-28T23:40:00-03:00",
@@ -110,13 +103,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-23T16:55:00-03:00",
-     "fin": "2026-12-23T19:16:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-26T15:40:00-03:00",
      "fin": "2026-12-26T18:01:00-03:00",
@@ -204,13 +190,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-23T18:40:00-03:00",
-     "fin": "2026-12-23T21:34:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-26T20:15:00-03:00",
      "fin": "2026-12-26T23:09:00-03:00",
@@ -312,13 +291,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-23T19:30:00-03:00",
-     "fin": "2026-12-23T21:25:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-26T17:35:00-03:00",
      "fin": "2026-12-26T19:30:00-03:00",
@@ -721,93 +693,6 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "cinemateca",
-   "id_externo": "9746",
-   "url": "https://cinemateca.org.uy/peliculas/9746",
-   "titulo": "Laurel Canyon",
-   "categoria": "cine",
-   "categoria_segura": true,
-   "descripcion_corta": "De Lisa Cholodenko. La historia gira en torno al choque de estilos de vida entre una pareja joven y estructurada y la madre bohemia de él en las colinas de Los Ángeles. La película inspirada en el álbum Ladies of the Canyon de Joni Mitchell, retrata el proceso de producción musical en el estudio y…",
-   "lugar": {
-    "nombre": "Cinemateca",
-    "direccion": "Bartolomé Mitre 1236",
-    "lat": -34.908515,
-    "lon": -56.2008552,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-23T17:00:00-03:00",
-     "fin": "2026-12-23T18:33:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-23T18:55:00-03:00",
-     "fin": "2026-12-23T20:28:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 480.0,
-    "hasta": 480.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://cinemateca.org.uy/peliculas/9746",
-     "via": "cinemateca"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Socios Cinemateca",
-     "tipo": "Precio de socio",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Socio Espectacular",
-     "tipo": "Socio Espectacular",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "BROU",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Udelar",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "la diaria",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    },
-    {
-     "programa": "Antel",
-     "tipo": "2x1",
-     "url": "https://cinemateca.org.uy/"
-    }
-   ],
-   "imagen_url": "https://hips.hearstapps.com/hmg-prod/images/laurel-canyon-frances-mcdormand-1624443322.jpg",
-   "productor": "Cinemateca Uruguaya",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": "Actrices: Frances McDormand",
    "etiquetas": [],
    "muestra": false,
    "hasta": null,

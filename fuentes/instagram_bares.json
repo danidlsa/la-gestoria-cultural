@@ -1,8 +1,8 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-23T15:05:48.721602-03:00",
+ "corrida": "2026-12-23T22:46:59.962662-03:00",
  "ok": true,
- "cantidad": 32,
+ "cantidad": 27,
  "errores": [],
  "eventos": [
   {
@@ -151,132 +151,51 @@
   },
   {
    "fuente": "instagram_bares",
-   "id_externo": "idealibreria-20261221",
-   "url": "https://www.instagram.com/p/DhLRT5EOoir/",
-   "titulo": "Idea Librería: Feria Nocturna de Tristán Narvaja",
-   "categoria": "feria",
+   "id_externo": "patio_shelter-20261223",
+   "url": "https://www.instagram.com/p/DhOTl3khTzk/",
+   "titulo": "Patio Shelter: elolga y martinbuscaglia.oficial",
+   "categoria": "musica",
    "categoria_segura": true,
-   "descripcion_corta": "Este 21, 22 y 23 de diciembre será la primera edición de la Feria Nocturna de Tristán Narvaja. Desde Idea librería vamos a estar con una selección de libros para distintos intereses y curiosidades: política, feminismos, filosofía, música, literatura universal, nacional y mucho más. Una buena…",
+   "descripcion_corta": "Se va la última del año y la pasamos juntos ;) Este miércoles previamos la Navidad en Patio. 20:30 hs — elolga abre la noche. 22:00 hs — martinbuscaglia.oficial cierra con vinilos. Y para arrancar temprano: 3x2 en fernet, vermut y gin tonic hasta las 22 hs. Miércoles 23 de diciembre | Entrada…",
    "lugar": {
-    "nombre": "Idea Librería",
-    "direccion": "Dr. Tristán Narvaja 1578",
-    "lat": null,
-    "lon": null,
-    "barrio": "Cordón",
-    "alternativas": [],
-    "instagram": "idealibreria"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-23T18:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DhLRT5EOoir/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/ee11d3d4d961.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "libreriaarete-20261221",
-   "url": "https://www.instagram.com/reel/DhGHBRvyJMi/",
-   "titulo": "Librería Areté: TRISTÁN NARVAJA SE VISTE DE NOCHE",
-   "categoria": "fiesta",
-   "categoria_segura": false,
-   "descripcion_corta": "¡TRISTÁN NARVAJA SE VISTE DE NOCHE! Llega la 1.ª Feria Nocturna del Paseo Tristán Narvaja. Tres noches para disfrutar de la cultura, recorrer puestos, descubrir libros, encontrar antigüedades, conocer artesanos y compartir música, arte y gastronomía. 21, 22 y 23 de diciembre De 18:00 a 24:00 horas…",
-   "lugar": {
-    "nombre": "Tristán Narvaja 1641",
-    "direccion": "Tristán Narvaja 1641",
-    "lat": null,
-    "lon": null,
+    "nombre": "Patio Shelter",
+    "direccion": "Andresito Guacurarí 1806",
+    "lat": -34.9061933,
+    "lon": -56.1767941,
     "barrio": null,
     "alternativas": [],
-    "instagram": null
+    "instagram": "patio_shelter"
    },
    "funciones": [
     {
-     "inicio": "2026-12-23T18:00:00-03:00",
+     "inicio": "2026-12-23T00:00:00-03:00",
      "fin": null,
-     "sin_hora": false,
+     "sin_hora": true,
      "sala": null,
      "agotada": false
     }
    ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/reel/DhGHBRvyJMi/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "libreriaguyunusa-20261221",
-   "url": "https://www.instagram.com/p/DhLZkkMSKOx/",
-   "titulo": "Librería Guyunusa: Tristán Narvaja también se vive de noche",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "Tristán Narvaja también se vive de noche. Este 21, 22 y 23 de diciembre, de 18 a 24 horas, te esperamos en la primera edición de la Feria Nocturna del Paseo Tristán Narvaja. Libros, antigüedades, artesanías, música en vivo, arte y gastronomía para caminar, descubrir y disfrutar uno de los barrios…",
-   "lugar": {
-    "nombre": "Librería Guyunusa",
-    "direccion": "Dr. Tristán Narvaja 1601",
-    "lat": null,
-    "lon": null,
-    "barrio": "Cordón",
-    "alternativas": [],
-    "instagram": "libreriaguyunusa"
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
    },
-   "funciones": [
-    {
-     "inicio": "2026-12-23T18:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
    "entradas": [
     {
-     "url": "https://www.instagram.com/p/DhLZkkMSKOx/",
+     "url": "https://www.instagram.com/p/DhOTl3khTzk/",
      "via": "instagram"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/b522f4f23c2e.jpg",
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/f8ad1c05a64c.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
-   "etiquetas": [],
+   "etiquetas": [
+    "bar"
+   ],
    "muestra": false,
    "hasta": null,
    "suspendido": false
@@ -323,50 +242,6 @@
    "etiquetas": [
     "bar"
    ],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "ideasmasferia-20261223",
-   "url": "https://www.instagram.com/p/DgiRjHZmtY_/",
-   "titulo": "Ideas+: Color y maquillaje",
-   "categoria": "feria",
-   "categoria_segura": true,
-   "descripcion_corta": "Miércoles 23: Color y maquillaje. De 19.30 a 20.30 h. Estación sensorial junto a Lila Books lilabooks.uy Los sábados 5, 12 y 19, bebés, niñas y niños de 0 a 5 años podrán explorar libremente texturas, colores, luces y diferentes materiales. De 19.30 a 20.30 h. Modelado en vivo junto a Comunidad de…",
-   "lugar": {
-    "nombre": "Espacio para las infancias de Ideas",
-    "direccion": "Parque Rodó",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-23T19:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DgiRjHZmtY_/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/c0812db07dd4.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
    "muestra": false,
    "hasta": null,
    "suspendido": false
@@ -596,6 +471,59 @@
    ],
    "beneficios": [],
    "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/c24c3cdb81dd.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [
+    "bar"
+   ],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
+   "id_externo": "volveminegra-20261224",
+   "url": "https://www.instagram.com/reel/DhEI3KexqSR/",
+   "titulo": "Volve Mi Negra: Navidad al mediodía",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": "Este 2 de enero, Volvé Mi Negra llega a Bosque. Un lugar mágico, en un entorno único, para vivir una de las noches mas especiales del verano 2 pistas Vmn & lodge_______ 02.01 — VOLVÉ MI NEGRA & brothersgroup Anticipadas entrastecom Nos encontramos entre el bosque y el mar.",
+   "lugar": {
+    "nombre": "Volvé Mi Negra",
+    "direccion": "Rambla Wilson (Plaza Mateo)",
+    "lat": -34.915823,
+    "lon": -56.169081,
+    "barrio": "Parque Rodó",
+    "alternativas": [],
+    "instagram": "volveminegra"
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-24T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-02T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/reel/DhEI3KexqSR/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/b47c217a2ebb.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -1073,50 +1001,6 @@
   },
   {
    "fuente": "instagram_bares",
-   "id_externo": "escalahumana.arte-20261212",
-   "url": "https://www.instagram.com/reel/DhIkC9DI42Y/",
-   "titulo": "Colectivo Escala Humana: REMOLINO 2",
-   "categoria": "exposicion",
-   "categoria_segura": false,
-   "descripcion_corta": "REMOLINO 2 Hasta el 23 de diciembre les esperamos en el Molino de Pérez. 34 artistas de Uruguay y Argentina exponen y venden 2 colecciones de Artesanías y Arte Popular en exhibición Talleres (sábado 19 y domingo 20) Música para cerrar el sábado y el domingo 12 al 23 de diciembre 17 a 21:30 h…",
-   "lugar": {
-    "nombre": "Molino de Pérez",
-    "direccion": "Pasaje Arq. Juan Veltroni",
-    "lat": -34.8941793,
-    "lon": -56.0905563,
-    "barrio": "Malvín",
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-23T17:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/reel/DhIkC9DI42Y/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": null,
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
    "id_externo": "lapera.producciones-20261223",
    "url": "https://www.instagram.com/p/DhOebD8I_9n/",
    "titulo": "La Pera Producciones: La Pera por los Barrios",
@@ -1150,55 +1034,6 @@
    ],
    "beneficios": [],
    "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/fd8a5a73aeda.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "patio_shelter-20261223",
-   "url": "https://www.instagram.com/p/DhOTl3khTzk/",
-   "titulo": "Patio Shelter: elolga y martinbuscaglia.oficial",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "Se va la última del año y la pasamos juntos ;) Este miércoles previamos la Navidad en Patio. 20:30 hs — elolga abre la noche. 22:00 hs — martinbuscaglia.oficial cierra con vinilos. Y para arrancar temprano: 3x2 en fernet, vermut y gin tonic hasta las 22 hs. Miércoles 23 de diciembre | Entrada…",
-   "lugar": {
-    "nombre": "Patio Shelter",
-    "direccion": "Andresito Guacurarí 1806",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-23T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DhOTl3khTzk/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/f8ad1c05a64c.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -1341,50 +1176,6 @@
    ],
    "beneficios": [],
    "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/a76399992771.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "volveminegra-20261224",
-   "url": "https://www.instagram.com/p/Dg54ndXM6aK/",
-   "titulo": "Volve Mi Negra: Navidad al mediodía",
-   "categoria": "fiesta",
-   "categoria_segura": true,
-   "descripcion_corta": "Line up listo Nos vemos el 24 al medio día Rambla club de golf",
-   "lugar": {
-    "nombre": "Rambla club de golf",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-24T12:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/Dg54ndXM6aK/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/b47c217a2ebb.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],

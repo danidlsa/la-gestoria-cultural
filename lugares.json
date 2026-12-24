@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-23T15:08:06.078767-03:00",
- "cantidad": 130,
+ "generado": "2026-12-23T22:49:07.449635-03:00",
+ "cantidad": 124,
  "lugares": [
   {
    "id": "andromeda-bar-cooperativo",
@@ -123,6 +123,17 @@
    "direccion": "Ruta Nal. César Mayo Gutiérrez 2556, 124",
    "lat": -34.787802,
    "lon": -56.223939,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
+   "id": "bulevar-general-artigas-3946",
+   "nombre": "Bulevar General Artigas 3946",
+   "alias": [],
+   "direccion": "Bv. Gral. Artigas 3946, 11700 Montevideo",
+   "lat": -34.871123,
+   "lon": -56.190083,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -347,17 +358,6 @@
    "instagram": null
   },
   {
-   "id": "espacio-para-las-infancias-de-ideas",
-   "nombre": "Espacio para las infancias de Ideas",
-   "alias": [],
-   "direccion": "Parque Rodó",
-   "lat": -34.9100822,
-   "lon": -56.1697776,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
    "id": "estadio-centenario",
    "nombre": "Estadio Centenario",
    "alias": [
@@ -490,34 +490,12 @@
    "instagram": null
   },
   {
-   "id": "idea-libreria",
-   "nombre": "Idea Librería",
-   "alias": [],
-   "direccion": "Dr. Tristán Narvaja 1578",
-   "lat": -34.9010301,
-   "lon": -56.1780235,
-   "barrio": "Cordón",
-   "ciudad": "Montevideo",
-   "instagram": "idealibreria"
-  },
-  {
    "id": "indoor-karting",
    "nombre": "Indoor Karting",
    "alias": [],
    "direccion": "Veracierto 2663",
    "lat": -34.868522,
    "lon": -56.119178,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "inmigrantes-mvd",
-   "nombre": "Inmigrantes MVD",
-   "alias": [],
-   "direccion": "Juan Paullier 1252, 11200 Montevideo, De",
-   "lat": -34.904758,
-   "lon": -56.1676,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -534,14 +512,14 @@
    "instagram": null
   },
   {
-   "id": "isla-de-flores-doctor-aquiles-r-lanza",
-   "nombre": "Isla de Flores & Doctor Aquiles R. Lanza",
+   "id": "isla-de-flores-carlos-quijano",
+   "nombre": "Isla de Flores & Carlos Quijano",
    "alias": [
-    "Isla de Flores & Carlos Quijano"
+    "Isla de Flores & Doctor Aquiles R. Lanza"
    ],
-   "direccion": "Isla de Flores-Aquiles Lanza ACERA NORTE",
-   "lat": -34.91122,
-   "lon": -56.187407,
+   "direccion": "Isla de Flores-Carlos Quijano ACERA SUR",
+   "lat": -34.911297,
+   "lon": -56.188523,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -550,7 +528,7 @@
    "id": "isla-de-flores-santiago-de-chile",
    "nombre": "Isla de Flores & Santiago de Chile",
    "alias": [],
-   "direccion": "Isla de Flores-Santiago de Chile SUR",
+   "direccion": "Isla de Flores y Santiago de Chile NORTE",
    "lat": -34.911031,
    "lon": -56.184895,
    "barrio": null,
@@ -624,17 +602,6 @@
    "instagram": null
   },
   {
-   "id": "libreria-guyunusa",
-   "nombre": "Librería Guyunusa",
-   "alias": [],
-   "direccion": "Dr. Tristán Narvaja 1601",
-   "lat": -34.900668,
-   "lon": -56.178469,
-   "barrio": "Cordón",
-   "ciudad": "Montevideo",
-   "instagram": "libreriaguyunusa"
-  },
-  {
    "id": "live-era",
    "nombre": "Live Era",
    "alias": [
@@ -699,17 +666,6 @@
    "instagram": null
   },
   {
-   "id": "mercadito-del-cerro",
-   "nombre": "Mercadito del Cerro",
-   "alias": [],
-   "direccion": "Grecia y Prusia",
-   "lat": -34.8868,
-   "lon": -56.2505,
-   "barrio": "Cerro",
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
    "id": "mercado-ferrando",
    "nombre": "Mercado Ferrando",
    "alias": [],
@@ -728,17 +684,6 @@
    "lat": -34.897587,
    "lon": -56.185189,
    "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "molino-de-perez",
-   "nombre": "Molino de Pérez",
-   "alias": [],
-   "direccion": "Pasaje Arq. Juan Veltroni",
-   "lat": -34.8941793,
-   "lon": -56.0905563,
-   "barrio": "Malvín",
    "ciudad": "Montevideo",
    "instagram": null
   },
@@ -880,7 +825,7 @@
    "lon": -56.1767941,
    "barrio": null,
    "ciudad": "Montevideo",
-   "instagram": null
+   "instagram": "patio_shelter"
   },
   {
    "id": "plaza-primero-de-mayo",
@@ -953,17 +898,6 @@
    "instagram": null
   },
   {
-   "id": "plaza-de-los-treinta-y-tres",
-   "nombre": "Plaza de los Treinta y Tres",
-   "alias": [],
-   "direccion": "Av. 18 de Julio esq. Magallanes",
-   "lat": -34.903,
-   "lon": -56.1803,
-   "barrio": "Centro",
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
    "id": "pocitos-dance-danzas-arabes-al-sharq-expat-belly-dance-santiago-vazquez-1147",
    "nombre": "Pocitos Dance Danzas Arabes Al Sharq Expat Belly Dance - Santiago Vázquez 1147",
    "alias": [],
@@ -986,25 +920,23 @@
    "instagram": null
   },
   {
+   "id": "rambla-club-de-golf",
+   "nombre": "Rambla Club de Golf",
+   "alias": [],
+   "direccion": "3RFM+PM6, Rbla. Pdte. Wilson, 11300 Mont",
+   "lat": -34.925712,
+   "lon": -56.165869,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
    "id": "rambla-presidente-wilson",
    "nombre": "Rambla Presidente Wilson",
    "alias": [],
    "direccion": "Rbla. Pdte. Wilson, Montevideo, Departam",
    "lat": -34.921047,
    "lon": -56.169149,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "rambla-club-de-golf",
-   "nombre": "Rambla club de golf",
-   "alias": [
-    "Rambla Club de Golf"
-   ],
-   "direccion": "3RFM+PM6, Rbla. Pdte. Wilson, 11300 Mont",
-   "lat": -34.925712,
-   "lon": -56.165869,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -1438,17 +1370,6 @@
    "instagram": null
   },
   {
-   "id": "tristan-narvaja-1641",
-   "nombre": "Tristán Narvaja 1641",
-   "alias": [],
-   "direccion": "Tristán Narvaja 1641",
-   "lat": -34.9001381,
-   "lon": -56.1787855,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
    "id": "vou-club",
    "nombre": "VOU Club",
    "alias": [
@@ -1493,6 +1414,17 @@
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
+  },
+  {
+   "id": "volve-mi-negra",
+   "nombre": "Volvé Mi Negra",
+   "alias": [],
+   "direccion": "Rambla Wilson (Plaza Mateo)",
+   "lat": -34.915823,
+   "lon": -56.169081,
+   "barrio": "Parque Rodó",
+   "ciudad": "Montevideo",
+   "instagram": "volveminegra"
   },
   {
    "id": "wtc-sala-auditorio",
