@@ -1,8 +1,8 @@
 {
  "fuente": "cartelera_mvd",
- "corrida": "2026-12-23T22:38:45.003212-03:00",
+ "corrida": "2026-12-24T14:53:48.113158-03:00",
  "ok": true,
- "cantidad": 9,
+ "cantidad": 10,
  "errores": [],
  "eventos": [
   {
@@ -369,6 +369,55 @@
    ],
    "beneficios": [],
    "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42535.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "cartelera_mvd",
+   "id_externo": "29963",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?29963",
+   "titulo": "No sos vos, soy yo",
+   "categoria": "humor",
+   "categoria_segura": true,
+   "descripcion_corta": "Un espectáculo de humor que se anima a decir lo que piensan las personas cuando cruzan la barrera de los 40 y los 50. ¿Qué nos pasó en el camino? ¿Qué nos pasa hoy con el deseo? ¿Cómo nos vemos frente al espejo? ¿Cómo entendemos la pareja? Un viaje por esa etapa de la vida en la que las prioridades…",
+   "lugar": {
+    "nombre": "Alejandría Café de las Artes",
+    "direccion": "Gaboto 1384",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-26T21:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 600.0,
+    "hasta": 600.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?29963",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/40565.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],

@@ -1,9 +1,11 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-23T22:32:54.468367-03:00",
+ "corrida": "2026-12-24T14:48:19.730601-03:00",
  "ok": true,
- "cantidad": 61,
- "errores": [],
+ "cantidad": 60,
+ "errores": [
+  "https://tickantel.com.uy/ng/espectaculo/40022081/quevedo: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-Quevedo?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+ ],
  "eventos": [
   {
    "fuente": "tickantel",
@@ -88,13 +90,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-23T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-26T20:30:00-03:00",
      "fin": null,
@@ -2889,50 +2884,6 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021894/BANNER-YERAI.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40022081",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40022081/quevedo",
-   "titulo": "Quevedo",
-   "categoria": "carnaval",
-   "categoria_segura": false,
-   "descripcion_corta": "El Antel Arena se convierte en una verbena canaria el 25 de abril de 2027. Quevedo llega a Uruguay con EL BAIFO, el álbum que permaneció seis semanas consecutivas en el número uno de España y logró posicionar diez canciones simultáneamente en el Top 10, además de todos los grandes éxitos de su…",
-   "lugar": {
-    "nombre": "Antel Arena",
-    "direccion": null,
-    "lat": -34.8629904,
-    "lon": -56.1535167,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-04-25T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40022081/quevedo",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022081/QUEVEDO-BANNER.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],

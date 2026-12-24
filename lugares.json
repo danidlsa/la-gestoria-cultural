@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-23T22:49:07.449635-03:00",
- "cantidad": 124,
+ "generado": "2026-12-24T15:01:14.864229-03:00",
+ "cantidad": 117,
  "lugares": [
   {
    "id": "andromeda-bar-cooperativo",
@@ -14,12 +14,12 @@
    "instagram": "andromedabarcoop"
   },
   {
-   "id": "afrodita-libros",
-   "nombre": "Afrodita Libros",
+   "id": "alejandria-cafe-de-las-artes",
+   "nombre": "Alejandría Café de las Artes",
    "alias": [],
-   "direccion": "Tristán Narvaja 1528 esq 18 de Julio",
-   "lat": -34.9018024,
-   "lon": -56.1775527,
+   "direccion": "Gaboto 1384",
+   "lat": -34.903955,
+   "lon": -56.1778439,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -109,7 +109,7 @@
    "id": "bluzz-bar",
    "nombre": "Bluzz Bar",
    "alias": [],
-   "direccion": "Canelones 760",
+   "direccion": null,
    "lat": -34.9094876,
    "lon": -56.1998589,
    "barrio": null,
@@ -281,6 +281,17 @@
    "instagram": null
   },
   {
+   "id": "complejo-sala-show",
+   "nombre": "Complejo Sala Show",
+   "alias": [],
+   "direccion": "Río Branco 1627, 11100 Montevideo, Depar",
+   "lat": -34.901084,
+   "lon": -56.196562,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
    "id": "complejo-malvin-alto",
    "nombre": "Complejo malvin alto",
    "alias": [],
@@ -303,17 +314,6 @@
    "instagram": null
   },
   {
-   "id": "duna-bar",
-   "nombre": "Duna Bar",
-   "alias": [],
-   "direccion": "Acevedo Díaz 1392",
-   "lat": -34.9022859,
-   "lon": -56.1664575,
-   "barrio": "Parque Rodó",
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
    "id": "el-faro-del-cei",
    "nombre": "El Faro del CEI",
    "alias": [],
@@ -323,6 +323,17 @@
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
+  },
+  {
+   "id": "el-hormiguero-bar-cooperativo",
+   "nombre": "El Hormiguero / Bar Cooperativo",
+   "alias": [],
+   "direccion": "San Salvador y Minas",
+   "lat": -34.911546,
+   "lon": -56.179175,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": "elhormiguerobar"
   },
   {
    "id": "espacio-modelo",
@@ -361,8 +372,7 @@
    "id": "estadio-centenario",
    "nombre": "Estadio Centenario",
    "alias": [
-    "Centenario",
-    "ESTACIONAMIENTO(frente a la tribuna América estadio centenario)"
+    "Centenario"
    ],
    "direccion": "Av. Dr. Américo Ricaldoni",
    "lat": -34.8946,
@@ -372,24 +382,9 @@
    "instagram": null
   },
   {
-   "id": "fiesta-en-la-calle-complejo-sala-show",
-   "nombre": "FIESTA EN LA CALLE (Complejo Sala Show)",
-   "alias": [
-    "Complejo Sala Show"
-   ],
-   "direccion": "Río Branco 1627",
-   "lat": -34.901084,
-   "lon": -56.196562,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
    "id": "feria-nocturna-parque-batlle",
    "nombre": "Feria Nocturna Parque Batlle",
-   "alias": [
-    "Feria Nocturna del Parque Batlle"
-   ],
+   "alias": [],
    "direccion": "Av. Italia y Av. Dr. Américo Ricaldoni",
    "lat": -34.8913,
    "lon": -56.1551,
@@ -512,14 +507,14 @@
    "instagram": null
   },
   {
-   "id": "isla-de-flores-carlos-quijano",
-   "nombre": "Isla de Flores & Carlos Quijano",
+   "id": "isla-de-flores-doctor-aquiles-r-lanza",
+   "nombre": "Isla de Flores & Doctor Aquiles R. Lanza",
    "alias": [
-    "Isla de Flores & Doctor Aquiles R. Lanza"
+    "Isla de Flores & Carlos Quijano"
    ],
-   "direccion": "Isla de Flores-Carlos Quijano ACERA SUR",
-   "lat": -34.911297,
-   "lon": -56.188523,
+   "direccion": "Isla de Flores-Aquiles Lanza ACERA NORTE",
+   "lat": -34.91122,
+   "lon": -56.187407,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -545,39 +540,6 @@
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
-  },
-  {
-   "id": "juan-benito-blanco-3112",
-   "nombre": "Juan Benito Blanco 3112",
-   "alias": [],
-   "direccion": "Juan Benito Blanco, 11300 Montevideo, De",
-   "lat": -34.91254,
-   "lon": -56.147797,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "la-cretina",
-   "nombre": "La Cretina",
-   "alias": [],
-   "direccion": "Soriano 1236, 11100 Montevideo, Departam",
-   "lat": -34.907876,
-   "lon": -56.189303,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "la-ronda",
-   "nombre": "La Ronda",
-   "alias": [],
-   "direccion": "Ciudadela 1182",
-   "lat": -34.9096038,
-   "lon": -56.2000503,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": "barlarondacafe"
   },
   {
    "id": "la-trastienda",
@@ -655,6 +617,17 @@
    "instagram": null
   },
   {
+   "id": "macromercado-san-martin-estacionamiento",
+   "nombre": "Macromercado San Martín (Estacionamiento",
+   "alias": [],
+   "direccion": "Av. Gral. San Martín 3222, 11700 Montevi",
+   "lat": -34.866751,
+   "lon": -56.180243,
+   "barrio": null,
+   "ciudad": "Montevideo",
+   "instagram": null
+  },
+  {
    "id": "masini-y-gestido",
    "nombre": "Masini y Gestido",
    "alias": [],
@@ -662,17 +635,6 @@
    "lat": -34.905993,
    "lon": -56.153552,
    "barrio": "Pocitos",
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "mercado-ferrando",
-   "nombre": "Mercado Ferrando",
-   "alias": [],
-   "direccion": null,
-   "lat": -34.9042129,
-   "lon": -56.170688,
-   "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
   },
@@ -806,28 +768,6 @@
    "instagram": null
   },
   {
-   "id": "paseo-cultural-tristan",
-   "nombre": "Paseo Cultural Tristán",
-   "alias": [],
-   "direccion": "Tristán Narvaja y Colonia",
-   "lat": -34.901,
-   "lon": -56.1781,
-   "barrio": "Cordón",
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "patio-shelter",
-   "nombre": "Patio Shelter",
-   "alias": [],
-   "direccion": "Andresito Guacurarí 1806",
-   "lat": -34.9061933,
-   "lon": -56.1767941,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": "patio_shelter"
-  },
-  {
    "id": "plaza-primero-de-mayo",
    "nombre": "Plaza 1° de Mayo",
    "alias": [
@@ -835,7 +775,7 @@
     "Plaza 1 de Mayo",
     "Tablado Primero de Mayo"
    ],
-   "direccion": "Plaza Primero de Mayo",
+   "direccion": "4R67+4G3 Plaza Primero de Mayo, 11800 Mo",
    "lat": -34.88965,
    "lon": -56.18599,
    "barrio": null,
@@ -863,17 +803,6 @@
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
-  },
-  {
-   "id": "plaza-florencio-sanchez",
-   "nombre": "Plaza Florencio Sánchez",
-   "alias": [],
-   "direccion": "21 de Setiembre y Gonzalo Ramírez",
-   "lat": -34.9112717,
-   "lon": -56.165584,
-   "barrio": "Parque Rodó",
-   "ciudad": "Montevideo",
-   "instagram": "ideasmasferia"
   },
   {
    "id": "plaza-mateo",
@@ -981,17 +910,6 @@
    "direccion": "Bartolomé Mitre 1321, 11000 Montevideo,",
    "lat": -34.907138,
    "lon": -56.201924,
-   "barrio": null,
-   "ciudad": "Montevideo",
-   "instagram": null
-  },
-  {
-   "id": "secret-location",
-   "nombre": "SECRET LOCATION",
-   "alias": [],
-   "direccion": "Barra de Carrasco",
-   "lat": -34.8720324,
-   "lon": -56.0274304,
    "barrio": null,
    "ciudad": "Montevideo",
    "instagram": null
@@ -1178,11 +1096,9 @@
   },
   {
    "id": "tazu-bar-cultural",
-   "nombre": "Tazú Bar Cultural",
-   "alias": [
-    "Tazu Bar Cultural"
-   ],
-   "direccion": "Canelones y Florida",
+   "nombre": "Tazu Bar Cultural",
+   "alias": [],
+   "direccion": "Canelones 782",
    "lat": -34.909444,
    "lon": -56.199444,
    "barrio": null,
