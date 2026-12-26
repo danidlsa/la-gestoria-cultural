@@ -889,6 +889,29 @@ lat = -34.9061933
 lon = -56.1767941
 notas = "«un callejón, una casa, el patio»: lun a jue 20 a 01, vie y sáb 20 a 02; +18"
 
+# Sumadas el 26/12/2026: cuentas de la Intendencia, mientras su portal de eventos (fuente portal_im) está detrás
+# del desafío anti-bots de Cloudflare. Como los municipios: mucho institucional, entra lo que diga dónde es con 📍.
+[[bar]]
+usuario = "imcultura"
+nombre = "Cultura de la Intendencia de Montevideo"
+itinerante = true
+bar = false
+
+[[bar]]
+usuario = "mvdaudiovisual"
+nombre = "Montevideo Audiovisual"
+itinerante = true
+bar = false
+por_defecto = "cine"
+notas = "Oficina de Locaciones y cine de la Intendencia (Cine en el Botánico, Cine en el Mauá)"
+
+[[bar]]
+usuario = "imigualitario"
+nombre = "Montevideo Igualitario"
+itinerante = true
+bar = false
+notas = "diversidad y género de la Intendencia"
+
 # --- Correcciones a mano ---------------------------------------------------------------------------------------------
 [[correccion]]
 id = "mambapercusion-20261205"
