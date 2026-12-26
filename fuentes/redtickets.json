@@ -1,8 +1,8 @@
 {
  "fuente": "redtickets",
- "corrida": "2026-12-25T14:51:40.984246-03:00",
+ "corrida": "2026-12-25T22:19:36.009302-03:00",
  "ok": true,
- "cantidad": 152,
+ "cantidad": 154,
  "errores": [],
  "eventos": [
   {
@@ -84,6 +84,110 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "35833",
+   "url": "https://www.redtickets.uy/evento/UN-RATITO--AFTER-NAVIDAD/35833/",
+   "titulo": "UN RATITO - AFTER NAVIDAD",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": "UN RATITO - AFTER NAVIDAD La Navidad se festeja UN RATITO más. La manija sigue y la seguimos con amigos. ¡Nos vemos hoy! Invitaciones válidas hasta 01:30 Info y consultas +598 98 364 784",
+   "lugar": {
+    "nombre": "Sala 26",
+    "direccion": "Av. Dr. Luis Alberto de Herrera 1151, 11",
+    "lat": -34.90686,
+    "lon": -56.136699,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-25T23:55:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 330.0,
+    "hasta": 770.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/UN-RATITO--AFTER-NAVIDAD/35833/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/275d036a-041c-43e5-9617-4658e9a3b96f_Event_35833.jpg",
+   "productor": "michellepoivre14@gmail.com",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35209",
+   "url": "https://www.redtickets.uy/evento/EL-FESTI-DE-LOS-FESTIS--25-DE-DICIEMBRE/35209/",
+   "titulo": "EL FESTI DE LOS FESTIS - 25 DE DICIEMBRE",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": "FESTI DE LOS FESTIS Te esperamos con la mejor música y un ambiente único. Disfruta de nuestra completa barra de tragos durante toda la noche. Para tu comodidad, aceptamos débito, crédito y efectivo. ¡Las entradas son limitadas para esta edición conmemorativa! No te quedes afuera, asegurá tu entrada…",
+   "lugar": {
+    "nombre": "Sala del Museo del Carnaval",
+    "direccion": "Maciel, 11000 Montevideo",
+    "lat": -34.905789,
+    "lon": -56.212222,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-25T23:59:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 430.0,
+    "hasta": 480.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/EL-FESTI-DE-LOS-FESTIS--25-DE-DICIEMBRE/35209/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Santander",
+     "tipo": "Canje de Puntos Soy Santander",
+     "url": "https://www.redtickets.uy/evento/EL-FESTI-DE-LOS-FESTIS--25-DE-DICIEMBRE/35209/"
+    }
+   ],
+   "imagen_url": "https://files.redtickets.uy/imagenes/e60aab86-ead9-4ee6-835b-5efe7c30f2be_Event_35209.jpg",
+   "productor": "Sala Del Museo",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "35647",
    "url": "https://www.redtickets.uy/evento/VIERNES-2512-EN-EL-VIEJO-OESTE/35647/",
    "titulo": "VIERNES 25.12 EN EL VIEJO OESTE",
@@ -123,61 +227,6 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/3acaebaf-bb1d-4d6a-9709-2fdac0898027_Event_35647.jpg",
    "productor": "Sala Botanica",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "35209",
-   "url": "https://www.redtickets.uy/evento/EL-FESTI-DE-LOS-FESTIS--25-DE-DICIEMBRE/35209/",
-   "titulo": "EL FESTI DE LOS FESTIS - 25 DE DICIEMBRE",
-   "categoria": "fiesta",
-   "categoria_segura": true,
-   "descripcion_corta": "FESTI DE LOS FESTIS Te esperamos con la mejor música y un ambiente único. Disfruta de nuestra completa barra de tragos durante toda la noche. Para tu comodidad, aceptamos débito, crédito y efectivo. ¡Las entradas son limitadas para esta edición conmemorativa! No te quedes afuera, asegurá tu entrada…",
-   "lugar": {
-    "nombre": "Sala del Museo del Carnaval",
-    "direccion": "Maciel, 11000 Montevideo",
-    "lat": -34.905789,
-    "lon": -56.212222,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-25T23:59:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 380.0,
-    "hasta": 580.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/EL-FESTI-DE-LOS-FESTIS--25-DE-DICIEMBRE/35209/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Santander",
-     "tipo": "Canje de Puntos Soy Santander",
-     "url": "https://www.redtickets.uy/evento/EL-FESTI-DE-LOS-FESTIS--25-DE-DICIEMBRE/35209/"
-    }
-   ],
-   "imagen_url": "https://files.redtickets.uy/imagenes/e60aab86-ead9-4ee6-835b-5efe7c30f2be_Event_35209.jpg",
-   "productor": "Sala Del Museo",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -649,17 +698,17 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35802",
-   "url": "https://www.redtickets.uy/evento/Show-de-musica-acustica-en-vivo-en-Bulevar-Bar/35802/",
-   "titulo": "Show de musica acústica en vivo en Bulevar Bar",
+   "id_externo": "31594",
+   "url": "https://www.redtickets.uy/evento/ANTES-EL-FIN-FEST--Edicion-21/31594/",
+   "titulo": "ANTES EL FIN FEST - Edicion 21",
    "categoria": "musica",
    "categoria_segura": true,
-   "descripcion_corta": "Este sabado 26 Bulevar Bar recibe al ultimo show de musica del año. Valeria y Gabriel recorren a pura voz y guitarra las canciones que más les gusta cantar y tocar. Recorriendo diferentes géneros, en varios idiomas. Una propuesta íntima y variada. Y si es entre amigos, mejor. Una noche entre notas…",
+   "descripcion_corta": "ANTES DEL FIN FEST Edicion 21 SABADO 26 DE DICIEMBRE 21 HS. REYTORO MUÑEKI77A ESCARNIO AURA DE ILUSIONES MASSACHUSETTS (Salto- Uy) LIVE ERA (Uruguay 960 esq Rio Branco) - Montevideo ENTRADA CIEGA - Agotada TANDA 1 - Disponible",
    "lugar": {
-    "nombre": "Bulevar General Artigas 3946",
-    "direccion": "Bv. Gral. Artigas 3946, 11700 Montevideo",
-    "lat": -34.871123,
-    "lon": -56.190083,
+    "nombre": "Live Era",
+    "direccion": "Uruguay 960, 11200 Montevideo, Departame",
+    "lat": -34.903487,
+    "lon": -56.195803,
     "barrio": null,
     "alternativas": [],
     "instagram": null
@@ -674,20 +723,20 @@
     }
    ],
    "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
+    "desde": 770.0,
+    "hasta": 880.0,
     "moneda": "UYU",
-    "gratis": true
+    "gratis": false
    },
    "entradas": [
     {
-     "url": "https://www.redtickets.uy/evento/Show-de-musica-acustica-en-vivo-en-Bulevar-Bar/35802/",
+     "url": "https://www.redtickets.uy/evento/ANTES-EL-FIN-FEST--Edicion-21/31594/",
      "via": "redtickets"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/d8d24abe-7543-44db-a9e7-06ce56a8058f_Event_35802.jpg",
-   "productor": "Bulevar Resto",
+   "imagen_url": "https://files.redtickets.uy/imagenes/f4ecd61e-6d56-43fd-9afe-02e55f9de4d9_Event_31594.jpg",
+   "productor": "REYTORO",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -747,17 +796,17 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "31594",
-   "url": "https://www.redtickets.uy/evento/ANTES-EL-FIN-FEST--Edicion-21/31594/",
-   "titulo": "ANTES EL FIN FEST - Edicion 21",
+   "id_externo": "35802",
+   "url": "https://www.redtickets.uy/evento/Show-de-musica-acustica-en-vivo-en-Bulevar-Bar/35802/",
+   "titulo": "Show de musica acústica en vivo en Bulevar Bar",
    "categoria": "musica",
    "categoria_segura": true,
-   "descripcion_corta": "ANTES DEL FIN FEST Edicion 21 SABADO 26 DE DICIEMBRE 21 HS. REYTORO MUÑEKI77A ESCARNIO AURA DE ILUSIONES MASSACHUSETTS (Salto- Uy) LIVE ERA (Uruguay 960 esq Rio Branco) - Montevideo ENTRADA CIEGA - Agotada TANDA 1 - Disponible",
+   "descripcion_corta": "Este sabado 26 Bulevar Bar recibe al ultimo show de musica del año. Valeria y Gabriel recorren a pura voz y guitarra las canciones que más les gusta cantar y tocar. Recorriendo diferentes géneros, en varios idiomas. Una propuesta íntima y variada. Y si es entre amigos, mejor. Una noche entre notas…",
    "lugar": {
-    "nombre": "Live Era",
-    "direccion": "Uruguay 960, 11200 Montevideo, Departame",
-    "lat": -34.903487,
-    "lon": -56.195803,
+    "nombre": "Bulevar General Artigas 3946",
+    "direccion": "Bv. Gral. Artigas 3946, 11700 Montevideo",
+    "lat": -34.871123,
+    "lon": -56.190083,
     "barrio": null,
     "alternativas": [],
     "instagram": null
@@ -772,20 +821,20 @@
     }
    ],
    "precio": {
-    "desde": 770.0,
-    "hasta": 880.0,
+    "desde": 0.0,
+    "hasta": 0.0,
     "moneda": "UYU",
-    "gratis": false
+    "gratis": true
    },
    "entradas": [
     {
-     "url": "https://www.redtickets.uy/evento/ANTES-EL-FIN-FEST--Edicion-21/31594/",
+     "url": "https://www.redtickets.uy/evento/Show-de-musica-acustica-en-vivo-en-Bulevar-Bar/35802/",
      "via": "redtickets"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/f4ecd61e-6d56-43fd-9afe-02e55f9de4d9_Event_31594.jpg",
-   "productor": "REYTORO",
+   "imagen_url": "https://files.redtickets.uy/imagenes/d8d24abe-7543-44db-a9e7-06ce56a8058f_Event_35802.jpg",
+   "productor": "Bulevar Resto",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -998,17 +1047,17 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35210",
-   "url": "https://www.redtickets.uy/evento/EL-FESTI-DE-LOS-FESTIS--26-DE-DICIEMBRE/35210/",
-   "titulo": "EL FESTI DE LOS FESTIS - 26 DE DICIEMBRE",
+   "id_externo": "35792",
+   "url": "https://www.redtickets.uy/evento/TRASNOCHE-SABADO-26/35792/",
+   "titulo": "TRASNOCHE SABADO 26",
    "categoria": "fiesta",
    "categoria_segura": true,
-   "descripcion_corta": "FESTI DE LOS FESTIS Te esperamos con la mejor música y un ambiente único. Disfruta de nuestra completa barra de tragos durante toda la noche. Para tu comodidad, aceptamos débito, crédito y efectivo. ¡Las entradas son limitadas para esta edición conmemorativa! No te quedes afuera, asegurá tu entrada…",
+   "descripcion_corta": "Trasnoche en Qatrevido",
    "lugar": {
-    "nombre": "Sala del Museo del Carnaval",
-    "direccion": "Maciel, 11000 Montevideo",
-    "lat": -34.905789,
-    "lon": -56.212222,
+    "nombre": "QAtrevido",
+    "direccion": "San José 907",
+    "lat": -34.907129,
+    "lon": -56.196424,
     "barrio": null,
     "alternativas": [],
     "instagram": null
@@ -1023,26 +1072,20 @@
     }
    ],
    "precio": {
-    "desde": 380.0,
-    "hasta": 580.0,
+    "desde": 200.0,
+    "hasta": 300.0,
     "moneda": "UYU",
     "gratis": false
    },
    "entradas": [
     {
-     "url": "https://www.redtickets.uy/evento/EL-FESTI-DE-LOS-FESTIS--26-DE-DICIEMBRE/35210/",
+     "url": "https://www.redtickets.uy/evento/TRASNOCHE-SABADO-26/35792/",
      "via": "redtickets"
     }
    ],
-   "beneficios": [
-    {
-     "programa": "Santander",
-     "tipo": "Canje de Puntos Soy Santander",
-     "url": "https://www.redtickets.uy/evento/EL-FESTI-DE-LOS-FESTIS--26-DE-DICIEMBRE/35210/"
-    }
-   ],
-   "imagen_url": "https://files.redtickets.uy/imagenes/a94f40ec-af85-4ac5-a4eb-5053fa720373_Event_35210.jpg",
-   "productor": "Sala Del Museo",
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/327cb35b-54ae-446c-b8ff-da325964c9ea_Event_35792.jpg",
+   "productor": "Q&#039;Atrevido",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -1102,17 +1145,17 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35792",
-   "url": "https://www.redtickets.uy/evento/TRASNOCHE-SABADO-26/35792/",
-   "titulo": "TRASNOCHE SABADO 26",
+   "id_externo": "35781",
+   "url": "https://www.redtickets.uy/evento/MANGO--THE-LAST-NIGHT-26-DIC/35781/",
+   "titulo": "MANGO / THE LAST NIGHT 26 DIC",
    "categoria": "fiesta",
    "categoria_segura": true,
-   "descripcion_corta": "Trasnoche en Qatrevido",
+   "descripcion_corta": "THE LAST NIGHT / MANGO 2026 DESPEDIMOS LAS NOCHES DE MANGO 🥭 CON UNA FIESTA DE ESPUMA ADQUIRI TU INVITACION EN REDTICKETS ( VALIDOS HASTA 1:30 AM ) CANJE",
    "lugar": {
-    "nombre": "QAtrevido",
-    "direccion": "San José 907",
-    "lat": -34.907129,
-    "lon": -56.196424,
+    "nombre": "Complejo Sala Show",
+    "direccion": "Río Branco 1627, 11100 Montevideo, Depar",
+    "lat": -34.901084,
+    "lon": -56.196562,
     "barrio": null,
     "alternativas": [],
     "instagram": null
@@ -1127,20 +1170,75 @@
     }
    ],
    "precio": {
-    "desde": 200.0,
-    "hasta": 300.0,
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/MANGO--THE-LAST-NIGHT-26-DIC/35781/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/73aff8d7-24a6-426c-b787-89bc4355810f_Event_0.jpg",
+   "productor": "Mango Club",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35210",
+   "url": "https://www.redtickets.uy/evento/EL-FESTI-DE-LOS-FESTIS--26-DE-DICIEMBRE/35210/",
+   "titulo": "EL FESTI DE LOS FESTIS - 26 DE DICIEMBRE",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": "FESTI DE LOS FESTIS Te esperamos con la mejor música y un ambiente único. Disfruta de nuestra completa barra de tragos durante toda la noche. Para tu comodidad, aceptamos débito, crédito y efectivo. ¡Las entradas son limitadas para esta edición conmemorativa! No te quedes afuera, asegurá tu entrada…",
+   "lugar": {
+    "nombre": "Sala del Museo del Carnaval",
+    "direccion": "Maciel, 11000 Montevideo",
+    "lat": -34.905789,
+    "lon": -56.212222,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-26T23:59:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 380.0,
+    "hasta": 580.0,
     "moneda": "UYU",
     "gratis": false
    },
    "entradas": [
     {
-     "url": "https://www.redtickets.uy/evento/TRASNOCHE-SABADO-26/35792/",
+     "url": "https://www.redtickets.uy/evento/EL-FESTI-DE-LOS-FESTIS--26-DE-DICIEMBRE/35210/",
      "via": "redtickets"
     }
    ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/327cb35b-54ae-446c-b8ff-da325964c9ea_Event_35792.jpg",
-   "productor": "Q&#039;Atrevido",
+   "beneficios": [
+    {
+     "programa": "Santander",
+     "tipo": "Canje de Puntos Soy Santander",
+     "url": "https://www.redtickets.uy/evento/EL-FESTI-DE-LOS-FESTIS--26-DE-DICIEMBRE/35210/"
+    }
+   ],
+   "imagen_url": "https://files.redtickets.uy/imagenes/a94f40ec-af85-4ac5-a4eb-5053fa720373_Event_35210.jpg",
+   "productor": "Sala Del Museo",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -1196,55 +1294,6 @@
    ],
    "imagen_url": "https://files.redtickets.uy/imagenes/9cbaf04c-5bed-4792-a0b6-59c741544012_Event_0.jpg",
    "productor": "Parison",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "35781",
-   "url": "https://www.redtickets.uy/evento/MANGO--THE-LAST-NIGHT-26-DIC/35781/",
-   "titulo": "MANGO / THE LAST NIGHT 26 DIC",
-   "categoria": "fiesta",
-   "categoria_segura": true,
-   "descripcion_corta": "THE LAST NIGHT / MANGO 2026 DESPEDIMOS LAS NOCHES DE MANGO 🥭 CON UNA FIESTA DE ESPUMA ADQUIRI TU INVITACION EN REDTICKETS ( VALIDOS HASTA 1:30 AM ) CANJE",
-   "lugar": {
-    "nombre": "Complejo Sala Show",
-    "direccion": "Río Branco 1627, 11100 Montevideo, Depar",
-    "lat": -34.901084,
-    "lon": -56.196562,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-26T23:59:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 0.0,
-    "hasta": 0.0,
-    "moneda": "UYU",
-    "gratis": true
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/MANGO--THE-LAST-NIGHT-26-DIC/35781/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/73aff8d7-24a6-426c-b787-89bc4355810f_Event_0.jpg",
-   "productor": "Mango Club",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -1954,55 +2003,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35704",
-   "url": "https://www.redtickets.uy/evento/ANO-NUEVO-en-El-Club-de-El-Viejo-Oeste/35704/",
-   "titulo": "AÑO NUEVO en El Club de El Viejo Oeste",
-   "categoria": "fiesta",
-   "categoria_segura": true,
-   "descripcion_corta": "✨🥂 ¡DESPEDIMOS EL 2026 Y RECIBIMOS EL 2027 JUNTOS! 🥂✨ El último brindis del año merece un gran festejo… y queremos compartirlo con vos. ❤️ Este 31 DE DICIEMBRE, primero celebramos con familia y amigos, esperamos la medianoche y después de los fuegos artificiales nos encontramos en EL CLUB DE EL…",
-   "lugar": {
-    "nombre": "Club de El Viejo Oeste",
-    "direccion": "Complejo Prado",
-    "lat": -34.861076,
-    "lon": -56.20152,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-31T23:59:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 330.0,
-    "hasta": 330.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/ANO-NUEVO-en-El-Club-de-El-Viejo-Oeste/35704/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/4029b52f-2689-4096-b286-2ecfb890b98a_Event_35704.jpg",
-   "productor": "Sala Botanica",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35471",
    "url": "https://www.redtickets.uy/evento/404-NEW-YEAR-EXPERIENCE/35471/",
    "titulo": "404 NEW YEAR EXPERIENCE",
@@ -2048,6 +2048,55 @@
    ],
    "imagen_url": "https://files.redtickets.uy/imagenes/d9b29588-19ab-4549-98f3-8e8359e7258c_Event_35471.jpg",
    "productor": "La Gerencia",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35704",
+   "url": "https://www.redtickets.uy/evento/ANO-NUEVO-en-El-Club-de-El-Viejo-Oeste/35704/",
+   "titulo": "AÑO NUEVO en El Club de El Viejo Oeste",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": "✨🥂 ¡DESPEDIMOS EL 2026 Y RECIBIMOS EL 2027 JUNTOS! 🥂✨ El último brindis del año merece un gran festejo… y queremos compartirlo con vos. ❤️ Este 31 DE DICIEMBRE, primero celebramos con familia y amigos, esperamos la medianoche y después de los fuegos artificiales nos encontramos en EL CLUB DE EL…",
+   "lugar": {
+    "nombre": "Club de El Viejo Oeste",
+    "direccion": "Complejo Prado",
+    "lat": -34.861076,
+    "lon": -56.20152,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-31T23:59:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 330.0,
+    "hasta": 330.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/ANO-NUEVO-en-El-Club-de-El-Viejo-Oeste/35704/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/4029b52f-2689-4096-b286-2ecfb890b98a_Event_35704.jpg",
+   "productor": "Sala Botanica",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -2804,55 +2853,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35734",
-   "url": "https://www.redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-VALORES-1501/35734/",
-   "titulo": "TABLADO 1ERO DE MAYO - Festival VALORES 15.01",
-   "categoria": "carnaval",
-   "categoria_segura": true,
-   "descripcion_corta": "Términos y condiciones: NO SE REALIZAN DEVOLUCIONES . Menores de 12 años inclusive no abonan entrada.",
-   "lugar": {
-    "nombre": "Tablado Primero de Mayo",
-    "direccion": "Plaza Primero de Mayo",
-    "lat": -34.889732,
-    "lon": -56.186214,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-01-15T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 270.0,
-    "hasta": 270.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-VALORES-1501/35734/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/544d13b0-fa80-46ad-a1e1-d98c2242a376_Event_35734.jpg",
-   "productor": "TABLADO 1ERO DE MAYO",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35696",
    "url": "https://www.redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--ABONO-TODO-CARNAVAL/35696/",
    "titulo": "TABLADO 1ERO DE MAYO - ABONO TODO CARNAVAL",
@@ -2891,6 +2891,55 @@
    ],
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/0f62523b-a3ea-4f07-98a7-8d8828d87be8_Event_35696.jpg",
+   "productor": "TABLADO 1ERO DE MAYO",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35734",
+   "url": "https://www.redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-VALORES-1501/35734/",
+   "titulo": "TABLADO 1ERO DE MAYO - Festival VALORES 15.01",
+   "categoria": "carnaval",
+   "categoria_segura": true,
+   "descripcion_corta": "Términos y condiciones: NO SE REALIZAN DEVOLUCIONES . Menores de 12 años inclusive no abonan entrada.",
+   "lugar": {
+    "nombre": "Tablado Primero de Mayo",
+    "direccion": "Plaza Primero de Mayo",
+    "lat": -34.889732,
+    "lon": -56.186214,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-15T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 270.0,
+    "hasta": 270.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-VALORES-1501/35734/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/544d13b0-fa80-46ad-a1e1-d98c2242a376_Event_35734.jpg",
    "productor": "TABLADO 1ERO DE MAYO",
    "region": "montevideo",
    "enlaces": [],
@@ -2978,55 +3027,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35377",
-   "url": "https://www.redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-ANTES-QUE-SUENE-1601/35377/",
-   "titulo": "TABLADO 1ERO DE MAYO - Festival ANTES QUE SUENE 16.01",
-   "categoria": "carnaval",
-   "categoria_segura": true,
-   "descripcion_corta": "Términos y condiciones: NO SE REALIZAN DEVOLUCIONES . Menores de 12 años inclusive no abonan entrada.",
-   "lugar": {
-    "nombre": "Tablado Primero de Mayo",
-    "direccion": "Plaza Primero de Mayo",
-    "lat": -34.889732,
-    "lon": -56.186214,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-01-16T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 350.0,
-    "hasta": 350.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-ANTES-QUE-SUENE-1601/35377/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/5da2fa2b-3d7c-42b8-8ad4-2cc63b288c23_Event_35377.jpg",
-   "productor": "TABLADO 1ERO DE MAYO",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35575",
    "url": "https://www.redtickets.uy/evento/BINGO-Castillo-Pittamiglio/35575/",
    "titulo": "BINGO. Castillo Pittamiglio",
@@ -3066,6 +3066,55 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/5c263c31-33a3-4602-964a-2e7bbd3683b8_Event_35575.jpg",
    "productor": "COMPAÑÍA AVENTURA",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35377",
+   "url": "https://www.redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-ANTES-QUE-SUENE-1601/35377/",
+   "titulo": "TABLADO 1ERO DE MAYO - Festival ANTES QUE SUENE 16.01",
+   "categoria": "carnaval",
+   "categoria_segura": true,
+   "descripcion_corta": "Términos y condiciones: NO SE REALIZAN DEVOLUCIONES . Menores de 12 años inclusive no abonan entrada.",
+   "lugar": {
+    "nombre": "Tablado Primero de Mayo",
+    "direccion": "Plaza Primero de Mayo",
+    "lat": -34.889732,
+    "lon": -56.186214,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-16T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 350.0,
+    "hasta": 350.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-ANTES-QUE-SUENE-1601/35377/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/5da2fa2b-3d7c-42b8-8ad4-2cc63b288c23_Event_35377.jpg",
+   "productor": "TABLADO 1ERO DE MAYO",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -3290,55 +3339,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35329",
-   "url": "https://www.redtickets.uy/evento/TABLADO-CLUB-MALVIN--Festival-de-la-Justa-1701/35329/",
-   "titulo": "TABLADO CLUB MALVIN - Festival de la Justa 17.01",
-   "categoria": "carnaval",
-   "categoria_segura": true,
-   "descripcion_corta": "NO SE REALIZAN DEVOLUCIONES . Menores de 12 años inclusive no abonan entrada.",
-   "lugar": {
-    "nombre": "Tablado Malvin",
-    "direccion": "Tablado Malvin",
-    "lat": -34.890113,
-    "lon": -56.096703,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-01-17T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 300.0,
-    "hasta": 300.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/TABLADO-CLUB-MALVIN--Festival-de-la-Justa-1701/35329/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/4e469b68-71ab-4331-b50d-747185bce4c5_Event_35329.jpg",
-   "productor": "Tablado Club Malvin",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35735",
    "url": "https://www.redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-DONA-BASTARDA-1701/35735/",
    "titulo": "TABLADO 1ERO DE MAYO - Festival DOÑA BASTARDA 17.01",
@@ -3378,6 +3378,55 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/7eb52ef6-c2ca-4389-aa54-fd9556fc6b73_Event_35735.jpg",
    "productor": "TABLADO 1ERO DE MAYO",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35329",
+   "url": "https://www.redtickets.uy/evento/TABLADO-CLUB-MALVIN--Festival-de-la-Justa-1701/35329/",
+   "titulo": "TABLADO CLUB MALVIN - Festival de la Justa 17.01",
+   "categoria": "carnaval",
+   "categoria_segura": true,
+   "descripcion_corta": "NO SE REALIZAN DEVOLUCIONES . Menores de 12 años inclusive no abonan entrada.",
+   "lugar": {
+    "nombre": "Tablado Malvin",
+    "direccion": "Tablado Malvin",
+    "lat": -34.890113,
+    "lon": -56.096703,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-17T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 300.0,
+    "hasta": 300.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/TABLADO-CLUB-MALVIN--Festival-de-la-Justa-1701/35329/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/4e469b68-71ab-4331-b50d-747185bce4c5_Event_35329.jpg",
+   "productor": "Tablado Club Malvin",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -3731,6 +3780,55 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "35832",
+   "url": "https://www.redtickets.uy/evento/Carnaval-2027--Abono--Anfiteatro-Canario-Luna/35832/",
+   "titulo": "Carnaval 2027 - Abono - Anfiteatro Canario Luna",
+   "categoria": "carnaval",
+   "categoria_segura": true,
+   "descripcion_corta": "Abono para todas las jornadas de Carnaval 2027 en el Anfiteatro Canario Luna - Comenzando el viernes 22 de Enero De Viernes a Domingo desde las 20 hs.",
+   "lugar": {
+    "nombre": "Anfiteatro Canario Luna",
+    "direccion": "Av. Dámaso A. Larrañaga &, 12000 Montevi",
+    "lat": -34.86184,
+    "lon": -56.151879,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-22T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 1600.0,
+    "hasta": 1600.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/Carnaval-2027--Abono--Anfiteatro-Canario-Luna/35832/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/a4677e18-0f28-4bdd-83ee-2dc927240dd8_Event_35832.jpg",
+   "productor": "Anfiteatro Canario Luna",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "35664",
    "url": "https://www.redtickets.uy/evento/CHARLY-SOSA-INTIMO--Cena-show-y-baile-en-TEATRON/35664/",
    "titulo": "CHARLY SOSA ÍNTIMO - Cena, show y baile en TEATRÓN",
@@ -3829,6 +3927,55 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "35586",
+   "url": "https://www.redtickets.uy/evento/FOGON-Y-GUITARRA-Castillo-Pittamiglio/35586/",
+   "titulo": "FOGÓN Y GUITARRA. Castillo Pittamiglio",
+   "categoria": "exposicion",
+   "categoria_segura": true,
+   "descripcion_corta": "FOGÓN Y GUITARRA EN EL CASTILLO PITTAMIGLIO Una noche para descubrir los misterios del castillo y compartir la magia de la música alrededor del fuego. Te invitamos a recorrer los enigmáticos espacios del Castillo Pittamiglio en una visita guiada que tendrá un momento muy especial: un encuentro…",
+   "lugar": {
+    "nombre": "Castillo Pittamiglio",
+    "direccion": "Rbla. Gandhi 633, 11300 Montevideo, Depa",
+    "lat": -34.920998,
+    "lon": -56.149856,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-23T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 800.0,
+    "hasta": 1400.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/FOGON-Y-GUITARRA-Castillo-Pittamiglio/35586/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/dc341527-d9e4-4d88-863a-9049bd9703f6_Event_35586.jpg",
+   "productor": "COMPAÑÍA AVENTURA",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "35305",
    "url": "https://www.redtickets.uy/evento/Zombi-Manifiesto-Sala-Campodonico/35305/",
    "titulo": "Zombi Manifiesto (Sala Campodónico)",
@@ -3900,55 +4047,6 @@
    ],
    "imagen_url": "https://files.redtickets.uy/imagenes/7ba7e890-c51c-4376-b1ee-8ea93c66ad36_Event_35305.jpg",
    "productor": "Teatro El Galpón",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "35586",
-   "url": "https://www.redtickets.uy/evento/FOGON-Y-GUITARRA-Castillo-Pittamiglio/35586/",
-   "titulo": "FOGÓN Y GUITARRA. Castillo Pittamiglio",
-   "categoria": "exposicion",
-   "categoria_segura": true,
-   "descripcion_corta": "FOGÓN Y GUITARRA EN EL CASTILLO PITTAMIGLIO Una noche para descubrir los misterios del castillo y compartir la magia de la música alrededor del fuego. Te invitamos a recorrer los enigmáticos espacios del Castillo Pittamiglio en una visita guiada que tendrá un momento muy especial: un encuentro…",
-   "lugar": {
-    "nombre": "Castillo Pittamiglio",
-    "direccion": "Rbla. Gandhi 633, 11300 Montevideo, Depa",
-    "lat": -34.920998,
-    "lon": -56.149856,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-01-23T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 800.0,
-    "hasta": 1400.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/FOGON-Y-GUITARRA-Castillo-Pittamiglio/35586/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/dc341527-d9e4-4d88-863a-9049bd9703f6_Event_35586.jpg",
-   "productor": "COMPAÑÍA AVENTURA",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -4536,17 +4634,17 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35598",
-   "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Premium/35598/",
-   "titulo": "Desfile de Llamadas 2027: Palco Premium",
+   "id_externo": "35742",
+   "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Santiago-Norte/35742/",
+   "titulo": "Desfile de Llamadas 2027: Palco Santiago Norte",
    "categoria": "carnaval",
    "categoria_segura": true,
-   "descripcion_corta": "Entrada y ubicación preferencial al tradicional Desfile de Llamadas. Este palco se localiza en donde las comparsas hacen el clásico “corte” para desplegar al máximo su espectáculo. Ingreso al palco por Durazno y Aquiles Lanza, desde las 19:00 horas. Comienzo del desfile: 19:30 hs. Duración: 5 horas…",
+   "descripcion_corta": "Entrada y ubicación que permite vibrar con la magia del desfile desde cerca. Ingreso al palco por Durazno y Santiago de Chile, desde las 19:00 horas. Comienzo del desfile: 19:30 hs. Duración: 5 horas aprox. Incluye: anfitriones, seguridad y baños exclusivos del palco. Accesibilidad: Debido al tipo…",
    "lugar": {
-    "nombre": "Isla de Flores & Doctor Aquiles R. Lanza",
-    "direccion": "Isla de Flores-Aquiles Lanza ACERA NORTE",
-    "lat": -34.91122,
-    "lon": -56.187407,
+    "nombre": "Isla de Flores & Santiago de Chile",
+    "direccion": "Isla de Flores y Santiago de Chile NORTE",
+    "lat": -34.911031,
+    "lon": -56.184895,
     "barrio": null,
     "alternativas": [],
     "instagram": null
@@ -4568,19 +4666,19 @@
     }
    ],
    "precio": {
-    "desde": 90.0,
-    "hasta": 126.0,
+    "desde": 60.0,
+    "hasta": 101.0,
     "moneda": "UYU",
     "gratis": false
    },
    "entradas": [
     {
-     "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Premium/35598/",
+     "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Santiago-Norte/35742/",
      "via": "redtickets"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/13bdf26f-6cba-44b1-af25-185727589f6e_Event_35598.jpg",
+   "imagen_url": "https://files.redtickets.uy/imagenes/290fc6a0-fa98-4583-8d32-3323d0ef765f_Event_35742.jpg",
    "productor": "www.museodelcarnaval.org",
    "region": "montevideo",
    "enlaces": [],
@@ -4648,17 +4746,17 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35742",
-   "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Santiago-Norte/35742/",
-   "titulo": "Desfile de Llamadas 2027: Palco Santiago Norte",
+   "id_externo": "35598",
+   "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Premium/35598/",
+   "titulo": "Desfile de Llamadas 2027: Palco Premium",
    "categoria": "carnaval",
    "categoria_segura": true,
-   "descripcion_corta": "Entrada y ubicación que permite vibrar con la magia del desfile desde cerca. Ingreso al palco por Durazno y Santiago de Chile, desde las 19:00 horas. Comienzo del desfile: 19:30 hs. Duración: 5 horas aprox. Incluye: anfitriones, seguridad y baños exclusivos del palco. Accesibilidad: Debido al tipo…",
+   "descripcion_corta": "Entrada y ubicación preferencial al tradicional Desfile de Llamadas. Este palco se localiza en donde las comparsas hacen el clásico “corte” para desplegar al máximo su espectáculo. Ingreso al palco por Durazno y Aquiles Lanza, desde las 19:00 horas. Comienzo del desfile: 19:30 hs. Duración: 5 horas…",
    "lugar": {
-    "nombre": "Isla de Flores & Santiago de Chile",
-    "direccion": "Isla de Flores y Santiago de Chile NORTE",
-    "lat": -34.911031,
-    "lon": -56.184895,
+    "nombre": "Isla de Flores & Doctor Aquiles R. Lanza",
+    "direccion": "Isla de Flores-Aquiles Lanza ACERA NORTE",
+    "lat": -34.91122,
+    "lon": -56.187407,
     "barrio": null,
     "alternativas": [],
     "instagram": null
@@ -4680,19 +4778,19 @@
     }
    ],
    "precio": {
-    "desde": 60.0,
-    "hasta": 101.0,
+    "desde": 90.0,
+    "hasta": 126.0,
     "moneda": "UYU",
     "gratis": false
    },
    "entradas": [
     {
-     "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Santiago-Norte/35742/",
+     "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Premium/35598/",
      "via": "redtickets"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/290fc6a0-fa98-4583-8d32-3323d0ef765f_Event_35742.jpg",
+   "imagen_url": "https://files.redtickets.uy/imagenes/13bdf26f-6cba-44b1-af25-185727589f6e_Event_35598.jpg",
    "productor": "www.museodelcarnaval.org",
    "region": "montevideo",
    "enlaces": [],
@@ -4760,55 +4858,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35033",
-   "url": "https://www.redtickets.uy/evento/LA-MUSICA-DE-LAS-IDEAS--SERGIO-FEFEROVICH-en-Montevideo/35033/",
-   "titulo": "LA MÚSICA DE LAS IDEAS - SERGIO FEFEROVICH en Montevideo",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "Sergio Feferovich , egresado de la Facultad de Bellas Artes de la Universidad Nacional de La Plata (Argentina), obtuvo su Doctorado en Música en la Johns Hopkins University (EEUU). Se graduó además como Master en Dirección Orquestal del Peabody Conservatory de dicha universidad y Master en Piano en…",
-   "lugar": {
-    "nombre": "Teatro del Notariado",
-    "direccion": "Guayabo 1729, 11200 Montevideo, Departam",
-    "lat": -34.903847,
-    "lon": -56.178616,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-02-05T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 1350.0,
-    "hasta": 1350.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/LA-MUSICA-DE-LAS-IDEAS--SERGIO-FEFEROVICH-en-Montevideo/35033/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/61eb67ea-8e51-4b04-a170-d99336176b8e_Event_35033.jpg",
-   "productor": "Teatro del Notariado",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35767",
    "url": "https://www.redtickets.uy/evento/EL-FANTASMA-DEL-RELOJERO-en-Vieja-Farmacia-Solis/35767/",
    "titulo": "EL FANTASMA DEL RELOJERO en Vieja Farmacia Solis",
@@ -4848,6 +4897,55 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/4c385a7a-7b6a-4307-a97d-012eb9c15cd0_Event_35767.jpg",
    "productor": "Museo del Terror - Voces Anónimas",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35033",
+   "url": "https://www.redtickets.uy/evento/LA-MUSICA-DE-LAS-IDEAS--SERGIO-FEFEROVICH-en-Montevideo/35033/",
+   "titulo": "LA MÚSICA DE LAS IDEAS - SERGIO FEFEROVICH en Montevideo",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Sergio Feferovich , egresado de la Facultad de Bellas Artes de la Universidad Nacional de La Plata (Argentina), obtuvo su Doctorado en Música en la Johns Hopkins University (EEUU). Se graduó además como Master en Dirección Orquestal del Peabody Conservatory de dicha universidad y Master en Piano en…",
+   "lugar": {
+    "nombre": "Teatro del Notariado",
+    "direccion": "Guayabo 1729, 11200 Montevideo, Departam",
+    "lat": -34.903847,
+    "lon": -56.178616,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-05T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 1350.0,
+    "hasta": 1350.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/LA-MUSICA-DE-LAS-IDEAS--SERGIO-FEFEROVICH-en-Montevideo/35033/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/61eb67ea-8e51-4b04-a170-d99336176b8e_Event_35033.jpg",
+   "productor": "Teatro del Notariado",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -5494,62 +5592,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35719",
-   "url": "https://www.redtickets.uy/evento/ONIRIKA/35719/",
-   "titulo": "ONÍRIKA",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "Una obra basada en la vida de Emma Goldman. Llegó a Estados Unidos en 1886, a los 16 años, escapando de un matrimonio que su padre le quería imponer. Allí, los sucesos de Chicago cambiarían el rumbo de su vida para siempre y la convertirían en una poderosa agitadora y conferencista anarquista. La…",
-   "lugar": {
-    "nombre": "Teatro Victoria",
-    "direccion": "Río Negro 1477",
-    "lat": -34.903609,
-    "lon": -56.193987,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-02-19T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2027-02-20T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 800.0,
-    "hasta": 800.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/ONIRIKA/35719/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/10cf5898-0baa-4533-ab90-3247c988a4b8_Event_35719.jpg",
-   "productor": "Teatro Victoria",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "34685",
    "url": "https://www.redtickets.uy/evento/Chillan-Las-Bestias/34685/",
    "titulo": "Chillan Las Bestias",
@@ -5602,6 +5644,62 @@
    ],
    "imagen_url": "https://files.redtickets.uy/imagenes/6b5bd2d0-198f-4f5f-ab97-862d0ef4f0b9_Event_34685.jpg",
    "productor": "SOCIEDAD URBANA VILLA DOLORES",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35719",
+   "url": "https://www.redtickets.uy/evento/ONIRIKA/35719/",
+   "titulo": "ONÍRIKA",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Una obra basada en la vida de Emma Goldman. Llegó a Estados Unidos en 1886, a los 16 años, escapando de un matrimonio que su padre le quería imponer. Allí, los sucesos de Chicago cambiarían el rumbo de su vida para siempre y la convertirían en una poderosa agitadora y conferencista anarquista. La…",
+   "lugar": {
+    "nombre": "Teatro Victoria",
+    "direccion": "Río Negro 1477",
+    "lat": -34.903609,
+    "lon": -56.193987,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-19T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-20T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 800.0,
+    "hasta": 800.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/ONIRIKA/35719/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/10cf5898-0baa-4533-ab90-3247c988a4b8_Event_35719.jpg",
+   "productor": "Teatro Victoria",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -6405,87 +6503,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35700",
-   "url": "https://www.redtickets.uy/evento/Antes-del-desayuno--Sala-Dos/35700/",
-   "titulo": "Antes del desayuno | Sala Dos",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "Una mujer prepara el desayuno mientras intenta despertar a su marido. En un monólogo cargado de ironía y humor negro, irá revelando los secretos de una relación frustrada y una vida cotidiana que parece haber llegado a un límite. Una obra de Eugene O’Neill, figura fundamental de la dramaturgia…",
-   "lugar": {
-    "nombre": "Paraguay 1217",
-    "direccion": "Paraguay 1217, 11100 Montevideo, Departa",
-    "lat": -34.908454,
-    "lon": -56.192501,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-03-05T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2027-03-12T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2027-03-19T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2027-03-26T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 700.0,
-    "hasta": 750.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/Antes-del-desayuno--Sala-Dos/35700/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "BBVA",
-     "tipo": "BBVA 20% OFF",
-     "url": "https://www.redtickets.uy/evento/Antes-del-desayuno--Sala-Dos/35700/"
-    },
-    {
-     "programa": "Alianza Francesa",
-     "tipo": "2x1",
-     "url": "https://www.redtickets.uy/evento/Antes-del-desayuno--Sala-Dos/35700/"
-    }
-   ],
-   "imagen_url": "https://files.redtickets.uy/imagenes/d070aa9e-5e01-4370-bd48-c153e6013be7_Event_35700.jpg",
-   "productor": "Teatro Alianza",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "34844",
    "url": "https://www.redtickets.uy/evento/SOBREDOSIS-DE-SODA/34844/",
    "titulo": "SOBREDOSIS DE SODA",
@@ -6574,6 +6591,87 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/9f1a93c5-f6c3-41aa-86e2-7ec883678e4c_Event_0.jpg",
    "productor": "rh",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35700",
+   "url": "https://www.redtickets.uy/evento/Antes-del-desayuno--Sala-Dos/35700/",
+   "titulo": "Antes del desayuno | Sala Dos",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Una mujer prepara el desayuno mientras intenta despertar a su marido. En un monólogo cargado de ironía y humor negro, irá revelando los secretos de una relación frustrada y una vida cotidiana que parece haber llegado a un límite. Una obra de Eugene O’Neill, figura fundamental de la dramaturgia…",
+   "lugar": {
+    "nombre": "Paraguay 1217",
+    "direccion": "Paraguay 1217, 11100 Montevideo, Departa",
+    "lat": -34.908454,
+    "lon": -56.192501,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-03-05T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-12T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-19T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-26T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 700.0,
+    "hasta": 750.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/Antes-del-desayuno--Sala-Dos/35700/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "BBVA",
+     "tipo": "BBVA 20% OFF",
+     "url": "https://www.redtickets.uy/evento/Antes-del-desayuno--Sala-Dos/35700/"
+    },
+    {
+     "programa": "Alianza Francesa",
+     "tipo": "2x1",
+     "url": "https://www.redtickets.uy/evento/Antes-del-desayuno--Sala-Dos/35700/"
+    }
+   ],
+   "imagen_url": "https://files.redtickets.uy/imagenes/d070aa9e-5e01-4370-bd48-c153e6013be7_Event_35700.jpg",
+   "productor": "Teatro Alianza",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
