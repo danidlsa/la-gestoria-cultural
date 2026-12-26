@@ -40,7 +40,10 @@ correr() {
   DIR="${CARTELERA_DIR:-$HOME/.cartelera-cultural}"
   LLAVE="${CARTELERA_LLAVE:-$HOME/.ssh/cartelera_deploy}"
   export PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:/usr/bin:/bin"
-  export GIT_SSH_COMMAND="ssh -i $LLAVE -o IdentitiesOnly=yes"
+  # ServerAlive y ConnectTimeout: si la conexión queda colgada (pasa si el equipo se duerme a mitad de camino),
+  # ssh se corta solo en menos de un minuto. Sin esto, el 24/12/2026 quedó trabado dos días y launchd no
+  # volvió a arrancar la corrida porque la daba por "en curso".
+  export GIT_SSH_COMMAND="ssh -i $LLAVE -o IdentitiesOnly=yes -o ConnectTimeout=20 -o ServerAliveInterval=15 -o ServerAliveCountMax=3"
 
   echo "=== $(date '+%Y-%m-%d %H:%M:%S') ==="
   cd "$DIR"
