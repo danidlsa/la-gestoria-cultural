@@ -1,8 +1,8 @@
 {
  "fuente": "sala_del_museo",
- "corrida": "2026-12-27T14:30:27.026359-03:00",
+ "corrida": "2026-12-27T22:24:46.935771-03:00",
  "ok": true,
- "cantidad": 3,
+ "cantidad": 5,
  "errores": [],
  "eventos": [
   {
@@ -99,6 +99,50 @@
   },
   {
    "fuente": "sala_del_museo",
+   "id_externo": "la-mono-2",
+   "url": "https://www.saladelmuseo.com.uy/shows/item/la-mono-2.html",
+   "titulo": "LA MONO",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "LA MONO",
+   "lugar": {
+    "nombre": "Sala del Museo",
+    "direccion": "Rambla 25 de Agosto esq. Maciel",
+    "lat": -34.905789,
+    "lon": -56.212222,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-03-19T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.saladelmuseo.com.uy/shows/item/la-mono-2.html",
+     "via": "sala_del_museo"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://www.saladelmuseo.com.uy/media/zoo/images/2_cuadrada_5_2_75edd9fb0871eceb4a57784fe18fcdba.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "sala_del_museo",
    "id_externo": "robleis",
    "url": "https://www.saladelmuseo.com.uy/shows/item/robleis.html",
    "titulo": "ROBLEIS",
@@ -135,6 +179,52 @@
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "sala_del_museo",
+   "id_externo": "marky-ramon",
+   "url": "https://www.saladelmuseo.com.uy/shows/item/marky-ramon.html",
+   "titulo": "MARKY RAMÓN",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "MARKY RAMONE ́S BLITZRIEG",
+   "lugar": {
+    "nombre": "Sala del Museo",
+    "direccion": "Rambla 25 de Agosto esq. Maciel",
+    "lat": -34.905789,
+    "lon": -56.212222,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-05-09T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://redtickets.uy/evento/MARKY-RAMONE-S-BLITZRIEG/35630/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://www.saladelmuseo.com.uy/media/zoo/images/2_cuadrada_6_3_78eefcc4f5a1a240cc18a2f02e3bfbff.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [
+    "https://redtickets.uy/evento/MARKY-RAMONE-S-BLITZRIEG/35630/"
+   ],
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,

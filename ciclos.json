@@ -1,29 +1,21 @@
 {
- "generado": "2026-12-27T14:35:50.358742-03:00",
+ "generado": "2026-12-27T22:29:49.501648-03:00",
  "cantidad": 15,
  "ciclos": [
-  {
-   "id": "ciclo-candlelight",
-   "titulo": "Candlelight",
-   "lugar_id": "sofitel-montevideo-casino-carrasco-and-spa",
-   "desde": "2026-12-27T16:30:00-03:00",
-   "hasta": "2027-03-13T17:30:00-03:00",
-   "cantidad": 6
-  },
-  {
-   "id": "ciclo-actrices-frances-mcdormand",
-   "titulo": "Actrices: Frances McDormand",
-   "lugar_id": "cinemateca",
-   "desde": "2026-12-27T17:45:00-03:00",
-   "hasta": "2026-12-30T19:10:00-03:00",
-   "cantidad": 4
-  },
   {
    "id": "ciclo-ferias-navidenas-2026",
    "titulo": "Ferias navideñas 2026",
    "lugar_id": null,
    "desde": "2026-12-27T18:00:00-03:00",
    "hasta": "2027-01-05T18:00:00-03:00",
+   "cantidad": 4
+  },
+  {
+   "id": "ciclo-actrices-frances-mcdormand",
+   "titulo": "Actrices: Frances McDormand",
+   "lugar_id": "cinemateca",
+   "desde": "2026-12-27T19:50:00-03:00",
+   "hasta": "2026-12-30T19:10:00-03:00",
    "cantidad": 4
   },
   {
@@ -59,6 +51,14 @@
    "cantidad": 6
   },
   {
+   "id": "ciclo-candlelight",
+   "titulo": "Candlelight",
+   "lugar_id": "sofitel-montevideo-casino-carrasco-and-spa",
+   "desde": "2027-01-17T16:30:00-03:00",
+   "hasta": "2027-05-15T21:30:00-03:00",
+   "cantidad": 6
+  },
+  {
    "id": "ciclo-talleres-de-robotica-en-verano",
    "titulo": "Talleres de robótica en verano",
    "lugar_id": "espacio-modelo",
@@ -77,7 +77,7 @@
   {
    "id": "ciclo-desfile-de-llamadas-2027",
    "titulo": "Desfile de Llamadas 2027",
-   "lugar_id": "isla-de-flores-doctor-aquiles-r-lanza",
+   "lugar_id": "isla-de-flores-carlos-quijano",
    "desde": "2027-02-05T19:30:00-03:00",
    "hasta": "2027-02-06T19:30:00-03:00",
    "cantidad": 2

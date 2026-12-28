@@ -1,6 +1,6 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-27T14:34:07.707649-03:00",
+ "corrida": "2026-12-27T22:28:31.800006-03:00",
  "ok": true,
  "cantidad": 12,
  "errores": [],
@@ -98,55 +98,6 @@
    "etiquetas": [
     "bar"
    ],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "diomedes_libros-20261227",
-   "url": "https://www.instagram.com/p/DhaoaBVhKDi/",
-   "titulo": "Diomedes Libros: ULTIMA \"FERIA TEMÁTICA\" DEL AÑO",
-   "categoria": "feria",
-   "categoria_segura": false,
-   "descripcion_corta": "ULTIMA \"FERIA TEMÁTICA\" DEL AÑO DOMINGO 27 DE 15 A 21 HORAS CIENTOS DE LIBROS DE ESPIRITUALIDAD Y AUTOAYUDA A $50. LOS ESPERAMOS! BVAR. ESPAÑA 2129 (PARQUE RODÓ)",
-   "lugar": {
-    "nombre": "Diomedes Libros",
-    "direccion": "Bulevar España 2129",
-    "lat": null,
-    "lon": null,
-    "barrio": "Cordón",
-    "alternativas": [],
-    "instagram": "diomedes_libros"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-27T15:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 50.0,
-    "hasta": 50.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DhaoaBVhKDi/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/10bca4fc1cfa.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
    "muestra": false,
    "hasta": null,
    "suspendido": false
@@ -529,6 +480,55 @@
    ],
    "beneficios": [],
    "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/7dfc50ca6ac8.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
+   "id_externo": "hoyquehagomontevideo-20261231",
+   "url": "https://www.instagram.com/p/DhdiHyXTXf3/",
+   "titulo": "Hoy Qué Hago?: Fin de año en el Mercado del Puerto",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": "¡El último día del año se festeja en el clásico Mercado del Puerto con ENTRADA LIBRE ! Nos encontramos para despedir el año con festival de bandas, guerra de agua y mucha fiesta. 31 de diciembre De 12 a 17 hs Piedras y Yacaré Entrada libre Apto para todo público Podés traer tus bebidas y…",
+   "lugar": {
+    "nombre": "Mercado del Puerto",
+    "direccion": "Piedras y Yacaré",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-31T12:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/DhdiHyXTXf3/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/a8d6ce79ac18.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
