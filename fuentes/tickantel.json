@@ -1,8 +1,8 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-27T22:18:40.406831-03:00",
+ "corrida": "2026-12-28T18:33:53.009051-03:00",
  "ok": true,
- "cantidad": 59,
+ "cantidad": 63,
  "errores": [
   "https://tickantel.com.uy/ng/espectaculo/40022081/quevedo: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-Quevedo?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
  ],
@@ -76,13 +76,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-27T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-28T20:30:00-03:00",
      "fin": null,
@@ -1061,8 +1054,8 @@
     }
    ],
    "precio": {
-    "desde": 455.0,
-    "hasta": 455.0,
+    "desde": 650.0,
+    "hasta": 650.0,
     "moneda": "UYU",
     "gratis": false
    },
@@ -1229,8 +1222,8 @@
     }
    ],
    "precio": {
-    "desde": 455.0,
-    "hasta": 455.0,
+    "desde": 650.0,
+    "hasta": 650.0,
     "moneda": "UYU",
     "gratis": false
    },
@@ -1735,6 +1728,50 @@
   },
   {
    "fuente": "tickantel",
+   "id_externo": "40022152",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022152/encanto-al-alma",
+   "titulo": "Encanto al Alma",
+   "categoria": "infantil",
+   "categoria_segura": false,
+   "descripcion_corta": "“En busca del Dragón Azul” es una obra de música en vivo, teatro, títeres y juegos interactivos para infancias de 2 a 8 años y familias . Una misión urgente nos invita a sanar la Tierra emprendiendo un viaje en busca del Dragón Azul. En el camino aparecen seres míticos como el Hada Kurulairú, la…",
+   "lugar": {
+    "nombre": "Sala Zitarrosa",
+    "direccion": null,
+    "lat": -34.90626,
+    "lon": -56.19441,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-17T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022152/encanto-al-alma",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022152/Banner2023.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
    "id_externo": "40021787",
    "url": "https://tickantel.com.uy/ng/espectaculo/40021787/la-filarmonica-beethoven-2027-bonaparte",
    "titulo": "La Filarmónica Beethoven 2027: Bonaparte",
@@ -1844,6 +1881,104 @@
   },
   {
    "fuente": "tickantel",
+   "id_externo": "40022148",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022148/ruperto-rocanrol",
+   "titulo": "Ruperto Rocanrol",
+   "categoria": "infantil",
+   "categoria_segura": false,
+   "descripcion_corta": "RUPERTO ROCANROL MUCHO ROCK 2! Este 19 de febrero vuelve a la Sala Zitarrosa Ruperto Rocanrol con un show de alto voltaje: Mucho Rock 2!Llegarán con suss más rockeros para saltar, bailar y agitar en familia. La banda se propone también enseñar con mucho humor todo lo básico de un concierto de rock…",
+   "lugar": {
+    "nombre": "Sala Zitarrosa",
+    "direccion": null,
+    "lat": -34.90626,
+    "lon": -56.19441,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-19T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 450.0,
+    "hasta": 450.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022148/ruperto-rocanrol",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022148/Banner2023.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022151",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022151/letu-ruibal",
+   "titulo": "Letu Ruibal",
+   "categoria": "infantil",
+   "categoria_segura": false,
+   "descripcion_corta": "LETU RUIBAL Sugerido: 0 a 5 años. Es una propuesta interactiva que propone también historias fantásticas invitando a jugar con la imaginación, con distintos sonidos, objetos y títeres. Es una invitación a cantar y bailar en familia. Reservas Artería / Gestión Cultural 099 123 380 – 098 950 520…",
+   "lugar": {
+    "nombre": "Sala Zitarrosa",
+    "direccion": null,
+    "lat": -34.90626,
+    "lon": -56.19441,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-20T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 650.0,
+    "hasta": 650.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022151/letu-ruibal",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022151/Banner2023.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
    "id_externo": "40021115",
    "url": "https://tickantel.com.uy/ng/espectaculo/40021115/reik",
    "titulo": "Reik",
@@ -1877,6 +2012,57 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021115/GRILLA_WEB_TICKANTEL.png",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tickantel",
+   "id_externo": "40022150",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40022150/bebes-a-la-zitarrosa",
+   "titulo": "Bebés a la Zitarrosa",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Bebés a la Zitarrosa Espectáculo musical interactivo diseñado especialmente para familias con bebés de 6 a 24 meses. La Sala Zitarrosa junto a Piú- Música Viajera nos invita a subir al escenario, a vivir una experiencia lúdica que estimula el desarrollo y favorece el vínculo de los bebés con sus…",
+   "lugar": {
+    "nombre": "Sala Zitarrosa",
+    "direccion": null,
+    "lat": -34.90626,
+    "lon": -56.19441,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-21T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-21T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022150/bebes-a-la-zitarrosa",
+     "via": "tickantel"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40022150/Banner2023.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],

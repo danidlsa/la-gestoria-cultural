@@ -1,8 +1,8 @@
 {
  "fuente": "sala_del_museo",
- "corrida": "2026-12-27T22:24:46.935771-03:00",
+ "corrida": "2026-12-28T18:40:57.902063-03:00",
  "ok": true,
- "cantidad": 5,
+ "cantidad": 7,
  "errores": [],
  "eventos": [
   {
@@ -99,6 +99,50 @@
   },
   {
    "fuente": "sala_del_museo",
+   "id_externo": "el-sueno-de-los-elefantes-8",
+   "url": "https://www.saladelmuseo.com.uy/shows/item/el-sueno-de-los-elefantes-8.html",
+   "titulo": "EL SUEÑO DE LOS ELEFANTES",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "El Sueño de los Elefantes - MONTEVIDEO - MARZO",
+   "lugar": {
+    "nombre": "Sala del Museo",
+    "direccion": "Rambla 25 de Agosto esq. Maciel",
+    "lat": -34.905789,
+    "lon": -56.212222,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-03-07T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.saladelmuseo.com.uy/shows/item/el-sueno-de-los-elefantes-8.html",
+     "via": "sala_del_museo"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://www.saladelmuseo.com.uy/media/zoo/images/2_cuadrada_7_3_550ebb19de48d76286444eefbbfc34cc.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "sala_del_museo",
    "id_externo": "la-mono-2",
    "url": "https://www.saladelmuseo.com.uy/shows/item/la-mono-2.html",
    "titulo": "LA MONO",
@@ -179,6 +223,52 @@
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "sala_del_museo",
+   "id_externo": "the-la-planta",
+   "url": "https://www.saladelmuseo.com.uy/shows/item/the-la-planta.html",
+   "titulo": "THE LA PLANTA",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": "Show The La Planta ATP - La Casa De La Cumbia #1",
+   "lugar": {
+    "nombre": "Sala del Museo",
+    "direccion": "Rambla 25 de Agosto esq. Maciel",
+    "lat": -34.905789,
+    "lon": -56.212222,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-04-24T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://redtickets.uy/evento/Show-The-La-Planta-ATP--La-Casa-De-La-Cumbia-1/35785/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://www.saladelmuseo.com.uy/media/zoo/images/24_ABRIL_Cuadrada_b47238b967629234da98d9a8ab003920.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [
+    "https://redtickets.uy/evento/Show-The-La-Planta-ATP--La-Casa-De-La-Cumbia-1/35785/"
+   ],
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,

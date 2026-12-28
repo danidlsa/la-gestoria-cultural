@@ -1,10 +1,129 @@
 {
  "fuente": "cartelera_mvd",
- "corrida": "2026-12-27T22:23:40.754266-03:00",
+ "corrida": "2026-12-28T18:39:40.482381-03:00",
  "ok": true,
- "cantidad": 9,
+ "cantidad": 16,
  "errores": [],
  "eventos": [
+  {
+   "fuente": "cartelera_mvd",
+   "id_externo": "21199",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?21199",
+   "titulo": "Como si pasara un tren",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Una comedia dramática sobre la vulnerable relación de una madre y su hijo en una ciudad del interior. La llegada de una sobrina desde la capital va a cambiar todo para siempre. Cinco nominaciones a los Premios Florencio como mejor comedia, dirección, elenco, actriz y actor. Novena temporada.",
+   "lugar": {
+    "nombre": "La Gringa Teatro",
+    "direccion": "Av. 18 de Julio 1236, Galería de las Américas",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-23T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-30T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 700.0,
+    "hasta": 700.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?21199",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/29769.jpg",
+   "productor": "Álvaro Correa",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "cartelera_mvd",
+   "id_externo": "34091",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?34091",
+   "titulo": "El beso",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Un beso es la antesala del amor y también su consecuencia. ¿Puede un beso darle un giro abrupto a tu vida en tan solo un instante?",
+   "lugar": {
+    "nombre": "La Gringa Teatro",
+    "direccion": "Galería de las Américas – Av. 18 de Julio 1236",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-16T22:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-23T22:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-30T22:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 700.0,
+    "hasta": 700.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?34091",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/41191.jpg",
+   "productor": "Álvaro Correa",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
   {
    "fuente": "cartelera_mvd",
    "id_externo": "35111",
@@ -141,6 +260,94 @@
   },
   {
    "fuente": "cartelera_mvd",
+   "id_externo": "35180",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35180",
+   "titulo": "Bingo",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Una tardecita de bingo en un castillo lleno de misterios. Una propuesta diferente en uno de los rincones del Castillo Pittamiglio. Una noche donde la suerte, las risas, los juegos y los premios serán los protagonistas, de la mano de un divertido presentador que hará de cada partida un verdadero…",
+   "lugar": {
+    "nombre": "Castillo Pittamiglio",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-16T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35180",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42566.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "cartelera_mvd",
+   "id_externo": "35181",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35181",
+   "titulo": "Boyscout - Visita guiada, fogón y malvaviscos",
+   "categoria": "infantil",
+   "categoria_segura": true,
+   "descripcion_corta": "La Compañía Teatral Aventura presenta Boyscout , una experiencia en el misterioso Castillo Pittamiglio donde la curiosidad, la imaginación y el espíritu explorador serán los grandes protagonistas. Una visita guiada por los rincones del Castillo del Alquimista, con un alto en el camino para…",
+   "lugar": {
+    "nombre": "Castillo Pittamiglio",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-23T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35181",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42567.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "cartelera_mvd",
    "id_externo": "35148",
    "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35148",
    "titulo": "El fuego de los olvidados",
@@ -266,6 +473,50 @@
   },
   {
    "fuente": "cartelera_mvd",
+   "id_externo": "35182",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35182",
+   "titulo": "Fogón y guitarra",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Una noche para descubrir los misterios del castillo y compartir la magia de la música alrededor del fuego. Una invitación a recorrer los enigmáticos espacios del Castillo Pittamiglio en una visita guiada que tendrá un momento muy especial: un encuentro entre guitarras, canciones y el calor de un…",
+   "lugar": {
+    "nombre": "Castillo Pittamiglio",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-23T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35182",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42568.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "cartelera_mvd",
    "id_externo": "35068",
    "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35068",
    "titulo": "Inestable de Sutottos",
@@ -370,6 +621,55 @@
    "beneficios": [],
    "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42535.jpg",
    "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "cartelera_mvd",
+   "id_externo": "20850",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?20850",
+   "titulo": "Quiroga: amor, locura y muerte",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "En el año 1937, Horacio Quiroga visita a un joyero amigo. Un hombre obsesionado con sus historias de horror. Entablan una extraña relación en la que se mezclan las historias de su vida con la ficción de su genialidad. Una propuesta de la Compañía Teatral Aventura. Función: sábado 30 de enero 21:00…",
+   "lugar": {
+    "nombre": "Castillo Pittamiglio",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-30T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 800.0,
+    "hasta": 1400.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?20850",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/41917.jpg",
+   "productor": "Álvaro Loureiro",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -503,6 +803,50 @@
    "beneficios": [],
    "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42534.jpg",
    "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "cartelera_mvd",
+   "id_externo": "26404",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?26404",
+   "titulo": "Visita guiada con los fantasmitas del castillo",
+   "categoria": "infantil",
+   "categoria_segura": true,
+   "descripcion_corta": "En el castillito encantado hay personajes mágicos y muy chiflados. Por eso, luego de pasear por sus recovecos con un loquísimo y divertido guía, llegaremos a un punto donde el más loco fantasmita anda revoleteando. El espíritu burlón del fantasmita de Canterville les contará a los más pequeños sus…",
+   "lugar": {
+    "nombre": "Castillo Pittamiglio",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-30T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?26404",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42569.jpg",
+   "productor": "Daniel Salomone",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,

@@ -1,10 +1,95 @@
 {
  "fuente": "solis",
- "corrida": "2026-12-27T22:23:52.383001-03:00",
+ "corrida": "2026-12-28T18:39:58.587485-03:00",
  "ok": true,
- "cantidad": 20,
+ "cantidad": 22,
  "errores": [],
  "eventos": [
+  {
+   "fuente": "solis",
+   "id_externo": "3124",
+   "url": "https://www.teatrosolis.org.uy/PROGRAMACION/Ojitos-de-cordero-uc3124",
+   "titulo": "Ojitos de cordero",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "Teatro Solís",
+    "direccion": "Buenos Aires s/n esq. Bartolomé Mitre",
+    "lat": -34.90786,
+    "lon": -56.20101,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-03-11T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": "Sala Zavala Muniz",
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://www.teatrosolis.org.uy/imgnoticias/202612/W756_H530/7166.png",
+   "productor": "Teatro Solís",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "solis",
+   "id_externo": "3116",
+   "url": "https://www.teatrosolis.org.uy/PROGRAMACION/El-tiempo-todo-entero-uc3116",
+   "titulo": "El tiempo todo entero",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "Teatro Solís",
+    "direccion": "Buenos Aires s/n esq. Bartolomé Mitre",
+    "lat": -34.90786,
+    "lon": -56.20101,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-06-04T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala Principal",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-06-05T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala Principal",
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://www.teatrosolis.org.uy/imgnoticias/202612/W756_H530/7151.jpg",
+   "productor": "Teatro Solís",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
   {
    "fuente": "solis",
    "id_externo": "3111",
@@ -956,13 +1041,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-27T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": "Sala Principal",
-     "agotada": false
-    },
     {
      "inicio": "2026-12-28T20:00:00-03:00",
      "fin": null,
