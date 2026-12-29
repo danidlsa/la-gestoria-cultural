@@ -1,10 +1,49 @@
 {
  "fuente": "solis",
- "corrida": "2026-12-28T18:39:58.587485-03:00",
+ "corrida": "2026-12-29T14:42:23.889266-03:00",
  "ok": true,
- "cantidad": 22,
+ "cantidad": 23,
  "errores": [],
  "eventos": [
+  {
+   "fuente": "solis",
+   "id_externo": "3125",
+   "url": "https://www.teatrosolis.org.uy/PROGRAMACION/Babilonia-uc3125",
+   "titulo": "Babilonia",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "Teatro Solís",
+    "direccion": "Buenos Aires s/n esq. Bartolomé Mitre",
+    "lat": -34.90786,
+    "lon": -56.20101,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-03-23T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": "Sala Principal",
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [],
+   "beneficios": [],
+   "imagen_url": "https://www.teatrosolis.org.uy/imgnoticias/202612/W756_H530/7167.png",
+   "productor": "Comedia Nacional",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
   {
    "fuente": "solis",
    "id_externo": "3124",
@@ -35,7 +74,7 @@
    "entradas": [],
    "beneficios": [],
    "imagen_url": "https://www.teatrosolis.org.uy/imgnoticias/202612/W756_H530/7166.png",
-   "productor": "Teatro Solís",
+   "productor": "Comedia Nacional",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -1041,13 +1080,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-28T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": "Sala Principal",
-     "agotada": false
-    },
     {
      "inicio": "2026-12-29T20:00:00-03:00",
      "fin": null,
