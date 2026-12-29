@@ -1,8 +1,8 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-29T14:47:11.587368-03:00",
+ "corrida": "2026-12-29T16:05:20.465465-03:00",
  "ok": true,
- "cantidad": 13,
+ "cantidad": 15,
  "errores": [],
  "eventos": [
   {
@@ -146,6 +146,52 @@
   },
   {
    "fuente": "instagram_bares",
+   "id_externo": "lacretinacasa-20261230",
+   "url": "https://www.instagram.com/p/DhiQs5dhOVd/",
+   "titulo": "La Cretina: Este miércoles l esperamos para despedir el 2026 brindando, comiendo rico y bailando…",
+   "categoria": "otros",
+   "categoria_segura": false,
+   "descripcion_corta": "Miércoles 30/12 Este miércoles l esperamos para despedir el 2026 brindando, comiendo rico y bailando en lo que será la última noche del año en la casa! Nuestro querido sonideromandinga será el encargado de hacer arder la pista!",
+   "lugar": {
+    "nombre": "La Cretina",
+    "direccion": "Soriano 1236",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": "lacretinacasa"
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-30T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/DhiQs5dhOVd/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/bd92735501dc.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [
+    "bar"
+   ],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
    "id_externo": "theshannonuy-20261230",
    "url": "https://www.instagram.com/p/Dga78a_qUXS/",
    "titulo": "The Shannon: TABLADO FLAMENCO Y OPEN MIC",
@@ -276,6 +322,57 @@
    ],
    "beneficios": [],
    "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/d67c56ff3577.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [
+    "bar"
+   ],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
+   "id_externo": "vitibardevinos-20261231",
+   "url": "https://www.instagram.com/p/DhihBTjIKLQ/",
+   "titulo": "Despedimos el año en VITI",
+   "categoria": "fiesta",
+   "categoria_segura": false,
+   "descripcion_corta": "¡Despedimos el año en VITI! Porque los años, como los buenos vinos, merecen disfrutarse hasta la última gota. Este 31 de diciembre te invitamos a compartir una noche especial en Ciudad Vieja, con una propuesta gastronómica pensada para celebrar, buenos vinos y una mesa llena de sabores. ¿Qué nos…",
+   "lugar": {
+    "nombre": "Viti Bar de Vinos",
+    "direccion": "Colón 1543",
+    "lat": null,
+    "lon": null,
+    "barrio": "Ciudad Vieja",
+    "alternativas": [],
+    "instagram": "vitibardevinos"
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-31T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 3000.0,
+    "hasta": 3500.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/DhihBTjIKLQ/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/06412b770c89.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
