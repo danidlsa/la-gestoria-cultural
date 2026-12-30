@@ -1,8 +1,338 @@
 {
  "fuente": "propuestos",
- "corrida": "2026-12-29T23:03:45.004116-03:00",
+ "corrida": "2026-12-30T20:33:49.245036-03:00",
  "ok": true,
- "cantidad": 0,
+ "cantidad": 6,
  "errores": [],
- "eventos": []
+ "eventos": [
+  {
+   "fuente": "propuestos",
+   "id_externo": "827f87e9e8ad",
+   "url": "https://clorofila.uy/tapeo",
+   "titulo": "Cena y taller de Tapeo",
+   "categoria": "taller",
+   "categoria_segura": true,
+   "descripcion_corta": "Cocinamos en grupo gyozas de hongos y verduras, gírgolas sobre puré de coliflor, buñuelos de chucrut y croquetas de puerro. Después nos sentamos a la mesa y cenamos lo que preparamos. Incluye los ingredientes, la bebida y el recetario. De 19 a 22:30, 12 lugares por noche.",
+   "lugar": {
+    "nombre": "Clorofila, estudio de cocina",
+    "direccion": "Maldonado 1976 esquina Blanes, Parque Rodó",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-04T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-19T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 2600.0,
+    "hasta": 2600.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://clorofila.uy/tapeo",
+     "via": "propuestos"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "propuestos",
+   "id_externo": "dcb763b5eb53",
+   "url": "https://clorofila.uy/talleres#helados",
+   "titulo": "Taller de Helados",
+   "categoria": "taller",
+   "categoria_segura": true,
+   "descripcion_corta": "Una clase práctica para hacer helados cremosos y sorbetes: vainilla, chocolate con almendras tostadas, dulce de leche, mango grillado y frutas. Al final los probamos todos. Incluye los ingredientes y el recetario. Dura tres horas, 12 lugares.",
+   "lugar": {
+    "nombre": "Clorofila, estudio de cocina",
+    "direccion": "Maldonado 1976 esquina Blanes, Parque Rodó",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-03T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-04T10:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 2600.0,
+    "hasta": 2600.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://clorofila.uy/talleres#helados",
+     "via": "propuestos"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "propuestos",
+   "id_externo": "b6bfc3e7792e",
+   "url": "https://clorofila.uy/talleres#pan-sin-gluten",
+   "titulo": "Taller de Panes Sin Gluten",
+   "categoria": "taller",
+   "categoria_segura": true,
+   "descripcion_corta": "Una clase práctica de tres horas y media con masa madre y harinas integrales, sin premezclas. Trabajamos la textura, la elasticidad y la fermentación lenta para que el pan te salga bien en tu casa. 12 lugares.",
+   "lugar": {
+    "nombre": "Clorofila, estudio de cocina",
+    "direccion": "Maldonado 1976 esquina Blanes, Parque Rodó",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-16T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-17T10:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 2600.0,
+    "hasta": 2600.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://clorofila.uy/talleres#pan-sin-gluten",
+     "via": "propuestos"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "propuestos",
+   "id_externo": "75aea95f74ba",
+   "url": "https://clorofila.uy/talleres#quesos-vegetales",
+   "titulo": "Curso de Quesos Vegetales, tres encuentros",
+   "categoria": "taller",
+   "categoria_segura": true,
+   "descripcion_corta": "En tres encuentros de dos horas hacemos quesos a base de semillas, fermentados como un queso tradicional: queso crema, mozzarella estilo búfala y un queso de horma que cada persona sigue de principio a fin. Incluye los ingredientes y un manual con las recetas. 12 lugares.",
+   "lugar": {
+    "nombre": "Clorofila, estudio de cocina",
+    "direccion": "Maldonado 1976 esquina Blanes, Parque Rodó",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-17T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 3600.0,
+    "hasta": 3600.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://clorofila.uy/talleres#quesos-vegetales",
+     "via": "propuestos"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "propuestos",
+   "id_externo": "4f1106259f0b",
+   "url": "https://clorofila.uy/pastas",
+   "titulo": "Taller de Pastas Sin Gluten",
+   "categoria": "taller",
+   "categoria_segura": true,
+   "descripcion_corta": "Amasamos, estiramos y cocinamos pastas largas, cortas y rellenas, con dos rellenos y tres salsas. Al final compartimos la mesa con lo que preparamos. Incluye los ingredientes y un manual práctico. Dura tres horas y media, 12 lugares.",
+   "lugar": {
+    "nombre": "Clorofila, estudio de cocina",
+    "direccion": "Maldonado 1976 esquina Blanes, Parque Rodó",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-23T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-24T10:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 2700.0,
+    "hasta": 2700.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://clorofila.uy/pastas",
+     "via": "propuestos"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "propuestos",
+   "id_externo": "d5da1f9a5149",
+   "url": "https://clorofila.uy/talleres#alfajores",
+   "titulo": "Taller de Alfajores Sin Gluten",
+   "categoria": "taller",
+   "categoria_segura": true,
+   "descripcion_corta": "Preparamos alfajores de chocolate con dulce de leche, de coco, de maíz y de frutos rojos, y un lemon curd para rellenar. Trabajamos la masa, el horneado y el armado. Incluye los ingredientes, el recetario y la degustación. Dura tres horas y media, 12 lugares.",
+   "lugar": {
+    "nombre": "Clorofila, estudio de cocina",
+    "direccion": "Maldonado 1976 esquina Blanes, Parque Rodó",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-25T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-26T10:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 2600.0,
+    "hasta": 2600.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://clorofila.uy/talleres#alfajores",
+     "via": "propuestos"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": null,
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  }
+ ]
 }

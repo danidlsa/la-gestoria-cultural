@@ -1,11 +1,9 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-29T23:03:58.326456-03:00",
+ "corrida": "2026-12-30T20:33:59.831182-03:00",
  "ok": true,
- "cantidad": 13,
- "errores": [
-  "Meta cortó por límite de pedidos: 20 cuentas sin leer (van primero la próxima vez)"
- ],
+ "cantidad": 17,
+ "errores": [],
  "eventos": [
   {
    "fuente": "instagram_bares",
@@ -199,11 +197,11 @@
   {
    "fuente": "instagram_bares",
    "id_externo": "theshannonuy-20261231",
-   "url": "https://www.instagram.com/p/Dga78a_qUXS/",
+   "url": "https://www.instagram.com/p/DhlVGOEK1-6/",
    "titulo": "The Shannon: BRINDIS DE FIN DE AÑO",
    "categoria": "musica",
    "categoria_segura": false,
-   "descripcion_corta": "Jueves 31: BRINDIS DE FIN DE AÑO CHAU 2026!!!!!",
+   "descripcion_corta": "EL ÚLTIMO BRINDIS DEL AÑO SE HACE EN THE SHANNON Un encuentro tradicional para despedir el ciclo y brindar por lo que viene. Pasá a levantar la copa antes de que empiece la cuenta regresiva. HORARIO ESPECIAL 31 de diciembre: 12:00 a 17:00 hs. 1 de enero: Cerrado Bartolomé Mitre 1318 ¡Los esperamos!",
    "lugar": {
     "nombre": "The Shannon irish pub",
     "direccion": "Bartolomé Mitre 1318",
@@ -215,9 +213,16 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-31T00:00:00-03:00",
+     "inicio": "2026-12-31T12:00:00-03:00",
      "fin": null,
-     "sin_hora": true,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-01T12:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
      "sala": null,
      "agotada": false
     }
@@ -225,7 +230,7 @@
    "precio": null,
    "entradas": [
     {
-     "url": "https://www.instagram.com/p/Dga78a_qUXS/",
+     "url": "https://www.instagram.com/p/DhlVGOEK1-6/",
      "via": "instagram"
     }
    ],
@@ -441,15 +446,80 @@
   },
   {
    "fuente": "instagram_bares",
-   "id_externo": "el_submarino_peral-20261229",
-   "url": "https://www.instagram.com/reel/DhbMiVVSJWC/",
-   "titulo": "Submarino Peral: Piano Bar",
-   "categoria": "musica",
+   "id_externo": "sala_zitarrosa-20270217",
+   "url": "https://www.instagram.com/p/DhjF42tG7ds/",
+   "titulo": "Festival Jarana",
+   "categoria": "infantil",
    "categoria_segura": false,
-   "descripcion_corta": "¡Última oportunidad para desafinar en 2026! Despedimos el año cantando, brindando y haciendo de cuenta que todos tenemos buena voz. Este martes 29 de diciembre, vos sos el protagonista del último Piano Bar del año. 21:30 horas. Entrada libre, únicamente con reserva previa. WhatsApp: 094 130 328…",
+   "descripcion_corta": "¡Vacaciones en la Sala Zitarrosa! Llega una nueva edición del Festival JARANA, una semana para disfrutar de la música, el juego y distintas propuestas culturales en estas vacaciones. Una invitación para que niñas y niños de todas las edades se diviertan, se sorprendan, se emocionen y vivan nuevas…",
    "lugar": {
-    "nombre": "Submarino Peral",
-    "direccion": "Av. Italia 5566",
+    "nombre": "Sala Zitarrosa",
+    "direccion": "Av. 18 de Julio 1012",
+    "lat": -34.906238,
+    "lon": -56.194472,
+    "barrio": "Centro",
+    "alternativas": [],
+    "instagram": "sala_zitarrosa"
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-17T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-19T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-20T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-21T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/DhjF42tG7ds/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/f365b1d8db49.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
+   "id_externo": "hoyquehagomontevideo-20261230",
+   "url": "https://www.instagram.com/p/DhjyROwjR4q/",
+   "titulo": "La cretina: Sonidero Mandinga",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Chau 2026! Te festejo para que no vuelvas más! Hola 2027! Te bailo para que vengas genial! Planes para el mediodía del 31 de diciembre y madrugada del 1 de enero! Mediodía Arrancamos en el Prado de Montevideo con pradobierhaus en Explanada del Hotel del Prado. Anticipadas disponibles GRATUITAS en…",
+   "lugar": {
+    "nombre": "La Cretina Casa",
+    "direccion": null,
     "lat": null,
     "lon": null,
     "barrio": null,
@@ -458,9 +528,9 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-29T21:30:00-03:00",
+     "inicio": "2026-12-30T00:00:00-03:00",
      "fin": null,
-     "sin_hora": false,
+     "sin_hora": true,
      "sala": null,
      "agotada": false
     }
@@ -473,12 +543,12 @@
    },
    "entradas": [
     {
-     "url": "https://www.instagram.com/reel/DhbMiVVSJWC/",
+     "url": "https://www.instagram.com/p/DhjyROwjR4q/",
      "via": "instagram"
     }
    ],
    "beneficios": [],
-   "imagen_url": null,
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/bd0f261b1c88.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -540,14 +610,14 @@
   {
    "fuente": "instagram_bares",
    "id_externo": "hoyquehagomontevideo-20261231",
-   "url": "https://www.instagram.com/p/DhdiHyXTXf3/",
-   "titulo": "Hoy Qué Hago?: Fin de año en el Mercado del Puerto",
+   "url": "https://www.instagram.com/p/DhjyROwjR4q/",
+   "titulo": "Prado Bier House",
    "categoria": "fiesta",
    "categoria_segura": true,
-   "descripcion_corta": "¡El último día del año se festeja en el clásico Mercado del Puerto con ENTRADA LIBRE ! Nos encontramos para despedir el año con festival de bandas, guerra de agua y mucha fiesta. 31 de diciembre De 12 a 17 hs Piedras y Yacaré Entrada libre Apto para todo público Podés traer tus bebidas y…",
+   "descripcion_corta": "Chau 2026! Te festejo para que no vuelvas más! Hola 2027! Te bailo para que vengas genial! Planes para el mediodía del 31 de diciembre y madrugada del 1 de enero! Mediodía Arrancamos en el Prado de Montevideo con pradobierhaus en Explanada del Hotel del Prado. Anticipadas disponibles GRATUITAS en…",
    "lugar": {
-    "nombre": "Mercado del Puerto",
-    "direccion": "Piedras y Yacaré",
+    "nombre": "Hotel del Prado (Explanada del Hotel del Prado)",
+    "direccion": "Explanada del Hotel del Prado",
     "lat": null,
     "lon": null,
     "barrio": null,
@@ -571,12 +641,110 @@
    },
    "entradas": [
     {
-     "url": "https://www.instagram.com/p/DhdiHyXTXf3/",
+     "url": "https://www.instagram.com/p/DhjyROwjR4q/",
      "via": "instagram"
     }
    ],
    "beneficios": [],
    "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/a8d6ce79ac18.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
+   "id_externo": "hoyquehagomontevideo-20270101",
+   "url": "https://www.instagram.com/p/DhjyROwjR4q/",
+   "titulo": "Año nuevo en Montevideo Beer Company",
+   "categoria": "fiesta",
+   "categoria_segura": false,
+   "descripcion_corta": "Chau 2026! Te festejo para que no vuelvas más! Hola 2027! Te bailo para que vengas genial! Planes para el mediodía del 31 de diciembre y madrugada del 1 de enero! Mediodía Arrancamos en el Prado de Montevideo con pradobierhaus en Explanada del Hotel del Prado. Anticipadas disponibles GRATUITAS en…",
+   "lugar": {
+    "nombre": "Montevideo Beer Company",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-01T00:00:00-03:00",
+     "fin": null,
+     "sin_hora": true,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/DhjyROwjR4q/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/9a58e8977b85.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
+   "id_externo": "cdfmontevideo-20270105",
+   "url": "https://www.instagram.com/p/DhirqnQmfFY/",
+   "titulo": "Centro de Fotografi a de MVD: Cine en la Azotea",
+   "categoria": "cine",
+   "categoria_segura": false,
+   "descripcion_corta": "¡VUELVE CINE EN LA AZOTEA! Edición 2027 - Archivos para contar historias Les compartimos la invitación a la primera función, en esta oportunidad se proyectarán dos películas: \"Mario Benabbi\" de Nicolás Macchi y \"Artigas protector de los pueblos libres\" de Enrico Grass. Fecha y hora: martes 5 de…",
+   "lugar": {
+    "nombre": "Sede CdF, Av. 18 de Julio 885",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-05T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/DhirqnQmfFY/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/362c45355245.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -621,6 +789,55 @@
    ],
    "beneficios": [],
    "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/996c6926a5e5.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "instagram_bares",
+   "id_externo": "ceciliamora_uy-20270118",
+   "url": "https://www.instagram.com/p/Dhh-4yNT5-S/",
+   "titulo": "Conversaciones que inspiran: Club de lectura: El síndrome de las ciudades hermosas",
+   "categoria": "charla",
+   "categoria_segura": true,
+   "descripcion_corta": "¡Comenzaremos el 2027 compartiendo libros, música y conversaciones inspiradoras! El próximo lunes 18 de enero nos encontraremos en el Centro cultural_alfabeta para disfrutar de una nueva edición de nuestro club de lectura. En esta oportunidad, tendremos el placer de conversar sobre el libro El…",
+   "lugar": {
+    "nombre": "Centro cultural Alfabeta",
+    "direccion": null,
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-18T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://www.instagram.com/p/Dhh-4yNT5-S/",
+     "via": "instagram"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/c4ef5c36cf38.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],

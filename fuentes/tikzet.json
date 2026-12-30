@@ -1,59 +1,10 @@
 {
  "fuente": "tikzet",
- "corrida": "2026-12-29T23:03:48.281502-03:00",
+ "corrida": "2026-12-30T20:33:51.507638-03:00",
  "ok": true,
  "cantidad": 3,
  "errores": [],
  "eventos": [
-  {
-   "fuente": "tikzet",
-   "id_externo": "422b9299-5749-4c7e-b865-d49445b92276",
-   "url": "https://www.tikzet.com/events/metal-combativo-666",
-   "titulo": "Metal Combativo 666",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": null,
-   "lugar": {
-    "nombre": "Lalucha está en vos",
-    "direccion": "Yi 1587 esquina Cerro Largo Montevideo/ Uruguay",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-30T22:00:00-03:00",
-     "fin": "2026-12-31T00:06:00-03:00",
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 350.0,
-    "hasta": 350.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.tikzet.com/events/metal-combativo-666",
-     "via": "tikzet"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://cdn.tikzet.com/images%2Fe278e329-b8e9-4ec7-93c0-5e0948c9e86f.original",
-   "productor": "Lalucha está en vos",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
   {
    "fuente": "tikzet",
    "id_externo": "55e41ef9-1337-4775-8911-6c9b3a32ec57",
@@ -144,6 +95,50 @@
    "beneficios": [],
    "imagen_url": "https://cdn.tikzet.com/images%2F9a90ff90-39d8-4309-805b-107891d94dba.original",
    "productor": "Producciones Anónimas",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "tikzet",
+   "id_externo": "422b9299-5749-4c7e-b865-d49445b92276",
+   "url": "https://www.tikzet.com/events/metal-combativo-666",
+   "titulo": "Metal Combativo 666",
+   "categoria": "musica",
+   "categoria_segura": false,
+   "descripcion_corta": null,
+   "lugar": {
+    "nombre": "Lalucha está en vos",
+    "direccion": "Yi 1587 esquina Cerro Largo Montevideo/ Uruguay",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-30T22:00:00-03:00",
+     "fin": "2026-12-31T00:06:00-03:00",
+     "sin_hora": false,
+     "sala": null,
+     "agotada": true
+    }
+   ],
+   "precio": null,
+   "entradas": [
+    {
+     "url": "https://www.tikzet.com/events/metal-combativo-666",
+     "via": "tikzet"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cdn.tikzet.com/images%2Fe278e329-b8e9-4ec7-93c0-5e0948c9e86f.original",
+   "productor": "Lalucha está en vos",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,

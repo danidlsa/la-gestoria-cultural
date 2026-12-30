@@ -1,8 +1,8 @@
 {
  "fuente": "cartelera_mvd",
- "corrida": "2026-12-29T22:58:54.169091-03:00",
+ "corrida": "2026-12-30T20:29:06.976730-03:00",
  "ok": true,
- "cantidad": 16,
+ "cantidad": 18,
  "errores": [],
  "eventos": [
   {
@@ -348,6 +348,69 @@
   },
   {
    "fuente": "cartelera_mvd",
+   "id_externo": "32794",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?32794",
+   "titulo": "El Bataraz",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Después de una exitosa gira por España y Argentina, llega al Teatro Circular este unipersonal — definido como «Memorias del calabozo» dentro de la cabeza de un preso — que, en la soledad de una pequeña celda y con la única compañía de un gallo, nos sumerge en un diario sobre la soledad, la salud…",
+   "lugar": {
+    "nombre": "Teatro Circular",
+    "direccion": "Av. Rondeau 1388",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-15T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-29T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-05T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 600.0,
+    "hasta": 600.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?32794",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42577.jpg",
+   "productor": "Joaquín Doldán",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "cartelera_mvd",
    "id_externo": "35148",
    "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?35148",
    "titulo": "El fuego de los olvidados",
@@ -572,6 +635,82 @@
    ],
    "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42431.jpg",
    "productor": "Andrés Caminos - Gadiel Sztryk",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "cartelera_mvd",
+   "id_externo": "34680",
+   "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?34680",
+   "titulo": "Julius",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Con apenas cuarenta años, Julius Fucik —periodista y escritor nacido en Praga, hombre de vasta cultura— es ejecutado en Berlín por el régimen nazi. Su esposa sobrevive al campo de concentración y, tras recuperar sus escritos, los publica. Fucik se convierte así en un referente de la izquierda y, en…",
+   "lugar": {
+    "nombre": "Teatro Circular",
+    "direccion": "Av. Rondeau 1388",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-16T21:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-23T21:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-30T21:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-06T21:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 400.0,
+    "hasta": 600.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?34680",
+     "via": "cartelera_mvd"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Socio Espectacular",
+     "tipo": "Bonificaciones con Socio Espectacular",
+     "url": "https://cartelera.montevideo.com.uy/averespectaculo.aspx?34680"
+    }
+   ],
+   "imagen_url": "https://cartelera.montevideo.com.uy/imagenes_espectaculos/musicdetail13/42578.jpg",
+   "productor": "Alfredo Goldstein",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
