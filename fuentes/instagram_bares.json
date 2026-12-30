@@ -1,9 +1,11 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-29T16:05:20.465465-03:00",
+ "corrida": "2026-12-29T23:03:58.326456-03:00",
  "ok": true,
- "cantidad": 15,
- "errores": [],
+ "cantidad": 13,
+ "errores": [
+  "Meta cortó por límite de pedidos: 20 cuentas sin leer (van primero la próxima vez)"
+ ],
  "eventos": [
   {
    "fuente": "instagram_bares",
@@ -47,99 +49,6 @@
    "etiquetas": [
     "bar"
    ],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "cultus_uy-20261228",
-   "url": "https://www.instagram.com/p/DhfbccMGEEO/",
-   "titulo": "Casa Cultus: ÚLTIMAS FUNCIONES DE EL DÚO DE LA AFRICANA EN EL TEATRO SOLÍS",
-   "categoria": "humor",
-   "categoria_segura": false,
-   "descripcion_corta": "ÚLTIMAS FUNCIONES DE EL DÚO DE LA AFRICANA EN EL TEATRO SOLÍS El humor, la música y los enredos llegan al escenario del Teatro Solís con El dúo de La Africana, una de las zarzuelas más reconocidas del repertorio español, que despide la Temporada Lírica 2026. Con música de Manuel Fernández Caballero…",
-   "lugar": {
-    "nombre": "Sala Principal del Teatro Solís",
-    "direccion": null,
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-29T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DhfbccMGEEO/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/07dd09fda8ea.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
-   "id_externo": "municipioc-20261229",
-   "url": "https://www.instagram.com/p/DhfoTbPmjCR/",
-   "titulo": "Municipio C: ReinauguracioÌn de la Sala de Teatro Margarita Erro",
-   "categoria": "teatro",
-   "categoria_segura": false,
-   "descripcion_corta": "Este martes 29 de diciembre reinauguramos la Sala de Teatro Margarita Erro del Espacio Cultural Las Duranas, luego de las obras de acondicionamiento. La iniciativa fue una de las propuestas ganadoras del Ciclo 2023 del Presupuesto Participativo. Las mejoras incluyeron trabajos edilicios…",
-   "lugar": {
-    "nombre": "Espacio Cultural Las Duranas",
-    "direccion": "Trápani 1350 esq. Bayona",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-29T18:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 4500000.0,
-    "hasta": 4500000.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DhfoTbPmjCR/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/e5b78cb44105.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
    "muestra": false,
    "hasta": null,
    "suspendido": false

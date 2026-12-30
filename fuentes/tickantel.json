@@ -1,32 +1,32 @@
 {
  "fuente": "tickantel",
- "corrida": "2026-12-29T15:57:01.847881-03:00",
+ "corrida": "2026-12-29T22:54:57.198154-03:00",
  "ok": true,
- "cantidad": 63,
+ "cantidad": 62,
  "errores": [
   "https://tickantel.com.uy/ng/espectaculo/40022081/quevedo: HTTPStatusError: Client error '403 Forbidden' for url 'https://vqueue-cloud-queue.sva.antel.com.uy/queuein/system/tickantel/queue/queue-Quevedo?'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
  ],
  "eventos": [
   {
    "fuente": "tickantel",
-   "id_externo": "40021906",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40021906/el-duo-de-la-africana",
-   "titulo": "El dúo de \"La Africana\"",
+   "id_externo": "40020169",
+   "url": "https://tickantel.com.uy/ng/espectaculo/40020169/ojns-gala-de-ano-nuevo",
+   "titulo": "OJNS - Gala de Año Nuevo",
    "categoria": "musica",
    "categoria_segura": false,
-   "descripcion_corta": "Temporada lírica 2026 El dúo de \"La Africana\" Una de las zarzuelas más célebres del repertorio español. Concebida como sátira del propio mundo teatral, su eficacia musical y su precisión cómica la convierten en emblema del género chico. En esta temporada completa el recorrido desde la parodia, no…",
+   "descripcion_corta": "El Concierto de Año Nuevo de la Orquesta Juvenil Nacional Sodre se presenta este año bajo el nombre “Identidad”, una propuesta que invita a reencontrarnos con lo más profundo y valioso de nuestra cultura musical. Con este concierto, pretendemos rendir homenaje a los sonidos que han dado forma a…",
    "lugar": {
-    "nombre": "Teatro Solís",
+    "nombre": "Auditorio Adela Reta",
     "direccion": null,
-    "lat": -34.90786,
-    "lon": -56.20101,
+    "lat": -34.90428,
+    "lon": -56.19871,
     "barrio": null,
     "alternativas": [],
     "instagram": null
    },
    "funciones": [
     {
-     "inicio": "2026-12-29T20:00:00-03:00",
+     "inicio": "2026-12-30T20:00:00-03:00",
      "fin": null,
      "sin_hora": false,
      "sala": null,
@@ -36,12 +36,12 @@
    "precio": null,
    "entradas": [
     {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40021906/el-duo-de-la-africana",
+     "url": "https://tickantel.com.uy/ng/espectaculo/40020169/ojns-gala-de-ano-nuevo",
      "via": "tickantel"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021906/Tickantel_Funciones_(1).png",
+   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020169/BANNER_OJNS_gala.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
@@ -112,50 +112,6 @@
    ],
    "beneficios": [],
    "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40021483/Banner.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "tickantel",
-   "id_externo": "40020169",
-   "url": "https://tickantel.com.uy/ng/espectaculo/40020169/ojns-gala-de-ano-nuevo",
-   "titulo": "OJNS - Gala de Año Nuevo",
-   "categoria": "musica",
-   "categoria_segura": false,
-   "descripcion_corta": "El Concierto de Año Nuevo de la Orquesta Juvenil Nacional Sodre se presenta este año bajo el nombre “Identidad”, una propuesta que invita a reencontrarnos con lo más profundo y valioso de nuestra cultura musical. Con este concierto, pretendemos rendir homenaje a los sonidos que han dado forma a…",
-   "lugar": {
-    "nombre": "Auditorio Adela Reta",
-    "direccion": null,
-    "lat": -34.90428,
-    "lon": -56.19871,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-30T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": null,
-   "entradas": [
-    {
-     "url": "https://tickantel.com.uy/ng/espectaculo/40020169/ojns-gala-de-ano-nuevo",
-     "via": "tickantel"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://tickantel.cdn.antel.net.uy/media/Espectaculo/40020169/BANNER_OJNS_gala.jpg",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],

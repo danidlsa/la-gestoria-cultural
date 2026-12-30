@@ -1,10 +1,80 @@
 {
  "fuente": "redtickets",
- "corrida": "2026-12-29T15:58:33.102159-03:00",
+ "corrida": "2026-12-29T22:56:26.888742-03:00",
  "ok": true,
- "cantidad": 152,
+ "cantidad": 158,
  "errores": [],
  "eventos": [
+  {
+   "fuente": "redtickets",
+   "id_externo": "35679",
+   "url": "https://www.redtickets.uy/evento/Degustacion-Tradicional--Bodegas-Carrau/35679/",
+   "titulo": "Degustación Tradicional – Bodegas Carrau",
+   "categoria": "tour",
+   "categoria_segura": true,
+   "descripcion_corta": "La experiencia más completa y diferencial de la bodega, diseñada para quienes buscan un contacto profundo con el mundo del vino. Incluye: • Visita guiada a la bodega con copa de bienvenida. • Degustación directa de vinos en elaboración, desde tanques y barricas, para descubrir el proceso en tiempo…",
+   "lugar": {
+    "nombre": "Bodegas Carrau",
+    "direccion": "Ruta Nal. César Mayo Gutiérrez 2556, 124",
+    "lat": -34.787802,
+    "lon": -56.223939,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-30T10:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-30T14:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-31T10:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2026-12-31T14:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 23.0,
+    "hasta": 40.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/Degustacion-Tradicional--Bodegas-Carrau/35679/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/d9094124-ff8c-43fe-8b9d-169901292bb9_Event_35679.jpg",
+   "productor": "Bodega Carrau",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
   {
    "fuente": "redtickets",
    "id_externo": "35676",
@@ -23,13 +93,6 @@
     "instagram": null
    },
    "funciones": [
-    {
-     "inicio": "2026-12-29T14:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
     {
      "inicio": "2026-12-30T10:00:00-03:00",
      "fin": null,
@@ -101,13 +164,6 @@
    },
    "funciones": [
     {
-     "inicio": "2026-12-29T16:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
      "inicio": "2026-12-30T10:00:00-03:00",
      "fin": null,
      "sin_hora": false,
@@ -151,132 +207,6 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/0c64121c-a420-4705-80ea-7c368a146bf1_Event_35669.jpg",
    "productor": "Bodega Carrau",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "35679",
-   "url": "https://www.redtickets.uy/evento/Degustacion-Tradicional--Bodegas-Carrau/35679/",
-   "titulo": "Degustación Tradicional – Bodegas Carrau",
-   "categoria": "tour",
-   "categoria_segura": true,
-   "descripcion_corta": "La experiencia más completa y diferencial de la bodega, diseñada para quienes buscan un contacto profundo con el mundo del vino. Incluye: • Visita guiada a la bodega con copa de bienvenida. • Degustación directa de vinos en elaboración, desde tanques y barricas, para descubrir el proceso en tiempo…",
-   "lugar": {
-    "nombre": "Bodegas Carrau",
-    "direccion": "Ruta Nal. César Mayo Gutiérrez 2556, 124",
-    "lat": -34.787802,
-    "lon": -56.223939,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-29T14:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-30T10:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-30T14:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-31T10:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2026-12-31T14:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 23.0,
-    "hasta": 40.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/Degustacion-Tradicional--Bodegas-Carrau/35679/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/d9094124-ff8c-43fe-8b9d-169901292bb9_Event_35679.jpg",
-   "productor": "Bodega Carrau",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "35674",
-   "url": "https://www.redtickets.uy/evento/EL-FOGON-DE-LA-SAGA-en-TEATRON/35674/",
-   "titulo": "EL FOGON DE LA SAGA en TEATRÓN",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "EL FOGON DE LA SAGA Una mesa en el medio y todos cantando alrededor. La Saga cierra el año en una noche distinta. Sin escenario, un fogón: la banda en acústico, algo para comer y tiempo para charlar entre canciones. Además, esa noche vamos a grabar las voces de todos para sumarlas al disco en vivo…",
-   "lugar": {
-    "nombre": "Teatrón",
-    "direccion": "Av.Gral Rivera 3406, 11300 Montevideo, D",
-    "lat": -34.902037,
-    "lon": -56.140804,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-29T20:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 870.0,
-    "hasta": 3270.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/EL-FOGON-DE-LA-SAGA-en-TEATRON/35674/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/8bf0d871-3821-4867-bf42-11878da3a711_Event_35674.jpg",
-   "productor": "TEATRON",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -748,6 +678,55 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "35704",
+   "url": "https://www.redtickets.uy/evento/ANO-NUEVO-en-El-Club-de-El-Viejo-Oeste/35704/",
+   "titulo": "AÑO NUEVO en El Club de El Viejo Oeste",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": "✨🥂 ¡DESPEDIMOS EL 2026 Y RECIBIMOS EL 2027 JUNTOS! 🥂✨ El último brindis del año merece un gran festejo… y queremos compartirlo con vos. ❤️ Este 31 DE DICIEMBRE, primero celebramos con familia y amigos, esperamos la medianoche y después de los fuegos artificiales nos encontramos en EL CLUB DE EL…",
+   "lugar": {
+    "nombre": "Club de El Viejo Oeste",
+    "direccion": "Complejo Prado",
+    "lat": -34.861076,
+    "lon": -56.20152,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2026-12-31T23:59:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 330.0,
+    "hasta": 330.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/ANO-NUEVO-en-El-Club-de-El-Viejo-Oeste/35704/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/4029b52f-2689-4096-b286-2ecfb890b98a_Event_35704.jpg",
+   "productor": "Sala Botanica",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "35471",
    "url": "https://www.redtickets.uy/evento/404-NEW-YEAR-EXPERIENCE/35471/",
    "titulo": "404 NEW YEAR EXPERIENCE",
@@ -793,55 +772,6 @@
    ],
    "imagen_url": "https://files.redtickets.uy/imagenes/d9b29588-19ab-4549-98f3-8e8359e7258c_Event_35471.jpg",
    "productor": "La Gerencia",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "35704",
-   "url": "https://www.redtickets.uy/evento/ANO-NUEVO-en-El-Club-de-El-Viejo-Oeste/35704/",
-   "titulo": "AÑO NUEVO en El Club de El Viejo Oeste",
-   "categoria": "fiesta",
-   "categoria_segura": true,
-   "descripcion_corta": "✨🥂 ¡DESPEDIMOS EL 2026 Y RECIBIMOS EL 2027 JUNTOS! 🥂✨ El último brindis del año merece un gran festejo… y queremos compartirlo con vos. ❤️ Este 31 DE DICIEMBRE, primero celebramos con familia y amigos, esperamos la medianoche y después de los fuegos artificiales nos encontramos en EL CLUB DE EL…",
-   "lugar": {
-    "nombre": "Club de El Viejo Oeste",
-    "direccion": "Complejo Prado",
-    "lat": -34.861076,
-    "lon": -56.20152,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-31T23:59:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 330.0,
-    "hasta": 330.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/ANO-NUEVO-en-El-Club-de-El-Viejo-Oeste/35704/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/4029b52f-2689-4096-b286-2ecfb890b98a_Event_35704.jpg",
-   "productor": "Sala Botanica",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -950,6 +880,55 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "35884",
+   "url": "https://www.redtickets.uy/evento/LOST-IN-SOUND-at-Cafe-del-Mar-Sunset-01012027/35884/",
+   "titulo": "LOST IN SOUND at Café del Mar (Sunset 01.01.2027)",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Open doors 17:00",
+   "lugar": {
+    "nombre": "playa mansa parada 24",
+    "direccion": "Punta del Este",
+    "lat": null,
+    "lon": null,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-01T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 11.0,
+    "hasta": 502.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/LOST-IN-SOUND-at-Cafe-del-Mar-Sunset-01012027/35884/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/612fc2b8-2963-4cd4-a918-b2602b6912bb_Event_35884.jpg",
+   "productor": "lucianoelvira.music@",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "26353",
    "url": "https://www.redtickets.uy/evento/EL-REY-BALTASAR-Visita-guiada-por-el-castillo-Pittamiglio/26353/",
    "titulo": "EL REY BALTASAR. Visita guiada por el castillo Pittamiglio",
@@ -1038,6 +1017,55 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/eb6309b1-5f44-4c05-bad3-ffb9c1d30578_Event_35853.jpg",
    "productor": "Tablado del Parque",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35443",
+   "url": "https://www.redtickets.uy/evento/KARAOKE---IMPRO--con-Lucho-y-Tati-Roman-en-Teatron/35443/",
+   "titulo": "KARAOKE + IMPRO - con Lucho y Tati Román en Teatrón",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": "Llega KARAOKE + IMPRO, un espectáculo teatral explosivo que combina karaoke, humor, música e impro. Una noche para reírte de tus ex, cantar esas canciones que alguna vez lloraste, descubrir que siempre hay alguien que está peor que vos y celebrar que, después de cada desamor… ¡la vida sigue y la…",
+   "lugar": {
+    "nombre": "Teatrón",
+    "direccion": "Av.Gral Rivera 3406, 11300 Montevideo, D",
+    "lat": -34.902037,
+    "lon": -56.140804,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-07T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 220.0,
+    "hasta": 220.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/KARAOKE---IMPRO--con-Lucho-y-Tati-Roman-en-Teatron/35443/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/a33a668b-3eec-487c-8cef-de7f7c06ad1a_Event_35443.jpg",
+   "productor": "TEATRON",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -1751,55 +1779,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35734",
-   "url": "https://www.redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-VALORES-1501/35734/",
-   "titulo": "TABLADO 1ERO DE MAYO - Festival VALORES 15.01",
-   "categoria": "carnaval",
-   "categoria_segura": true,
-   "descripcion_corta": "Términos y condiciones: NO SE REALIZAN DEVOLUCIONES . Menores de 12 años inclusive no abonan entrada.",
-   "lugar": {
-    "nombre": "Tablado Primero de Mayo",
-    "direccion": "Plaza Primero de Mayo",
-    "lat": -34.889732,
-    "lon": -56.186214,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-01-15T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 270.0,
-    "hasta": 270.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-VALORES-1501/35734/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/544d13b0-fa80-46ad-a1e1-d98c2242a376_Event_35734.jpg",
-   "productor": "TABLADO 1ERO DE MAYO",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35696",
    "url": "https://www.redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--ABONO-TODO-CARNAVAL/35696/",
    "titulo": "TABLADO 1ERO DE MAYO - ABONO TODO CARNAVAL",
@@ -1838,6 +1817,55 @@
    ],
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/0f62523b-a3ea-4f07-98a7-8d8828d87be8_Event_35696.jpg",
+   "productor": "TABLADO 1ERO DE MAYO",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35734",
+   "url": "https://www.redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-VALORES-1501/35734/",
+   "titulo": "TABLADO 1ERO DE MAYO - Festival VALORES 15.01",
+   "categoria": "carnaval",
+   "categoria_segura": true,
+   "descripcion_corta": "Términos y condiciones: NO SE REALIZAN DEVOLUCIONES . Menores de 12 años inclusive no abonan entrada.",
+   "lugar": {
+    "nombre": "Tablado Primero de Mayo",
+    "direccion": "Plaza Primero de Mayo",
+    "lat": -34.889732,
+    "lon": -56.186214,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-15T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 270.0,
+    "hasta": 270.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-VALORES-1501/35734/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/544d13b0-fa80-46ad-a1e1-d98c2242a376_Event_35734.jpg",
    "productor": "TABLADO 1ERO DE MAYO",
    "region": "montevideo",
    "enlaces": [],
@@ -2475,55 +2503,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35736",
-   "url": "https://www.redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-ASALTANTES-CON-PATENTE-1801/35736/",
-   "titulo": "TABLADO 1ERO DE MAYO - Festival ASALTANTES CON PATENTE 18.01",
-   "categoria": "carnaval",
-   "categoria_segura": true,
-   "descripcion_corta": "Términos y condiciones: NO SE REALIZAN DEVOLUCIONES . Menores de 12 años inclusive no abonan entrada.",
-   "lugar": {
-    "nombre": "Tablado Primero de Mayo",
-    "direccion": "Plaza Primero de Mayo",
-    "lat": -34.889732,
-    "lon": -56.186214,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-01-18T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 270.0,
-    "hasta": 270.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-ASALTANTES-CON-PATENTE-1801/35736/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/f7cc003b-8c89-414e-b6f4-0954b9d6790d_Event_35736.jpg",
-   "productor": "TABLADO 1ERO DE MAYO",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35481",
    "url": "https://www.redtickets.uy/evento/TABLADO-CLUB-MALVIN--Festival-de-Patos-Cabreros-1801/35481/",
    "titulo": "TABLADO CLUB MALVIN - Festival de Patos Cabreros 18.01",
@@ -2563,6 +2542,55 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/cc01f2c4-05e5-4369-819e-e92467cf3132_Event_35481.jpg",
    "productor": "Tablado Club Malvin",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35736",
+   "url": "https://www.redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-ASALTANTES-CON-PATENTE-1801/35736/",
+   "titulo": "TABLADO 1ERO DE MAYO - Festival ASALTANTES CON PATENTE 18.01",
+   "categoria": "carnaval",
+   "categoria_segura": true,
+   "descripcion_corta": "Términos y condiciones: NO SE REALIZAN DEVOLUCIONES . Menores de 12 años inclusive no abonan entrada.",
+   "lugar": {
+    "nombre": "Tablado Primero de Mayo",
+    "direccion": "Plaza Primero de Mayo",
+    "lat": -34.889732,
+    "lon": -56.186214,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-18T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 270.0,
+    "hasta": 270.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-ASALTANTES-CON-PATENTE-1801/35736/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/f7cc003b-8c89-414e-b6f4-0954b9d6790d_Event_35736.jpg",
+   "productor": "TABLADO 1ERO DE MAYO",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -2922,6 +2950,55 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "35586",
+   "url": "https://www.redtickets.uy/evento/FOGON-Y-GUITARRA-Castillo-Pittamiglio/35586/",
+   "titulo": "FOGÓN Y GUITARRA. Castillo Pittamiglio",
+   "categoria": "exposicion",
+   "categoria_segura": true,
+   "descripcion_corta": "FOGÓN Y GUITARRA EN EL CASTILLO PITTAMIGLIO Una noche para descubrir los misterios del castillo y compartir la magia de la música alrededor del fuego. Te invitamos a recorrer los enigmáticos espacios del Castillo Pittamiglio en una visita guiada que tendrá un momento muy especial: un encuentro…",
+   "lugar": {
+    "nombre": "Castillo Pittamiglio",
+    "direccion": "Rbla. Gandhi 633, 11300 Montevideo, Depa",
+    "lat": -34.920998,
+    "lon": -56.149856,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-23T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 800.0,
+    "hasta": 1400.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/FOGON-Y-GUITARRA-Castillo-Pittamiglio/35586/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/dc341527-d9e4-4d88-863a-9049bd9703f6_Event_35586.jpg",
+   "productor": "COMPAÑÍA AVENTURA",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "35305",
    "url": "https://www.redtickets.uy/evento/Zombi-Manifiesto-Sala-Campodonico/35305/",
    "titulo": "Zombi Manifiesto (Sala Campodónico)",
@@ -2993,55 +3070,6 @@
    ],
    "imagen_url": "https://files.redtickets.uy/imagenes/7ba7e890-c51c-4376-b1ee-8ea93c66ad36_Event_35305.jpg",
    "productor": "Teatro El Galpón",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "35586",
-   "url": "https://www.redtickets.uy/evento/FOGON-Y-GUITARRA-Castillo-Pittamiglio/35586/",
-   "titulo": "FOGÓN Y GUITARRA. Castillo Pittamiglio",
-   "categoria": "exposicion",
-   "categoria_segura": true,
-   "descripcion_corta": "FOGÓN Y GUITARRA EN EL CASTILLO PITTAMIGLIO Una noche para descubrir los misterios del castillo y compartir la magia de la música alrededor del fuego. Te invitamos a recorrer los enigmáticos espacios del Castillo Pittamiglio en una visita guiada que tendrá un momento muy especial: un encuentro…",
-   "lugar": {
-    "nombre": "Castillo Pittamiglio",
-    "direccion": "Rbla. Gandhi 633, 11300 Montevideo, Depa",
-    "lat": -34.920998,
-    "lon": -56.149856,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-01-23T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 800.0,
-    "hasta": 1400.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/FOGON-Y-GUITARRA-Castillo-Pittamiglio/35586/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/dc341527-d9e4-4d88-863a-9049bd9703f6_Event_35586.jpg",
-   "productor": "COMPAÑÍA AVENTURA",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -3367,55 +3395,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "24194",
-   "url": "https://www.redtickets.uy/evento/QUIROGA-Amor-Locura-y-Muerte/24194/",
-   "titulo": "QUIROGA. Amor, Locura y Muerte",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "QUIROGA. Amor, Locura y Muerte. En el año 1937 Horacio Quiroga visita a un joyero amigo. Un hombre obsesionado con sus historias de horror. Entablan una extraña relación donde se mezclan las historias de su vida con la ficción de su genialidad. Un espectáculo teatral que refuerza el espíritu…",
-   "lugar": {
-    "nombre": "Castillo Pittamiglio",
-    "direccion": "Rbla. Gandhi 633, 11300 Montevideo, Depa",
-    "lat": -34.920998,
-    "lon": -56.149856,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-01-30T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 800.0,
-    "hasta": 1400.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/QUIROGA-Amor-Locura-y-Muerte/24194/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/3ac24f3c-6409-46e9-83f1-699fbec8d6b4_Event_24194.jpg",
-   "productor": "COMPAÑÍA AVENTURA",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35655",
    "url": "https://www.redtickets.uy/evento/Uats/35655/",
    "titulo": "Uats",
@@ -3461,6 +3440,55 @@
    ],
    "imagen_url": "https://files.redtickets.uy/imagenes/ed6914b1-2569-4f57-aa8e-af3b3b1ea18b_Event_35655.jpg",
    "productor": "SOCIEDAD URBANA VILLA DOLORES",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "24194",
+   "url": "https://www.redtickets.uy/evento/QUIROGA-Amor-Locura-y-Muerte/24194/",
+   "titulo": "QUIROGA. Amor, Locura y Muerte",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "QUIROGA. Amor, Locura y Muerte. En el año 1937 Horacio Quiroga visita a un joyero amigo. Un hombre obsesionado con sus historias de horror. Entablan una extraña relación donde se mezclan las historias de su vida con la ficción de su genialidad. Un espectáculo teatral que refuerza el espíritu…",
+   "lugar": {
+    "nombre": "Castillo Pittamiglio",
+    "direccion": "Rbla. Gandhi 633, 11300 Montevideo, Depa",
+    "lat": -34.920998,
+    "lon": -56.149856,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-30T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 800.0,
+    "hasta": 1400.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/QUIROGA-Amor-Locura-y-Muerte/24194/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/3ac24f3c-6409-46e9-83f1-699fbec8d6b4_Event_24194.jpg",
+   "productor": "COMPAÑÍA AVENTURA",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -3629,118 +3657,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35649",
-   "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Quijano-Sur/35649/",
-   "titulo": "Desfile de Llamadas 2027: Palco Quijano Sur",
-   "categoria": "carnaval",
-   "categoria_segura": true,
-   "descripcion_corta": "Entrada y ubicación a una cuadra del tradicional punto de partida del desfile. Este palco permite vivir las llamadas en el lugar donde todo comienza. Vibrando con las comparas mientras inician su pasaje por Isla de Flores. Ingreso al palco por Gonzalo Ramírez y Carlos Quijano, desde las 19:00…",
-   "lugar": {
-    "nombre": "Isla de Flores & Carlos Quijano",
-    "direccion": "Isla de Flores-Carlos Quijano ACERA SUR",
-    "lat": -34.911297,
-    "lon": -56.188523,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-02-05T19:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    },
-    {
-     "inicio": "2027-02-06T19:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 50.0,
-    "hasta": 86.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Quijano-Sur/35649/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/187ad61c-832f-43a7-b5c9-cb61e5a680d3_Event_35649.jpg",
-   "productor": "www.museodelcarnaval.org",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "35598",
-   "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Premium/35598/",
-   "titulo": "Desfile de Llamadas 2027: Palco Premium",
-   "categoria": "carnaval",
-   "categoria_segura": true,
-   "descripcion_corta": "Entrada y ubicación preferencial al tradicional Desfile de Llamadas. Este palco se localiza en donde las comparsas hacen el clásico “corte” para desplegar al máximo su espectáculo. Ingreso al palco por Durazno y Aquiles Lanza, desde las 19:00 horas. Comienzo del desfile: 19:30 hs. Duración: 5 horas…",
-   "lugar": {
-    "nombre": "Isla de Flores & Doctor Aquiles R. Lanza",
-    "direccion": "Isla de Flores-Aquiles Lanza ACERA NORTE",
-    "lat": -34.91122,
-    "lon": -56.187407,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-02-05T19:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    },
-    {
-     "inicio": "2027-02-06T19:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    }
-   ],
-   "precio": {
-    "desde": 90.0,
-    "hasta": 126.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Premium/35598/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/13bdf26f-6cba-44b1-af25-185727589f6e_Event_35598.jpg",
-   "productor": "www.museodelcarnaval.org",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35742",
    "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Santiago-Norte/35742/",
    "titulo": "Desfile de Llamadas 2027: Palco Santiago Norte",
@@ -3853,6 +3769,118 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "35598",
+   "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Premium/35598/",
+   "titulo": "Desfile de Llamadas 2027: Palco Premium",
+   "categoria": "carnaval",
+   "categoria_segura": true,
+   "descripcion_corta": "Entrada y ubicación preferencial al tradicional Desfile de Llamadas. Este palco se localiza en donde las comparsas hacen el clásico “corte” para desplegar al máximo su espectáculo. Ingreso al palco por Durazno y Aquiles Lanza, desde las 19:00 horas. Comienzo del desfile: 19:30 hs. Duración: 5 horas…",
+   "lugar": {
+    "nombre": "Isla de Flores & Doctor Aquiles R. Lanza",
+    "direccion": "Isla de Flores-Aquiles Lanza ACERA NORTE",
+    "lat": -34.91122,
+    "lon": -56.187407,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-05T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": true
+    },
+    {
+     "inicio": "2027-02-06T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": true
+    }
+   ],
+   "precio": {
+    "desde": 90.0,
+    "hasta": 126.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Premium/35598/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/13bdf26f-6cba-44b1-af25-185727589f6e_Event_35598.jpg",
+   "productor": "www.museodelcarnaval.org",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35649",
+   "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Quijano-Sur/35649/",
+   "titulo": "Desfile de Llamadas 2027: Palco Quijano Sur",
+   "categoria": "carnaval",
+   "categoria_segura": true,
+   "descripcion_corta": "Entrada y ubicación a una cuadra del tradicional punto de partida del desfile. Este palco permite vivir las llamadas en el lugar donde todo comienza. Vibrando con las comparas mientras inician su pasaje por Isla de Flores. Ingreso al palco por Gonzalo Ramírez y Carlos Quijano, desde las 19:00…",
+   "lugar": {
+    "nombre": "Isla de Flores & Carlos Quijano",
+    "direccion": "Isla de Flores-Carlos Quijano ACERA SUR",
+    "lat": -34.911297,
+    "lon": -56.188523,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-05T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": true
+    },
+    {
+     "inicio": "2027-02-06T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 50.0,
+    "hasta": 86.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Quijano-Sur/35649/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/187ad61c-832f-43a7-b5c9-cb61e5a680d3_Event_35649.jpg",
+   "productor": "www.museodelcarnaval.org",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "35033",
    "url": "https://www.redtickets.uy/evento/LA-MUSICA-DE-LAS-IDEAS--SERGIO-FEFEROVICH-en-Montevideo/35033/",
    "titulo": "LA MÚSICA DE LAS IDEAS - SERGIO FEFEROVICH en Montevideo",
@@ -3892,6 +3920,55 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/61eb67ea-8e51-4b04-a170-d99336176b8e_Event_35033.jpg",
    "productor": "Teatro del Notariado",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35886",
+   "url": "https://www.redtickets.uy/evento/Pecho-e-Fierro-en-Live-Era/35886/",
+   "titulo": "Pecho e Fierro en Live Era",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "¡PECHO E' FIERRO EN LIVE ERA! El rock criollo vuelve con una noche a puro metal, Rock y folklore de la mano de una de las bandas más emblemáticas de nuestra escena con casi 30 años y un gran repertorio. 📅Viernes 5 de febrero 🕘 21:00 hs 📍 Live Era (Montevideo) 🎟️ Entradas anticipadas a la venta a…",
+   "lugar": {
+    "nombre": "Live Era",
+    "direccion": "Uruguay 960, 11200 Montevideo, Departame",
+    "lat": -34.903487,
+    "lon": -56.195803,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-05T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 580.0,
+    "hasta": 580.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/Pecho-e-Fierro-en-Live-Era/35886/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/99f975de-cce2-4a6f-866f-96e91148b892_Event_0.jpg",
+   "productor": "Live Era",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -3989,6 +4066,55 @@
    ],
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/715ab3f5-971b-45dd-9f81-160e329822a6_Event_35875.jpg",
+   "productor": "Museo del Terror - Voces Anónimas",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35876",
+   "url": "https://www.redtickets.uy/evento/LA-LEYENDA-DEL-PALACIO-SALVO-con-Guillermo-Lockhart/35876/",
+   "titulo": "LA LEYENDA DEL PALACIO SALVO con Guillermo Lockhart",
+   "categoria": "otros",
+   "categoria_segura": false,
+   "descripcion_corta": "El Palacio Salvo es el edificio más icónico de la capital uruguaya. Este gigante de concreto es el escenario de múltiples historias y anécdotas conocidas por los montevideanos. Pero pocos hablan de su leyenda urbana… de esas historias inexplicables que se escriben a diario en sus múltiples pisos e…",
+   "lugar": {
+    "nombre": "Palacio Salvo",
+    "direccion": "Pl. Independencia 848, 11100 Montevideo,",
+    "lat": -34.906479,
+    "lon": -56.198509,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-07T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 794.0,
+    "hasta": 1932.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/LA-LEYENDA-DEL-PALACIO-SALVO-con-Guillermo-Lockhart/35876/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/98073307-dd47-45de-8b00-aefbe43fbcd3_Event_35876.jpg",
    "productor": "Museo del Terror - Voces Anónimas",
    "region": "montevideo",
    "enlaces": [],
@@ -4697,6 +4823,62 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "35719",
+   "url": "https://www.redtickets.uy/evento/ONIRIKA/35719/",
+   "titulo": "ONÍRIKA",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Una obra basada en la vida de Emma Goldman. Llegó a Estados Unidos en 1886, a los 16 años, escapando de un matrimonio que su padre le quería imponer. Allí, los sucesos de Chicago cambiarían el rumbo de su vida para siempre y la convertirían en una poderosa agitadora y conferencista anarquista. La…",
+   "lugar": {
+    "nombre": "Teatro Victoria",
+    "direccion": "Río Negro 1477",
+    "lat": -34.903609,
+    "lon": -56.193987,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-19T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-20T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 800.0,
+    "hasta": 800.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/ONIRIKA/35719/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/10cf5898-0baa-4533-ab90-3247c988a4b8_Event_35719.jpg",
+   "productor": "Teatro Victoria",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "35725",
    "url": "https://www.redtickets.uy/evento/DIEGO-PRESA/35725/",
    "titulo": "DIEGO PRESA",
@@ -4798,62 +4980,6 @@
    ],
    "imagen_url": "https://files.redtickets.uy/imagenes/6b5bd2d0-198f-4f5f-ab97-862d0ef4f0b9_Event_34685.jpg",
    "productor": "SOCIEDAD URBANA VILLA DOLORES",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "35719",
-   "url": "https://www.redtickets.uy/evento/ONIRIKA/35719/",
-   "titulo": "ONÍRIKA",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "Una obra basada en la vida de Emma Goldman. Llegó a Estados Unidos en 1886, a los 16 años, escapando de un matrimonio que su padre le quería imponer. Allí, los sucesos de Chicago cambiarían el rumbo de su vida para siempre y la convertirían en una poderosa agitadora y conferencista anarquista. La…",
-   "lugar": {
-    "nombre": "Teatro Victoria",
-    "direccion": "Río Negro 1477",
-    "lat": -34.903609,
-    "lon": -56.193987,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-02-19T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2027-02-20T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 800.0,
-    "hasta": 800.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/ONIRIKA/35719/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/10cf5898-0baa-4533-ab90-3247c988a4b8_Event_35719.jpg",
-   "productor": "Teatro Victoria",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -5712,55 +5838,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "33970",
-   "url": "https://www.redtickets.uy/evento/CORDERA-y-la-Caravana-magica-en-Montevideo/33970/",
-   "titulo": "CORDERA y la Caravana magica en Montevideo",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "GUSTAVO CORDERA y LA CARAVANA MAGICA despide su año de MONTEVIDEO El \"Pelado\" y su banda regresan para prender fuego el escenario de Complejo Sala con esa mezcla única de rock, cumbia y ritmos latinoamericanos que nos hace bailar y reflexionar a todos. Va a ser una noche llena de emoción, fiesta y…",
-   "lugar": {
-    "nombre": "Complejo Sala Show",
-    "direccion": "Río Branco 1627, 11100 Montevideo, Depar",
-    "lat": -34.901084,
-    "lon": -56.196562,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-03-05T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 1680.0,
-    "hasta": 2580.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/CORDERA-y-la-Caravana-magica-en-Montevideo/33970/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/9f1a93c5-f6c3-41aa-86e2-7ec883678e4c_Event_0.jpg",
-   "productor": "rh",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35700",
    "url": "https://www.redtickets.uy/evento/Antes-del-desayuno--Sala-Dos/35700/",
    "titulo": "Antes del desayuno | Sala Dos",
@@ -5842,6 +5919,55 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "33970",
+   "url": "https://www.redtickets.uy/evento/CORDERA-y-la-Caravana-magica-en-Montevideo/33970/",
+   "titulo": "CORDERA y la Caravana magica en Montevideo",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "GUSTAVO CORDERA y LA CARAVANA MAGICA despide su año de MONTEVIDEO El \"Pelado\" y su banda regresan para prender fuego el escenario de Complejo Sala con esa mezcla única de rock, cumbia y ritmos latinoamericanos que nos hace bailar y reflexionar a todos. Va a ser una noche llena de emoción, fiesta y…",
+   "lugar": {
+    "nombre": "Complejo Sala Show",
+    "direccion": "Río Branco 1627, 11100 Montevideo, Depar",
+    "lat": -34.901084,
+    "lon": -56.196562,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-03-05T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 1680.0,
+    "hasta": 2580.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/CORDERA-y-la-Caravana-magica-en-Montevideo/33970/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/9f1a93c5-f6c3-41aa-86e2-7ec883678e4c_Event_0.jpg",
+   "productor": "rh",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "34844",
    "url": "https://www.redtickets.uy/evento/SOBREDOSIS-DE-SODA/34844/",
    "titulo": "SOBREDOSIS DE SODA",
@@ -5881,6 +6007,139 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/b23c263e-4fcd-4ec2-b41c-98bbadf7d437_Event_34844.jpg",
    "productor": "Live Era",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35887",
+   "url": "https://www.redtickets.uy/evento/Las-cosas-que-perdimos-con-el-fuego/35887/",
+   "titulo": "Las cosas que perdimos con el fuego",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "Reseña: Un éxito internacional vuelve a Montevideo por seis únicas funciones. «La puesta es poderosa y sensible, quizá desafiante, incluso para mí. La disfruté mucho y me gustaría que más gente pudiese verla». Así definió Mariana Enríquez la adaptación teatral de su obra. Tras su paso por dos de…",
+   "lugar": {
+    "nombre": "Teatro Victoria",
+    "direccion": "Río Negro 1477",
+    "lat": -34.903609,
+    "lon": -56.193987,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-03-05T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-06T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-12T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-13T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-19T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-20T20:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 700.0,
+    "hasta": 700.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/Las-cosas-que-perdimos-con-el-fuego/35887/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/1e073bf1-5570-4ab0-b6d8-50648b5462b2_Event_35887.jpg",
+   "productor": "Teatro Victoria",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35879",
+   "url": "https://www.redtickets.uy/evento/ONYX-CLUB--The-Opening/35879/",
+   "titulo": "ONYX CLUB - The Opening",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": ".",
+   "lugar": {
+    "nombre": "Radisson Montevideo Victoria Plaza Hotel - Piso 4",
+    "direccion": "Piso 4 - Pl. Independencia 759, 11100 Montevideo,",
+    "lat": -34.90581,
+    "lon": -56.199503,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-03-05T23:59:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 330.0,
+    "hasta": 330.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/ONYX-CLUB--The-Opening/35879/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/7558e8da-127c-4f3f-a65a-0839e5a1d0a3_Event_35879.jpg",
+   "productor": "Sabotaje Producciones",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -6341,73 +6600,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "27048",
-   "url": "https://www.redtickets.uy/evento/ENTRE-ELLA-Y-YO/27048/",
-   "titulo": "ENTRE ELLA Y YO",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "¡¡ÚLTIMAS 10 FUNCIÓNES!! ¡¡DESPEDIDA DEFINITIVA!! ¡¡3era TEMPORADA!! + DE 10.000 ESPECTADORES Luego de dos temporadas de éxito nos despedimos con esta comdeia que no parás de reír. Vuelve ENTRE ELLA Y YO solamente por 10 funciones. Una comedia delirante, cargada de humor y situaciones radicales que…",
-   "lugar": {
-    "nombre": "Teatro del Anglo",
-    "direccion": "S. José 1426, 11100 Montevideo, Departam",
-    "lat": -34.906601,
-    "lon": -56.184888,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-03-13T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    },
-    {
-     "inicio": "2027-03-20T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 620.0,
-    "hasta": 780.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/ENTRE-ELLA-Y-YO/27048/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [
-    {
-     "programa": "Otras promos",
-     "tipo": "ANDA - 20% descuento",
-     "url": "https://www.redtickets.uy/evento/ENTRE-ELLA-Y-YO/27048/"
-    },
-    {
-     "programa": "Club El País",
-     "tipo": "2x1",
-     "url": "https://www.redtickets.uy/evento/ENTRE-ELLA-Y-YO/27048/"
-    }
-   ],
-   "imagen_url": "https://files.redtickets.uy/imagenes/745c3b50-88aa-4991-992f-ad73f2fc225d_Event_27048.jpg",
-   "productor": "Instituto Cultural Anglo-Uruguayo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "26813",
    "url": "https://www.redtickets.uy/evento/MI-MADRE-MI-NOVIA-Y-YO/26813/",
    "titulo": "MI MADRE MI NOVIA Y YO",
@@ -6465,6 +6657,73 @@
    ],
    "imagen_url": "https://files.redtickets.uy/imagenes/487d3539-1c51-494f-a5e5-24ffb48a9e2a_Event_26813.jpg",
    "productor": "Teatro del Notariado",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "27048",
+   "url": "https://www.redtickets.uy/evento/ENTRE-ELLA-Y-YO/27048/",
+   "titulo": "ENTRE ELLA Y YO",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "¡¡ÚLTIMAS 10 FUNCIÓNES!! ¡¡DESPEDIDA DEFINITIVA!! ¡¡3era TEMPORADA!! + DE 10.000 ESPECTADORES Luego de dos temporadas de éxito nos despedimos con esta comdeia que no parás de reír. Vuelve ENTRE ELLA Y YO solamente por 10 funciones. Una comedia delirante, cargada de humor y situaciones radicales que…",
+   "lugar": {
+    "nombre": "Teatro del Anglo",
+    "direccion": "S. José 1426, 11100 Montevideo, Departam",
+    "lat": -34.906601,
+    "lon": -56.184888,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-03-13T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-03-20T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 620.0,
+    "hasta": 780.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/ENTRE-ELLA-Y-YO/27048/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Otras promos",
+     "tipo": "ANDA - 20% descuento",
+     "url": "https://www.redtickets.uy/evento/ENTRE-ELLA-Y-YO/27048/"
+    },
+    {
+     "programa": "Club El País",
+     "tipo": "2x1",
+     "url": "https://www.redtickets.uy/evento/ENTRE-ELLA-Y-YO/27048/"
+    }
+   ],
+   "imagen_url": "https://files.redtickets.uy/imagenes/745c3b50-88aa-4991-992f-ad73f2fc225d_Event_27048.jpg",
+   "productor": "Instituto Cultural Anglo-Uruguayo",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -7067,6 +7326,55 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/bbb1a6c7-94b3-472d-9e1e-5ea66b16ce40_Event_0.jpg",
    "productor": "rh",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35880",
+   "url": "https://www.redtickets.uy/evento/BONNIE-CLUB--La-Primera-Vez/35880/",
+   "titulo": "BONNIE CLUB - La Primera Vez",
+   "categoria": "fiesta",
+   "categoria_segura": true,
+   "descripcion_corta": ".",
+   "lugar": {
+    "nombre": "SALA 26",
+    "direccion": "Avenida Luis Alberto de Herrera 1151",
+    "lat": -34.90688,
+    "lon": -56.136678,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-04-09T23:59:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 275.0,
+    "hasta": 275.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/BONNIE-CLUB--La-Primera-Vez/35880/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/63c677fb-60b2-479f-a159-76c4473b704b_Event_35880.jpg",
+   "productor": "Sabotaje Producciones",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
