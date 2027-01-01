@@ -1,8 +1,8 @@
 {
  "fuente": "instagram_bares",
- "corrida": "2026-12-31T16:01:31.536331-03:00",
+ "corrida": "2026-12-31T23:08:11.383067-03:00",
  "ok": true,
- "cantidad": 11,
+ "cantidad": 10,
  "errores": [],
  "eventos": [
   {
@@ -99,65 +99,14 @@
   },
   {
    "fuente": "instagram_bares",
-   "id_externo": "vitibardevinos-20261231",
-   "url": "https://www.instagram.com/p/DhihBTjIKLQ/",
-   "titulo": "Despedimos el año en VITI",
-   "categoria": "fiesta",
-   "categoria_segura": false,
-   "descripcion_corta": "¡Despedimos el año en VITI! Porque los años, como los buenos vinos, merecen disfrutarse hasta la última gota. Este 31 de diciembre te invitamos a compartir una noche especial en Ciudad Vieja, con una propuesta gastronómica pensada para celebrar, buenos vinos y una mesa llena de sabores. ¿Qué nos…",
-   "lugar": {
-    "nombre": "Viti Bar de Vinos",
-    "direccion": "Colón 1543",
-    "lat": null,
-    "lon": null,
-    "barrio": "Ciudad Vieja",
-    "alternativas": [],
-    "instagram": "vitibardevinos"
-   },
-   "funciones": [
-    {
-     "inicio": "2026-12-31T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 3000.0,
-    "hasta": 3500.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.instagram.com/p/DhihBTjIKLQ/",
-     "via": "instagram"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://lagestoriacultural.uy/afiches/instagram/06412b770c89.jpg",
-   "productor": null,
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [
-    "bar"
-   ],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "instagram_bares",
    "id_externo": "cordonbeer-20270105",
-   "url": "https://www.instagram.com/reel/DhG_nNUjLv6/",
+   "url": "https://www.instagram.com/p/Dhn-uZQGDNn/",
    "titulo": "Cordón Beer: El verano está llegando y nosotros ya tenemos planes para vos",
-   "categoria": "fiesta",
+   "categoria": "musica",
    "categoria_segura": false,
-   "descripcion_corta": "Dicen los de lakongaoficial que si se pierden esta fiesta están locxs. El 5 de enero arrancamos el 2027 con un fiestón ¿te lo vas a perder?",
+   "descripcion_corta": "El 5 de enero nos vamos a Punta del Este. Desde Argentina, lakongaoficial en vivo. people_pde 23:59 x Redtickets",
    "lugar": {
-    "nombre": "Cordón Beer",
+    "nombre": "people_pde",
     "direccion": null,
     "lat": null,
     "lon": null,
@@ -167,9 +116,9 @@
    },
    "funciones": [
     {
-     "inicio": "2027-01-05T00:00:00-03:00",
+     "inicio": "2027-01-05T23:59:00-03:00",
      "fin": null,
-     "sin_hora": true,
+     "sin_hora": false,
      "sala": null,
      "agotada": false
     }
@@ -177,7 +126,7 @@
    "precio": null,
    "entradas": [
     {
-     "url": "https://www.instagram.com/reel/DhG_nNUjLv6/",
+     "url": "https://www.instagram.com/p/Dhn-uZQGDNn/",
      "via": "instagram"
     }
    ],
@@ -187,9 +136,7 @@
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
-   "etiquetas": [
-    "bar"
-   ],
+   "etiquetas": [],
    "muestra": false,
    "hasta": null,
    "suspendido": false
