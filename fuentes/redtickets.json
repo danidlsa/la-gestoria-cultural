@@ -1,59 +1,10 @@
 {
  "fuente": "redtickets",
- "corrida": "2027-01-01T15:55:44.203555-03:00",
+ "corrida": "2027-01-01T23:03:11.442516-03:00",
  "ok": true,
- "cantidad": 150,
+ "cantidad": 151,
  "errores": [],
  "eventos": [
-  {
-   "fuente": "redtickets",
-   "id_externo": "35884",
-   "url": "https://www.redtickets.uy/evento/LOST-IN-SOUND-at-Cafe-del-Mar-Sunset-01012027/35884/",
-   "titulo": "LOST IN SOUND at Café del Mar (Sunset 01.01.2027)",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "Open doors 17:00",
-   "lugar": {
-    "nombre": "playa mansa parada 24",
-    "direccion": "Punta del Este",
-    "lat": null,
-    "lon": null,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-01-01T17:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 11.0,
-    "hasta": 502.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/LOST-IN-SOUND-at-Cafe-del-Mar-Sunset-01012027/35884/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/612fc2b8-2963-4cd4-a918-b2602b6912bb_Event_35884.jpg",
-   "productor": "lucianoelvira.music@",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
   {
    "fuente": "redtickets",
    "id_externo": "35888",
@@ -2198,6 +2149,353 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "35915",
+   "url": "https://www.redtickets.uy/evento/DA-VINCI--El-Genio--La-Experiencia/35915/",
+   "titulo": "DA VINCI - El Genio - La Experiencia",
+   "categoria": "infantil",
+   "categoria_segura": false,
+   "descripcion_corta": "DA VINCI - El Genio - La Experiencia te invita a entrar en la mente del hombre que lo imaginó todo. Sus obras más famosas cobran vida a tu alrededor en una sala de proyección a gran escala, con música envolvente y tecnología 360°. Recorrés una galería con sus pinturas, te encontrás con el propio…",
+   "lugar": {
+    "nombre": "Rural del Prado",
+    "direccion": "Galpón 1, ingreso por Av. Buschental",
+    "lat": -34.861306,
+    "lon": -56.204944,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-02T14:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-02T15:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-02T16:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-02T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-02T18:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-02T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-03T14:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-03T15:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-03T16:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-03T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-03T18:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-03T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-06T14:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-06T15:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-06T16:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-06T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-06T18:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-06T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-07T14:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-07T15:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-07T16:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-07T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-07T18:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-07T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-08T14:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-08T15:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-08T16:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-08T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-08T18:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-08T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-09T14:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-09T15:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-09T16:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-09T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-09T18:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-09T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-10T14:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-10T15:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-10T16:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-10T17:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-10T18:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    },
+    {
+     "inicio": "2027-01-10T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 590.0,
+    "hasta": 1190.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/DA-VINCI--El-Genio--La-Experiencia/35915/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Club El País",
+     "tipo": "2x1",
+     "url": "https://www.redtickets.uy/evento/DA-VINCI--El-Genio--La-Experiencia/35915/"
+    },
+    {
+     "programa": "Otras promos",
+     "tipo": "2x1",
+     "url": "https://www.redtickets.uy/evento/DA-VINCI--El-Genio--La-Experiencia/35915/"
+    }
+   ],
+   "imagen_url": "https://files.redtickets.uy/imagenes/30434f1b-c7fb-4a29-8db4-6a14d01fdd49_Event_35915.jpg",
+   "productor": "APY",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "35914",
    "url": "https://www.redtickets.uy/evento/REZACON-2027/35914/",
    "titulo": "REZACON 2027",
@@ -2438,7 +2736,7 @@
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/a33a668b-3eec-487c-8cef-de7f7c06ad1a_Event_35443.jpg",
+   "imagen_url": "https://files.redtickets.uy/imagenes/b99c5f0c-9c28-42dd-95b1-5c6d4c883212_Event_35443.jpg",
    "productor": "TEATRON",
    "region": "montevideo",
    "enlaces": [],
@@ -3382,55 +3680,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35845",
-   "url": "https://www.redtickets.uy/evento/TABLADO-CLUB-MALVIN--Festival-de-Los-Muchachos-1601/35845/",
-   "titulo": "TABLADO CLUB MALVIN - Festival de Los Muchachos 16.01",
-   "categoria": "carnaval",
-   "categoria_segura": true,
-   "descripcion_corta": "NO SE REALIZAN DEVOLUCIONES . Menores de 12 años inclusive no abonan entrada.",
-   "lugar": {
-    "nombre": "Tablado Malvin",
-    "direccion": "Tablado Malvin",
-    "lat": -34.890113,
-    "lon": -56.096703,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-01-16T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 300.0,
-    "hasta": 300.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/TABLADO-CLUB-MALVIN--Festival-de-Los-Muchachos-1601/35845/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/4afbe6e7-35d8-4442-9f57-101fea1fc759_Event_35845.jpg",
-   "productor": "Tablado Club Malvin",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35575",
    "url": "https://www.redtickets.uy/evento/BINGO-Castillo-Pittamiglio/35575/",
    "titulo": "BINGO. Castillo Pittamiglio",
@@ -3470,6 +3719,55 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/5c263c31-33a3-4602-964a-2e7bbd3683b8_Event_35575.jpg",
    "productor": "COMPAÑÍA AVENTURA",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35845",
+   "url": "https://www.redtickets.uy/evento/TABLADO-CLUB-MALVIN--Festival-de-Los-Muchachos-1601/35845/",
+   "titulo": "TABLADO CLUB MALVIN - Festival de Los Muchachos 16.01",
+   "categoria": "carnaval",
+   "categoria_segura": true,
+   "descripcion_corta": "NO SE REALIZAN DEVOLUCIONES . Menores de 12 años inclusive no abonan entrada.",
+   "lugar": {
+    "nombre": "Tablado Malvin",
+    "direccion": "Tablado Malvin",
+    "lat": -34.890113,
+    "lon": -56.096703,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-16T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 300.0,
+    "hasta": 300.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/TABLADO-CLUB-MALVIN--Festival-de-Los-Muchachos-1601/35845/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/4afbe6e7-35d8-4442-9f57-101fea1fc759_Event_35845.jpg",
+   "productor": "Tablado Club Malvin",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -3694,55 +3992,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35735",
-   "url": "https://www.redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-DONA-BASTARDA-1701/35735/",
-   "titulo": "TABLADO 1ERO DE MAYO - Festival DOÑA BASTARDA 17.01",
-   "categoria": "carnaval",
-   "categoria_segura": true,
-   "descripcion_corta": "Términos y condiciones: NO SE REALIZAN DEVOLUCIONES . Menores de 12 años inclusive no abonan entrada.",
-   "lugar": {
-    "nombre": "Tablado Primero de Mayo",
-    "direccion": "Plaza Primero de Mayo",
-    "lat": -34.889732,
-    "lon": -56.186214,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-01-17T19:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 270.0,
-    "hasta": 270.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-DONA-BASTARDA-1701/35735/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/7eb52ef6-c2ca-4389-aa54-fd9556fc6b73_Event_35735.jpg",
-   "productor": "TABLADO 1ERO DE MAYO",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35329",
    "url": "https://www.redtickets.uy/evento/TABLADO-CLUB-MALVIN--Festival-de-la-Justa-1701/35329/",
    "titulo": "TABLADO CLUB MALVIN - Festival de la Justa 17.01",
@@ -3782,6 +4031,55 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/4e469b68-71ab-4331-b50d-747185bce4c5_Event_35329.jpg",
    "productor": "Tablado Club Malvin",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35735",
+   "url": "https://www.redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-DONA-BASTARDA-1701/35735/",
+   "titulo": "TABLADO 1ERO DE MAYO - Festival DOÑA BASTARDA 17.01",
+   "categoria": "carnaval",
+   "categoria_segura": true,
+   "descripcion_corta": "Términos y condiciones: NO SE REALIZAN DEVOLUCIONES . Menores de 12 años inclusive no abonan entrada.",
+   "lugar": {
+    "nombre": "Tablado Primero de Mayo",
+    "direccion": "Plaza Primero de Mayo",
+    "lat": -34.889732,
+    "lon": -56.186214,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-17T19:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 270.0,
+    "hasta": 270.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-DONA-BASTARDA-1701/35735/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/7eb52ef6-c2ca-4389-aa54-fd9556fc6b73_Event_35735.jpg",
+   "productor": "TABLADO 1ERO DE MAYO",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -4935,6 +5233,55 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "24194",
+   "url": "https://www.redtickets.uy/evento/QUIROGA-Amor-Locura-y-Muerte/24194/",
+   "titulo": "QUIROGA. Amor, Locura y Muerte",
+   "categoria": "teatro",
+   "categoria_segura": true,
+   "descripcion_corta": "QUIROGA. Amor, Locura y Muerte. En el año 1937 Horacio Quiroga visita a un joyero amigo. Un hombre obsesionado con sus historias de horror. Entablan una extraña relación donde se mezclan las historias de su vida con la ficción de su genialidad. Un espectáculo teatral que refuerza el espíritu…",
+   "lugar": {
+    "nombre": "Castillo Pittamiglio",
+    "direccion": "Rbla. Gandhi 633, 11300 Montevideo, Depa",
+    "lat": -34.920998,
+    "lon": -56.149856,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-01-30T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 800.0,
+    "hasta": 1400.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/QUIROGA-Amor-Locura-y-Muerte/24194/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/3ac24f3c-6409-46e9-83f1-699fbec8d6b4_Event_24194.jpg",
+   "productor": "COMPAÑÍA AVENTURA",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "35655",
    "url": "https://www.redtickets.uy/evento/Uats/35655/",
    "titulo": "Uats",
@@ -4980,55 +5327,6 @@
    ],
    "imagen_url": "https://files.redtickets.uy/imagenes/ed6914b1-2569-4f57-aa8e-af3b3b1ea18b_Event_35655.jpg",
    "productor": "SOCIEDAD URBANA VILLA DOLORES",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "24194",
-   "url": "https://www.redtickets.uy/evento/QUIROGA-Amor-Locura-y-Muerte/24194/",
-   "titulo": "QUIROGA. Amor, Locura y Muerte",
-   "categoria": "teatro",
-   "categoria_segura": true,
-   "descripcion_corta": "QUIROGA. Amor, Locura y Muerte. En el año 1937 Horacio Quiroga visita a un joyero amigo. Un hombre obsesionado con sus historias de horror. Entablan una extraña relación donde se mezclan las historias de su vida con la ficción de su genialidad. Un espectáculo teatral que refuerza el espíritu…",
-   "lugar": {
-    "nombre": "Castillo Pittamiglio",
-    "direccion": "Rbla. Gandhi 633, 11300 Montevideo, Depa",
-    "lat": -34.920998,
-    "lon": -56.149856,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-01-30T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 800.0,
-    "hasta": 1400.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/QUIROGA-Amor-Locura-y-Muerte/24194/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/3ac24f3c-6409-46e9-83f1-699fbec8d6b4_Event_24194.jpg",
-   "productor": "COMPAÑÍA AVENTURA",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -5197,62 +5495,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35742",
-   "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Santiago-Norte/35742/",
-   "titulo": "Desfile de Llamadas 2027: Palco Santiago Norte",
-   "categoria": "carnaval",
-   "categoria_segura": true,
-   "descripcion_corta": "Entrada y ubicación que permite vibrar con la magia del desfile desde cerca. Ingreso al palco por Durazno y Santiago de Chile, desde las 19:00 horas. Comienzo del desfile: 19:30 hs. Duración: 5 horas aprox. Incluye: anfitriones, seguridad y baños exclusivos del palco. Accesibilidad: Debido al tipo…",
-   "lugar": {
-    "nombre": "Isla de Flores & Santiago de Chile",
-    "direccion": "Isla de Flores y Santiago de Chile NORTE",
-    "lat": -34.911031,
-    "lon": -56.184895,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-02-05T19:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": true
-    },
-    {
-     "inicio": "2027-02-06T19:30:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 60.0,
-    "hasta": 101.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Santiago-Norte/35742/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/290fc6a0-fa98-4583-8d32-3323d0ef765f_Event_35742.jpg",
-   "productor": "www.museodelcarnaval.org",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35598",
    "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Premium/35598/",
    "titulo": "Desfile de Llamadas 2027: Palco Premium",
@@ -5298,6 +5540,62 @@
    ],
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/13bdf26f-6cba-44b1-af25-185727589f6e_Event_35598.jpg",
+   "productor": "www.museodelcarnaval.org",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35649",
+   "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Quijano-Sur/35649/",
+   "titulo": "Desfile de Llamadas 2027: Palco Quijano Sur",
+   "categoria": "carnaval",
+   "categoria_segura": true,
+   "descripcion_corta": "Entrada y ubicación a una cuadra del tradicional punto de partida del desfile. Este palco permite vivir las llamadas en el lugar donde todo comienza. Vibrando con las comparas mientras inician su pasaje por Isla de Flores. Ingreso al palco por Gonzalo Ramírez y Carlos Quijano, desde las 19:00…",
+   "lugar": {
+    "nombre": "Isla de Flores & Carlos Quijano",
+    "direccion": "Isla de Flores-Carlos Quijano ACERA SUR",
+    "lat": -34.911297,
+    "lon": -56.188523,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-05T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": true
+    },
+    {
+     "inicio": "2027-02-06T19:30:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 50.0,
+    "hasta": 86.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Quijano-Sur/35649/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/187ad61c-832f-43a7-b5c9-cb61e5a680d3_Event_35649.jpg",
    "productor": "www.museodelcarnaval.org",
    "region": "montevideo",
    "enlaces": [],
@@ -5365,17 +5663,17 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35649",
-   "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Quijano-Sur/35649/",
-   "titulo": "Desfile de Llamadas 2027: Palco Quijano Sur",
+   "id_externo": "35742",
+   "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Santiago-Norte/35742/",
+   "titulo": "Desfile de Llamadas 2027: Palco Santiago Norte",
    "categoria": "carnaval",
    "categoria_segura": true,
-   "descripcion_corta": "Entrada y ubicación a una cuadra del tradicional punto de partida del desfile. Este palco permite vivir las llamadas en el lugar donde todo comienza. Vibrando con las comparas mientras inician su pasaje por Isla de Flores. Ingreso al palco por Gonzalo Ramírez y Carlos Quijano, desde las 19:00…",
+   "descripcion_corta": "Entrada y ubicación que permite vibrar con la magia del desfile desde cerca. Ingreso al palco por Durazno y Santiago de Chile, desde las 19:00 horas. Comienzo del desfile: 19:30 hs. Duración: 5 horas aprox. Incluye: anfitriones, seguridad y baños exclusivos del palco. Accesibilidad: Debido al tipo…",
    "lugar": {
-    "nombre": "Isla de Flores & Carlos Quijano",
-    "direccion": "Isla de Flores-Carlos Quijano ACERA SUR",
-    "lat": -34.911297,
-    "lon": -56.188523,
+    "nombre": "Isla de Flores & Santiago de Chile",
+    "direccion": "Isla de Flores y Santiago de Chile NORTE",
+    "lat": -34.911031,
+    "lon": -56.184895,
     "barrio": null,
     "alternativas": [],
     "instagram": null
@@ -5397,19 +5695,19 @@
     }
    ],
    "precio": {
-    "desde": 50.0,
-    "hasta": 86.0,
+    "desde": 60.0,
+    "hasta": 101.0,
     "moneda": "UYU",
     "gratis": false
    },
    "entradas": [
     {
-     "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Quijano-Sur/35649/",
+     "url": "https://www.redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Santiago-Norte/35742/",
      "via": "redtickets"
     }
    ],
    "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/187ad61c-832f-43a7-b5c9-cb61e5a680d3_Event_35649.jpg",
+   "imagen_url": "https://files.redtickets.uy/imagenes/290fc6a0-fa98-4583-8d32-3323d0ef765f_Event_35742.jpg",
    "productor": "www.museodelcarnaval.org",
    "region": "montevideo",
    "enlaces": [],
@@ -6118,6 +6416,61 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "35850",
+   "url": "https://www.redtickets.uy/evento/Martes-On-Fire/35850/",
+   "titulo": "Martes On Fire",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Una jam sessión, el club de los músicos. Una noche de música en vivo, encuentros inesperados y grandes invitados. Cada fecha, una experiencia única e irrepetible. Banda anfitriona: Francisco Fattoruso, Camila Sapin, Pedro Alemany, Coby Acosta, Nacho Labrada, Diego Soca y Mateo Ottonello…",
+   "lugar": {
+    "nombre": "Sociedad Urbana Villa Dolores",
+    "direccion": "Alejo Rosell y Rius 1483, Montevideo",
+    "lat": -34.900614,
+    "lon": -56.146561,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-16T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 850.0,
+    "hasta": 850.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/Martes-On-Fire/35850/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [
+    {
+     "programa": "Socios SUVD",
+     "tipo": "SOCIOS SUVD",
+     "url": "https://www.redtickets.uy/evento/Martes-On-Fire/35850/"
+    }
+   ],
+   "imagen_url": "https://files.redtickets.uy/imagenes/46e6c0a7-eea2-4584-8cb1-bdf69dfe1b11_Event_35850.jpg",
+   "productor": "SOCIEDAD URBANA VILLA DOLORES",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "35766",
    "url": "https://www.redtickets.uy/evento/El-Sindicato/35766/",
    "titulo": "El Sindicato",
@@ -6369,55 +6722,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35725",
-   "url": "https://www.redtickets.uy/evento/DIEGO-PRESA/35725/",
-   "titulo": "DIEGO PRESA",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "Inicio de gira 2027: Otra visión del monte. Diego Presa se presentará por primera vez en Montevideo en el 2027 iniciando la gira de su aclamado disco Otra visión del monte. Presa cantará acompañado por su banda eléctrica entera, formada por Ariel Iglesias en batería, Checo Anselmi en bajo, Santiago…",
-   "lugar": {
-    "nombre": "Sala Rondeau",
-    "direccion": "Av Gral Rondeau 1904, 11800 Montevideo,",
-    "lat": -34.894936,
-    "lon": -56.192403,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-02-19T21:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 770.0,
-    "hasta": 770.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/DIEGO-PRESA/35725/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/fd221185-794b-4b38-829e-e43b1688e36d_Event_35725.jpg",
-   "productor": "Sala Rondeau",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "34685",
    "url": "https://www.redtickets.uy/evento/Chillan-Las-Bestias/34685/",
    "titulo": "Chillan Las Bestias",
@@ -6526,6 +6830,55 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/10cf5898-0baa-4533-ab90-3247c988a4b8_Event_35719.jpg",
    "productor": "Teatro Victoria",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35725",
+   "url": "https://www.redtickets.uy/evento/DIEGO-PRESA/35725/",
+   "titulo": "DIEGO PRESA",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Inicio de gira 2027: Otra visión del monte. Diego Presa se presentará por primera vez en Montevideo en el 2027 iniciando la gira de su aclamado disco Otra visión del monte. Presa cantará acompañado por su banda eléctrica entera, formada por Ariel Iglesias en batería, Checo Anselmi en bajo, Santiago…",
+   "lugar": {
+    "nombre": "Sala Rondeau",
+    "direccion": "Av Gral Rondeau 1904, 11800 Montevideo,",
+    "lat": -34.894936,
+    "lon": -56.192403,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-19T21:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 770.0,
+    "hasta": 770.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/DIEGO-PRESA/35725/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/fd221185-794b-4b38-829e-e43b1688e36d_Event_35725.jpg",
+   "productor": "Sala Rondeau",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -6709,6 +7062,55 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "34349",
+   "url": "https://www.redtickets.uy/evento/RHAPSODY--The-Final-Show/34349/",
+   "titulo": "RHAPSODY - The Final Show",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "SHOW ATP",
+   "lugar": {
+    "nombre": "Montevideo Departamento de Montevideo",
+    "direccion": "Montevideo",
+    "lat": -34.905502,
+    "lon": -56.185115,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-24T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 2880.0,
+    "hasta": 3880.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/RHAPSODY--The-Final-Show/34349/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/41429cc9-9575-4074-a81d-a4a406184135_Event_0.jpg",
+   "productor": "rh",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "35872",
    "url": "https://www.redtickets.uy/evento/LEO-MASLIAH--RECITAL-DE-PIANO/35872/",
    "titulo": "LEO MASLIAH - RECITAL DE PIANO",
@@ -6754,55 +7156,6 @@
    ],
    "imagen_url": "https://files.redtickets.uy/imagenes/df210346-5ff8-4d2c-a3d5-10775840446c_Event_35872.jpg",
    "productor": "Instituto Cultural Anglo-Uruguayo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "34349",
-   "url": "https://www.redtickets.uy/evento/RHAPSODY--The-Final-Show/34349/",
-   "titulo": "RHAPSODY - The Final Show",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "SHOW ATP",
-   "lugar": {
-    "nombre": "Montevideo Departamento de Montevideo",
-    "direccion": "Montevideo",
-    "lat": -34.905502,
-    "lon": -56.185115,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-02-24T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 2880.0,
-    "hasta": 3880.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/RHAPSODY--The-Final-Show/34349/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/41429cc9-9575-4074-a81d-a4a406184135_Event_0.jpg",
-   "productor": "rh",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -7384,6 +7737,55 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "33970",
+   "url": "https://www.redtickets.uy/evento/CORDERA-y-la-Caravana-magica-en-Montevideo/33970/",
+   "titulo": "CORDERA y la Caravana magica en Montevideo",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "GUSTAVO CORDERA y LA CARAVANA MAGICA despide su año de MONTEVIDEO El \"Pelado\" y su banda regresan para prender fuego el escenario de Complejo Sala con esa mezcla única de rock, cumbia y ritmos latinoamericanos que nos hace bailar y reflexionar a todos. Va a ser una noche llena de emoción, fiesta y…",
+   "lugar": {
+    "nombre": "Complejo Sala Show",
+    "direccion": "Río Branco 1627, 11100 Montevideo, Depar",
+    "lat": -34.901084,
+    "lon": -56.196562,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-03-05T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 1680.0,
+    "hasta": 2580.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/CORDERA-y-la-Caravana-magica-en-Montevideo/33970/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/9f1a93c5-f6c3-41aa-86e2-7ec883678e4c_Event_0.jpg",
+   "productor": "rh",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "34844",
    "url": "https://www.redtickets.uy/evento/SOBREDOSIS-DE-SODA/34844/",
    "titulo": "SOBREDOSIS DE SODA",
@@ -7504,55 +7906,6 @@
    ],
    "imagen_url": "https://files.redtickets.uy/imagenes/d070aa9e-5e01-4370-bd48-c153e6013be7_Event_35700.jpg",
    "productor": "Teatro Alianza",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "33970",
-   "url": "https://www.redtickets.uy/evento/CORDERA-y-la-Caravana-magica-en-Montevideo/33970/",
-   "titulo": "CORDERA y la Caravana magica en Montevideo",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "GUSTAVO CORDERA y LA CARAVANA MAGICA despide su año de MONTEVIDEO El \"Pelado\" y su banda regresan para prender fuego el escenario de Complejo Sala con esa mezcla única de rock, cumbia y ritmos latinoamericanos que nos hace bailar y reflexionar a todos. Va a ser una noche llena de emoción, fiesta y…",
-   "lugar": {
-    "nombre": "Complejo Sala Show",
-    "direccion": "Río Branco 1627, 11100 Montevideo, Depar",
-    "lat": -34.901084,
-    "lon": -56.196562,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-03-05T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 1680.0,
-    "hasta": 2580.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/CORDERA-y-la-Caravana-magica-en-Montevideo/33970/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/9f1a93c5-f6c3-41aa-86e2-7ec883678e4c_Event_0.jpg",
-   "productor": "rh",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -8433,6 +8786,55 @@
   },
   {
    "fuente": "redtickets",
+   "id_externo": "33068",
+   "url": "https://www.redtickets.uy/evento/EDU-FALASCHI--Rebirth-of-Shadows/33068/",
+   "titulo": "EDU FALASCHI - Rebirth of Shadows",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "¡EDU FALASCHI POR PRIMERA VEZ EN URUGUAY! Rebirth of Shadows Tour 2027 El histórico ex vocalista de Angra llega por primera vez a nuestro país para interpretar los clásicos de Rebirth y Temple of Shadows, dos discos fundamentales del power metal que marcaron a toda una generación. 🗓 Viernes 19 de…",
+   "lugar": {
+    "nombre": "Live Era",
+    "direccion": "Uruguay 960, 11200 Montevideo, Departame",
+    "lat": -34.903487,
+    "lon": -56.195803,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-03-19T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 1880.0,
+    "hasta": 1880.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/EDU-FALASCHI--Rebirth-of-Shadows/33068/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/99595ade-ecf4-490c-a203-03120957f8e3_Event_0.jpg",
+   "productor": "Live Era",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
    "id_externo": "35826",
    "url": "https://www.redtickets.uy/evento/LA-MONO/35826/",
    "titulo": "LA MONO",
@@ -8478,55 +8880,6 @@
    ],
    "imagen_url": "https://files.redtickets.uy/imagenes/20d18406-fb07-4fa2-923c-85aa23eae2bf_Event_35826.jpg",
    "productor": "Sala Del Museo",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
-   "id_externo": "33068",
-   "url": "https://www.redtickets.uy/evento/EDU-FALASCHI--Rebirth-of-Shadows/33068/",
-   "titulo": "EDU FALASCHI - Rebirth of Shadows",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "¡EDU FALASCHI POR PRIMERA VEZ EN URUGUAY! Rebirth of Shadows Tour 2027 El histórico ex vocalista de Angra llega por primera vez a nuestro país para interpretar los clásicos de Rebirth y Temple of Shadows, dos discos fundamentales del power metal que marcaron a toda una generación. 🗓 Viernes 19 de…",
-   "lugar": {
-    "nombre": "Live Era",
-    "direccion": "Uruguay 960, 11200 Montevideo, Departame",
-    "lat": -34.903487,
-    "lon": -56.195803,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-03-19T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 1880.0,
-    "hasta": 1880.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/EDU-FALASCHI--Rebirth-of-Shadows/33068/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/99595ade-ecf4-490c-a203-03120957f8e3_Event_0.jpg",
-   "productor": "Live Era",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
@@ -9449,55 +9802,6 @@
   },
   {
    "fuente": "redtickets",
-   "id_externo": "35785",
-   "url": "https://www.redtickets.uy/evento/Show-The-La-Planta-ATP--La-Casa-De-La-Cumbia-1/35785/",
-   "titulo": "Show The La Planta ATP - La Casa De La Cumbia #1",
-   "categoria": "musica",
-   "categoria_segura": true,
-   "descripcion_corta": "Se viene el primer show de The La Planta para toda la familia en Uruguay , este sábado 24 de abril se arma la casa de la cumbia en Montevideo , para todos los que nos pidieron durante tanto tiempo.. llegó el momento! Apertura de puertas: 20:00 hs Show: 21:00hs Políticas de la Sala: Menores de 15…",
-   "lugar": {
-    "nombre": "Sala del Museo",
-    "direccion": "of Maciel, Maciel 218, 11000 Montevideo,",
-    "lat": -34.905789,
-    "lon": -56.212222,
-    "barrio": null,
-    "alternativas": [],
-    "instagram": null
-   },
-   "funciones": [
-    {
-     "inicio": "2027-04-24T20:00:00-03:00",
-     "fin": null,
-     "sin_hora": false,
-     "sala": null,
-     "agotada": false
-    }
-   ],
-   "precio": {
-    "desde": 730.0,
-    "hasta": 730.0,
-    "moneda": "UYU",
-    "gratis": false
-   },
-   "entradas": [
-    {
-     "url": "https://www.redtickets.uy/evento/Show-The-La-Planta-ATP--La-Casa-De-La-Cumbia-1/35785/",
-     "via": "redtickets"
-    }
-   ],
-   "beneficios": [],
-   "imagen_url": "https://files.redtickets.uy/imagenes/0513191d-456f-49bc-aa03-02e16c37a475_Event_35785.jpg",
-   "productor": "Gabriel Cedrez",
-   "region": "montevideo",
-   "enlaces": [],
-   "ciclo": null,
-   "etiquetas": [],
-   "muestra": false,
-   "hasta": null,
-   "suspendido": false
-  },
-  {
-   "fuente": "redtickets",
    "id_externo": "35581",
    "url": "https://www.redtickets.uy/evento/MIKE-CHOHUY--Ruido-de-Mate--Gira-de-Despedida/35581/",
    "titulo": "MIKE CHOHUY - Ruido de Mate - Gira de Despedida",
@@ -9537,6 +9841,55 @@
    "beneficios": [],
    "imagen_url": "https://files.redtickets.uy/imagenes/b02b400c-0cf4-4a65-ab74-93555fd42453_Event_35581.jpg",
    "productor": "rh",
+   "region": "montevideo",
+   "enlaces": [],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "redtickets",
+   "id_externo": "35785",
+   "url": "https://www.redtickets.uy/evento/Show-The-La-Planta-ATP--La-Casa-De-La-Cumbia-1/35785/",
+   "titulo": "Show The La Planta ATP - La Casa De La Cumbia #1",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Se viene el primer show de The La Planta para toda la familia en Uruguay , este sábado 24 de abril se arma la casa de la cumbia en Montevideo , para todos los que nos pidieron durante tanto tiempo.. llegó el momento! Apertura de puertas: 20:00 hs Show: 21:00hs Políticas de la Sala: Menores de 15…",
+   "lugar": {
+    "nombre": "Sala del Museo",
+    "direccion": "of Maciel, Maciel 218, 11000 Montevideo,",
+    "lat": -34.905789,
+    "lon": -56.212222,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-04-24T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": null,
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 730.0,
+    "hasta": 730.0,
+    "moneda": "UYU",
+    "gratis": false
+   },
+   "entradas": [
+    {
+     "url": "https://www.redtickets.uy/evento/Show-The-La-Planta-ATP--La-Casa-De-La-Cumbia-1/35785/",
+     "via": "redtickets"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://files.redtickets.uy/imagenes/0513191d-456f-49bc-aa03-02e16c37a475_Event_35785.jpg",
+   "productor": "Gabriel Cedrez",
    "region": "montevideo",
    "enlaces": [],
    "ciclo": null,
