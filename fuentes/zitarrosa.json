@@ -1,8 +1,8 @@
 {
  "fuente": "zitarrosa",
- "corrida": "2026-12-27T12:09:01.507583-03:00",
+ "corrida": "2027-01-02T12:04:51.951045-03:00",
  "ok": true,
- "cantidad": 7,
+ "cantidad": 8,
  "errores": [],
  "eventos": [
   {
@@ -143,8 +143,8 @@
    },
    "entradas": [
     {
-     "url": "https://salazitarrosa.montevideo.gub.uy/espectaculo/ruperto-rocanrel-festival-jarana/",
-     "via": "zitarrosa"
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022148/ruperto-rocanrol",
+     "via": "tickantel"
     }
    ],
    "beneficios": [
@@ -162,7 +162,9 @@
    "imagen_url": "https://salazitarrosa.montevideo.gub.uy/wp-content/uploads/2026/12/20260314UGEMIMOUYAP1042.jpg",
    "productor": null,
    "region": "montevideo",
-   "enlaces": [],
+   "enlaces": [
+    "https://tickantel.com.uy/ng/espectaculo/40022148/ruperto-rocanrol"
+   ],
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
@@ -203,8 +205,8 @@
    },
    "entradas": [
     {
-     "url": "https://salazitarrosa.montevideo.gub.uy/espectaculo/letu-ruibal-festival-jarana-2/",
-     "via": "zitarrosa"
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022151/letu-ruibal",
+     "via": "tickantel"
     }
    ],
    "beneficios": [
@@ -217,7 +219,9 @@
    "imagen_url": "https://salazitarrosa.montevideo.gub.uy/wp-content/uploads/2026/12/Letu-Modo-vacaciones-1.jpg",
    "productor": null,
    "region": "montevideo",
-   "enlaces": [],
+   "enlaces": [
+    "https://tickantel.com.uy/ng/espectaculo/40022151/letu-ruibal"
+   ],
    "ciclo": null,
    "etiquetas": [],
    "muestra": false,
@@ -265,12 +269,77 @@
    },
    "entradas": [
     {
-     "url": "https://salazitarrosa.montevideo.gub.uy/espectaculo/bebes-a-la-zitarrosa-festival-jarana-2/",
-     "via": "zitarrosa"
+     "url": "https://tickantel.com.uy/ng/espectaculo/40022150/bebes-a-la-zitarrosa",
+     "via": "tickantel"
     }
    ],
    "beneficios": [],
    "imagen_url": "https://salazitarrosa.montevideo.gub.uy/wp-content/uploads/2024/03/DSC_4812-1-2.jpg",
+   "productor": null,
+   "region": "montevideo",
+   "enlaces": [
+    "https://tickantel.com.uy/ng/espectaculo/40022150/bebes-a-la-zitarrosa"
+   ],
+   "ciclo": null,
+   "etiquetas": [],
+   "muestra": false,
+   "hasta": null,
+   "suspendido": false
+  },
+  {
+   "fuente": "zitarrosa",
+   "id_externo": "bandas-en-red-15",
+   "url": "https://salazitarrosa.montevideo.gub.uy/espectaculo/bandas-en-red-15/",
+   "titulo": "Bandas en red #15",
+   "categoria": "musica",
+   "categoria_segura": true,
+   "descripcion_corta": "Una nueva edición de Bandas en Red llega a la Sala Zitarrosa con tres noches de música en vivo con entrada libre y gratuita. En su edición #15 contarán con 9 shows en vivo en la prestigiosa Sala Zitarrosa ubicada en el corazón del centro de Montevideo. Actúan: Miércoles 24: Mónica Navarro, Tessi…",
+   "lugar": {
+    "nombre": "Sala Zitarrosa",
+    "direccion": "Av. 18 de Julio 1012",
+    "lat": -34.90626,
+    "lon": -56.19441,
+    "barrio": null,
+    "alternativas": [],
+    "instagram": null
+   },
+   "funciones": [
+    {
+     "inicio": "2027-02-24T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala Principal",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-25T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala Principal",
+     "agotada": false
+    },
+    {
+     "inicio": "2027-02-26T20:00:00-03:00",
+     "fin": null,
+     "sin_hora": false,
+     "sala": "Sala Principal",
+     "agotada": false
+    }
+   ],
+   "precio": {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "moneda": "UYU",
+    "gratis": true
+   },
+   "entradas": [
+    {
+     "url": "https://salazitarrosa.montevideo.gub.uy/espectaculo/bandas-en-red-15/",
+     "via": "zitarrosa"
+    }
+   ],
+   "beneficios": [],
+   "imagen_url": "https://salazitarrosa.montevideo.gub.uy/wp-content/uploads/2026/12/bandas.png",
    "productor": null,
    "region": "montevideo",
    "enlaces": [],
